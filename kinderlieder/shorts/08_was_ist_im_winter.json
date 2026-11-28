@@ -1,0 +1,23 @@
+{
+  "titel": "Was ist im Winter? Rate mal mit Hopsi Hase 🐰 Winter-Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "WAS IST DAS?",
+  "akzent": "#039be5",
+  "palette": 1,
+  "tempo": 112,
+  "tonart": "G",
+  "instrument": "celesta",
+  "start": "Es ist Winter! Was ist das? Rate mal!",
+  "fragen": ["Und was ist das?", "Was brauchen wir im Winter?", "Und jetzt?", "Und das hier?"],
+  "dinge": [
+    {"bild": "schneemann", "wort": "SCHNEEMANN", "antwort": "Ein Schneemann! Mit Möhrennase!", "farbe": "#039be5"},
+    {"bild": "muetze", "wort": "MÜTZE", "antwort": "Eine Mütze! Schön warm!", "farbe": "#e53935"},
+    {"bild": "schlitten", "wort": "SCHLITTEN", "antwort": "Ein Schlitten! Wuuusch, den Berg hinunter!", "farbe": "#d32f2f"},
+    {"bild": "schal", "wort": "SCHAL", "antwort": "Ein Schal! Um den Hals, kuschelig!", "farbe": "#1e88e5"},
+    {"bild": "schneeflocke", "wort": "SCHNEEFLOCKE", "antwort": "Eine Schneeflocke! Glitzer, glitzer!", "farbe": "#039be5"}
+  ],
+  "ende": "Wie viele Winter-Sachen hast du erraten?",
+  "beschreibung": "Schneemann, Mütze, Schlitten, Schal oder Schneeflocke? Rate mit Hopsi Hase, was sich im Schatten versteckt! 3, 2, 1 – und los! Ein Winter-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Winter für Kinder", "Ratespiel Winter", "Winter Kleinkinder", "Rate mal Kinder"],
+  "tags": ["Ratespiel für Kinder", "Winter", "Schnee", "Kinder Quiz", "Liederwiese"]
+}

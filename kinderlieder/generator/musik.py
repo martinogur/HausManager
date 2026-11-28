@@ -229,6 +229,10 @@ def harmonisieren(noten, schluss, takt_achtel=8, auftakt=0):
 
 
 def stufe_zu_midi(grund, stufe):
+    """Tonstufe (0 = Grundton) -> MIDI. Halbe Stufen (z. B. 3.5) = um einen Halbton erhöhte Stufe (♯)."""
+    if stufe != int(stufe):
+        return stufe_zu_midi(grund, int(math.floor(stufe))) + 1
+    stufe = int(stufe)
     return grund + 12 * (stufe // 7) + DUR[stufe % 7]
 
 

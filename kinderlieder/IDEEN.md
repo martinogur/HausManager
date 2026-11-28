@@ -41,8 +41,8 @@ Jahreszeit auch zwei Klassiker hintereinander.
 
 - [x] **Schlaf gut, Bruno**: Gute-Nacht-Lied, ruhig und langsam (Tempo ~84), Nachtszene, Mond, Sterne, Kuscheltier, Gähnen
 - [x] **Bella und der erste Schnee**: Winterlied, Schneeflocken zählen, Schneemann bauen, Mütze und Schal
-- [ ] **Hopsi wartet auf den Nikolaus**: Stiefel putzen, Nüsse, Mandarine, Apfel (rechtzeitig vor dem 6. Dezember)
-- [ ] **Bruno backt Plätzchen**: Mehl, Eier, Teig rühren, ausstechen (Stern, Herz, Mond), Formen wiederholen
+- [x] ~~**Hopsi wartet auf den Nikolaus**~~ (übersprungen: Thema und Figur schon im Nikolauslied `08`, Wiederholung vermeiden): Stiefel putzen, Nüsse, Mandarine, Apfel (rechtzeitig vor dem 6. Dezember)
+- [x] **Bruno backt Plätzchen**: Mehl, Eier, Teig rühren, ausstechen (Stern, Herz, Mond), Formen wiederholen
 - [ ] **Die Tiere auf der Liederwiese**: Tierstimmen (Kuh muh, Hund wau, Katze miau, Ente quak, Schaf mäh)
 - [ ] **Bella räumt auf**: Aufräumlied, Spielzeug in die Kiste, Bücher ins Regal, Teddy aufs Bett
 - [ ] **Hopsi zieht sich an**: Unterhemd, Hose, Pulli, Socken, Schuhe, Jacke, Mütze, in der richtigen Reihenfolge
@@ -70,7 +70,7 @@ Jahreszeit auch zwei Klassiker hintereinander.
 - [x] **Wer macht dieses Geräusch?** (Tiergeräusch hören → Tier erscheint)
 - [x] **Wie viele sind das?** (Möhren, Sterne, Bälle zählen)
 - [x] **Welche Form ist das?** (Kreis, Dreieck, Viereck, Stern, Herz)
-- [ ] **Was ist im Winter?** (Schneemann, Mütze, Schlitten, Schneeflocke)
+- [x] **Was ist im Winter?** (Schneemann, Mütze, Schlitten, Schneeflocke)
 - [ ] **Rate mal! Was gehört ins Bad?** (Zahnbürste, Seife, Handtuch, Ente)
 - [ ] **Wer bin ich? Die Liederwiese-Freunde** (Bella, Bruno, Hopsi, Mimi Katze, Fritz Frosch)
 - [ ] **Was schmeckt süß?** (Erdbeere, Banane, Plätzchen, Trauben)
@@ -88,3 +88,5 @@ Jahreszeit auch zwei Klassiker hintereinander.
 - 2026-11-25 – Wie viele sind das? Zählen lernen mit Hopsi Hase – `shorts/06_wie_viele.json`
 - 2026-11-26 – Schneeflöckchen, Weißröckchen – Winterlied mit Bella Biene – `songs/10_bella_biene_schneefloeckchen.json`
 - 2026-11-26 – Welche Form ist das? Formen raten mit Bella Biene – `shorts/07_welche_form.json`
+- 2026-11-27 – Bruno backt Plätzchen – Plätzchen-Backlied für die Adventszeit – `songs/11_bruno_baer_plaetzchen.json`
+- 2026-11-27 – Was ist im Winter? Rate mal mit Hopsi Hase – `shorts/08_was_ist_im_winter.json`

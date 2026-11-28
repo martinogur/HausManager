@@ -983,6 +983,216 @@ ANIMIERT.update({"schneeflocke", "schneemann", "muetze", "schal"})
 HINTERGRUND.update({"schneeflocke": (232, 245, 253, 255), "schneemann": (227, 242, 253, 255)})
 
 
+# --- Backen und Winter-Spaß --------------------------------------------------
+
+TEIG = (255, 224, 178, 255)
+TEIG_RAND = (214, 160, 90, 255)
+
+
+def _plaetzchen_zeichnen(z, form, cx, cy, r, farbe=TEIG, rand=TEIG_RAND, deko=True):
+    if form == "stern":
+        pts = []
+        for i in range(10):
+            rr = r if i % 2 == 0 else r * 0.45
+            a = math.radians(-90 + i * 36)
+            pts.append((cx + rr * math.cos(a), cy + rr * math.sin(a)))
+        z.poly(pts, farbe, outline=rand)
+    elif form == "herz":
+        pts = []
+        for k in range(40):
+            a = 2 * math.pi * k / 40
+            x = 16 * math.sin(a) ** 3
+            y = -(13 * math.cos(a) - 5 * math.cos(2 * a) - 2 * math.cos(3 * a) - math.cos(4 * a))
+            pts.append((cx + x * r / 17, cy + y * r / 17))
+        z.poly(pts, farbe, outline=rand)
+    else:  # Mond
+        lay = Image.new("RGBA", z.img.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(lay)
+        d.ellipse([z.P(cx - r, cy - r), z.P(cx + r, cy + r)], fill=farbe, outline=rand, width=z.lw)
+        d.ellipse([z.P(cx - r * 0.3, cy - r * 1.05), z.P(cx + r * 1.4, cy + r * 0.75)], fill=(0, 0, 0, 0))
+        z.img.alpha_composite(lay)
+    if deko:
+        for k, (dx, dy) in enumerate(((-0.25, -0.1), (0.2, 0.05), (0, 0.3))):
+            z.ell(cx + dx * r, cy + dy * r, r * 0.07, r * 0.07, [(229, 57, 53, 255), (67, 160, 71, 255),
+                                                                  (30, 136, 229, 255)][k], outline=None)
+
+
+def _mehl(z, f, t):
+    """Mehltüte mit Weizenähre, ein bisschen Mehl staubt."""
+    z.ell(50, 88, 26, 4, (0, 0, 0, 35), outline=None)
+    z.poly([(28, 30), (72, 30), (76, 86), (24, 86)], (245, 240, 225, 255))
+    z.poly([(28, 30), (36, 20), (64, 20), (72, 30)], (230, 222, 200, 255))
+    z.rrect(32, 46, 68, 70, 4, (66, 165, 245, 255))
+    z.d.text(z.P(37, 50), "MEHL", font=schrift(z.S * 0.09), fill=(255, 255, 255, 255))
+    z.linie([(50, 76), (50, 84)], (191, 144, 0, 255), 1.2)
+    for k in range(3):
+        z.ell(47, 78 + k * 2.2, 1.6, 1, (191, 144, 0, 255), outline=None, winkel=-30)
+        z.ell(53, 78 + k * 2.2, 1.6, 1, (191, 144, 0, 255), outline=None, winkel=30)
+    for k in range(6):
+        a = (t * 0.7 + k / 6) % 1
+        z.ell(40 + k * 4 + math.sin(k + t) * 3, 18 - a * 14, 1.6, 1.6, (255, 255, 255, int(230 * (1 - a))),
+              outline=None)
+
+
+def _ei_zeichnen(z, cx, cy, s=1.0):
+    z.ell(cx, cy, 12 * s, 15 * s, (255, 248, 235, 255), outline=(200, 170, 130, 255))
+    z.ell(cx - 4 * s, cy - 6 * s, 3 * s, 4 * s, (255, 255, 255, 200), outline=None)
+
+
+def _ei(z, f, t):
+    """Zwei Eier (bzw. ein Ei als Zählobjekt)."""
+    w = math.sin(t * 3) * 1.5
+    z.ell(50, 84, 30, 4, (0, 0, 0, 35), outline=None)
+    _ei_zeichnen(z, 38, 62 + w, 1.4)
+    _ei_zeichnen(z, 64, 64 - w, 1.4)
+
+
+def _schuessel(z, f, t):
+    """Rührschüssel mit Teig und kreisendem Kochlöffel."""
+    z.ell(50, 86, 34, 5, (0, 0, 0, 35), outline=None)
+    lay = Image.new("RGBA", z.img.size, (0, 0, 0, 0))
+    z2 = ImageDraw.Draw(lay)
+    z.ell(50, 52, 34, 9, TEIG, outline=TEIG_RAND)
+    a = t * 4
+    lx, ly = 50 + math.cos(a) * 12, 52 + math.sin(a) * 3
+    z.linie([(lx, ly), (lx + 14, ly - 34)], (161, 110, 70, 255), 3.2)
+    z.ell(lx, ly + 1, 5, 3, (161, 110, 70, 255))
+    z.poly([(16, 52), (84, 52), (76, 80), (24, 80)], (100, 181, 246, 255))
+    z.ell(50, 52, 34, 9, None)
+    for x in (30, 50, 70):
+        z.ell(x, 66, 3, 3, (255, 255, 255, 200), outline=None)
+    del lay, z2
+
+
+def _teig(z, f, t):
+    """Ausgerollter Teig mit Nudelholz und ausgestochenen Plätzchen."""
+    roll = math.sin(t * 2) * 6
+    z.poly([(12, 50), (78, 38), (90, 74), (22, 86)], TEIG, outline=TEIG_RAND)
+    _plaetzchen_zeichnen(z, "stern", 40, 66, 9, (255, 236, 200, 255), deko=False)
+    _plaetzchen_zeichnen(z, "herz", 62, 62, 9, (255, 236, 200, 255), deko=False)
+    x = 50 + roll
+    z.rrect(x - 26, 28, x + 26, 40, 6, (190, 140, 90, 255))
+    z.rrect(x - 34, 31, x - 25, 37, 3, (161, 110, 70, 255))
+    z.rrect(x + 25, 31, x + 34, 37, 3, (161, 110, 70, 255))
+
+
+def _ofen(z, f, t):
+    """Backofen mit Plätzchen hinter der Scheibe, warmes Leuchten."""
+    glanz = 0.75 + 0.25 * math.sin(t * 3)
+    z.rrect(16, 18, 84, 88, 6, (236, 239, 241, 255), outline=(120, 144, 156, 255))
+    for k in range(4):
+        z.ell(28 + k * 14, 26, 3.5, 3.5, (120, 144, 156, 255))
+    z.rrect(24, 36, 76, 78, 4, (int(255 * glanz), int(167 * glanz + 40), 38, 255), outline=(84, 110, 122, 255))
+    for k, form in enumerate(("stern", "herz", "mond")):
+        _plaetzchen_zeichnen(z, form, 34 + k * 16, 60, 6, deko=False)
+    z.linie([(26, 70), (74, 70)], (84, 110, 122, 255), 1.2)
+    z.rrect(30, 40, 70, 43, 1.5, (84, 110, 122, 255))
+    for k in range(3):
+        a = (t * 0.6 + k / 3) % 1
+        x = 36 + k * 14
+        z.linie([(x, 14 - a * 8), (x + 2 * math.sin(t * 3 + k), 8 - a * 8)], (255, 255, 255, int(200 * (1 - a))), 1.4)
+
+
+def _plaetzchen(z, f, t):
+    """Blech mit Plätzchen in Stern-, Herz- und Mondform, die glitzern."""
+    z.rrect(10, 50, 90, 86, 4, (176, 190, 197, 255), outline=(120, 144, 156, 255))
+    for k, (form, x, y) in enumerate((("stern", 28, 62), ("herz", 50, 66), ("mond", 72, 62),
+                                       ("herz", 32, 78), ("stern", 68, 78))):
+        _plaetzchen_zeichnen(z, form, x, y, 9)
+    _plaetzchen_zeichnen(z, "stern", 50, 30, 17)
+    for k in range(3):
+        a = t * 3 + k * 2.1
+        z.stern(20 + k * 30, 14 + 3 * math.sin(a), 3.5 * (0.6 + 0.4 * math.sin(a * 2)), (255, 214, 64, 255))
+
+
+def _schlitten(z, f, t):
+    """Roter Holzschlitten im Schnee."""
+    w = math.sin(t * 2) * 2
+    z.ell(50, 84, 38, 5, (227, 242, 253, 255), outline=None)
+    rot = (211, 47, 47, 255)
+    z.d.arc([z.P(12 + w, 58), z.P(28 + w, 82)], 90, 270, fill=(120, 80, 50, 255), width=int(z.lw * 1.6))
+    z.linie([(20 + w, 82), (84 + w, 82)], (120, 80, 50, 255), 2.2)
+    for x in (32, 68):
+        z.linie([(x + w, 66), (x + w, 82)], (120, 80, 50, 255), 2)
+    z.rrect(22 + w, 58, 82 + w, 68, 3, rot)
+    for x in range(30, 80, 12):
+        z.linie([(x + w, 59), (x + w, 67)], (183, 28, 28, 255), 1)
+    z.linie([(20 + w, 70), (8, 54)], (255, 213, 79, 255), 1.4)
+    for k in range(4):
+        _flocke_zeichnen(z, 18 + k * 22, 20 + (k % 2) * 12, 4, (144, 202, 249, 255), drehung=t * 20, breite=1)
+
+
+ZEICHNER.update({"mehl": _mehl, "ei": _ei, "schuessel": _schuessel, "teig": _teig, "ofen": _ofen,
+                 "plaetzchen": _plaetzchen, "schlitten": _schlitten})
+ANIMIERT.update({"mehl", "ei", "schuessel", "teig", "ofen", "plaetzchen", "schlitten"})
+HINTERGRUND.update({"schlitten": (232, 245, 253, 255)})
+
+
+# --- Advent ----------------------------------------------------------------
+
+def _glocke(z, f, t):
+    """Goldene Glocke mit roter Schleife, die hin und her schwingt."""
+    w = math.sin(t * 5) * 14
+    c, si = math.cos(math.radians(w)), math.sin(math.radians(w))
+
+    def R(x, y):  # um den Aufhängepunkt (50, 22) drehen
+        x, y = x - 50, y - 22
+        return (50 + x * c - y * si, 22 + x * si + y * c)
+    gold, rand = (255, 202, 40, 255), (191, 144, 0, 255)
+    pts = [R(50 + 6 * math.cos(math.pi * k / 10), 30 - 6 * math.sin(math.pi * k / 10)) for k in range(11)]
+    pts = [R(30, 66), R(34, 46), R(40, 34)] + pts[::-1][1:-1] + [R(60, 34), R(66, 46), R(70, 66)]
+    z.poly([R(28, 66), R(72, 66), R(74, 72), R(26, 72)], gold, outline=rand)
+    z.poly(pts + [R(70, 66), R(30, 66)], gold, outline=rand)
+    z.ell(*R(50, 76), 6, 6, (230, 180, 30, 255), outline=rand)
+    z.ell(*R(40, 44), 3, 8, (255, 241, 170, 255), outline=None, winkel=w + 15)
+    for sx in (-1, 1):
+        z.ell(50 + sx * 9, 18, 9, 5, (211, 47, 47, 255), winkel=sx * 25)
+    z.ell(50, 19, 3.5, 3.5, (183, 28, 28, 255))
+    for k in range(3):
+        a = t * 4 + k * 2.1
+        z.stern(18 + k * 32, 86 + 3 * math.sin(a), 3.5 * (0.6 + 0.4 * math.sin(a * 2)), (255, 214, 64, 255))
+
+
+def _kerze(z, f, t):
+    """Rote Kerze mit flackernder Flamme und Tannenzweig."""
+    flacker = 1 + 0.08 * math.sin(t * 17) + 0.05 * math.sin(t * 29)
+    lay = Image.new("RGBA", z.img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    for k in range(5, 0, -1):
+        r = 8 + k * 4
+        d.ellipse([z.P(50 - r, 26 - r), z.P(50 + r, 26 + r)], fill=(255, 220, 120, 22))
+    z.img.alpha_composite(lay)
+    z.ell(30, 84, 16, 5, (56, 142, 60, 255), winkel=-10)
+    z.ell(70, 84, 16, 5, (56, 142, 60, 255), winkel=10)
+    z.rrect(40, 40, 60, 86, 3, (211, 47, 47, 255))
+    z.ell(44, 48, 1.5, 6, (255, 255, 255, 120), outline=None)
+    z.linie([(50, 40), (50, 34)], LINIE, 1)
+    z.ell(50, 26, 5 * flacker, 9 * flacker, (255, 167, 38, 255), outline=None)
+    z.ell(50, 28, 2.6, 5, (255, 241, 118, 255), outline=None)
+    z.ell(42, 86, 3, 3, (229, 57, 53, 255))
+    z.ell(58, 87, 3, 3, (255, 202, 40, 255))
+
+
+def _tuer(z, f, t):
+    """Haustür mit Adventskranz, die sich einen Spalt öffnet."""
+    auf = (math.sin(t * 1.2) + 1) / 2 * 10
+    z.rrect(22, 14, 78, 90, 3, (255, 236, 179, 255), outline=(161, 110, 70, 255))
+    z.poly([(26, 18), (74 - auf, 18 + auf * 0.2), (74 - auf, 86 - auf * 0.2), (26, 86)], (141, 85, 60, 255),
+           outline=(93, 64, 55, 255))
+    z.ell(64 - auf, 54, 2.5, 2.5, (255, 202, 40, 255))
+    lay = Image.new("RGBA", z.img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    d.ellipse([z.P(36, 28), z.P(60, 52)], outline=(46, 125, 50, 255), width=int(z.u * 5))
+    z.img.alpha_composite(lay)
+    for x, y in ((40, 31), (56, 31), (36, 42), (60, 42), (48, 51)):
+        z.ell(x, y, 2.2, 2.2, (229, 57, 53, 255), outline=None)
+    z.ell(48, 27, 4, 2.5, (229, 57, 53, 255))
+
+
+ZEICHNER.update({"glocke": _glocke, "kerze": _kerze, "tuer": _tuer})
+ANIMIERT.update({"glocke", "kerze", "tuer"})
+
+
 def flocke_klein(groesse):
     """Kleine weiße Schneeflocke (für fallenden Schnee im Hintergrund)."""
     z = Zeichner(groesse)
@@ -1039,6 +1249,8 @@ def zahl_sprite(zahl, groesse, farbe, objekt="moehre"):
             z.ell(38, 38, 11, 11, (255, 255, 255, 150), outline=None)
         elif objekt == "schaf":
             _schaf_zeichnen(z, 56, 50, 1.45, augen_zu=False)
+        elif objekt == "ei":
+            _ei_zeichnen(z, 50, 50, 2.6)
         elif objekt in ZEICHNER and objekt != "moehre":
             ZEICHNER[objekt](z, None, 0.0)
         else:
