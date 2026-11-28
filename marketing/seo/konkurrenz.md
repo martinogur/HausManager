@@ -57,6 +57,43 @@ keine Glas-/Fensterreinigung. Fensterreinigung lässt sich über Kooperationen m
 - trustlocal – A&S Services: https://trustlocal.de/nordrhein-westfalen/gütersloh/reinigungsfirma/as-services-gebaudereinigung-gmbh-co-kg/
 - StepStone – ANIMO Services Jobs: https://www.stepstone.de/cmp/de/animo-services-gmbh-5058801/jobs
 
+## Kurz-Check 28.11.2026 (nur belegbare Angaben, Quellen unten)
+
+**Top 5: Bewertungszahlen unverändert** zum 24.11.:
+| Firma | 24.11. | 28.11. | Quelle |
+|---|---|---|---|
+| Bullaku GmbH | 4,9 / 127 | 4,9 / 127 (Seite Stand 09.11.2026, laut Portal 13 Bewertungen in den letzten 12 Monaten) | werkenntdenbesten |
+| A&S Services | 5,0 / 111–114 | 5,0 / 111 (Liste) bzw. 114 auf 2 Portalen (Profil) | werkenntdenbesten |
+| Hausmeister Dienstleistungen EG | 5,0 / 23–24 | 5,0 / 24 | werkenntdenbesten |
+| Hausmeisterservice Jäger | 3,74 / 20 | 3,74 / 20, der zweite Eintrag „Inh. Marco Jäger“ steht weiterhin daneben (5,0 / 1) | werkenntdenbesten |
+| Flink & Flott | 5,0 / 4–6 | 5,0 / 4 (Liste) bzw. 6 auf 2 Portalen (Profil) | werkenntdenbesten |
+
+**Im Lauf vom 24.11. nicht erfasst, jetzt sichtbar** in der Kategorie Hausmeisterservice Gütersloh. Ob sie „neu“ am Markt sind, ist **nicht belegt**:
+- **Gebäudeservice Evelek** (Alte Heidewaldstr. 17 bzw. 17a, 33332 Gütersloh, Hausnummer je nach Portal verschieden): **5,0 bei 31 Bewertungen** (werkenntdenbesten),
+  9,2 bei 30 Bewertungen (trustlocal). Leistungen laut Verzeichnis: Gebäude- und Fensterreinigung, Facility-Management, **Hausmeisterservice**, Garten- und Landschaftsbau.
+  Gegründet laut Verzeichnis „vor 4 Jahren“. Keine eigene Webseite gefunden. → **Ist bei Bewertungen der drittstärkste Hausmeister-nahe Anbieter. Ab dem nächsten Check statt Flink & Flott in die Top 5 aufnehmen.**
+- **Tassikas Haustechnik GmbH & Co. KG** (Avenwedder Str. 98): 4,40 / 19. Eher Haustechnik/Handwerk, kein direkter Wettbewerber bei Reinigung und Winterdienst.
+- **ASSA Service UG** (Hermann-Hesse-Str. 4): 4,64 / 9.
+- **Andre Werterhalter für Haus u. Garten Hausmeisterdienst** (Postdamm 94): 5,0 / 6.
+- Dienstleistungswerk, Gebäudereinigung ATI: je 5,0 / 2.
+- In derselben Kategorie stehen auch **Hausverwaltungen** (Golücke GmbH, SKW Hausverwaltung). Das sind keine Wettbewerber, sondern mögliche Kunden.
+  Ihre Bewertungen dort **nicht** in Akquise-Texten erwähnen.
+- **Namensähnlichkeit:** „Putzhelden Gütersloh“ (Hertzweg 14a, Haushaltshilfe, Wohnungsreinigung, Gartenarbeit, Kreis Gütersloh, keine Bewertungszahl gefunden).
+  Das ist kein Hausmeister-Wettbewerber, aber Kunden können die Namen verwechseln. Darum überall genau „Hausmeister Helden“ verwenden (`verzeichnisse.md`).
+- **Preise:** Kein neuer Anbieter mit öffentlichen Preisen gefunden. Weiterhin nur JovanoV („ab 90 € pro Monat und Gebäude“).
+- **Hausmeister Helden:** weiterhin **kein** Eintrag in werkenntdenbesten, golocal oder anderen Portalen gefunden.
+
+**Folgerung:** Der Markt ist seit dem 24.11. ruhig. Die Messlatte für „sichtbar unter den ersten 3“ bleibt bei etwa **25–30 echten Bewertungen**
+(Hausmeister Dienstleistungen EG 24, Evelek 31). Bullaku und A&S mit über 100 kommen aus der Reinigung. Eine Garantie für ein bestimmtes Ranking gibt es nicht.
+
+Quellen 28.11.2026:
+- https://www.werkenntdenbesten.de/hausmeisterservice/guetersloh
+- https://www.werkenntdenbesten.de/e/108775028/gebaeudereinigung/guetersloh/bullaku-gmbh-bewertungen.html
+- https://www.werkenntdenbesten.de/e/107527440/gebaeudereinigung/guetersloh/a-s-services-gebaeudereinigung-gmbh-co-kg-bewertungen.html
+- https://www.werkenntdenbesten.de/e/107320845/hausmeisterservice/guetersloh/flink-flott-hausmeisterservice-bewertungen.html
+- https://trustlocal.de/nordrhein-westfalen/gütersloh/reinigungsfirma/evelek-gebaudeservice/
+- https://pflege-helfer24.de/haushaltshilfen/putzhelden-gutersloh
+
 ## Nächster Check
 Monatlich: Bewertungszahl der Top 5 und unsere eigene notieren, neue Anbieter suchen. Sobald unser Profil steht,
 ein Ranking mit „Hausmeister Gütersloh“ von mehreren Standorten prüfen (Inhaber per Handy-Suche oder mit einem lokalen Rank-Tool).

@@ -1,6 +1,6 @@
 # Google-Unternehmensprofil – Hausmeister Helden
 
-> Stand 24.11.2026 – Entwurf von `seo-reichweite`. **Nichts davon ist veröffentlicht.**
+> Stand 24.11.2026, ergänzt am 28.11.2026 (Beiträge KW 49) – Entwurf von `seo-reichweite`. **Nichts davon ist veröffentlicht.**
 > Der Inhaber trägt die Inhalte selbst ein unter https://business.google.com (oder direkt in der
 > Google-Suche/Maps, wenn er mit dem Firmen-Google-Konto angemeldet ist).
 
@@ -176,6 +176,47 @@ Typ: Neuigkeit · Button: **Anrufen** · Foto: ordentlicher Müllplatz
 > Mit unserem Mülltonnen-Service stellen wir die Tonnen pünktlich zur Abfuhr bereit, holen sie wieder zurück und halten den Müllplatz sauber. Auch zwischen den Jahren. [OFFEN: Einsatz zwischen Weihnachten und Neujahr bestätigen]
 > Ideal kombiniert mit Winterdienst und Treppenhausreinigung – alles aus einer Hand, ein fester Ansprechpartner.
 > Für Objekte in Gütersloh und Umgebung. Rufen Sie an: 05241 3389748.
+
+---
+
+### KW 49 (30.11.–06.12.2026) – zwei neue Beiträge (Lauf vom 28.11.2026)
+
+**Neue Reihenfolge, weil noch kein Profil live ist (Stand 28.11.):**
+- Ist das Profil bis Montag bestätigt, kommt zuerst **Beitrag 1** (Winterdienst startklar), dann **Beitrag 5** und **Beitrag 6**.
+- Beitrag 2 (Räumpflicht) erst, wenn der Ratgeber-Link live ist. Beitrag 3 (Frostschutz-Check) und Beitrag 4 (Tonnen) rücken nach KW 50/51.
+- Ist das Profil noch nicht bestätigt, bitte nicht alles an einem Tag nachposten. Ab der Bestätigung mit Beitrag 1 beginnen und dann wie geplant 2 Beiträge pro Woche veröffentlichen (Mo/Do). Was zur Jahreszeit passt, kommt zuerst. Beitrag 6 (Laub) also nur bis etwa Mitte Dezember verwenden.
+
+**Für alle Beiträge gilt:** keine Preise (netto/brutto für Privatkunden ist noch offen, PAngV), kein „Wir übernehmen die Räum- und Streupflicht“
+(Haftung ist noch offen), kein „sofort startklar“ (Kapazität ist noch offen). Zur Kontrolle nur der neutrale Satz **„Sichtkontrolle bei jedem Einsatz“**,
+bis über das Gebäudekontrolle-Versprechen entschieden ist (siehe `berichte/2026-11-25-qualitaets-pruefer.md`).
+Bis zur Entscheidung bitte in **Beitrag 3** den letzten Satz vor dem Slogan genauso ersetzen: „Bei unseren Kunden achten wir darauf automatisch – mit einer Sichtkontrolle bei jedem Einsatz.“
+
+---
+
+**Beitrag 5 – Montag, 30.11.2026 – „Advent, Advent – und morgens glatt?“**
+Typ: Neuigkeit · Button: **Anrufen** · Foto: Hauseingang in der Dämmerung mit Beleuchtung, gestreuter Weg oder Streugutbehälter (keine Hausnummer und kein Kennzeichen erkennbar)
+
+> Der erste Advent ist vorbei, die Tage werden kurz und die Nächte frostig. Morgens um 7 Uhr ist es noch dunkel, und genau dann sind Gehwege und Hauseingänge am glattesten.
+> Hausmeister Helden kümmert sich um den Winterdienst für Mehrfamilienhäuser, Wohnanlagen und Gewerbeobjekte in Gütersloh und Umgebung: Schnee räumen, Glätte streuen, Zugänge und Parkflächen frei halten – in der Saison von November bis März. Jeder Einsatz wird protokolliert. Dazu kommt eine Sichtkontrolle bei jedem Einsatz: Fällt uns z. B. eine defekte Eingangsbeleuchtung auf, sagen wir Bescheid.
+> Für Hausverwaltungen, WEGs und Vermieter: ein fester Ansprechpartner, Rückmeldung innerhalb von 24 Stunden, Objektbesichtigung kostenlos.
+> Fragen Sie jetzt nach einem freien Termin: 05241 3389748 (Telefon und WhatsApp).
+
+*Länge ca. 700 Zeichen (Google erlaubt 1.500). Prüfung: Saison Nov–März ✓, 24 h ✓, Besichtigung kostenlos ✓, Einsatzprotokoll laut Profil ✓, kein Preis, keine Haftungs- oder Kapazitätszusage.*
+
+---
+
+**Beitrag 6 – Donnerstag, 03.12.2026 – „Das letzte Laub muss weg, bevor der Schnee kommt“**
+Typ: Neuigkeit · Button: **Angebot anfordern** → https://www.haus-meister-helden.de/gartenpflege-guetersloh.html · Foto: frisch gekehrter Weg mit Laubhaufen oder Laubsack, Rinne/Ablauf frei
+
+> Die Bäume sind fast kahl, aber auf vielen Wegen liegt noch nasses Laub. Das ist rutschig wie Eis. Liegt später Schnee darauf, ist es kaum noch zu sehen.
+> Jetzt ist der richtige Zeitpunkt für den letzten Laub-Einsatz des Jahres:
+> • Gehwege, Zugänge und Treppen frei machen
+> • Rinnen, Abläufe und Lichtschächte säubern, damit Tauwasser abfließen kann
+> • Beete und Rasen vor dem Winter von dicken Laubschichten befreien
+> Danach übernimmt der Winterdienst: Wir räumen und streuen von November bis März – Gartenpflege und Winterdienst aus einer Hand, mit einem festen Ansprechpartner.
+> Für Objekte in Gütersloh und Umgebung. Anfrage per Telefon oder WhatsApp: 05241 3389748.
+
+*Länge ca. 750 Zeichen. Prüfung: Leistungen Gartenarbeit (Laub) und Winterdienst laut Profil ✓, kein Preis, keine Rechtsaussage zur Satzung. Link-Ziel ist die vorhandene Seite `gartenpflege-guetersloh.html`. Nur verwenden, wenn die Webseite live ist, sonst Button „Anrufen“.*
 
 ---
 

@@ -1,6 +1,6 @@
 # Keywords – Leistung × Ort (für `webseiten-bauer`)
 
-> Stand 24.11.2026 – Entwurf von `seo-reichweite`.
+> Stand 24.11.2026, ergänzt am 28.11.2026 (Keyword-Paket nächster Ratgeber) – Entwurf von `seo-reichweite`.
 > **Wichtig:** Die Prioritäten sind **geschätzt**, also nach Kaufabsicht, Saison, Zielkunde und Wettbewerb.
 > Messwerte zum Suchvolumen gab es nicht. Sobald die Google Search Console läuft (Sitemap einreichen),
 > prüfe ich die Liste monatlich mit echten Zahlen und passe sie an.
@@ -100,6 +100,46 @@ Vorhanden: „Winterdienst: Pflichten für Vermieter“ (`inhalte/ratgeber/winte
 
 Für jeden Artikel: am Ende ein Kasten „Wir übernehmen das für Sie“ mit Link auf die Leistungsseite und Telefon/WhatsApp.
 Keine Rechtsberatung versprechen, Hinweis „ohne Gewähr, Stand: Datum“.
+
+## Nächster Ratgeber-Artikel: Keyword-Paket (Lauf vom 28.11.2026, an `webseiten-bauer`)
+
+**Empfehlung:** Artikel #1 aus der Liste oben, **„Winterdienst in Gütersloh: Wann muss geräumt und gestreut werden?“**. Er ist jetzt in der Saison
+am stärksten gefragt und ortsbezogen, und der Wettbewerb hat dazu keine Inhalte (siehe `konkurrenz.md`). Die Prioritäten sind wie oben geschätzt, ohne Messdaten.
+
+**Abgrenzung zum vorhandenen Ratgeber** (`ratgeber-winterdienst-pflichten-vermieter.html`): Der bestehende Artikel erklärt allgemein, wer
+haftet und wie man die Pflicht überträgt. Der neue Artikel behandelt nur **Gütersloh**: was die städtische Satzung regelt, Zeiten, Breite, Streumittel
+und Gehwege ohne Gehsteig. Beide Artikel verlinken aufeinander. So konkurrieren die beiden Seiten nicht um dasselbe Keyword.
+
+| Rolle | Keyword | Wo im Artikel |
+|---|---|---|
+| Haupt-Keyword | **Räumpflicht Gütersloh** | `<title>`, H1, erster Absatz, URL |
+| Neben-Keyword | Streupflicht Gütersloh | H2 + Text |
+| Neben-Keyword | Winterdienst Gütersloh Satzung / Straßenreinigungssatzung Gütersloh | H2 „Was die Stadt Gütersloh regelt“ |
+| Neben-Keyword | Schnee räumen Gehweg Gütersloh Uhrzeit | H2 „Ab wann und bis wann?“ |
+| Neben-Keyword | Streusalz Gütersloh erlaubt | H2 oder kurzer Abschnitt (ausführlich später in Artikel #3) |
+| Neben-Keyword | Winterdienst Mehrfamilienhaus Gütersloh | Kasten „Wir übernehmen das für Sie“ |
+| Long Tail (Fragen) | Wie breit muss der Gehweg geräumt werden? · Muss ich am Wochenende/Sonntag räumen? · Wer räumt, wenn kein Gehweg da ist? · Was gilt bei Eckgrundstücken? · Wer räumt bei einer WEG? | als FAQ-Block am Ende (FAQ-Schema) |
+| Lokal | Nachbarorte: „Räumpflicht Rheda-Wiedenbrück“, „Räumpflicht Verl“ | **nicht** in diesen Artikel packen, sondern als kurzer Abschnitt auf den späteren Ortsseiten |
+
+**Vorschlag Metadaten:**
+- URL: `ratgeber-raeumpflicht-guetersloh.html`
+- Title (≤ 60 Zeichen): „Räumpflicht Gütersloh: Wann räumen und streuen?“ (47 Zeichen). Mit dem Zusatz „| Hausmeister Helden“ wären es 67 Zeichen, und Google würde den Titel abschneiden. Der Name steht ohnehin im Schema und in der Seitenleiste.
+- Meta-Description (≤ 155 Zeichen): „Räum- und Streupflicht in Gütersloh kurz erklärt: Zeiten, Breite, Streumittel, Eckgrundstücke. Mit Checkliste für Vermieter und Hausverwaltungen.“
+- H1: „Räumpflicht in Gütersloh: Wann muss geräumt und gestreut werden?“
+
+**Gliederung (H2):** 1. Wer ist in Gütersloh zuständig? · 2. Was die Stadt Gütersloh regelt (Satzung verlinken) · 3. Ab wann und bis wann? ·
+4. Wie breit, womit streuen? · 5. Sonderfälle: Eckgrundstück, kein Gehweg, WEG · 6. Checkliste für Vermieter und Verwaltungen · 7. FAQ · Kasten „Wir übernehmen das für Sie“ → `winterdienst-guetersloh.html`
+
+**Vor dem Schreiben prüfen (Pflicht):**
+- Die **aktuelle Straßenreinigungs- bzw. Winterdienstsatzung der Stadt Gütersloh** im Original von https://www.guetersloh.de holen, mit Fassungsdatum.
+  In der Websuche am 28.11.2026 wurde sie **nicht gefunden**. Darum stehen hier keine Uhrzeiten oder Breiten. Werte aus anderen Städten (z. B. Lippstadt, Münster) **nicht** übernehmen.
+- Keine Rechtsberatung, Hinweis „ohne Gewähr, Stand: Datum“, Satzung verlinken statt abschreiben.
+- Saison immer „November bis März“ (der vorhandene Ratgeber sagt noch „Oktober bis März“ und muss nach dem Bericht des Qualitätsprüfers korrigiert werden).
+- Keine Haftungszusage („Wir übernehmen die Räum- und Streupflicht“), solange die Betriebshaftpflicht offen ist. Stattdessen: „Wir räumen und streuen für Sie, jeder Einsatz mit Protokoll.“
+- Kontrolle nur als „Sichtkontrolle bei jedem Einsatz“ formulieren (Gebäudekontrolle-Versprechen noch nicht entschieden).
+
+**Danach (Januar):** Artikel #3 „Streusalz, Splitt oder Sand: Was ist in Gütersloh erlaubt?“ (Keyword „Streusalz erlaubt Gütersloh“) baut auf derselben Satzung auf. Also alles in einem Arbeitsgang recherchieren.
+**Alternative, falls die Satzung nicht rechtzeitig vorliegt:** Artikel #8 vorziehen, „Leerstand im Winter: Frostschäden vermeiden“ (Keyword „Frostschutz Leerstand“). Der braucht keine Ortssatzung.
 
 ## Technik-Checkliste (an `webseiten-bauer`)
 - [ ] `sitemap.xml` in der Google Search Console und den Bing Webmaster Tools einreichen (nach dem Livegang)

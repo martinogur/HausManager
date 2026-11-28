@@ -1,8 +1,27 @@
 # Branchenverzeichnisse – Hausmeister Helden
 
-> Stand 24.11.2026 – Entwurf von `seo-reichweite`. Eintragen muss der Inhaber selbst, weil dafür ein Konto,
+> Stand 24.11.2026, Status geprüft am 28.11.2026 (unverändert: alles offen) – Entwurf von `seo-reichweite`. Eintragen muss der Inhaber selbst, weil dafür ein Konto,
 > eine Bestätigung per Telefon, Post oder SMS und die Zustimmung zu den AGB nötig sind.
 > **Bei der Websuche am 24.11.2026 wurde kein bestehender Eintrag für „Hausmeister Helden“ gefunden.** Darum steht überall „offen“.
+
+## Statusupdate 28.11.2026: Top 5 zuerst (je ca. 10–30 Minuten)
+
+**Stand:** Der Inhaber hat noch nichts eingetragen, **alle Verzeichnisse sind weiter offen**. Die Websuche nach „Hausmeister Helden“ + Gütersloh
+am 28.11.2026 hat ebenfalls keinen Eintrag gefunden, auch nicht bei werkenntdenbesten.de (Kategorie Hausmeisterservice Gütersloh, 20 Einträge).
+Achtung Verwechslung: In Gütersloh gibt es eine Haushaltshilfe namens „Putzhelden Gütersloh“. Das ist ein weiterer Grund, überall genau „Hausmeister Helden“ zu schreiben.
+
+| Prio | Verzeichnis | Direkt-Link | Warum zuerst | Status |
+|---|---|---|---|---|
+| 1 | **Google Unternehmensprofil** | https://business.google.com/create | Bringt mit Abstand die meisten Anrufe aus „Hausmeister Gütersloh“ und Maps. Ohne Profil keine Bewertungen und keine Beiträge. Die Bestätigung dauert oft mehrere Tage, darum zuerst. | offen |
+| 2 | **Bing Places** | https://www.bingplaces.com | Kann das Google-Profil per „Import“ übernehmen (2 Minuten, sobald Google steht). Bing liefert die Daten auch für Copilot und andere KI-Suchen. | offen |
+| 3 | **Apple Business Connect** | https://businessconnect.apple.com | Apple Karten und Siri auf jedem iPhone. Viele Verwalter und Vermieter suchen am Handy. | offen |
+| 4 | **Gelbe Seiten** (Starteintrag) | https://www.gelbeseiten.de/starteintrag | Wird von Google als Vertrauensquelle für die NAP gelesen. Die Redaktion prüft den Eintrag vor der Freischaltung. | offen |
+| 5 | **11880** | https://www.11880.com (Link „Firma eintragen“) | Die Bewertungen dort fließen in werkenntdenbesten.de ein. Dort stehen alle Gütersloher Wettbewerber. | offen |
+
+Danach Das Örtliche, werkenntdenbesten.de und golocal (Plätze 5, 7 und 8 der Liste unten).
+
+**Wichtig bei Gelbe Seiten und Das Örtliche:** Beide bieten zusätzlich „3 Monate gratis“ bzw. ein „Schnupperpaket“ an. **Nur den kostenlosen
+Grundeintrag wählen.** Ein Testpaket nur nehmen, wenn schriftlich steht, dass es ohne Kündigung endet. Telefonische Angebote für Bezahlpakete ablehnen.
 
 ## Einheitliche Schreibweise (NAP), überall exakt so
 
