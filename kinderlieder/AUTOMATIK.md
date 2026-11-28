@@ -91,8 +91,11 @@ immer mit der kostenlosen Stimme (er hat keinen Schlüssel).
 
 ## Die Agenten: 3 Lieder + 3 Rate-Shorts pro Tag
 
-Drei Produktions-Agenten arbeiten jeden Morgen nacheinander, jeder in einer eigenen, frischen Sitzung und mit einer
-eigenen **Spur** (Liedart). Die Startzeiten liegen 2 Stunden auseinander, damit sie sich beim Pushen nicht stören.
+Drei Produktions-Agenten arbeiten jeden Morgen nacheinander, jeder mit einer eigenen **Spur** (Liedart). Sie laufen in
+der Claude-Arbeitssitzung, die Schreibrechte auf das Repository hat; die Startzeiten liegen 2 Stunden auseinander, ein
+später fälliger Agent wartet, bis der vorige fertig ist. (Geplante Aufgaben, die eigene neue Sitzungen starten, bekommen
+das Repository nur lesend – dafür müsste man in den Routine-Einstellungen auf claude.ai das Repository mit Schreibrecht
+als Quelle eintragen.)
 Jeder Push startet GitHub Actions: Rendern, Upload, dazu automatisch ein **Refrain-Short** je Lied. Pro Tag entstehen so
 **3 Lieder, 3 Rate-Shorts und 3 Refrain-Shorts**, samstags zusätzlich das **Sammelvideo**.
 
