@@ -36,8 +36,9 @@ def pruefe_lied(cfg):
             warn.append(f"Sprechtext sehr lang ({len(name['sprich'])} Zeichen): {name['sprich'][:40]}…")
     for tname, teil in cfg.get("teile", {}).items():
         for i, mel in enumerate(teil.get("melodie", [])):
-            if mel and isinstance(mel[0], (list, tuple)) and sum(x[1] for x in mel) != 16:
-                fehler.append(f"{tname}: Melodie Zeile {i + 1} hat {sum(x[1] for x in mel)} statt 16 Achtel")
+            soll = 4 * int(cfg.get("takt", 4))
+            if mel and isinstance(mel[0], (list, tuple)) and sum(x[1] for x in mel) != soll:
+                fehler.append(f"{tname}: Melodie Zeile {i + 1} hat {sum(x[1] for x in mel)} statt {soll} Achtel")
         if len(teil.get("zeilen", [])) != 4 and not cfg.get("herkunft"):
             warn.append(f"{tname}: {len(teil.get('zeilen', []))} Zeilen (empfohlen: 4)")
         for b in [teil.get("bild")] + [z.get("bild") for z in teil["zeilen"] if isinstance(z, dict)]:

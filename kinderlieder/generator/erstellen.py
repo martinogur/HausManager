@@ -247,7 +247,7 @@ class Szene:
             for (w, a, e) in z["woerter"]:
                 if a is not None and rng.random() < 0.5:
                     self.partikel.append((a, rng.choice(self.noten), rng.uniform(-0.6, 0.6), rng.uniform(0.8, 1.2)))
-        self.intro_ende = lied.sek(16)
+        self.intro_ende = lied.sek(lied.intro_beats)
         self.outro_start = lied.sek(next(a[0] for a in lied.abschnitte if a[2] == "outro"))
         self.blink = sorted(random.Random(9).uniform(0, lied.dauer) for _ in range(int(lied.dauer / 3.2)))
         self._fx, self._fy = None, None

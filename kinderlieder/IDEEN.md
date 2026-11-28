@@ -12,7 +12,7 @@ Reihenfolge nach Jahreszeit; der Tagesagent nimmt im Wechsel einen Klassiker und
 Jahreszeit auch zwei Klassiker hintereinander.
 
 - [x] **Lasst uns froh und munter sein** (Nikolaus, Hopsi) – Text und Melodie volkstümlich (19. Jh.) – vor dem 6. Dezember
-- [ ] **Schneeflöckchen, Weißröckchen** (Bella) – Text Hedwig Haberkern (†1902), Melodie volkstümlich
+- [x] **Schneeflöckchen, Weißröckchen** (Bella) – Text Hedwig Haberkern (†1902), Melodie volkstümlich
 - [ ] **Morgen kommt der Weihnachtsmann** (alle drei) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich (französisch)
 - [ ] **Kling, Glöckchen, klingelingeling** (Bella) – Text Karl Enslin (†1875), Melodie volkstümlich
 - [ ] **O Tannenbaum** (Bruno) – Text Ernst Anschütz (†1861), Melodie volkstümlich
@@ -69,7 +69,7 @@ Jahreszeit auch zwei Klassiker hintereinander.
 - [x] **Welche Farbe ist das?** (Dinge in einer Farbe → Farbe raten)
 - [x] **Wer macht dieses Geräusch?** (Tiergeräusch hören → Tier erscheint)
 - [x] **Wie viele sind das?** (Möhren, Sterne, Bälle zählen)
-- [ ] **Welche Form ist das?** (Kreis, Dreieck, Viereck, Stern, Herz)
+- [x] **Welche Form ist das?** (Kreis, Dreieck, Viereck, Stern, Herz)
 - [ ] **Was ist im Winter?** (Schneemann, Mütze, Schlitten, Schneeflocke)
 - [ ] **Rate mal! Was gehört ins Bad?** (Zahnbürste, Seife, Handtuch, Ente)
 - [ ] **Wer bin ich? Die Liederwiese-Freunde** (Bella, Bruno, Hopsi, Mimi Katze, Fritz Frosch)
@@ -86,3 +86,5 @@ Jahreszeit auch zwei Klassiker hintereinander.
 - 2026-11-24 – Wer macht dieses Geräusch? Tierstimmen raten mit Bruno Bär – `shorts/05_wer_macht_geraeusch.json`
 - 2026-11-25 – Bella und der erste Schnee – Winterlied zum Mitsingen und Zählen – `songs/09_bella_biene_schnee.json`
 - 2026-11-25 – Wie viele sind das? Zählen lernen mit Hopsi Hase – `shorts/06_wie_viele.json`
+- 2026-11-26 – Schneeflöckchen, Weißröckchen – Winterlied mit Bella Biene – `songs/10_bella_biene_schneefloeckchen.json`
+- 2026-11-26 – Welche Form ist das? Formen raten mit Bella Biene – `shorts/07_welche_form.json`

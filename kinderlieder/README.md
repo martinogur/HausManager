@@ -74,7 +74,7 @@ Bitte Claude: *„Schreib ein neues Lied für den Kinderlieder-Generator über �
 
 - **Zeilen:** 7 Silben sind ideal (Melodie-Grundmaß), 5 bis 9 gehen auch (höchstens 15). Paarreime.
 - **Bilder** (`bild`): `blume`, `erdbeere`, `feuerwehr`, `sonne`, `banane`, `kueken`, `himmel`, `meer`, `fisch`,
-  `wecker`, `zahnbuerste`, `zahnpasta`, `zaehneputzen` (animiert), `mond`, `bett`, `sterne`, `moehre`, `haende`, `wasserhahn`, `seife`, `handtuch`, `regenbogen`, `blatt`, `frosch`, `traube`, `pflaume`, `kreis`, `dreieck`, `viereck`, `formen`, `ball`, `partyhut`, `pizza`, `fenster`, `geschenk`, `kuscheltier` (Schäfchen), `schaf`, `lampe` (Nachtlicht), `buch`, `nikolaus`, `teller` (Nikolausteller), `herz`, `schneeflocke`, `schneemann`, `muetze`, `schal`
+  `wecker`, `zahnbuerste`, `zahnpasta`, `zaehneputzen` (animiert), `mond`, `bett`, `sterne`, `moehre`, `haende`, `wasserhahn`, `seife`, `handtuch`, `regenbogen`, `blatt`, `frosch`, `traube`, `pflaume`, `kreis`, `dreieck`, `viereck`, `stern`, `formen`, `ball`, `partyhut`, `pizza`, `fenster`, `geschenk`, `kuscheltier` (Schäfchen), `schaf`, `lampe` (Nachtlicht), `buch`, `nikolaus`, `teller` (Nikolausteller), `herz`, `schneeflocke`, `schneemann`, `muetze`, `schal`
 - **Teil-Optionen:**
   - `"zahlen": true` (für einen Teil oder eine einzelne Zeile): Jedes gesungene Zahlwort (eins … zwölf, null) erscheint groß mit genau so vielen Möhren. Mit `"zaehlobjekt": "punkt"` werden stattdessen Punkte gezeigt, mit `"schaf"` Schäfchen, mit einem anderen Bildnamen (z. B. `"schneeflocke"`) dieses Bild.
   - `"nacht": true`: Nachthimmel mit Mond und Sternen. Geht auch bei Sprechteilen (`{"sprich": "…", "nacht": true}`);
@@ -84,7 +84,10 @@ Bitte Claude: *„Schreib ein neues Lied für den Kinderlieder-Generator über �
   - `"schnee": true`: Schneeflocken fallen im ganzen Bild. Mit `"winter": true` (oberste Ebene) wird das ganze Lied
     zur Winterlandschaft (verschneite Hügel, keine Blumen, Schneefall, auch im Vorschaubild).
   - `"melodie": [[…], …]`: eigene Tonfolge (Tonstufen 0 = do … 7 = do') pro Zeile. Mit Rhythmus (für Klassiker):
-    je Silbe `[stufe, achtel]` oder `[stufe, achtel, stufe2]` (Melisma: zwei Töne auf einer Silbe), Summe 16 Achtel je Zeile.
+    je Silbe `[stufe, achtel]` oder `[stufe, achtel, stufe2]` (Melisma: zwei Töne auf einer Silbe), Summe 16 Achtel je Zeile
+    (bei 3/4-Takt 12).
+  - `"takt": 3` (oberste Ebene): 3/4-Takt (Walzer-Begleitung), eine Liedzeile = 2 Takte. `"auftakt": 2`: Auftakt in Achteln
+    (die erste Silbe jeder Zeile beginnt so viel vor dem Taktstrich). Standard: 4/4 ohne Auftakt.
 - **Effekte** (`effekt`): `tatue`, `piep`, `boing`, `schrubb`, `glitzer`, `klingel`, `gaehn`, `summ`, `plopp`, `platsch`, `blubb`, `quak`.
   Bei jeder neuen Einblendung ertönt automatisch ein „Plopp“.
 - **Vorschaubild:** `"vorschau_nacht": true` zeigt es als Nachtbild, `"vorschau_bilder": ["…", "…", "…"]` wählt die drei Bilder unten links selbst aus.

@@ -205,16 +205,18 @@ def akkordtoene(stufe):
     return {(r + k) % 7 for k in (0, 2, 4)}
 
 
-def harmonisieren(noten, schluss):
-    """Wählt je Takt (8 Achtel) den passendsten Akkord zu den Melodietönen."""
+def harmonisieren(noten, schluss, takt_achtel=8, auftakt=0):
+    """Wählt je Takt (Standard 8 Achtel = 4/4) den passendsten Akkord zu den Melodietönen.
+    auftakt: Achtel vor dem ersten Taktstrich (zählen zum vorigen Takt und werden hier nicht gewertet)."""
     res = []
     for takt in range(2):
         best, best_s = "I", -1
         for akk in AKKORD_KAND:
-            s, pos = 0.0, 0
+            s, pos = 0.0, -auftakt
             for st, l in noten:
-                if takt * 8 <= pos < takt * 8 + 8:
-                    gew = l * (1.6 if pos % 4 == 0 else 1.0)
+                if takt * takt_achtel <= pos < (takt + 1) * takt_achtel:
+                    betont = 4 if takt_achtel == 8 else takt_achtel  # 4/4: Schlag 1 und 3; 3/4: Schlag 1
+                    gew = l * (1.6 if pos % betont == 0 else 1.0)
                     s += gew if st % 7 in akkordtoene(akk) else -0.3 * gew
                 pos += l
             s += {"I": 0.3, "V": 0.2, "IV": 0.1, "VI": 0.0}[akk]
@@ -266,6 +268,9 @@ class Lied:
     def __init__(self, cfg):
         self.cfg = cfg
         self.tempo = cfg.get("tempo", 100)
+        self.tb = int(cfg.get("takt", 4))              # Schläge pro Takt (4 = 4/4, 3 = 3/4)
+        self.zb = 2 * self.tb                          # Schläge pro Liedzeile (2 Takte)
+        self.auftakt = cfg.get("auftakt", 0) / 2.0     # Auftakt in Schlägen (Angabe in Achteln)
         self.grund = TONARTEN.get(cfg.get("tonart", "C"), 60)
         self.melodie = MELODIEN.get(cfg.get("melodie", "A"), MELODIEN["A"])
         self.noten_melodie = []     # (start_beat, dauer_beat, midi, gesungen?)
@@ -290,7 +295,7 @@ class Lied:
         if eigene and slot < len(eigene) and len(eigene[slot]) == n and all(
                 isinstance(x, (list, tuple)) for x in eigene[slot]):
             # eigene Tonfolge MIT Rhythmus: [stufe, achtel] oder [stufe, achtel, stufe2] (Melisma: 2 Töne auf
-            # einer Silbe, der zweite ab der Hälfte); Summe der Achtel = 16 (2 Takte)
+            # einer Silbe, der zweite ab der Hälfte); Summe der Achtel = 2 Takte (16 bei 4/4, 12 bei 3/4)
             noten = [(x[0], x[1]) for x in eigene[slot]]
             for s, x in zip(silben, eigene[slot]):
                 if len(x) > 2:
@@ -307,19 +312,19 @@ class Lied:
     def _vamp(self, t, takte, art="sprechen"):
         folge = ["I", "IV", "V", "I"]
         for k in range(takte):
-            self.akkorde.append((t + 4 * k, folge[k % 4], art))
+            self.akkorde.append((t + self.tb * k, folge[k % 4], art))
 
     def _sprechen(self, t, text, nacht=False):
         pho = sprache_pho(text, self.cfg.get("sprechtempo", 145))
         dauer = sum(d for _, d, _ in pho) / 1000.0
-        takt = self.sek(4)
+        takt = self.sek(self.tb)
         takte = max(2, math.ceil((dauer + 0.9) / takt))
         start = self.sek(t) + 0.35
         self.sprache.append({"start": start, "ende": start + dauer, "text": text, "pho": pho})
-        self.abschnitte.append((t, t + 4 * takte, f"sprechen{len(self.sprache)}", "sprechen",
+        self.abschnitte.append((t, t + self.tb * takte, f"sprechen{len(self.sprache)}", "sprechen",
                                 {"nacht": True} if nacht else {}))
         self._vamp(t, takte)
-        return t + 4 * takte
+        return t + self.tb * takte
 
     def bauen(self):
         cfg = self.cfg
@@ -329,17 +334,21 @@ class Lied:
         erstes_name = next(a for a in ablauf if isinstance(a, str))
         erstes = teile[erstes_name]
         # Intro: 4 Takte, Instrument spielt die ersten zwei Zeilen des ersten Teils
-        self.abschnitte.append((t, t + 16, "intro", "intro", {}))
+        zb, tb, auf = self.zb, self.tb, self.auftakt
+        self.intro_beats = 2 * zb
+        self.abschnitte.append((t, t + 2 * zb, "intro", "intro", {}))
         art0 = erstes.get("art", "strophe")
         for z in range(2):
             _, _, noten = self.zeile_noten(_zeilentext(erstes["zeilen"][z]), art0, z, erstes)
             pos = 0
             for st, l in noten:
-                self.noten_melodie.append((t + 8 * z + pos / 2, l / 2, stufe_zu_midi(self.grund, st), False))
+                b = t + zb * z + pos / 2 - auf
+                if b >= 0:
+                    self.noten_melodie.append((b, l / 2, stufe_zu_midi(self.grund, st), False))
                 pos += l
-            for k, akk in enumerate(harmonisieren(noten, z % 2 == 1)):
-                self.akkorde.append((t + 8 * z + 4 * k, akk, "intro"))
-        t += 16
+            for k, akk in enumerate(harmonisieren(noten, z % 2 == 1, 2 * tb, int(2 * auf))):
+                self.akkorde.append((t + zb * z + tb * k, akk, "intro"))
+        t += 2 * zb
         vorher_gesprochen = False
         for si, eintrag in enumerate(ablauf):
             if isinstance(eintrag, dict):
@@ -350,18 +359,18 @@ class Lied:
             teil = teile[name]
             art = teil.get("art", "strophe")
             if si > 0 and art == "strophe" and not vorher_gesprochen:
-                self.abschnitte.append((t, t + 8, f"zwischenspiel{si}", "zwischenspiel", {}))
-                self.akkorde += [(t, "I", "zwischenspiel"), (t + 4, "V", "zwischenspiel")]
-                for j, st in enumerate([4, 2, 0, 2, 4, 5, 4, 1]):
+                self.abschnitte.append((t, t + zb, f"zwischenspiel{si}", "zwischenspiel", {}))
+                self.akkorde += [(t, "I", "zwischenspiel"), (t + tb, "V", "zwischenspiel")]
+                for j, st in enumerate([4, 2, 0, 2, 4, 5, 4, 1][:zb]):
                     self.noten_melodie.append((t + j, 0.5, stufe_zu_midi(self.grund, st + 7), False))
-                t += 8
+                t += zb
             vorher_gesprochen = False
             start = t
             for z, zeile in enumerate(teil["zeilen"]):
                 text = _zeilentext(zeile)
                 silben, wortinfo, noten = self.zeile_noten(text, art, z, teil)
-                for k, akk in enumerate(harmonisieren(noten, z % 4 == 3)):
-                    self.akkorde.append((t + 4 * k, akk, art))
+                for k, akk in enumerate(harmonisieren(noten, z % 4 == 3, 2 * tb, int(2 * auf))):
+                    self.akkorde.append((t + tb * k, akk, art))
                 zinfo = zeile if isinstance(zeile, dict) else {}
                 zeil = {"text": text, "start": None, "ende": None, "woerter": [], "info": zinfo,
                         "teil": teil, "abschnitt_name": name, "abschnitt": len(self.abschnitte)}
@@ -369,7 +378,7 @@ class Lied:
                 pos = 0
                 for s_obj, (st, l) in zip(silben, noten):
                     midi = stufe_zu_midi(self.grund, st)
-                    b0, dl = t + pos / 2, l / 2
+                    b0, dl = t + pos / 2 - auf, l / 2
                     pos += l
                     if "stufe2" in s_obj:
                         s_obj["midi2"] = stufe_zu_midi(self.grund, s_obj["stufe2"])
@@ -391,10 +400,11 @@ class Lied:
                 zeil["start"], zeil["ende"] = zeitw[0][1], zeitw[-1][2]
                 self._effekt_planen(zinfo, zeil)
                 self.zeilen.append(zeil)
-                t += 8
+                t += zb
             self.abschnitte.append((start, t, name, art, teil))
         # Outro: Instrument spielt die letzten zwei Zeilen des Refrains
-        self.abschnitte.append((t, t + 20, "outro", "outro", {"nacht": True} if cfg.get("ende_nacht") else {}))
+        self.abschnitte.append((t, t + 2 * zb + tb, "outro", "outro",
+                                {"nacht": True} if cfg.get("ende_nacht") else {}))
         ref_name = next((n for n in ablauf if isinstance(n, str) and teile[n].get("art") == "refrain"),
                         erstes_name)
         ref = teile[ref_name]
@@ -404,19 +414,20 @@ class Lied:
                 _, _, noten = self.zeile_noten(_zeilentext(ref["zeilen"][z]), art, z, ref)
                 pos = 0
                 for st, l in noten:
-                    self.noten_melodie.append((t + 8 * k + pos / 2, l / 2, stufe_zu_midi(self.grund, st), False))
+                    self.noten_melodie.append((t + zb * k + pos / 2 - auf, l / 2, stufe_zu_midi(self.grund, st),
+                                               False))
                     pos += l
-                for j, akk in enumerate(harmonisieren(noten, z == 3)):
-                    self.akkorde.append((t + 8 * k + 4 * j, akk, "outro"))
-        self.noten_melodie.append((t + 16, 4, stufe_zu_midi(self.grund, 7), False))
-        self.akkorde.append((t + 16, "SCHLUSS", "outro"))
-        self.effekte.append((self.sek(t + 16), "glitzer"))
-        self.ende_beat = t + 20
+                for j, akk in enumerate(harmonisieren(noten, z == 3, 2 * tb, int(2 * auf))):
+                    self.akkorde.append((t + zb * k + tb * j, akk, "outro"))
+        self.noten_melodie.append((t + 2 * zb, tb, stufe_zu_midi(self.grund, 7), False))
+        self.akkorde.append((t + 2 * zb, "SCHLUSS", "outro"))
+        self.effekte.append((self.sek(t + 2 * zb), "glitzer"))
+        self.ende_beat = t + 2 * zb + tb
         # Abschluss-Sprechtext nach dem Schlussakkord
         if cfg.get("tschuess"):
             pho = sprache_pho(cfg["tschuess"], cfg.get("sprechtempo", 145))
             dauer = sum(d for _, d, _ in pho) / 1000.0
-            start = self.sek(t + 17)
+            start = self.sek(t + 2 * zb + 1)
             self.sprache.append({"start": start, "ende": start + dauer, "text": cfg["tschuess"], "pho": pho})
             self.ende_beat = max(self.ende_beat, self.beat(start + dauer + 0.8))
         self.abschnitte.sort(key=lambda a: a[0])
@@ -483,15 +494,30 @@ def begleitung_midi(lied, pfad):
         wurzel = g - 12 + DUR[r % 7]
         akk = [stufe_zu_midi(g - 12, r + k) for k in (0, 2, 4)]
         akk = [a + 12 if a < g - 7 else a for a in akk]
+        tb = lied.tb
         if art == "sprechen":
             # leise Begleitung unter dem Sprechen: Akkord + Spieluhr-Arpeggio
             for m in akk:
-                note(1, b, 3.8, m, 38)
+                note(1, b, tb - 0.2, m, 38)
             note(2, b, 1.8, wurzel - 12, 55)
-            for k, m in enumerate(akk + [akk[1]]):
+            for k, m in enumerate((akk + [akk[1]])[:tb]):
                 note(3, b + k, 0.9, m + 24, 45)
-            for e in range(4):
+            for e in range(tb):
                 note(9, b + e, 0.1, 70, 30)
+            continue
+        if tb == 3:
+            # Walzer: Bass auf 1, Akkorde auf 2 und 3, Schlagzeug leicht
+            note(2, b, 0.9, wurzel - 12, 95)
+            for k in (1, 2):
+                for m in akk:
+                    note(1, b + k, 0.4, m, 62)
+            for m in akk:
+                note(1, b, 0.9, m, 48)
+            note(9, b, 0.2, 36, 85)
+            for e in range(6):
+                note(9, b + e / 2, 0.1, 70 if art == "intro" else 42, 30 if e % 2 else 44)
+            if art == "refrain":
+                note(9, b + 2.5, 0.1, 54, 38)
             continue
         # Bass: 1 und 3
         note(2, b, 0.9, wurzel - 12, 95)

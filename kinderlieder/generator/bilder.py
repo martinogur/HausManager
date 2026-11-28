@@ -644,10 +644,25 @@ def _geschenk(z, f, t):
         z.stern(20 + k * 30, 14 + 3 * math.sin(a), 3.5 * (0.6 + 0.4 * math.sin(a * 2)), (255, 214, 64, 255))
 
 
+def _stern_form(z, f, t):
+    """Lachender fünfzackiger Stern (Form)."""
+    farbe = _form_farbe(f, (253, 216, 53, 255))
+    s = 1 + 0.04 * math.sin(t * 4)
+    pts = []
+    for i in range(10):
+        r = (40 if i % 2 == 0 else 18) * s
+        a = math.radians(-90 + i * 36)
+        pts.append((50 + r * math.cos(a), 54 + r * math.sin(a)))
+    z.poly(pts, farbe, outline=mischen(farbe, (0, 0, 0, 255), 0.3))
+    _gesicht(z, 50, 52, 1.2)
+
+
 ZEICHNER.update({"kreis": _kreis, "dreieck": _dreieck, "viereck": _viereck, "formen": _formen, "ball": _ball,
                  "partyhut": _partyhut, "pizza": _pizza, "fenster": _fenster, "geschenk": _geschenk})
 ANIMIERT.update({"kreis", "dreieck", "viereck", "formen", "ball", "partyhut", "fenster", "geschenk"})
-FORMFARBE = {"kreis", "dreieck", "viereck"}
+ZEICHNER["stern"] = _stern_form
+ANIMIERT.add("stern")
+FORMFARBE = {"kreis", "dreieck", "viereck", "stern"}
 
 
 # --- Gute-Nacht-Bilder ----------------------------------------------------
@@ -836,7 +851,8 @@ ANIMIERT.update({"nikolaus", "teller", "herz"})
 
 def schatten(img, farbe=(70, 50, 110)):
     """Schattenbild (Silhouette) für Rätsel: gleiche Form, eine Farbe."""
-    a = img.getchannel("A")
+    # halbtransparente Details (Bäckchen, Glanzlichter) nicht durchscheinen lassen: Alpha vollflächig
+    a = img.getchannel("A").point(lambda v: 255 if v > 24 else v * 10)
     s = Image.new("RGBA", img.size, farbe + (255,))
     s.putalpha(a)
     return s
