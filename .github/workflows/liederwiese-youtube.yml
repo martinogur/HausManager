@@ -29,8 +29,10 @@ on:
         type: boolean
         default: false
 
+# Keine gemeinsame Warteschlange: Mehrere Agenten pushen am Tag; jeder Push wird vollständig in einem eigenen Lauf
+# verarbeitet (eine gemeinsame Gruppe würde wartende Läufe abbrechen und Lieder verlieren).
 concurrency:
-  group: liederwiese-youtube
+  group: liederwiese-${{ github.run_id }}
   cancel-in-progress: false
 
 env:
@@ -120,7 +122,8 @@ jobs:
         run: |
           gh release view "$ARCHIV" >/dev/null 2>&1 || \
             gh release create "$ARCHIV" --title "Liederwiese-Archiv" --prerelease \
-              --notes "Automatisch: fertige Lied-Videos (für Sammelvideos) und ElevenLabs-Tonspuren (kein erneutes Guthaben beim Neu-Rendern)."
+              --notes "Automatisch: fertige Lied-Videos (für Sammelvideos) und ElevenLabs-Tonspuren (kein erneutes Guthaben beim Neu-Rendern)." || \
+            { sleep 15; gh release view "$ARCHIV" >/dev/null; }   # gleichzeitig angelegt von einem anderen Lauf
           for o in $LIEDER $SHORTS; do
             name=$(basename "$o")
             if [ -d "$o/elevenlabs" ]; then

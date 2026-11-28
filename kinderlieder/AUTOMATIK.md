@@ -1,10 +1,11 @@
 # Liederwiese-Automatik
 
-Zwei Agenten arbeiten zusammen:
+Mehrere Agenten arbeiten zusammen:
 
 | Agent | Was er tut | Wo er läuft |
 |---|---|---|
-| **1. Tagesagent** | Jeden Morgen: neues Lied **und** neues Short aus `IDEEN.md` schreiben, prüfen, rendern (Video, MP3, Thumbnail, Beschreibung), dir die Dateien schicken und ins Repository pushen | Claude-Cloud (geplante Aufgabe „Liederwiese: Tagesvideo“) |
+| **1. Drei Produktions-Agenten** (Klassiker, Lernlied, Mitmachlied) | Jeden Morgen, nacheinander: je ein neues Lied **und** ein neues Rate-Short aus `IDEEN.md` schreiben, prüfen, rendern, dir das Video schicken und ins Repository pushen (Details unten) | Claude-Cloud (geplante Aufgaben „Liederwiese: …-Agent“) |
+| **Ideen-Agent** | Sonntags: Ideenlisten auffüllen, Abwechslung der letzten Woche prüfen | Claude-Cloud |
 | **2. Upload-Agent** | Sobald ein neues Lied/Short gepusht wird: Gesang und Sprache bei **ElevenLabs** erzeugen, Video in 1440p rendern, **zu YouTube hochladen** (Titel, Beschreibung, Tags, Thumbnail, „Für Kinder“, „KI-Inhalt“), danach ein **Refrain-Short** mit Link zum ganzen Lied. Jeden Samstag zusätzlich ein **Sammelvideo** (~30 Minuten, mit Kapiteln) | GitHub Actions (`.github/workflows/liederwiese-youtube.yml`) |
 
 Die Zugangsdaten (YouTube, ElevenLabs) liegen nur als **GitHub-Secrets** vor, nie im Code und nie in Claude.
@@ -88,6 +89,27 @@ immer mit der kostenlosen Stimme (er hat keinen Schlüssel).
 
 ---
 
+## Die Agenten: 3 Lieder + 3 Rate-Shorts pro Tag
+
+Drei Produktions-Agenten arbeiten jeden Morgen nacheinander, jeder in einer eigenen, frischen Sitzung und mit einer
+eigenen **Spur** (Liedart). Die Startzeiten liegen 2 Stunden auseinander, damit sie sich beim Pushen nicht stören.
+Jeder Push startet GitHub Actions: Rendern, Upload, dazu automatisch ein **Refrain-Short** je Lied. Pro Tag entstehen so
+**3 Lieder, 3 Rate-Shorts und 3 Refrain-Shorts**, samstags zusätzlich das **Sammelvideo**.
+
+| Agent | Start (dt. Zeit) | Spur | Liste in `IDEEN.md` | Veröffentlichung (`"veroeffentlichen_um"`) |
+|---|---|---|---|---|
+| **Klassiker-Agent** | 03:36 | gemeinfreie Klassiker | „Klassiker“ | `07:30` |
+| **Lernlied-Agent** | 05:36 | eigene Lernlieder | „Eigene Lieder“ | `12:30` |
+| **Mitmach-Agent** | 07:36 | eigene Bewegungs- und Mitmachlieder | „Mitmach- und Bewegungslieder“ | `16:30` |
+| **Ideen-Agent** | sonntags 10:21 | füllt die Listen auf, prüft Abwechslung | alle | – |
+
+Jeder Produktions-Agent macht **genau ein Lied seiner Spur und genau ein Rate-Short** (erste offene Short-Idee).
+Ist seine Liste leer, nimmt er die nächste Spur und sagt das im Bericht.
+
+**Warum nicht noch mehr?** YouTube prüft beim Partnerprogramm, ob ein Kanal „generische oder sich wiederholende“
+Inhalte zeigt, und lehnt solche Kanäle ab. Abwechslung ist deshalb Pflicht: unterschiedliche Spuren, Figuren, Melodien,
+Instrumente, Farben, Themen und Short-Formate. Lieber ein Video weniger als eines, das wie das gestrige aussieht.
+
 ## Arbeitsanweisung für den Tagesagenten
 
 > Diese Anleitung befolgt die geplante Aufgabe jeden Morgen. Sie darf von dir (Mensch) angepasst werden.
@@ -99,11 +121,20 @@ immer mit der kostenlosen Stimme (er hat keinen Schlüssel).
 - Programme prüfen: `which espeak-ng mbrola fluidsynth ffmpeg`. Falls etwas fehlt:
   `apt-get install -y ffmpeg fluidsynth fluid-soundfont-gm espeak-ng mbrola mbrola-de7 && pip install mido numpy pillow`.
 - Arbeitsverzeichnis: `kinderlieder/`. `README.md` lesen (Dateiformat, Bilder, Effekte, Melodien).
+- Deine **Spur** steht in deinem Auftrag (Klassiker, Lernlied oder Mitmachlied, siehe Tabelle oben). Lies die letzten
+  5 Einträge unter „Erledigt“ in `IDEEN.md`, damit dein Lied sich von den letzten unterscheidet (Figur, Thema, Melodie,
+  Instrument, Farbe).
 
 ### 1. Lied schreiben
-- **Auswahl:** im Wechsel ein **Klassiker** (erste offene Idee unter „Klassiker“) und ein **eigenes Lied** (erste offene
-  Idee unter „Eigene Lieder“). Steht ein Klassiker zur Jahreszeit an (z. B. Nikolaus vor dem 6.12., Winterlieder im
-  Dezember), hat er Vorrang. Nächste freie Nummer verwenden: `songs/NN_figur_thema.json`.
+- **Auswahl:** die erste offene Idee aus der Liste **deiner Spur**. Bei Klassikern hat ein Lied zur Jahreszeit Vorrang
+  (z. B. Winterlieder im Dezember). Eine Idee, die zu nah an einem Lied der letzten 7 Tage ist, überspringen und mit
+  Begründung abhaken. Nächste freie Nummer verwenden: `songs/NN_figur_thema.json` (direkt vor dem Anlegen nach
+  `git pull` neu prüfen).
+- **Veröffentlichungszeit:** `"veroeffentlichen_um"` laut Tabelle oben eintragen (gilt erst, wenn das API-Projekt geprüft
+  und `YT_SICHTBARKEIT=public` ist).
+- **Mitmachlieder:** Die Kinder machen beim Singen etwas: klatschen, stampfen, hüpfen, winken, drehen, Arme hoch, leise
+  und laut. Der Refrain enthält die Bewegung, jede Strophe eine neue. Sprechteile fordern direkt zum Mitmachen auf
+  („Steh auf und mach mit!“). Passende Effekte (`boing`, `plopp`, `klingel`) auf die Bewegungswörter.
 - **Klassiker:**
   - Nur gemeinfreie Lieder (Urheber seit über 70 Jahren tot oder volkstümlich), traditioneller Text in der bekannten
     Fassung, keine Zusatzstrophen moderner Bearbeiter. Bei Zweifel an der Herkunft: Lied überspringen und das im
@@ -143,7 +174,10 @@ immer mit der kostenlosen Stimme (er hat keinen Schlüssel).
 
 ### 2. Short schreiben
 - Die erste offene Idee unter „Shorts“ in `IDEEN.md` nehmen. Datei `shorts/NN_thema.json` (Format: siehe vorhandene Shorts).
-- Es gibt 4 bis 5 Rätsel, das Short ist kürzer als 59 Sekunden.
+- Es gibt **4 Rätsel** (ca. 35 Sekunden; kurze Shorts werden öfter zu Ende und mehrfach angesehen), nie über 59 Sekunden.
+- Das Format wechselt: Schattenbild raten, Zählen (`anzahl`), Geräusch raten (`geraeusch`), Farben, Formen. Nicht zweimal
+  hintereinander dasselbe Format wie das letzte Short.
+- Die erste Frage ist ein starker Aufhänger („Wer macht dieses Geräusch?“), denn die ersten 2 Sekunden entscheiden.
 - Die Figur wechselt gegenüber dem letzten Short.
 - Lustige Antworten mit Geräusch-Wörtern („Ein Ball! Boing, boing!“).
 - `python3 generator/pruefen.py shorts/NN_….json` muss ohne ✘ durchlaufen.
@@ -168,9 +202,13 @@ immer mit der kostenlosen Stimme (er hat keinen Schlüssel).
 - In `IDEEN.md` beide Ideen auf `[x]` setzen und unter „Erledigt“ eintragen: `JJJJ-MM-TT – Titel – Datei`.
 - Committen (nur Quelldateien: JSON, `bilder.py` usw., **keine** Videos, `ausgabe/` ist ignoriert) und pushen. Der Push
   startet automatisch den Upload-Agenten (GitHub Actions).
-- Dem Nutzer mit `SendUserFile` (status `proactive`) schicken:
-  - vom Lied: `video.mp4`, `lied.mp3`, `vorschaubild.png`, `beschreibung.txt`
-  - vom Short: `short.mp4`
+- **Mehrere Agenten:** Vor dem Commit `git pull --rebase`. Gibt es dabei einen Konflikt (z. B. in `IDEEN.md` oder dieselbe
+  Nummer), den Konflikt sauber lösen (eigene Einträge ergänzen, nichts von anderen löschen; Datei bei Nummernkonflikt
+  auf die nächste freie Nummer umbenennen), erneut prüfen und pushen. Nie `--force` pushen.
+- Änderungen am Generator (`generator/*.py`) nur, wenn nötig, und vorher sicherstellen, dass bestehende Lieder gleich
+  bleiben (Fingerabdruck von Noten, Akkorden und Zeiten vorher/nachher vergleichen).
+- Dem Nutzer mit `SendUserFile` (status `proactive`) schicken: vom Lied `video.mp4` und `vorschaubild.png`, vom Short
+  `short.mp4` (bei drei Agenten pro Tag nicht mehr, damit es übersichtlich bleibt).
 - Eine kurze Zusammenfassung auf Deutsch schreiben: Titel, Inhalt, Länge, was neu ist, ob etwas auffiel.
   Ehrlich sagen, dass der Ton nicht angehört, sondern nur technisch geprüft wurde. Das Refrain-Short entsteht
   automatisch in GitHub Actions, das Sammelvideo samstags. Nur falls der Nutzer ElevenLabs eingerichtet hat: sagen,

@@ -1,15 +1,14 @@
 # Ideen-Liste für den Tagesagenten
 
-Der Tagesagent nimmt jeden Morgen die **erste offene Idee** (`[ ]`) aus der passenden Liste, setzt sie danach auf `[x]` und trägt
+Jeder Agent nimmt jeden Morgen die **erste offene Idee** (`[ ]`) aus der Liste seiner Spur, setzt sie danach auf `[x]` und trägt
 Datum und Dateiname ein. Du kannst die Liste jederzeit umsortieren, ergänzen oder Ideen streichen.
 
-## Klassiker (gemeinfrei, Vorrang vor den eigenen Liedern)
+## Klassiker (Klassiker-Agent, gemeinfrei)
 
 Nur Lieder, deren Text- und Melodie-Urheber seit über 70 Jahren tot sind oder die volkstümlich (traditionell) sind.
 Immer den traditionellen Text und die traditionelle Melodie verwenden, nie Bearbeitungen, Aufnahmen, Figuren oder
 Zusatzstrophen anderer Kanäle oder Verlage. Herkunft in der Lied-Datei unter `"herkunft"` eintragen.
-Reihenfolge nach Jahreszeit; der Tagesagent nimmt im Wechsel einen Klassiker und eine eigene Idee, bei passender
-Jahreszeit auch zwei Klassiker hintereinander.
+Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 
 - [x] **Lasst uns froh und munter sein** (Nikolaus, Hopsi) – Text und Melodie volkstümlich (19. Jh.) – vor dem 6. Dezember
 - [x] **Schneeflöckchen, Weißröckchen** (Bella) – Text Hedwig Haberkern (†1902), Melodie volkstümlich
@@ -37,7 +36,7 @@ Jahreszeit auch zwei Klassiker hintereinander.
 - [ ] **Ein Männlein steht im Walde** (Bruno, Herbst) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
 - [ ] **Ein Vogel wollte Hochzeit machen** (Bella) – volkstümlich
 
-## Eigene Lieder (im Wechsel mit den Klassikern)
+## Eigene Lieder (Lernlied-Agent)
 
 - [x] **Schlaf gut, Bruno**: Gute-Nacht-Lied, ruhig und langsam (Tempo ~84), Nachtszene, Mond, Sterne, Kuscheltier, Gähnen
 - [x] **Bella und der erste Schnee**: Winterlied, Schneeflocken zählen, Schneemann bauen, Mütze und Schal
@@ -64,7 +63,34 @@ Jahreszeit auch zwei Klassiker hintereinander.
 - [ ] **Hopsi im Herbst**: Blätter, Kastanien, Drachen steigen lassen
 - [ ] **Gute Freunde**: teilen, trösten, zusammen spielen
 
-## Shorts (1 pro Tag, „Rate mal!“-Format)
+## Mitmach- und Bewegungslieder (Mitmach-Agent, eigene Lieder)
+
+Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekannten Bewegungslieder nachbauen).
+
+- [ ] **Der Winter-Tanz** (Hopsi): frieren und zittern, Hände reiben, Schneeflocken fangen, Füße stampfen
+- [ ] **Wir schmücken den Weihnachtsbaum** (Bella): hoch strecken, Kugeln aufhängen, Stern ganz oben, drehen
+- [ ] **Klatsch mit Bella** (Bella): klatschen, stampfen, schnipsen, patschen auf die Knie
+- [ ] **Hopsi hüpft** (Hopsi): auf zwei Beinen, auf einem Bein, Hasensprung, ganz hoch
+- [ ] **Brunos Bärentanz** (Bruno): stampfen, drehen, brummen, Tatzen hoch
+- [ ] **Leise wie die Maus, laut wie der Bär** (Bruno): leise und laut singen, schleichen und stampfen
+- [ ] **Langsam wie die Schnecke, schnell wie der Hase** (Hopsi): Tempo-Spiel, langsam und schnell bewegen
+- [ ] **Arme hoch, Arme runter** (Bella): oben und unten, vorne und hinten, rechts und links
+- [ ] **Morgengymnastik mit Hopsi** (Hopsi): strecken, gähnen, recken, Zehen berühren
+- [ ] **Wir sind Flugzeuge** (Bella): Arme ausbreiten, fliegen, landen, Kurve fliegen
+- [ ] **Das Wackel-Lied** (Bruno): Kopf, Schultern, Bauch und Po wackeln
+- [ ] **Tanzen und Stopp!** (alle drei): tanzen, bei „Stopp“ ganz still stehen wie eine Statue
+- [ ] **Tiere bewegen sich** (Hopsi): watscheln wie die Ente, hüpfen wie der Frosch, schleichen wie die Katze
+- [ ] **Wir fahren Auto** (Bruno): lenken, hupen, bremsen, um die Kurve
+- [ ] **Der Regentanz** (Bella): Finger tropfen lassen, in Pfützen springen, Schirm aufspannen
+- [ ] **Hüpf so oft wie die Zahl** (Hopsi): Zahl sehen, so oft hüpfen (1 bis 5)
+- [ ] **Der Bienen-Summ-Tanz** (Bella): summen, flattern, von Blume zu Blume fliegen
+- [ ] **Mach mir nach!** (Bruno): Spiegel-Spiel, Grimassen, Bewegungen nachmachen
+- [ ] **Der Luftballon** (Hopsi): Ballon aufblasen (groß werden), fliegen lassen, sanft landen
+- [ ] **Fünf kleine Finger** (Bella): Fingerspiel, jeder Finger winkt, zählen bis fünf
+- [ ] **Der Schneemann schmilzt** (Bruno): groß und stolz stehen, dann langsam zusammensinken
+- [ ] **Kuscheltanz zum Schluss** (Bruno): ruhig, sanft schaukeln, sich selbst umarmen (zum Runterkommen)
+
+## Shorts (3 pro Tag, je Agent eins, „Rate mal!“-Format; nächste offene Idee nehmen)
 
 - [x] **Welche Farbe ist das?** (Dinge in einer Farbe → Farbe raten)
 - [x] **Wer macht dieses Geräusch?** (Tiergeräusch hören → Tier erscheint)
@@ -76,6 +102,27 @@ Jahreszeit auch zwei Klassiker hintereinander.
 - [ ] **Was schmeckt süß?** (Erdbeere, Banane, Plätzchen, Trauben)
 - [ ] **Rate mal! Fahrzeuge** (Feuerwehr, Bus, Zug, Traktor)
 - [ ] **Was fliegt?** (Biene, Vogel, Flugzeug, Drachen, Schmetterling)
+
+- [ ] **Rate mal! Weihnachten** (Glocke, Kerze, Geschenk, Stern, Plätzchen; Schattenbild)
+- [ ] **Wie viele Kerzen?** (Zählen 1 bis 4, Adventskerzen; `anzahl`)
+- [ ] **Was ist gelb?** (Banane, Sonne, Küken, Biene; Farben)
+- [ ] **Was leuchtet?** (Sonne, Mond, Sterne, Kerze, Nachtlicht)
+- [ ] **Was brauchen wir zum Backen?** (Mehl, Ei, Schüssel, Ofen)
+- [ ] **Wie viele Sterne?** (Zählen; `anzahl`)
+- [ ] **Was ist im Kinderzimmer?** (Ball, Bett, Buch, Kuscheltier)
+- [ ] **Wer macht Muh, Mäh und Wau?** (Geräusch raten; Kuh, Schaf, Hund – fehlende Tiere zeichnen)
+- [ ] **Was isst der Hase?** (Möhre, Blatt, Gras, Apfel)
+- [ ] **Was ist rund?** (Ball, Sonne, Kreis, Pizza)
+- [ ] **Wie viele Äpfel?** (Zählen; Apfel zeichnen)
+- [ ] **Was ist im Garten?** (Blume, Blatt, Frosch, Biene)
+- [ ] **Was ist blau?** (Fisch, Himmel, Meer, Handtuch; Farben)
+- [ ] **Rate mal! Musikinstrumente** (Glocke, Trommel, Flöte, Klavier – fehlende zeichnen)
+- [ ] **Was ist warm, was ist kalt?** (Sonne, Schneemann, Ofen, Schneeflocke)
+- [ ] **Wer schläft da?** (Figuren als Schattenbild im Bett)
+- [ ] **Wie viele Blumen?** (Zählen; `anzahl`)
+- [ ] **Was ist im Meer?** (Fisch, Meer, Muschel, Schiff – fehlende zeichnen)
+- [ ] **Was braucht der Schneemann?** (Möhre, Mütze, Schal, Knöpfe)
+- [ ] **Was ist rot?** (Erdbeere, Feuerwehr, Herz, Apfel; Farben)
 
 ## Erledigt
 

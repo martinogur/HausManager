@@ -79,8 +79,11 @@ def lied_meta(cfg, kanal_cfg, dauer_s):
         "",
         _hashtags(tags),
     ]).strip()
-    return {"titel": lied_titel(cfg, kanal_cfg), "beschreibung": beschreibung[:4900], "tags": tags,
+    meta = {"titel": lied_titel(cfg, kanal_cfg), "beschreibung": beschreibung[:4900], "tags": tags,
             "kategorie": "27", "fuer_kinder": True, "ki_inhalt": True, "art": "lied", "dauer_s": round(dauer_s, 1)}
+    if cfg.get("veroeffentlichen_um"):
+        meta["veroeffentlichen_um"] = cfg["veroeffentlichen_um"]
+    return meta
 
 
 def short_meta(cfg, kanal_cfg, dauer_s):

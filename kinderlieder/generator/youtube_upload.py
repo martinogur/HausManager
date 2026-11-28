@@ -60,7 +60,7 @@ def hochladen(yt, ordner):
         "status": {"privacyStatus": sicht, "selfDeclaredMadeForKids": True,
                    "containsSyntheticMedia": bool(meta.get("ki_inhalt", True)), "embeddable": True},
     }
-    um = os.environ.get("YT_VEROEFFENTLICHEN_UM", "").strip()
+    um = (meta.get("veroeffentlichen_um") or os.environ.get("YT_VEROEFFENTLICHEN_UM", "")).strip()
     if um and sicht == "public":
         body["status"]["privacyStatus"] = "private"
         body["status"]["publishAt"] = veroeffentlichungszeit(um)
@@ -108,6 +108,10 @@ def main():
             hochladen(yt, o)
         except HttpError as e:
             fehler += 1
+            if "quotaExceeded" in str(e) or "uploadLimitExceeded" in str(e):
+                print("   ✘ Tageskontingent der YouTube-API erreicht – restliche Videos bleiben unter 'Artifacts'"
+                      " und können morgen per 'Run workflow' hochgeladen werden.")
+                break
             print(f"   ✘ Upload fehlgeschlagen für {o}: {e}")
     sys.exit(1 if fehler else 0)
 
