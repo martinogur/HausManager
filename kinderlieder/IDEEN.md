@@ -13,8 +13,8 @@ Jahreszeit auch zwei Klassiker hintereinander.
 
 - [x] **Lasst uns froh und munter sein** (Nikolaus, Hopsi) – Text und Melodie volkstümlich (19. Jh.) – vor dem 6. Dezember
 - [x] **Schneeflöckchen, Weißröckchen** (Bella) – Text Hedwig Haberkern (†1902), Melodie volkstümlich
-- [ ] **Morgen kommt der Weihnachtsmann** (alle drei) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich (französisch)
-- [ ] **Kling, Glöckchen, klingelingeling** (Bella) – Text Karl Enslin (†1875), Melodie volkstümlich
+- [x] ~~**Morgen kommt der Weihnachtsmann**~~ (übersprungen: Originaltext nennt Gewehr, Säbel und „Kriegesheer“; entschärfte Fassungen evtl. noch geschützt) (alle drei) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich (französisch)
+- [x] **Kling, Glöckchen, klingelingeling** (Bella) – Text Karl Enslin (†1875), Melodie volkstümlich
 - [ ] **O Tannenbaum** (Bruno) – Text Ernst Anschütz (†1861), Melodie volkstümlich
 - [ ] **Weißt du, wie viel Sternlein stehen** (Bruno, Gute Nacht) – Text Wilhelm Hey (†1854), Melodie volkstümlich
 - [ ] **Alle meine Entchen** (Bella) – volkstümlich
@@ -71,7 +71,7 @@ Jahreszeit auch zwei Klassiker hintereinander.
 - [x] **Wie viele sind das?** (Möhren, Sterne, Bälle zählen)
 - [x] **Welche Form ist das?** (Kreis, Dreieck, Viereck, Stern, Herz)
 - [x] **Was ist im Winter?** (Schneemann, Mütze, Schlitten, Schneeflocke)
-- [ ] **Rate mal! Was gehört ins Bad?** (Zahnbürste, Seife, Handtuch, Ente)
+- [x] **Rate mal! Was gehört ins Bad?** (Zahnbürste, Seife, Handtuch, Ente)
 - [ ] **Wer bin ich? Die Liederwiese-Freunde** (Bella, Bruno, Hopsi, Mimi Katze, Fritz Frosch)
 - [ ] **Was schmeckt süß?** (Erdbeere, Banane, Plätzchen, Trauben)
 - [ ] **Rate mal! Fahrzeuge** (Feuerwehr, Bus, Zug, Traktor)
@@ -90,3 +90,5 @@ Jahreszeit auch zwei Klassiker hintereinander.
 - 2026-11-26 – Welche Form ist das? Formen raten mit Bella Biene – `shorts/07_welche_form.json`
 - 2026-11-27 – Bruno backt Plätzchen – Plätzchen-Backlied für die Adventszeit – `songs/11_bruno_baer_plaetzchen.json`
 - 2026-11-27 – Was ist im Winter? Rate mal mit Hopsi Hase – `shorts/08_was_ist_im_winter.json`
+- 2026-11-28 – Kling, Glöckchen, klingelingeling – Weihnachtslied mit Bella Biene – `songs/12_bella_biene_kling_gloeckchen.json`
+- 2026-11-28 – Was gehört ins Bad? Rate mal mit Bruno Bär – `shorts/09_was_gehoert_ins_bad.json`

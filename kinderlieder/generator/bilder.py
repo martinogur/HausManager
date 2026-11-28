@@ -1193,6 +1193,33 @@ ZEICHNER.update({"glocke": _glocke, "kerze": _kerze, "tuer": _tuer})
 ANIMIERT.update({"glocke", "kerze", "tuer"})
 
 
+def _ente(z, f, t):
+    """Gelbe Quietscheente, die auf dem Wasser schaukelt."""
+    w = math.sin(t * 3) * 4
+    gelb, rand = (255, 214, 0, 255), (230, 160, 0, 255)
+    for k in range(3):
+        x = 14 + k * 28 + math.sin(t * 2 + k) * 2
+        z.ell(x, 84, 13, 3, (129, 212, 250, 255), outline=None)
+    z.ell(52, 66 + w * 0.2, 28, 15, gelb, outline=rand, winkel=w * 0.5)
+    z.poly([(74, 58 + w * 0.2), (86, 48 + w * 0.2), (82, 62 + w * 0.2)], gelb, outline=rand)
+    z.ell(38, 40 + w * 0.3, 15, 14, gelb, outline=rand)
+    z.ell(50, 63 + w * 0.2, 12, 6, (255, 235, 59, 255), outline=rand, winkel=-15 + w * 0.5)
+    z.poly([(26, 39 + w * 0.3), (13, 43 + w * 0.3), (26, 47 + w * 0.3)], (255, 112, 67, 255),
+           outline=(216, 67, 21, 255))
+    z.ell(34, 36 + w * 0.3, 2.6, 3, LINIE, outline=None)
+    z.ell(33.2, 35 + w * 0.3, 0.9, 0.9, WEISS, outline=None)
+    z.ell(42, 44 + w * 0.3, 3, 1.8, (255, 160, 120, 255), outline=None)
+    for k in range(2):
+        a = (t * 0.8 + k / 2) % 1
+        z.ell(66 + k * 8, 30 - a * 18, 3 - a, 3 - a, (179, 229, 252, int(220 * (1 - a))),
+              outline=(129, 212, 250, int(255 * (1 - a))))
+
+
+ZEICHNER["ente"] = _ente
+ANIMIERT.add("ente")
+HINTERGRUND["ente"] = (225, 245, 254, 255)
+
+
 def flocke_klein(groesse):
     """Kleine weiße Schneeflocke (für fallenden Schnee im Hintergrund)."""
     z = Zeichner(groesse)

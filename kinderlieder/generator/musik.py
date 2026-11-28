@@ -341,9 +341,11 @@ class Lied:
         zb, tb, auf = self.zb, self.tb, self.auftakt
         self.intro_beats = 2 * zb
         self.abschnitte.append((t, t + 2 * zb, "intro", "intro", {}))
-        art0 = erstes.get("art", "strophe")
-        for z in range(2):
-            _, _, noten = self.zeile_noten(_zeilentext(erstes["zeilen"][z]), art0, z, erstes)
+        # die ersten zwei gesungenen Zeilen (auch über Teilgrenzen, falls der erste Teil kürzer ist)
+        intro_zeilen = [(teile[n], k) for n in ablauf if isinstance(n, str)
+                        for k in range(len(teile[n]["zeilen"]))][:2]
+        for z, (iteil, k) in enumerate(intro_zeilen):
+            _, _, noten = self.zeile_noten(_zeilentext(iteil["zeilen"][k]), iteil.get("art", "strophe"), k, iteil)
             pos = 0
             for st, l in noten:
                 b = t + zb * z + pos / 2 - auf
@@ -362,7 +364,7 @@ class Lied:
             name = eintrag
             teil = teile[name]
             art = teil.get("art", "strophe")
-            if si > 0 and art == "strophe" and not vorher_gesprochen:
+            if si > 0 and art == "strophe" and not vorher_gesprochen and cfg.get("zwischenspiele", True):
                 self.abschnitte.append((t, t + zb, f"zwischenspiel{si}", "zwischenspiel", {}))
                 self.akkorde += [(t, "I", "zwischenspiel"), (t + tb, "V", "zwischenspiel")]
                 for j, st in enumerate([4, 2, 0, 2, 4, 5, 4, 1][:zb]):
@@ -413,15 +415,17 @@ class Lied:
                         erstes_name)
         ref = teile[ref_name]
         art = ref.get("art", "strophe")
-        for k, z in enumerate((2, 3)):
-            if z < len(ref["zeilen"]):
+        n_ref = len(ref["zeilen"])
+        outro = (2, 3) if n_ref >= 3 else ((0, 1) if n_ref == 2 else (0, 0))
+        for k, z in enumerate(outro):
+            if z < n_ref:
                 _, _, noten = self.zeile_noten(_zeilentext(ref["zeilen"][z]), art, z, ref)
                 pos = 0
                 for st, l in noten:
                     self.noten_melodie.append((t + zb * k + pos / 2 - auf, l / 2, stufe_zu_midi(self.grund, st),
                                                False))
                     pos += l
-                for j, akk in enumerate(harmonisieren(noten, z == 3, 2 * tb, int(2 * auf))):
+                for j, akk in enumerate(harmonisieren(noten, k == 1, 2 * tb, int(2 * auf))):
                     self.akkorde.append((t + zb * k + tb * j, akk, "outro"))
         self.noten_melodie.append((t + 2 * zb, tb, stufe_zu_midi(self.grund, 7), False))
         self.akkorde.append((t + 2 * zb, "SCHLUSS", "outro"))

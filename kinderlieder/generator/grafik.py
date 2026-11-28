@@ -340,16 +340,23 @@ class Karaoke:
         if key in self.cache:
             return self.cache[key]
         d0 = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
-        leer = d0.textlength(" ", font=self.gross)
-        breiten = [d0.textlength(w, font=self.gross) for w in woerter]
+        fnt = self.gross
+        leer = d0.textlength(" ", font=fnt)
+        breiten = [d0.textlength(w, font=fnt) for w in woerter]
         gesamt = int(sum(breiten) + leer * (len(woerter) - 1)) + 20
+        if gesamt > self.W * 0.8:  # lange Zeile: Schrift verkleinern, damit sie in den Kasten passt
+            fnt = schrift(self.H * 0.068 * self.W * 0.8 / gesamt)
+            leer = d0.textlength(" ", font=fnt)
+            breiten = [d0.textlength(w, font=fnt) for w in woerter]
+            gesamt = int(sum(breiten) + leer * (len(woerter) - 1)) + 20
         h = int(self.H * 0.09)
         img = Image.new("RGBA", (gesamt, h), (0, 0, 0, 0))
         d = ImageDraw.Draw(img)
         x = 10
+        y = h * 0.08 + (self.H * 0.068 - fnt.size) * 0.45
         for i, (w, b) in enumerate(zip(woerter, breiten)):
             farbe = self.akzent if i < k else (70, 70, 90, 255)
-            d.text((x, h * 0.08), w, font=self.gross, fill=farbe)
+            d.text((x, y), w, font=fnt, fill=farbe)
             x += b + leer
         self.cache[key] = img
         return img
@@ -358,9 +365,13 @@ class Karaoke:
         key = ("n", zi)
         if key not in self.cache:
             d0 = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
-            w = int(d0.textlength(text, font=self.klein)) + 20
+            fnt = self.klein
+            w = int(d0.textlength(text, font=fnt)) + 20
+            if w > self.W * 0.8:
+                fnt = schrift(self.H * 0.04 * self.W * 0.8 / w)
+                w = int(d0.textlength(text, font=fnt)) + 20
             img = Image.new("RGBA", (w, int(self.H * 0.06)), (0, 0, 0, 0))
-            ImageDraw.Draw(img).text((10, 0), text, font=self.klein, fill=(130, 130, 150, 255))
+            ImageDraw.Draw(img).text((10, 0), text, font=fnt, fill=(130, 130, 150, 255))
             self.cache[key] = img
         return self.cache[key]
 
