@@ -44,5 +44,14 @@ Anleitung: `marketing/instagram/automatisch-posten.md`, Weg 1. Fertige Grafiken:
 ## Teil 4 (nur nach meinem ausdrücklichen Okay): Werbekampagne
 Anleitung: `marketing/instagram/werbung/kampagne.md`. Lege die Kampagne **als Entwurf** an und veröffentliche sie nicht. Zahlungsdaten und Budget bestätige ich selbst.
 
+## Teil 5: Instagram-Zugang für das automatische Posten (Meta-App + Token)
+Ziel: Meine Cloud-Sitzung soll freigegebene Beiträge über die offizielle Instagram-API posten (marketing/instagram/posten.py).
+1. Öffne in Chrome https://developers.facebook.com/apps/ (ich bin dort mit meinem Facebook-Konto angemeldet; wenn nicht, melde ich mich selbst an – du tippst keine Passwörter ein).
+2. „App erstellen“ → Name „Hausmeister Helden Poster“ → Anwendungsfall „Nachrichten und Inhalte auf Instagram verwalten“ → App erstellen. Kein Unternehmensportfolio mit Zahlungsdaten anlegen, nichts Kostenpflichtiges aktivieren.
+3. In der App: Instagram → „API-Einrichtung mit Instagram-Login“ → bei „Zugriffstoken generieren“ auf „Konto hinzufügen“. Den Instagram-Login und die Berechtigungen bestätige ICH selbst (instagram_business_basic, instagram_business_content_publish).
+4. Ist das Instagram-Konto noch kein Business-/Creator-Konto, sag es mir – ich stelle es in der Instagram-App um.
+5. Wenn der Token angezeigt wird: NICHT kopieren, NICHT in den Chat schreiben, NICHT speichern. Sag mir nur „Token ist sichtbar“. Ich kopiere ihn selbst und füge ihn in meiner Cloud-Sitzung in das sichere Formular ein.
+6. Notiere mir App-Name, App-ID und den Instagram-Benutzernamen (das ist kein Geheimnis).
+
 ## Zum Schluss
 Schreib eine kurze Zusammenfassung: was eingerichtet ist, was noch fehlt, und die Instagram-Handle- und Facebook-Seiten-URL. Diese Zusammenfassung gebe ich an meine Claude-Sitzung zurück.
