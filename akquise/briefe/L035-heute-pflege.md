@@ -42,7 +42,7 @@ Mit freundlichen Grüßen
 Martin Ogur
 Inhaber, Hausmeister Helden
 
-P.S. Der Winterdienst ist sofort startklar. Rufen Sie mich an oder schreiben Sie per WhatsApp an 05241 3389748 (Mo–Sa, 7–20 Uhr).
+P.S. Gern komme ich für eine kostenlose Objektbesichtigung vorbei. Rufen Sie mich an oder schreiben Sie per WhatsApp an 05241 3389748 (Mo–Sa, 7–20 Uhr).
 
 ---
 

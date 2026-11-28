@@ -20,7 +20,7 @@ Strengerstraße 12
 
 Gütersloh, [Datum bei Versand]
 
-**Verstärkung für Ihre Wohnanlagen in Spitzenzeiten: Winterdienst ab sofort startklar**
+**Verstärkung für Ihre Wohnanlagen in Spitzenzeiten: Winterdienst mit Einsatzprotokoll**
 
 Sehr geehrter Herr Höfel,
 

@@ -26,7 +26,7 @@ Sehr geehrter Herr Henz,
 
 Sie sind die Kontaktadresse des Haus- und Grundbesitzer-Vereins Wiedenbrück. Ich bin Inhaber von Hausmeister Helden aus Gütersloh, Rheda-Wiedenbrück gehört zu unserem Einsatzgebiet. Ich möchte dem Verein eine Zusammenarbeit vorschlagen, von der Ihre Mitglieder profitieren.
 
-Im Winterdienst höre ich immer wieder, dass gerade private Vermieter mit einem oder wenigen Häusern unsicher sind: Wer muss wann räumen, wie wird das dokumentiert, und was gilt, wenn der Mieter es nicht schafft?
+Gerade private Vermieter mit einem oder wenigen Häusern sind beim Winterdienst oft unsicher: Wer muss wann räumen, wie wird das dokumentiert, und was gilt, wenn der Mieter es nicht schafft?
 
 Dazu biete ich Ihrem Verein an:
 

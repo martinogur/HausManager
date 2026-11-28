@@ -20,7 +20,7 @@ Bielefelder Straße 2
 
 Gütersloh, [Datum bei Versand]
 
-**Für Ihre Mehrfamilienhäuser: ein Hausmeister ab dem ersten Tag**
+**Für Ihre Mehrfamilienhäuser: ein Hausmeister vor Ort**
 
 Sehr geehrter Herr Imran,
 
@@ -49,7 +49,7 @@ P.S. Rufen Sie mich direkt an oder schreiben Sie per WhatsApp: 05241 3389748 (Mo
 
 ## LinkedIn-Nachricht (max. 300 Zeichen)
 
-> Guten Tag Herr Imran, ich bin Inhaber von Hausmeister Helden aus Gütersloh. Für Ihre Mehrfamilienhäuser in der Region übernehme ich ab Übernahme Treppenhaus, Tonnen und Winterdienst mit Einsatzprotokoll. Darf ich mich vorstellen? Martin Ogur
+> Guten Tag Herr Imran, ich bin Inhaber von Hausmeister Helden aus Gütersloh. Für Ihre Mehrfamilienhäuser in der Region übernehme ich nach dem Ankauf Treppenhaus, Tonnen und Winterdienst mit Einsatzprotokoll. Darf ich mich vorstellen? Martin Ogur
 
 Nur nach Freigabe und nur, wenn ein geschäftliches Profil vorhanden ist.
 

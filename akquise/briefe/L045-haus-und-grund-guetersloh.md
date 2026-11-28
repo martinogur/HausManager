@@ -26,7 +26,7 @@ Sehr geehrte Damen und Herren,
 
 Ihr Verein berät private Vermieter und Eigentümer in Gütersloh und informiert sie über die Mitgliederzeitung. Ich bin Inhaber von Hausmeister Helden, ebenfalls in Gütersloh zu Hause, und möchte Ihnen eine Zusammenarbeit vorschlagen, von der Ihre Mitglieder profitieren.
 
-Im Winterdienst höre ich immer wieder, dass gerade private Vermieter mit einem oder wenigen Häusern unsicher sind: Wer muss wann räumen, wie wird das dokumentiert, und was gilt, wenn der Mieter es nicht schafft?
+Gerade private Vermieter mit einem oder wenigen Häusern sind beim Winterdienst oft unsicher: Wer muss wann räumen, wie wird das dokumentiert, und was gilt, wenn der Mieter es nicht schafft?
 
 Dazu biete ich Ihrem Verein an:
 

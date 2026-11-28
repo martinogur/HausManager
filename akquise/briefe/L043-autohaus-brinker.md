@@ -54,5 +54,5 @@ Nur nach Freigabe und nur, wenn ein geschäftliches Profil vorhanden ist.
 
 ## Nachfass
 - **Tag 7, Anruf:** 05241 9601-0, Herrn Brinker verlangen: „Wer räumt bei Ihnen aktuell Ausstellungsfläche und Parkplatz, und sind Sie damit zufrieden?“ Alternativ persönlich vorbeischauen.
-- **Tag 14, Postkarte:** Variante „Winter“ aus `akquise/nachfass-serie.md` (vorher Text prüfen: dort steht noch „startklar“)
+- **Tag 14, Postkarte:** Variante „Winter“ aus `akquise/nachfass-serie.md`
 - **Tag 30, Saisonangebot:** Variante „Laub/Frühjahr“ aus `akquise/nachfass-serie.md` (Außenanlagen)

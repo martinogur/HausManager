@@ -54,5 +54,5 @@ Nur nach Freigabe und nur, wenn ein geschäftliches Profil vorhanden ist.
 
 ## Nachfass
 - **Tag 7, Anruf:** Zentrale 0231 5569020, nach der Technischen Leitung fragen: „Welche Ihrer Häuser in Gütersloh oder Harsewinkel eignen sich als Pilotobjekt?“ Danach Aufnahme ins Handwerkerportal klären.
-- **Tag 14, Postkarte:** Variante „Winter“ aus `akquise/nachfass-serie.md` (vorher Text prüfen: dort steht noch „startklar“)
+- **Tag 14, Postkarte:** Variante „Winter“ aus `akquise/nachfass-serie.md`
 - **Tag 30, Saisonangebot:** Variante „Laub/Frühjahr“ aus `akquise/nachfass-serie.md` (Außenanlagen der Gütersloher Häuser)

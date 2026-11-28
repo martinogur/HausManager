@@ -56,5 +56,5 @@ Nur nach Freigabe und nur, wenn ein geschäftliches Profil vorhanden ist.
 
 ## Nachfass
 - **Tag 7, Anruf:** 05246 9288-0: „Wer ist bei Ihnen für Winterdienst und Außenanlagen zuständig, der Standort Verl oder die Holding in Bielefeld?“
-- **Tag 14, Postkarte:** Variante „Winter“ aus `akquise/nachfass-serie.md` (vorher Text prüfen: dort steht noch „startklar“)
+- **Tag 14, Postkarte:** Variante „Winter“ aus `akquise/nachfass-serie.md`
 - **Tag 30, Saisonangebot:** Variante „Laub/Frühjahr“ aus `akquise/nachfass-serie.md` (Außenanlagen)

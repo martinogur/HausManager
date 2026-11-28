@@ -34,7 +34,7 @@ Hausmeister Helden sitzt in Gütersloh, nur wenige Minuten entfernt:
 - **Außenanlagen das ganze Jahr:** Grünpflege, Laub, Mülltonnen-Service und Kleinreparaturen.
 - **Ein fester Ansprechpartner:** ich als Inhaber, Reaktion innerhalb von 24 Stunden per Telefon und WhatsApp.
 
-Wenn Sie bereits einen Dienstleister haben, springe ich auch als Vertretung bei Schneespitzen ein.
+Wenn Sie bereits einen Dienstleister haben, ist nach Absprache auch eine Vertretung bei Schneespitzen möglich.
 
 **Mein Vorschlag:** Ich sehe mir Ihren Standort kostenlos an und schicke Ihnen danach ein unverbindliches Angebot nach Aufwand.
 

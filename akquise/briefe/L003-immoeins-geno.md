@@ -42,7 +42,7 @@ Mit freundlichen Grüßen
 Martin Ogur
 Inhaber, Hausmeister Helden
 
-P.S. Der Winterdienst ist sofort startklar. Direkt erreichen Sie mich per Telefon oder WhatsApp unter 05241 3389748 (Mo–Sa, 7–20 Uhr). Richtpreise und Preisrechner: www.haus-meister-helden.de
+P.S. Gern komme ich für eine kostenlose Objektbesichtigung vorbei. Direkt erreichen Sie mich per Telefon oder WhatsApp unter 05241 3389748 (Mo–Sa, 7–20 Uhr). Richtpreise und Preisrechner: www.haus-meister-helden.de
 
 ---
 

@@ -55,5 +55,5 @@ Nur nach Freigabe und nur, wenn ein geschäftliches Profil vorhanden ist.
 
 ## Nachfass
 - **Tag 7, Anruf:** 05247 708-0: „Wer kümmert sich bei Ihnen um Winterdienst und Außenanlagen, und wo gibt es Engpässe vor großen Veranstaltungen?“
-- **Tag 14, Postkarte:** Variante „Winter“ aus `akquise/nachfass-serie.md` (vorher Text prüfen: dort steht noch „startklar“)
+- **Tag 14, Postkarte:** Variante „Winter“ aus `akquise/nachfass-serie.md`
 - **Tag 30, Saisonangebot:** Variante „Laub/Frühjahr“ aus `akquise/nachfass-serie.md`, mit Hinweis auf die Hochzeits- und Tagungssaison

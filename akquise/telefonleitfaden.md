@@ -44,7 +44,7 @@ Bei „Nein, keine Zeit“: „Wann passt es Ihnen besser?“ Termin notieren un
 - Unzuverlässigkeit: „Bei uns gibt es einen festen Ansprechpartner, mich selbst. Und wir reagieren innerhalb von 24 Stunden.“
 - Mieterbeschwerden: „Wir kontrollieren bei jedem Einsatz das Gebäude mit und melden Mängel, bevor die Mieter anrufen.“
 - Fehlende Dokumentation: „Die Gebäudekontrolle mit Protokoll ist bei jeder Leistung kostenlos dabei. Sie haben alles schriftlich.“
-- Winterdienst: „Beim Winterdienst geht es um die Verkehrssicherungspflicht. Wir sind für diese Saison startklar.“
+- Winterdienst: „Beim Winterdienst geht es um die Verkehrssicherungspflicht. Mit Einsatzprotokoll haben Sie jeden Einsatz schriftlich. Gern sehe ich mir Ihr Objekt kostenlos an.“
 - Preis: „Unsere Richtpreise stehen offen auf der Webseite, mit Preisrechner. Die Besichtigung ist kostenlos.“
 
 ---

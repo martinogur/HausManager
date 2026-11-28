@@ -56,5 +56,5 @@ Nur nach Freigabe und nur, wenn ein geschäftliches Profil vorhanden ist.
 
 ## Nachfass
 - **Tag 7, Anruf:** 05204 889955: „Gibt es ein Objekt in Steinhagen oder Gütersloh, bei dem der Hausmeister gerade Thema ist?“
-- **Tag 14, Postkarte:** Variante „Winter“ aus `akquise/nachfass-serie.md` (vorher Text prüfen: dort steht noch „startklar“)
+- **Tag 14, Postkarte:** Variante „Winter“ aus `akquise/nachfass-serie.md`
 - **Tag 30, Saisonangebot:** Variante „Eigentümerversammlung/Frühjahr“ aus `akquise/nachfass-serie.md` (WEG-Bestand)

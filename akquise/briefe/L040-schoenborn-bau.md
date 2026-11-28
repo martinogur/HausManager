@@ -28,7 +28,7 @@ Sie planen in Gütersloh zwei neue Eigentumsanlagen: 6 Wohnungen an der Reckenbe
 
 Hausmeister Helden aus Gütersloh kann diese Frage für Sie beantworten:
 
-- **Aus einer Hand ab dem ersten Tag:** Treppenhausreinigung, Winterdienst mit Einsatzprotokoll, Gartenarbeit und Mülltonnen-Service.
+- **Aus einer Hand ab der Übergabe:** Treppenhausreinigung, Winterdienst mit Einsatzprotokoll, Gartenarbeit und Mülltonnen-Service.
 - **Kostenschätzung für die Planung:** Für den ersten Wirtschaftsplan schicke ich Ihnen eine unverbindliche Schätzung der Hausmeisterkosten, abgerechnet nach Aufwand.
 - **Ein fester Ansprechpartner:** ich als Inhaber, in Gütersloh zu Hause, Reaktion innerhalb von 24 Stunden.
 

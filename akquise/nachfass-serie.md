@@ -3,7 +3,7 @@
 > Zeitplan ab Briefversand: **Tag 7 Anruf** → **Tag 14 Postkarte / zweiter Brief** → **Tag 30 Saisonangebot**.
 > Alles per Post oder Telefon. E-Mail nur mit dokumentierter Einwilligung (§ 7 UWG).
 > Status: entwurf – Versand nur nach Freigabe durch Martin Ogur.
-> Preise nur laut Profil (Preisliste vom 24.11.2026), immer netto zzgl. 19 % MwSt. Keine Rabatte, kein Einführungsangebot.
+> Preise nur laut `portal/app/vertrieb/preisliste.json` (Stand 25.11.2026), immer netto zzgl. 19 % MwSt. Keine Rabatte, kein Einführungsangebot. Keine Kapazitäts- oder Terminzusagen.
 
 ## Tag 7: Anruf
 Leitfaden: `akquise/telefonleitfaden.md`. Aufhänger pro Lead: `akquise/anrufliste.md`.
@@ -11,22 +11,22 @@ Leitfaden: `akquise/telefonleitfaden.md`. Aufhänger pro Lead: `akquise/anruflis
 ## Tag 14: Postkarte
 
 ### Variante „Winter“ (November bis Februar)
-**Vorderseite:** Ihr Haus. Unsere Pflicht. Winterdienst startklar.
+**Vorderseite:** Ihr Haus. Unsere Pflicht. Winterdienst mit Einsatzprotokoll.
 
 **Rückseite:**
 > Sehr geehrte/r [Anrede Name],
-> vor zwei Wochen habe ich Ihnen geschrieben. Falls der Winterdienst bei einem Ihrer Objekte noch nicht sicher geregelt ist: Wir räumen und streuen ab 220 € je Saison + 9,50 € je Meter (netto), inklusive Streugut und Einsatzprotokoll.
+> vor zwei Wochen habe ich Ihnen geschrieben. Falls der Winterdienst bei einem Ihrer Objekte noch nicht sicher geregelt ist: Wir räumen und streuen mit Einsatzprotokoll: 125 € Bereitstellung je Objekt und Saison + 25 € je Streueinsatz (bis 25 m, netto zzgl. 19 % MwSt.). Auf Wunsch auch als Saisonpauschale.
 > Ein Anruf genügt, ich sehe mir das Objekt kostenlos an.
-> Martin Ogur, Hausmeister Helden · Telefon und WhatsApp 05241 3389748 · www.haus-meister-helden.de
+> Hausmeister Helden, Inhaber Martin Ogur · Auf der Benkert 68, 33330 Gütersloh · Telefon und WhatsApp 05241 3389748 · www.haus-meister-helden.de
 
 ### Variante „Laub/Frühjahr“ (ab März)
 **Vorderseite:** Ihr Haus. Unsere Pflicht. Bereit für die Gartensaison.
 
 **Rückseite:**
 > Sehr geehrte/r [Anrede Name],
-> die Gartensaison beginnt bald. Gartenarbeit (Rasen, Hecken, Laub) rechnen wir nach Fläche ab, meist 0,30–0,40 € netto je m² Grünfläche und Monat. Eine Sichtkontrolle des Hauses ist bei jedem Einsatz inklusive.
+> die Gartensaison beginnt bald. Gartenarbeit (Rasen, Hecken, Laub) rechnen wir nach Fläche ab, zum Beispiel Laub 0,05 € je m² zzgl. 13,50 € je Einsatz (netto zzgl. 19 % MwSt.). Eine Sichtkontrolle des Hauses ist bei jedem Einsatz inklusive.
 > Rufen Sie an oder schreiben Sie per WhatsApp, ich komme zur kostenlosen Besichtigung.
-> Martin Ogur, Hausmeister Helden · 05241 3389748 · www.haus-meister-helden.de
+> Hausmeister Helden, Inhaber Martin Ogur · Auf der Benkert 68, 33330 Gütersloh · Telefon und WhatsApp 05241 3389748 · www.haus-meister-helden.de
 
 ### Variante „Eigentümerversammlung/Frühjahr“ (für WEG-Verwalter)
 **Vorderseite:** Ein Angebot für Ihre nächste Eigentümerversammlung.
@@ -34,7 +34,7 @@ Leitfaden: `akquise/telefonleitfaden.md`. Aufhänger pro Lead: `akquise/anruflis
 **Rückseite:**
 > Sehr geehrte/r [Anrede Name],
 > wenn bei einer Ihrer Gemeinschaften der Hausmeisterdienst auf der Tagesordnung steht: Ich sehe mir die Anlage kostenlos an und schicke Ihnen ein unverbindliches Angebot, das Sie direkt vorlegen können.
-> Martin Ogur, Hausmeister Helden · 05241 3389748 · www.haus-meister-helden.de
+> Hausmeister Helden, Inhaber Martin Ogur · Auf der Benkert 68, 33330 Gütersloh · Telefon und WhatsApp 05241 3389748 · www.haus-meister-helden.de
 
 ## Tag 30: Saisonangebot (zweiter Brief, kurz)
 
@@ -44,10 +44,10 @@ Leitfaden: `akquise/telefonleitfaden.md`. Aufhänger pro Lead: `akquise/anruflis
 >
 > vor einigen Wochen habe ich Ihnen Hausmeister Helden vorgestellt. Heute habe ich ein konkretes Angebot für die Saison:
 >
-> - **[Winter:]** Winterdienst ab 220 € je Saison + 9,50 € je Meter, inklusive Streugut und Einsatzprotokoll, auch kurzfristig noch für diese Saison
-> - **[Frühjahr:]** Gartenpflege nach Fläche, meist 0,30–0,40 € je m² Grünfläche und Monat; Mülltonnen-Service für ein typisches Mehrfamilienhaus meist 70–100 € im Monat
+> - **[Winter:]** Winterdienst mit Einsatzprotokoll: 125 € Bereitstellung je Objekt und Saison + 25 € je Streueinsatz (bis 25 m); auf Wunsch Saisonpauschale ab 220 € je Objekt + 9,50 € je Meter, alle Einsätze inklusive
+> - **[Frühjahr:]** Gartenpflege nach Fläche, zum Beispiel Laub 0,05 € je m² zzgl. 13,50 € je Einsatz; Mülltonnen-Service für ein typisches Mehrfamilienhaus meist 70–100 € im Monat
 > - Treppenhausreinigung: zum Beispiel 3 Etagen wöchentlich ab ca. 156 € im Monat
-> - bei jedem Einsatz inklusive: Sichtkontrolle mit Mängelmeldung am selben Tag
+> - bei jedem Einsatz inklusive: Sichtkontrolle, Auffälligkeiten melde ich Ihnen direkt
 >
 > Alle Preise netto zzgl. 19 % MwSt. Nach der Besichtigung erhalten Sie einen festen Monatspreis für Ihr Objekt.
 >
@@ -55,6 +55,7 @@ Leitfaden: `akquise/telefonleitfaden.md`. Aufhänger pro Lead: `akquise/anruflis
 >
 > Mit freundlichen Grüßen
 > Martin Ogur, Inhaber
+> Hausmeister Helden, Inhaber Martin Ogur · Auf der Benkert 68, 33330 Gütersloh (Briefkopf wie in den Briefen)
 >
 > P.S. Falls das Thema für Sie gerade nicht passt, sagen Sie es mir kurz. Dann melde ich mich nicht mehr.
 
