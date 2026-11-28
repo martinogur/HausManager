@@ -1,4 +1,4 @@
-# Anrufliste – Hausmeister Helden (Stand 25.11.2026)
+# Anrufliste – Hausmeister Helden (Stand 28.11.2026)
 
 > Reihenfolge: zuerst A-Leads, dann B, dann C. Innerhalb von A nach der Rangfolge im Lead-Finder-Bericht.
 > **Wann:** „sofort“ = Kanal Anruf laut Leadliste, ohne vorherigen Brief. „Tag 7“ = eine Woche nach Versand des Briefs.
@@ -54,8 +54,30 @@
 
 Hinweise zur Ergänzung: Oelde-Leads (L025, L028, L029) Termine möglichst auf einen Tag legen. L023 und L024 nur als **Ergänzung** zu den eigenen Hausmeistern ansprechen, nicht als Ersatz.
 
+## Ergänzung 28.11.2026 (L038–L051)
+
+| # | ID | Prio | Firma | Telefon | Ansprechpartner | Wann | Aufhänger (ein Satz) | Ergebnis | E-Mail-Einwilligung |
+|---|---|---|---|---|---|---|---|---|---|
+| 38 | L038 | A | Handwerksbau AG (Sitz Dortmund, Bestand Gütersloh/Harsewinkel) | 0231 5569020 | Technische Leitung (Name erfragen), Vorstand Robin Zuhorn | Tag 7 | Von Dortmund aus ist jeder Termin in Gütersloh ein langer Weg, wir sind Ihr fester Ansprechpartner vor Ort, gern zuerst mit einem Pilotobjekt. | | |
+| 39 | L044 | C | Autohaus Markötter GmbH, Standort Gütersloh | 05241 95040 | Standortleitung (Name erfragen) | **sofort** (vor dem Brief) | Wer entscheidet über Winterdienst und Außenanlagen am Standort Auf'm Kampe, Sie vor Ort oder die Zentrale in Bielefeld? | | |
+| 40 | L050 | C | VIVENO Group GmbH (Parkhotel Gütersloh) | 05241 877-0 | Technik/Außenanlagen (Name erfragen) | **sofort** (vor dem Brief) | Wenn es bei Schnee oder Laub am Parkhotel eng wird, springen wir als Ergänzung zu Ihren Dienstleistern ein, mit Einsatzprotokoll. | | |
+| 41 | L051 | C | Imran Immobilien GmbH & Co. KG, Rheda-Wiedenbrück | 05242 44754 | Siman Imran (Geschäftsführer) | **sofort** (vor dem Brief) | Halten Sie selbst Mehrfamilienhäuser in Rheda-Wiedenbrück oder Gütersloh? Ab Übernahme übernehmen wir Treppenhaus, Tonnen und Winterdienst. | | |
+| 42 | L045 | B | Haus & Grund Gütersloh e.V. | 05241 580795 | Geschäftsstelle | Tag 7 oder Besuch in der Sprechzeit (Di 15:30–18, Fr 10–12:30) | Kostenloser Infotext oder Kurzvortrag zu Winterdienst und Räumpflicht aus der Praxis für Ihre Mitglieder, keine Verkaufsveranstaltung. | | |
+| 43 | L043 | B | Autohaus Brinker GmbH, Gütersloh-Isselhorst | 05241 9601-0 | Ingo Brinker (Geschäftsführer) | Tag 7 (oder Besuch) | Wer räumt bei Ihnen Ausstellungsfläche und Kundenparkplatz, wir sind keine 10 km entfernt und dokumentieren jeden Einsatz. | | |
+| 44 | L042 | B | Schröder Team Verl GmbH & Co. KG | 05246 9288-0 | Geschäftsleitung Verl (Name erfragen) | Tag 7 | Ihre beiden Betriebe an der Nickelstraße lassen sich in einem Winterdienst-Einsatz betreuen, mit Protokoll. | | |
+| 45 | L039 | B | Outoffice Immobilien-Verwaltungs GmbH, Steinhagen | 05204 889955 | Isabel Dammann (Geschäftsführerin) | Tag 7 | Für Ihre Objekte zwischen Steinhagen und Gütersloh: ein fester Ansprechpartner für Treppenhaus, Winterdienst und Garten. | | |
+| 46 | L041 | B | Klosterpforte GmbH, Harsewinkel-Marienfeld | 05247 708-0 | Carina und Christopher Schemmink (Geschäftsführung) | Tag 7 | Sichere Wege im Winter und Grünpflege-Spitzen vor Ihren Veranstaltungen, zusätzlich zu Ihrem eigenen Team. | | |
+| 47 | L040 | B | Schönborn Planen & Bauen GmbH, Gütersloh | 05241 95500 | Siegfried Schönborn (Geschäftsführer) | **Tag 10** | Für Ihre Anlagen Reckenberger Str. 6 und Kattenstrother Weg 104 liefern wir eine kostenlose Kostenschätzung für den ersten Wirtschaftsplan. | | |
+| 48 | L048 | C | Hotel Restaurant Reuter, Rheda-Wiedenbrück | 05242 94520 | Iris Bettinger (Geschäftsführerin) | Tag 7 | Wer räumt bei Ihnen morgens Gehweg und Parkplatz, und wer erledigt kleine Reparaturen? | | |
+| 49 | L049 | C | Ringhotel Appelbaum, Gütersloh | 05241 95510 | Andreas Kerkhoff (Inhaber) | Tag 7 (oder Besuch) | Von Inhaber zu Inhaber, wenige Minuten entfernt: Winterdienst für Eingang und Parkplatz, Kleinreparaturen nach Aufwand. | | |
+| 50 | L046 | C | Haus- und Grundbesitzer-Verein Wiedenbrück e.V. (c/o RA Henz) | 05242 9858700 | Alexander Henz (Rechtsanwalt, Kontaktadresse) | Tag 7 | Infotext oder Kurzvortrag zum Winterdienst für Ihre Mitglieder, kostenlos und ohne Verkauf. | | |
+| 51 | L047 | C | Haus & Grund Rietberg und Umgebung e.V. (c/o RA Höppner) | 05244 97150 | Günter Höppner (Rechtsanwalt, Kontaktadresse) | Tag 7 (nur wenn Rietberg zum Einsatzgebiet gehört) | Infotext oder Kurzvortrag zum Winterdienst für Ihre Mitglieder, kostenlos und ohne Verkauf. | | |
+
+Hinweise zur Ergänzung: Bei Autohäusern und Hotels **keine Uhrzeit für die Räumung zusagen** (z. B. „vor 7 Uhr“), bis der Inhaber frühe Einsätze bestätigt. Bei Vereinen (L045–L047) kein Verkaufsgespräch, nur Kooperation. Vortrag/Anzeige erst nach Zusage des Inhabers. L050 nur als Ergänzung zu bestehenden Dienstleistern ansprechen.
+
 ## Heute möglich (ohne vorherigen Brief)
 Reihenfolge: L009 → L010 → L011 → L036 → L017 → L018 (L018 nur, wenn der Inhaber Kooperationen will).
+Neu 28.11.: L044 → L050 → L051 (Zuständigkeit bzw. Bestand klären, danach Brief anpassen und versenden). Hotels und Autohäuser sind meist auch samstags erreichbar.
 
 ## Tag-7-Anrufe
 Beginnen eine Woche nach dem tatsächlichen Versand der Briefe (Versanddatum trägt der Inhaber ein). Reihenfolge wie oben.
