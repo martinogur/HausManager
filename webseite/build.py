@@ -358,7 +358,7 @@ def startseite(artikel):
   </div>
   <div class="hero-visual" aria-hidden="true">
     <div class="report">
-      <div class="report-head"><div><b>Objektprotokoll</b><br><small>Musterstraße 12 · Gütersloh</small></div><span class="pill">Erledigt</span></div>
+      <div class="report-head"><div><b>Einsatzübersicht</b><br><small>Beispiel · Musterstraße 12 · Gütersloh</small></div><span class="pill">Erledigt</span></div>
       <ul>
         <li><span class="chk">{icon('check')}</span><span>Treppenhaus gereinigt<small>EG bis 3. OG, Handläufe, Eingang</small></span></li>
         <li><span class="chk">{icon('check')}</span><span>Gehweg geräumt &amp; gestreut<small>Winterdienst · 06:45 Uhr</small></span></li>
@@ -738,7 +738,7 @@ def karriereseite():
     body = f"""
 <section class="page-hero"><div class="container">
   <div class="crumbs"><a href="index.html">Start</a> / Jobs &amp; Karriere</div>
-  <h1>Werden Sie ein Held – Jobs bei Hausmeister Helden in Gütersloh</h1>
+  <h1>Jobs in Gütersloh: Werden Sie ein Held</h1>
   <p class="lead">Wir suchen zuverlässige Leute in Gütersloh und Umgebung, die mit anpacken. Ob Minijob oder Teilzeit: Bei uns sehen Sie am Ende des Tages, was Sie geschafft haben.</p>
   {knoepfe}
 </div></section>

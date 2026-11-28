@@ -68,8 +68,9 @@ Mieter können ihren Anteil an Hausmeister-, Reinigungs- und Gartenkosten unter 
 
 Die genauen Regeln für Ihr Objekt hängen vom Mietvertrag und vom Einzelfall ab. Bei Zweifeln hilft ein Mieter- oder Eigentümerverband oder eine anwaltliche Beratung.
 
+Quellen: [§ 2 Betriebskostenverordnung](https://www.gesetze-im-internet.de/betrkv/__2.html) · [§ 556 BGB](https://www.gesetze-im-internet.de/bgb/__556.html) · [BGH VIII ZR 62/19 (Bericht Haufe)](https://www.haufe.de/immobilien/verwaltung/bgh-hausmeister-notdienst-ist-nicht-ueber-betriebskosten-umlegbar_258_508942.html) · [§ 35a EStG](https://www.gesetze-im-internet.de/estg/__35a.html)
+
 ## Abrechnung leicht gemacht
 
 **Hausmeister Helden** rechnet nach tatsächlichem Aufwand ab – getrennt nach Treppenhausreinigung, Winterdienst, Gartenpflege und Mülltonnen-Service, Kleinreparaturen separat nach Stunden. So können Verwaltungen in Gütersloh und Umgebung die umlegbaren Kosten direkt übernehmen. [Jetzt kostenlose Besichtigung anfragen](index.html#kontakt).
 
-Quellen: [§ 2 Betriebskostenverordnung](https://www.gesetze-im-internet.de/betrkv/__2.html) · [§ 556 BGB](https://www.gesetze-im-internet.de/bgb/__556.html) · [§ 35a EStG](https://www.gesetze-im-internet.de/estg/__35a.html)

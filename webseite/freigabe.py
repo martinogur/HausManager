@@ -24,11 +24,13 @@ DEPLOY_NOW_VERBUNDEN = True
 
 SEITEN_NAMEN = {
     "index.html": "Startseite", "hausverwaltungen.html": "Für Hausverwaltungen", "ratgeber.html": "Ratgeber (Übersicht)",
-    "impressum.html": "Impressum", "datenschutz.html": "Datenschutz", "404.html": "Fehlerseite (404)",
+    "impressum.html": "Impressum", "karriere.html": "Jobs & Karriere", "datenschutz.html": "Datenschutz", "404.html": "Fehlerseite (404)",
 }
 OFFENE_PUNKTE = [
-    "Impressum: Rechtsform und ggf. USt-IdNr. ergänzen, Texte rechtlich prüfen lassen",
-    "Preise: netto oder brutto? Muss auf der Seite stehen",
+    "Gebäudekontrolle: Soll „Kontrolle mit Protokoll bei jeder Leistung kostenlos“ wieder versprochen werden? Bis zur Entscheidung steht überall „Sichtkontrolle bei jedem Einsatz inklusive“",
+    "Jobseite: Stundenlohn und Wochenstunden festlegen, dann ergänzen wir sie (Bewerber reagieren besser auf eine Zahl)",
+    "Datenschutz: neuer Abschnitt „Bewerbungen“ – bitte rechtlich prüfen lassen",
+    "Impressum: ggf. USt-IdNr. ergänzen, Texte rechtlich prüfen lassen",
     "Echte Fotos (Team, Einsätze, Vorher/Nachher) schicken",
     "Echte Google-Bewertungen / Kundenstimmen freigeben",
 ]
