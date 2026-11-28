@@ -86,7 +86,7 @@ LEISTUNGEN = [
         "intro": "Ein sauberes Treppenhaus ist die Visitenkarte jedes Mehrfamilienhauses. Wir reinigen Treppen, Flure, Handläufe, Eingangsbereiche und Kellergänge nach festem Plan – damit Mieter zufrieden sind und Sie keine Beschwerden mehr bearbeiten müssen.",
         "umfang": ["Treppenstufen und Podeste kehren und feucht wischen", "Handläufe, Geländer, Lichtschalter und Türgriffe reinigen",
                    "Eingangsbereich, Briefkastenanlage und Haustür säubern", "Kellerflure und Gemeinschaftsräume nach Absprache",
-                   "Spinnweben entfernen, Fensterbänke abwischen", "Kurze Gebäudekontrolle bei jedem Einsatz – inklusive"],
+                   "Spinnweben entfernen, Fensterbänke abwischen", "Sichtkontrolle bei jedem Einsatz – inklusive"],
         "fuer": "Hausverwaltungen, WEG-Verwaltungen, Vermieter und Eigentümergemeinschaften in Gütersloh und Umgebung.",
         "faq": [("Wie oft wird gereinigt?", "Wöchentlich, 14-täglich oder monatlich – ganz nach Bedarf. Den günstigsten Preis je Reinigung haben Sie bei wöchentlicher Reinigung."),
                 ("Bringen Sie Reinigungsmittel mit?", "Ja, Material und Reinigungsmittel bringen wir mit."),
@@ -94,14 +94,14 @@ LEISTUNGEN = [
     },
     {
         "slug": "winterdienst-guetersloh", "icon": "winter", "name": "Winterdienst",
-        "kurz": "Schneeräumung, Eisentfernung und Streudienst für sichere Zugänge. Saisonal von Oktober bis März.",
+        "kurz": "Schneeräumung, Eisentfernung und Streudienst für sichere Zugänge. Saison von November bis März.",
         "preis": "ab 220 €", "einheit": "netto / Saison + 9,50 € je Meter",
         "preisdetail": "Grundpauschale 220 € je Objekt und Saison (Bereitschaft, Wetterkontrolle, Kontrollfahrten, Einsatzprotokoll) plus 9,50 € je laufendem Meter Gehweg/Zuweg inkl. Streugut (netto, Saison November–März). Beispiel: 25 m Gehweg = 457,50 € netto pro Saison. Einzeleinsatz ohne Vertrag ab 43,50 €.",
         "titel": "Winterdienst in Gütersloh",
         "intro": "Als Eigentümer oder Verwalter tragen Sie die Verkehrssicherungspflicht – rutscht jemand vor Ihrem Haus aus, kann das teuer werden. Wir übernehmen das Räumen und Streuen zuverlässig und dokumentieren jeden Einsatz, damit Sie im Ernstfall einen Nachweis haben.",
         "umfang": ["Räumen von Gehwegen, Hauszugängen, Treppen und Mülltonnenplätzen", "Streuen mit abstumpfenden bzw. zulässigen Streumitteln",
                    "Einsatz zu den in Gütersloh geltenden Räumzeiten", "Kontrollfahrten bei Glätte- und Schneewarnung",
-                   "Einsatzdokumentation mit Datum und Uhrzeit", "Saisonvertrag von Oktober bis März"],
+                   "Einsatzdokumentation mit Datum und Uhrzeit", "Saisonvertrag von November bis März"],
         "fuer": "Hausverwaltungen, Vermieter, Gewerbeobjekte, Praxen und Privathäuser in Gütersloh und Umgebung.",
         "faq": [("Ab wann muss geräumt werden?", "Die genauen Zeiten regelt die Straßenreinigungssatzung der jeweiligen Stadt. Wir richten unsere Einsätze danach aus – sprechen Sie uns an."),
                 ("Übernehmen Sie die Haftung?", "Wir übernehmen die Durchführung des Winterdienstes vertraglich und dokumentieren jeden Einsatz. Details regelt der Winterdienstvertrag."),
@@ -146,9 +146,9 @@ LEISTUNGEN = [
         "faq": [("Kennen Sie die Abfuhrtermine?", "Ja, wir richten uns nach dem Abfuhrkalender Ihrer Stadt.")],
     },
     {
-        "slug": None, "icon": "kontrolle", "name": "Gebäudekontrolle", "feature": True,
-        "kurz": "Regelmäßige Begehungen und Protokollierung des Gebäudezustands. Bei jeder beauftragten Leistung inklusive.",
-        "preis": "0 €", "einheit": "bei jeder Leistung inklusive",
+        "slug": None, "icon": "kontrolle", "name": "Objektkontrolle", "feature": True,
+        "kurz": "Sichtkontrolle bei jedem Einsatz inklusive – fällt uns etwas auf, melden wir es Ihnen. Ausführliche Objektkontrolle mit Fotoprotokoll als eigener Termin.",
+        "preis": "27 €", "einheit": "netto je Kontrolltermin mit Fotoprotokoll",
     },
 ]
 
@@ -156,7 +156,7 @@ FAQ = [
     ("Was kostet ein Hausmeisterservice in Gütersloh?", "Das hängt von Größe und Leistungen ab. Ein Treppenhaus mit 3 Etagen wöchentlich zu reinigen kostet z. B. ca. 156 € netto im Monat, Winterdienst ab 220 € netto pro Saison plus 9,50 € je Meter Gehweg. Wir rechnen nach tatsächlichem Aufwand, nicht pauschal pro Wohnung. Mit unserem Preisrechner sehen Sie sofort einen Richtwert – das konkrete Angebot erhalten Sie nach einer kostenlosen Besichtigung."),
     ("Wie schnell bekomme ich ein Angebot?", "Sie erhalten innerhalb von 24 Stunden eine Rückmeldung. Nach der kostenlosen Objektbesichtigung erstellen wir Ihnen zügig ein schriftliches Angebot."),
     ("In welchen Orten sind Sie im Einsatz?", "In Gütersloh und Umgebung – unter anderem in " + ", ".join(ORTE[1:6]) + ". Fragen Sie gern auch für andere Orte im Kreis Gütersloh an."),
-    ("Arbeiten Sie auch für Hausverwaltungen mit mehreren Objekten?", "Ja, genau darauf sind wir ausgerichtet: ein fester Ansprechpartner für alle Objekte, regelmäßige Kontrollen und Protokolle, die Sie direkt an Eigentümer weitergeben können."),
+    ("Arbeiten Sie auch für Hausverwaltungen mit mehreren Objekten?", "Ja, genau darauf sind wir ausgerichtet: ein fester Ansprechpartner für alle Objekte, eine Sichtkontrolle bei jedem Einsatz und beim Winterdienst ein Einsatzprotokoll, das Sie direkt an Eigentümer weitergeben können. Ausführliche Objektkontrollen mit Fotoprotokoll buchen Sie als eigenen Termin."),
     ("Wie erreiche ich Sie am schnellsten?", f"Per Telefon oder WhatsApp unter {FIRMA['tel']} – {FIRMA['zeiten']}. Sie können uns auch über das Anfrageformular schreiben."),
     ("Gibt es eine Mindestlaufzeit?", "Die Laufzeit vereinbaren wir individuell im Angebot. Für einmalige Einsätze wie Gartenarbeit oder Reparaturen gibt es keine Laufzeit."),
 ]
@@ -174,8 +174,8 @@ def wa(text="Hallo Hausmeister Helden, ich hätte gern ein Angebot."):
 
 def saison():
     m = HEUTE.month
-    if m in (10, 11, 12, 1, 2):
-        return ("❄️ Winterdienst-Saison läuft – jetzt noch Plätze für diesen Winter sichern.", "winterdienst-guetersloh.html")
+    if m in (11, 12, 1, 2):
+        return ("❄️ Winterdienst-Saison November bis März – jetzt für diesen Winter anfragen.", "winterdienst-guetersloh.html")
     if m in (3, 4, 5):
         return ("🌱 Frühjahr: Jetzt Gartenpflege und Frühjahrsputz für Ihre Wohnanlage planen.", "gartenpflege-guetersloh.html")
     if m in (6, 7, 8):
@@ -284,7 +284,7 @@ def footer():
 <div class="cols">
   <div><a class="brand" href="index.html" style="color:#fff">{LOGO}</a>
   <p style="margin-top:18px;max-width:34ch">Hausmeisterservice für Hausverwaltungen, Eigentümer und Gewerbe in Gütersloh &amp; Umgebung. {FIRMA['slogan']}</p></div>
-  <div><h4>Leistungen</h4><ul>{leist}<li><a href="hausverwaltungen.html">Für Hausverwaltungen</a></li></ul></div>
+  <div><h4>Leistungen</h4><ul>{leist}<li><a href="hausverwaltungen.html">Für Hausverwaltungen</a></li><li><a href="karriere.html">Jobs &amp; Karriere</a></li></ul></div>
   <div><h4>Einsatzgebiet</h4><ul>{orte}</ul></div>
   <div><h4>Kontakt</h4><ul>
     <li>{FIRMA['name']}<br>{FIRMA['strasse']}<br>{FIRMA['plz']} {FIRMA['ort']}</li>
@@ -293,15 +293,31 @@ def footer():
     <li>{FIRMA['zeiten']}</li></ul></div>
 </div>
 <div class="legal"><span>© {HEUTE.year} {FIRMA['name']} · Inhaber {FIRMA['inhaber']}</span>
-<span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="ratgeber.html">Ratgeber</a></span></div>
+<span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="ratgeber.html">Ratgeber</a> · <a href="karriere.html">Jobs</a></span></div>
 </div></footer>"""
+
+
+def leistungen_saison():
+    """Reihenfolge der Leistungskarten nach Jahreszeit: Saisonleistung zuerst, Objektkontrolle bleibt am Ende."""
+    m = HEUTE.month
+    vorne = {11: "winter", 12: "winter", 1: "winter", 2: "winter", 9: "garten", 10: "garten"}.get(m, "garten")
+    zweite = "winter" if m in (9, 10) else None
+    def rang(l):
+        if l.get("feature"):
+            return 9
+        if l["icon"] == vorne:
+            return 0
+        if l["icon"] == zweite:
+            return 1
+        return 2
+    return sorted(LEISTUNGEN, key=rang)
 
 
 def leistung_cards(link_prefix=""):
     out = []
-    for l in LEISTUNGEN:
+    for l in leistungen_saison():
         cls = "card feature reveal" if l.get("feature") else "card reveal"
-        more = f'<a class="more" href="{link_prefix}{l["slug"]}.html" aria-label="Mehr zu {e(l["name"])}">Mehr erfahren →</a>' if l["slug"] else '<span class="pill">Immer inklusive</span>'
+        more = f'<a class="more" href="{link_prefix}{l["slug"]}.html" aria-label="Mehr zu {e(l["name"])}">Mehr erfahren →</a>' if l["slug"] else '<span class="pill">Sichtkontrolle inklusive</span>'
         out.append(f"""<article class="{cls}">
   <div class="icon">{icon(l['icon'])}</div>
   <h3>{l['name']}</h3>
@@ -328,7 +344,7 @@ def startseite(artikel):
   <div>
     <span class="badge"><span class="dot" style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#7ccc13"></span> Jetzt in Gütersloh &amp; Umgebung verfügbar</span>
     <h1>Ihr Haus.<span class="hl">Unsere Pflicht.</span></h1>
-    <p class="lead">Hausmeisterservice für Hausverwaltungen, Eigentümer und Gewerbe in Gütersloh: Treppenhausreinigung, Winterdienst, Gartenpflege und Kleinreparaturen – mit festem Ansprechpartner und Protokoll nach jedem Einsatz.</p>
+    <p class="lead">Hausmeisterservice für Hausverwaltungen, Eigentümer und Gewerbe in Gütersloh: Treppenhausreinigung, Winterdienst, Gartenpflege und Kleinreparaturen – mit festem Ansprechpartner und Rückmeldung innerhalb von 24 Stunden.</p>
     <div class="btn-row">
       <a class="btn btn-primary" href="#kontakt">Kostenlose Besichtigung {icon('arrow')}</a>
       <a class="btn btn-ghost" href="#preisrechner">Preis berechnen</a>
@@ -347,7 +363,7 @@ def startseite(artikel):
         <li><span class="chk">{icon('check')}</span><span>Treppenhaus gereinigt<small>EG bis 3. OG, Handläufe, Eingang</small></span></li>
         <li><span class="chk">{icon('check')}</span><span>Gehweg geräumt &amp; gestreut<small>Winterdienst · 06:45 Uhr</small></span></li>
         <li><span class="chk">{icon('check')}</span><span>Leuchtmittel im Keller getauscht<small>Kleinreparatur · Foto im Anhang</small></span></li>
-        <li><span class="chk">{icon('check')}</span><span>Gebäudekontrolle ohne Befund<small>Inklusive bei jedem Einsatz</small></span></li>
+        <li><span class="chk">{icon('check')}</span><span>Sichtkontrolle ohne Befund<small>Inklusive bei jedem Einsatz</small></span></li>
       </ul>
     </div>
     <div class="chat">Super, danke! Wie immer zuverlässig 👍<small>Beispiel · 07:52</small></div>
@@ -368,8 +384,8 @@ def startseite(artikel):
     <p class="lead">Sie verwalten Objekte – wir kümmern uns darum, dass dort alles läuft. Mit klaren Abläufen, die Ihnen Arbeit abnehmen statt neue zu machen.</p>
     <ul class="checklist">
       <li><b>Ein fester Ansprechpartner</b>Inhaber {FIRMA['inhaber']} persönlich – kein Callcenter, keine Warteschleife.</li>
-      <li><b>Protokoll nach jedem Einsatz</b>Mit Fotos, direkt weiterleitbar an Eigentümer und Beirat.</li>
-      <li><b>Probleme früh erkennen</b>Gebäudekontrolle bei jeder Leistung inklusive.</li>
+      <li><b>Winterdienst mit Einsatzprotokoll</b>Jeder Räum- und Streueinsatz dokumentiert – direkt weiterleitbar an Eigentümer und Beirat.</li>
+      <li><b>Probleme früh erkennen</b>Sichtkontrolle bei jedem Einsatz inklusive, Schäden melden wir mit Foto.</li>
       <li><b>Erreichbar per WhatsApp</b>Kurze Wege, schnelle Antworten – {FIRMA['zeiten']}.</li>
     </ul>
     <a class="btn btn-primary" href="hausverwaltungen.html">Leistungen für Verwaltungen {icon('arrow')}</a>
@@ -379,8 +395,8 @@ def startseite(artikel):
     <table class="compare"><thead><tr><th></th><th>Oft üblich</th><th>Hausmeister Helden</th></tr></thead><tbody>
       <tr><td>Rückmeldung</td><td>Tage</td><td>Innerhalb 24 h</td></tr>
       <tr><td>Ansprechpartner</td><td>Wechselnd</td><td>Immer derselbe</td></tr>
-      <tr><td>Nachweis</td><td>Keiner</td><td>Protokoll + Fotos</td></tr>
-      <tr><td>Kontrollgänge</td><td>Aufpreis</td><td>Inklusive</td></tr>
+      <tr><td>Winterdienst-Nachweis</td><td>Keiner</td><td>Einsatzprotokoll</td></tr>
+      <tr><td>Sichtkontrolle</td><td>Selten vereinbart</td><td>Bei jedem Einsatz</td></tr>
       <tr><td>Besichtigung</td><td>Kostenpflichtig</td><td>Kostenlos</td></tr>
     </tbody></table>
   </div>
@@ -392,7 +408,7 @@ def startseite(artikel):
     <div class="step reveal"><h3>Anfrage</h3><p>Per Telefon, WhatsApp oder Formular – wir melden uns innerhalb von 24 Stunden.</p></div>
     <div class="step reveal"><h3>Besichtigung</h3><p>Wir schauen uns Ihr Objekt kostenlos und unverbindlich vor Ort an.</p></div>
     <div class="step reveal"><h3>Angebot</h3><p>Sie erhalten ein klares Festpreis-Angebot – ohne versteckte Kosten.</p></div>
-    <div class="step reveal"><h3>Start</h3><p>Wir legen los und berichten nach jedem Einsatz mit Protokoll.</p></div>
+    <div class="step reveal"><h3>Start</h3><p>Wir legen los – und melden uns, wenn uns am Objekt etwas auffällt.</p></div>
   </div>
 </div></section>
 
@@ -415,7 +431,7 @@ def startseite(artikel):
         <div class="field" data-for="garten"><label for="r-qm">Grünfläche (m²)</label><input type="number" id="r-qm" min="0" max="10000" value="200" inputmode="numeric"></div>
         <div class="field" data-for="muell"><label for="r-ab">Abfuhrtermine pro Monat</label><input type="number" id="r-ab" min="1" max="20" value="6" inputmode="numeric"></div>
       </div>
-      <p style="color:var(--muted);font-size:.9rem;margin:0">Gebäudekontrolle bei jedem Einsatz inklusive. Kleinreparaturen 53,50 €/Std. netto nach Aufwand.</p>
+      <p style="color:var(--muted);font-size:.9rem;margin:0">Sichtkontrolle bei jedem Einsatz inklusive. Kleinreparaturen 53,50 €/Std. netto nach Aufwand.</p>
     </div>
     <div class="calc-out" aria-live="polite">
       <span class="eyebrow" style="color:#7ccc13">Richtwert pro Monat (netto)</span>
@@ -443,9 +459,9 @@ def startseite(artikel):
     <div class="owner"><div class="avatar">MO</div><div><b>{FIRMA['inhaber']}</b><br><span style="color:var(--muted)">Inhaber &amp; Ihr persönlicher Ansprechpartner</span></div></div>
   </div>
   <div class="values">
-    <div class="reveal"><b>Blitzschnell</b><p>Per Telefon und WhatsApp erreichbar – Antwort in Stunden, nicht Tagen.</p></div>
+    <div class="reveal"><b>Blitzschnell</b><p>Per Telefon und WhatsApp erreichbar – Rückmeldung innerhalb von 24 Stunden.</p></div>
     <div class="reveal"><b>Persönlich</b><p>Kein Callcenter. Sie sprechen immer direkt mit dem Inhaber.</p></div>
-    <div class="reveal"><b>Proaktiv</b><p>Regelmäßige Kontrollen – wir erkennen Probleme, bevor sie teuer werden.</p></div>
+    <div class="reveal"><b>Proaktiv</b><p>Sichtkontrolle bei jedem Einsatz – wir melden Probleme, bevor sie teuer werden.</p></div>
     <div class="reveal"><b>Transparent</b><p>Klare Preise, schriftliches Angebot, keine versteckten Kosten.</p></div>
   </div>
 </div></section>
@@ -491,7 +507,7 @@ def startseite(artikel):
 </div></section>
 """
     return page("index.html", "Hausmeisterservice Gütersloh | Hausmeister Helden",
-                "Hausmeister Helden – Hausmeisterservice in Gütersloh & Umgebung: Treppenhausreinigung, Winterdienst, Gartenpflege, Kleinreparaturen. Antwort in 24 h, Besichtigung kostenlos.",
+                "Hausmeister Helden – Hausmeisterservice in Gütersloh & Umgebung: Treppenhausreinigung, Winterdienst, Gartenpflege, Kleinreparaturen. Rückmeldung innerhalb von 24 Stunden, Besichtigung kostenlos.",
                 body, [schema_business(), schema_faq(FAQ)], nav_home=True)
 
 
@@ -517,7 +533,7 @@ def leistungsseite(l):
     <h2>Preis</h2>
     <p><strong>{l['preis']} {l['einheit']}</strong></p>
     <p>{e(l.get('preisdetail', ''))}</p>
-    <p>Alle Preise netto zzgl. 19 % MwSt. Das genaue Festpreis-Angebot erstellen wir nach einer kostenlosen Besichtigung. Die Gebäudekontrolle mit Protokoll ist immer inklusive.</p>
+    <p>Alle Preise netto zzgl. 19 % MwSt. Das genaue Festpreis-Angebot erstellen wir nach einer kostenlosen Besichtigung. Eine Sichtkontrolle ist bei jedem Einsatz inklusive.</p>
     <h2>Häufige Fragen</h2>
     {faq_html(l['faq'])}
     <h2>Weitere Leistungen</h2>
@@ -528,7 +544,7 @@ def leistungsseite(l):
     <h3>{l['name']}</h3>
     <p><b style="color:#fff;font-size:1.4rem">{l['preis']}</b> {l['einheit']}</p>
     <ul class="checklist" style="margin:16px 0 24px">
-      <li>Antwort innerhalb 24 h</li><li>Besichtigung kostenlos</li><li>Protokoll inklusive</li></ul>
+      <li>Rückmeldung innerhalb von 24 Stunden</li><li>Besichtigung kostenlos</li><li>Sichtkontrolle bei jedem Einsatz</li></ul>
     <a class="btn btn-primary" style="width:100%" href="tel:{FIRMA['tel_link']}">{icon('phone')} {FIRMA['tel']}</a>
   </aside>
 </div></section>"""
@@ -551,7 +567,7 @@ def verwaltungsseite():
   <div class="section-head"><span class="eyebrow">Ihr Vorteil</span><h2>Was Verwaltungen an uns schätzen</h2></div>
   <div class="grid grid-3">
     <article class="card reveal"><div class="icon">{icon('user')}</div><h3>Ein Ansprechpartner</h3><p>Inhaber {FIRMA['inhaber']} ist direkt für Sie da – für alle Objekte, ohne Weiterleitung.</p></article>
-    <article class="card reveal"><div class="icon">{icon('kontrolle')}</div><h3>Protokolle mit Fotos</h3><p>Nach jedem Einsatz – ideal für Eigentümer, Beirat und Ihre Dokumentation.</p></article>
+    <article class="card reveal"><div class="icon">{icon('kontrolle')}</div><h3>Objektkontrolle mit Fotoprotokoll</h3><p>Sichtkontrolle bei jedem Einsatz inklusive. Ausführliche Kontrolle mit Fotoprotokoll als eigener Termin für 27 € netto – ideal für Eigentümer und Beirat.</p></article>
     <article class="card reveal"><div class="icon">{icon('bolt')}</div><h3>Schnelle Reaktion</h3><p>Rückmeldung innerhalb von 24 Stunden, erreichbar {FIRMA['zeiten']}.</p></article>
     <article class="card reveal"><div class="icon">{icon('shield')}</div><h3>Winterdienst mit Nachweis</h3><p>Jeder Einsatz dokumentiert – für Ihre Verkehrssicherungspflicht.</p></article>
     <article class="card reveal"><div class="icon">{icon('euro')}</div><h3>Planbare Kosten</h3><p>Fester Monatspreis nach Aufwand, getrennt nach Betriebskostenarten – direkt umlegbar.</p></article>
@@ -567,7 +583,7 @@ def verwaltungsseite():
   {faq_html(FAQ[:4])}
 </div></section>"""
     return page("hausverwaltungen.html", "Hausmeisterservice für Hausverwaltungen in Gütersloh | Hausmeister Helden",
-                "Hausmeisterservice für Hausverwaltungen und WEGs in Gütersloh: ein Ansprechpartner, Protokolle mit Fotos, Winterdienst mit Nachweis, Antwort in 24 h.",
+                "Hausmeisterservice für Hausverwaltungen und WEGs in Gütersloh: ein Ansprechpartner, Sichtkontrolle bei jedem Einsatz, Winterdienst mit Einsatzprotokoll, Rückmeldung in 24 Stunden.",
                 body, [schema_business(), schema_faq(FAQ[:4])])
 
 
@@ -653,6 +669,113 @@ def ratgeberliste(arts):
                 "Tipps zu Winterdienst, Treppenhausreinigung, Gartenpflege und Objektbetreuung – vom Hausmeisterservice aus Gütersloh.", body)
 
 
+# ---------------------------------------------------------------- Karriere
+# Texte aus personal/karriere-webseite.md und personal/stellen/*.md.
+# Bewusst OHNE Stundenlohn und Wochenstunden (beim Inhaber noch [OFFEN]) – nachtragen, sobald festgelegt.
+# Ist eine Stelle besetzt: aus STELLEN entfernen. Ist die Liste leer, erscheint der Hinweis auf Initiativbewerbungen.
+STELLEN = [
+    {
+        "titel": "Aushilfe Treppenhausreinigung & Außenanlagen (m/w/d)", "art": "Minijob", "anzahl": "2 Stellen",
+        "kurz": "Treppenhäuser reinigen, Mülltonnen bereitstellen, Außenanlagen pflegen, im Winter räumen und streuen.",
+        "aufgaben": ["Treppenhäuser, Flure und Gemeinschaftsräume reinigen (fegen, wischen, Geländer, Fenster im Treppenhaus)",
+                     "Mülltonnen an Abfuhrtagen raus- und reinstellen, Müllplätze sauber halten",
+                     "Außenanlagen pflegen: Laub, Kehren, einfache Gartenarbeiten",
+                     "In der Wintersaison (November bis März) Gehwege und Zugänge räumen und streuen – diese Einsätze finden früh morgens statt, je nach Wetter auch kurzfristig und am Wochenende",
+                     "Kurze Rückmeldung per Foto, wenn Ihnen in einem Objekt etwas auffällt"],
+        "profil": ["Zuverlässigkeit und Pünktlichkeit", "Freude an praktischer Arbeit, auch draußen und bei jedem Wetter",
+                   "Sorgfältiges Arbeiten – Erfahrung in der Reinigung hilft, ist aber keine Voraussetzung",
+                   "Deutschkenntnisse für kurze Absprachen mit uns und mit Bewohnern",
+                   "Ein Smartphone für Einsatzplan und Zeiterfassung"],
+        "bieten": ["Feste Einsatzzeiten nach Absprache, planbar über unseren Einsatzplan",
+                   "Bezahlte Einarbeitung und bezahltes Probearbeiten",
+                   "Arbeitskleidung, Reinigungsmittel und Geräte stellen wir",
+                   "Bezahlter Urlaub und Lohnfortzahlung im Krankheitsfall",
+                   "Ein kleines, persönliches Team mit festem Ansprechpartner"],
+    },
+    {
+        "titel": "Hausmeister/Hausmeisterin (m/w/d)", "art": "Teilzeit", "anzahl": "1 Stelle",
+        "kurz": "Kleinreparaturen, Objektkontrollen mit Fotoprotokoll, Gartenpflege, Winterdienst.",
+        "aufgaben": ["Kleinreparaturen: Türen und Schlösser einstellen, Leuchtmittel tauschen, kleine Defekte beheben",
+                     "Regelmäßige Objektkontrollen mit Fotoprotokoll (per App)",
+                     "Gartenpflege: Rasen mähen, Hecken schneiden, Laub entfernen",
+                     "Mülltonnen-Service und Müllplätze sauber halten",
+                     "Mithilfe bei der Treppenhausreinigung, z. B. bei Urlaub oder Krankheit im Team",
+                     "Winterdienst von November bis März mit Einsatzprotokoll – Einsätze beginnen früh morgens, je nach Wetter auch kurzfristig und am Wochenende",
+                     "Ansprechpartner/in vor Ort für Bewohner und Hausverwaltungen bei kleinen Anliegen"],
+        "profil": ["Handwerkliches Geschick und Erfahrung mit Werkzeug – eine handwerkliche Ausbildung ist willkommen, aber keine Bedingung",
+                   "Selbstständige, zuverlässige Arbeitsweise und ein Blick für Ordnung",
+                   "Freundlicher Umgang mit Bewohnern und Kunden; Deutschkenntnisse für Absprachen und kurze Protokolle",
+                   "Bereitschaft zu körperlicher Arbeit draußen und zu frühen Einsätzen im Winterdienst",
+                   "Umgang mit dem Smartphone (Einsatzplanung, Fotoprotokolle)"],
+        "bieten": ["Arbeitskleidung, Werkzeug und Material werden gestellt",
+                   "Bezahlte Einarbeitung, kurze Wege, fester Ansprechpartner",
+                   "Abwechslungsreiche Arbeit – kein Tag ist wie der andere"],
+    },
+]
+
+
+def karriereseite():
+    wa_job = wa("Hallo Hausmeister Helden, ich interessiere mich für eine Stelle bei Ihnen.")
+    def liste(xs):
+        return '<ul class="checklist">' + "".join(f"<li>{e(x)}</li>" for x in xs) + "</ul>"
+    stellen = "".join(f"""<article class="card job">
+  <div class="icon">{icon('user')}</div>
+  <h3>{e(st['titel'])}</h3>
+  <p class="job-meta"><span class="pill">{st['art']}</span> <span class="pill">{st['anzahl']}</span> <span class="pill">Gütersloh &amp; Umgebung</span></p>
+  <p>{e(st['kurz'])}</p>
+  <div class="faq"><details><summary>Mehr erfahren</summary>
+    <h4>Ihre Aufgaben</h4>{liste(st['aufgaben'])}
+    <h4>Was Sie mitbringen sollten</h4>{liste(st['profil'])}
+    <h4>Was wir bieten</h4>{liste(st['bieten'])}
+    <p>Stundenlohn und Wochenstunden besprechen wir offen im ersten Gespräch.</p>
+  </details></div>
+  <div class="btn-row"><a class="btn btn-wa" href="{wa('Hallo Hausmeister Helden, ich interessiere mich für die Stelle: ' + st['titel'] + ' (' + st['art'] + ').')}" target="_blank" rel="noopener">{WA_SVG} Per WhatsApp melden</a></div>
+</article>""" for st in STELLEN) or '<p class="lead">Derzeit keine offenen Stellen – Initiativbewerbungen sind trotzdem willkommen.</p>'
+    knoepfe = f"""<div class="btn-row">
+    <a class="btn btn-wa" href="{wa_job}" target="_blank" rel="noopener">{WA_SVG} Per WhatsApp melden</a>
+    <a class="btn btn-primary" href="mailto:{FIRMA['mail']}?subject=Bewerbung">{icon('mail')} Per E-Mail bewerben</a>
+    <a class="btn btn-ghost" style="color:#fff;border-color:#3a423c" href="tel:{FIRMA['tel_link']}">{icon('phone')} {FIRMA['tel']}</a></div>"""
+    body = f"""
+<section class="page-hero"><div class="container">
+  <div class="crumbs"><a href="index.html">Start</a> / Jobs &amp; Karriere</div>
+  <h1>Werden Sie ein Held – Jobs bei Hausmeister Helden in Gütersloh</h1>
+  <p class="lead">Wir suchen zuverlässige Leute in Gütersloh und Umgebung, die mit anpacken. Ob Minijob oder Teilzeit: Bei uns sehen Sie am Ende des Tages, was Sie geschafft haben.</p>
+  {knoepfe}
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="section-head"><span class="eyebrow">Warum Hausmeister Helden?</span><h2>Ehrliche Arbeit, kurzer Draht</h2></div>
+  <div class="grid grid-3">
+    <article class="card"><div class="icon">{icon('user')}</div><h3>Kurzer Draht</h3><p>Inhaber {FIRMA['inhaber']} ist Ihr direkter Ansprechpartner – keine langen Dienstwege.</p></article>
+    <article class="card"><div class="icon">{icon('shield')}</div><h3>Ausrüstung gestellt</h3><p>Arbeitskleidung, Werkzeug und Reinigungsmittel bekommen Sie von uns.</p></article>
+    <article class="card"><div class="icon">{icon('clock')}</div><h3>Planbare Einsätze</h3><p>Einsatzplan per App, Zeiten nach Absprache.</p></article>
+    <article class="card"><div class="icon">{icon('check')}</div><h3>Gute Einarbeitung</h3><p>Die ersten Einsätze machen wir gemeinsam – Quereinsteiger sind willkommen.</p></article>
+    <article class="card"><div class="icon">{icon('euro')}</div><h3>Offen über Geld reden</h3><p>Stundenlohn und Umfang besprechen wir klar und ehrlich im ersten Gespräch.</p></article>
+    <article class="card"><div class="icon">{icon('winter')}</div><h3>Ehrlich gesagt</h3><p>Im Winter heißt es bei Schnee und Glätte früh aufstehen. Dafür ist die Arbeit abwechslungsreich und an der frischen Luft.</p></article>
+  </div>
+</div></section>
+
+<section class="section soft" id="stellen"><div class="container">
+  <div class="section-head"><span class="eyebrow">Offene Stellen</span><h2>Wen wir suchen</h2></div>
+  <div class="grid grid-2">{stellen}</div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="section-head center"><span class="eyebrow">Bewerbung</span><h2>So einfach bewerben Sie sich</h2></div>
+  <div class="steps steps-3">
+    <div class="step"><h3>Melden Sie sich</h3><p>Per WhatsApp, E-Mail oder Telefon. Ein Lebenslauf ist kein Muss.</p></div>
+    <div class="step"><h3>Kennenlernen</h3><p>Ein kurzes Gespräch, auf Wunsch mit bezahltem Probearbeiten.</p></div>
+    <div class="step"><h3>Start</h3><p>Wir klären Vertrag und Anmeldung und legen gemeinsam los.</p></div>
+  </div>
+  <div class="note">{icon('phone')} WhatsApp und Telefon: {FIRMA['tel']} ({FIRMA['zeiten']}) · E-Mail: <a href="mailto:{FIRMA['mail']}?subject=Bewerbung">{FIRMA['mail']}</a></div>
+  <p style="margin-top:24px;color:var(--muted)">Wir freuen uns über alle Bewerbungen – unabhängig von Geschlecht, Alter, Herkunft, Religion, Behinderung oder sexueller Identität.</p>
+  <p style="color:var(--muted);font-size:.92rem">Datenschutz: Wenn Sie sich bei uns bewerben, verarbeiten wir Ihre Angaben nur für das Bewerbungsverfahren und löschen sie spätestens sechs Monate nach dessen Abschluss. Mehr dazu in unserer <a href="datenschutz.html#bewerbung">Datenschutzerklärung</a>.</p>
+</div></section>"""
+    return page("karriere.html", "Jobs bei Hausmeister Helden in Gütersloh – Minijob & Teilzeit",
+                "Hausmeister Helden sucht Aushilfen (Minijob) und eine/n Hausmeister/in in Teilzeit in Gütersloh. Arbeitskleidung gestellt, bezahlte Einarbeitung, kurzer Weg zum Chef.",
+                body)
+
+
 # ---------------------------------------------------------------- Rechtliches
 def impressum():
     body = f"""<section class="page-hero"><div class="container"><h1>Impressum</h1></div></section>
@@ -681,9 +804,11 @@ def datenschutz():
 <h2>4. Kontaktaufnahme</h2>
 <p>Wenn Sie uns per Telefon, E-Mail oder WhatsApp kontaktieren, verarbeiten wir Ihre Angaben zur Bearbeitung Ihrer Anfrage und für mögliche Anschlussfragen (Art. 6 Abs. 1 lit. b und f DSGVO). Das Anfrageformular speichert keine Daten auf dieser Webseite, sondern öffnet eine vorausgefüllte Nachricht in WhatsApp oder Ihrem E-Mail-Programm.</p>
 <p><strong>WhatsApp:</strong> Wenn Sie uns über WhatsApp schreiben, werden Daten von WhatsApp Ireland Ltd. (Meta) verarbeitet; dabei ist eine Übermittlung in die USA möglich. Wenn Sie das nicht möchten, nutzen Sie bitte Telefon oder E-Mail.</p>
-<h2>5. Speicherdauer</h2>
+<h2 id="bewerbung">5. Bewerbungen</h2>
+<p>Wenn Sie sich bei uns bewerben (per Telefon, E-Mail, WhatsApp oder Post), verarbeiten wir Ihre Angaben ausschließlich für das Bewerbungsverfahren (Art. 6 Abs. 1 lit. b DSGVO, § 26 BDSG). Ihre Daten geben wir nicht an Dritte weiter; technische Dienstleister wie unser E-Mail-Anbieter IONOS verarbeiten sie nur in unserem Auftrag. Kommt kein Arbeitsverhältnis zustande, löschen wir Ihre Unterlagen spätestens sechs Monate nach Abschluss des Verfahrens. Für Bewerbungen per WhatsApp gilt zusätzlich der Hinweis unter Punkt 4.</p>
+<h2>6. Speicherdauer</h2>
 <p>Wir löschen Ihre Daten, sobald sie für den Zweck nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten (z. B. für Angebote und Rechnungen) entgegenstehen.</p>
-<h2>6. Ihre Rechte</h2>
+<h2>7. Ihre Rechte</h2>
 <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO) sowie das Recht auf Beschwerde bei einer Aufsichtsbehörde, z. B. der Landesbeauftragten für Datenschutz und Informationsfreiheit Nordrhein-Westfalen.</p>
 <p>Stand: {HEUTE:%m/%Y}</p>
 </div></section>"""
@@ -734,7 +859,7 @@ def main():
     seiten = {"index.html": startseite(arts), "hausverwaltungen.html": verwaltungsseite(),
               "ratgeber.html": ratgeberliste(arts), "impressum.html": impressum(),
               "datenschutz.html": datenschutz(), "404.html": seite_404(),
-              "bewertung.html": bewertungsseite()}
+              "bewertung.html": bewertungsseite(), "karriere.html": karriereseite()}
     for l in LEISTUNGEN:
         if l["slug"]:
             seiten[l["slug"] + ".html"] = leistungsseite(l)
