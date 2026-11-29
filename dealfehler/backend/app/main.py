@@ -8,7 +8,7 @@ from fastapi.staticfiles import StaticFiles
 from sqlalchemy import func, select, text
 
 from app import __version__
-from app.api import admin, channel_kit, public
+from app.api import admin, channel_kit, linkhub, public
 from app.bootstrap import bootstrap
 from app.config import get_settings
 from app.db import SessionLocal
@@ -34,6 +34,8 @@ def create_app() -> FastAPI:
     app.include_router(admin.router)
     app.include_router(public.router)
     app.include_router(channel_kit.router)
+    app.include_router(linkhub.public_router)
+    app.include_router(linkhub.router)
     if s.storage_backend == "local":
         Path(s.media_dir).mkdir(parents=True, exist_ok=True)
         app.mount("/media", StaticFiles(directory=s.media_dir), name="media")

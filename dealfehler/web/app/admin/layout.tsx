@@ -8,7 +8,7 @@ const NAV: [string, [string, string][]][] = [
   ["Betrieb", [["/admin", "Übersicht"], ["/admin/deals", "Gefundene Deals"], ["/admin/preisfehler", "Preisfehler"],
     ["/admin/publications", "Veröffentlichungen"]]],
   ["Kanäle", [["/admin/platform/instagram", "Instagram"], ["/admin/platform/pinterest", "Pinterest"],
-    ["/admin/platform/whatsapp", "WhatsApp"], ["/admin/platform/telegram", "Telegram"], ["/admin/platform/website", "Website"]]],
+    ["/admin/platform/whatsapp", "WhatsApp"], ["/admin/whatsapp-versand", "WhatsApp-Versand"], ["/admin/platform/telegram", "Telegram"], ["/admin/platform/website", "Website"]]],
   ["Umsatz", [["/admin/revenue", "Affiliate-Umsätze"], ["/admin/clicks", "Klickstatistiken"], ["/admin/costs", "Kostenkontrolle"]]],
   ["System", [["/admin/agents", "Agentenverwaltung"], ["/admin/connections", "API-Verbindungen"],
     ["/admin/errors", "Fehlerprotokoll"], ["/admin/settings", "Einstellungen"]]],
