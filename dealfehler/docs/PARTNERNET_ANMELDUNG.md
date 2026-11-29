@@ -52,11 +52,16 @@ Telefonnummer eingeben → Anruf/SMS → PIN eingeben. Partnervertrag lesen und 
 
 ## Schritt 5 – Danach (im PartnerNet-Konto)
 1. **Steuer- und Zahlungsinformationen** hinterlegen (sonst keine Auszahlung).
-2. **Tracking-IDs anlegen** (*Konto → Tracking-IDs verwalten*): `dealfehler-ig-21`, `dealfehler-pin-21`, `dealfehler-tg-21`, `dealfehler-wa-21`, `dealfehler-web-21` (Namen nach Verfügbarkeit).
+2. **Tracking-IDs anlegen** (*Konto → Tracking-IDs verwalten*): `dealfehler09ig-21`, `dealfehler09pin-21`, `dealfehler09tg-21`, `dealfehler09wa-21`, `dealfehler09web-21` (Namen nach Verfügbarkeit).
 3. In die `.env` auf dem Server:
    ```
-   AMAZON_PARTNER_TAG=dealfehler-21
-   AMAZON_CHANNEL_TRACKING_IDS=instagram=dealfehler-ig-21,pinterest=dealfehler-pin-21,telegram=dealfehler-tg-21,whatsapp=dealfehler-wa-21,website=dealfehler-web-21
+   AMAZON_PARTNER_TAG=dealfehler09-21
+   AMAZON_CHANNEL_TRACKING_IDS=instagram=dealfehler09ig-21,pinterest=dealfehler09pin-21,telegram=dealfehler09tg-21,whatsapp=dealfehler09wa-21,website=dealfehler09web-21
    ```
 4. **Frist:** Innerhalb von 180 Tagen müssen qualifizierte Verkäufe erzielt werden, sonst wird das Konto geschlossen (Bedingungen im Konto prüfen). Danach ist auch der Zugang zur Creators API möglich.
 5. In jedem Profil (Instagram-Bio, Pinterest, Kanäle) den Hinweis „Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.“ und einen Impressums-Link setzen.
+
+## Status
+- [x] Anmeldung abgeschlossen – Partner-ID: **dealfehler09-21**
+- [ ] Zahlungs- und Steuerinformationen
+- [ ] Tracking-IDs je Kanal angelegt
