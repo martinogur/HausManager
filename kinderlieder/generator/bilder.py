@@ -1240,6 +1240,75 @@ ZEICHNER["tannenbaum"] = _tannenbaum
 ANIMIERT.add("tannenbaum")
 
 
+# --- Bauernhof-Tiere --------------------------------------------------------
+
+def _kuh(z, f, t):
+    """Freundliche Kuh mit Flecken, Glocke und wedelndem Schwanz."""
+    w = math.sin(t * 3) * 6
+    weiss, rand, fleck = (255, 255, 255, 255), (93, 64, 55, 255), (66, 50, 45, 255)
+    z.ell(50, 90, 30, 4, (0, 0, 0, 35), outline=None)
+    for x in (34, 44, 60, 70):
+        z.rrect(x - 3.5, 66, x + 3.5, 88, 2, weiss, outline=rand)
+        z.rrect(x - 3.5, 84, x + 3.5, 89, 1.5, fleck, outline=None)
+    z.linie([(80, 58), (88, 66 + w), (87, 76 + w)], rand, 1.4)
+    z.ell(87, 78 + w, 2.5, 3.5, fleck, outline=None)
+    z.ell(56, 60, 26, 15, weiss, outline=rand)
+    z.ell(64, 54, 8, 6, fleck, outline=None, winkel=20)
+    z.ell(48, 66, 6, 4, fleck, outline=None)
+    z.ell(72, 64, 4, 5, fleck, outline=None)
+    # Kopf
+    z.ell(26, 40, 5, 3, (255, 236, 179, 255), outline=rand, winkel=-30)
+    z.ell(46, 40, 5, 3, (255, 236, 179, 255), outline=rand, winkel=30)
+    z.ell(20, 46, 6, 3.5, weiss, outline=rand, winkel=20)
+    z.ell(52, 46, 6, 3.5, weiss, outline=rand, winkel=-20)
+    z.ell(36, 50, 14, 13, weiss, outline=rand)
+    z.ell(30, 44, 4, 5, fleck, outline=None)
+    z.ell(36, 60, 11, 7, (248, 187, 208, 255), outline=rand)
+    z.ell(32, 60, 1.5, 2, rand, outline=None)
+    z.ell(40, 60, 1.5, 2, rand, outline=None)
+    for sx in (-1, 1):
+        z.ell(36 + sx * 5, 48, 2.2, 2.6, LINIE, outline=None)
+        z.ell(36 + sx * 5 - 0.7, 47, 0.8, 0.8, WEISS, outline=None)
+    z.d.arc([z.P(32, 61), z.P(40, 66)], 20, 160, fill=LINIE, width=z.lw)
+    z.ell(36, 72, 3.5, 3.5, (255, 202, 40, 255), outline=(191, 144, 0, 255))
+
+
+def _hund(z, f, t):
+    """Fröhlicher Hund mit Schlappohren und wedelndem Schwanz."""
+    w = math.sin(t * 8) * 10
+    braun, hell, rand = (188, 143, 96, 255), (240, 220, 190, 255), (109, 76, 65, 255)
+    z.ell(50, 90, 28, 4, (0, 0, 0, 35), outline=None)
+    z.linie([(74, 62), (84, 50 - w * 0.3)], braun, 3)
+    for x in (40, 50, 62, 70):
+        z.rrect(x - 3.5, 70, x + 3.5, 88, 2, braun, outline=rand)
+    z.ell(56, 66, 20, 12, braun, outline=rand)
+    z.ell(54, 70, 10, 6, hell, outline=None)
+    z.ell(34, 46, 15, 14, braun, outline=rand)
+    z.ell(20, 50, 5, 11, (141, 110, 99, 255), outline=rand, winkel=15)
+    z.ell(48, 50, 5, 11, (141, 110, 99, 255), outline=rand, winkel=-15)
+    z.ell(34, 54, 8, 6, hell, outline=None)
+    z.ell(34, 50, 3, 2.2, LINIE, outline=None)
+    for sx in (-1, 1):
+        z.ell(34 + sx * 5.5, 42, 2.2, 2.6, LINIE, outline=None)
+        z.ell(34 + sx * 5.5 - 0.7, 41, 0.8, 0.8, WEISS, outline=None)
+    z.d.arc([z.P(30, 53), z.P(38, 58)], 20, 160, fill=LINIE, width=z.lw)
+    z.ell(36, 59, 2.5, 3, (239, 83, 80, 255), outline=None)
+
+
+def _katze_bild(z, f, t):
+    """Mimi Katze (die Figur) als Bild für Lieder."""
+    from grafik import Figur
+    g = int(z.S * 0.86)
+    spr = Figur("katze").sprite(g // 2, mund=0.3 + 0.3 * abs(math.sin(t * 3)), arm=0.4 * math.sin(t * 2))
+    spr = spr.resize((g, g), Image.LANCZOS)
+    z.img.alpha_composite(spr, ((z.S - g) // 2, int(z.S * 0.08)))
+
+
+ZEICHNER.update({"kuh": _kuh, "hund": _hund, "katze": _katze_bild})
+ANIMIERT.update({"kuh", "hund", "katze"})
+HINTERGRUND.update({"kuh": (232, 245, 233, 255), "hund": (255, 248, 225, 255)})
+
+
 def flocke_klein(groesse):
     """Kleine weiße Schneeflocke (für fallenden Schnee im Hintergrund)."""
     z = Zeichner(groesse)

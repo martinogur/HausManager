@@ -42,7 +42,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Bella und der erste Schnee**: Winterlied, Schneeflocken zählen, Schneemann bauen, Mütze und Schal
 - [x] ~~**Hopsi wartet auf den Nikolaus**~~ (übersprungen: Thema und Figur schon im Nikolauslied `08`, Wiederholung vermeiden): Stiefel putzen, Nüsse, Mandarine, Apfel (rechtzeitig vor dem 6. Dezember)
 - [x] **Bruno backt Plätzchen**: Mehl, Eier, Teig rühren, ausstechen (Stern, Herz, Mond), Formen wiederholen
-- [ ] **Die Tiere auf der Liederwiese**: Tierstimmen (Kuh muh, Hund wau, Katze miau, Ente quak, Schaf mäh)
+- [x] **Die Tiere auf der Liederwiese**: Tierstimmen (Kuh muh, Hund wau, Katze miau, Ente quak, Schaf mäh)
 - [ ] **Bella räumt auf**: Aufräumlied, Spielzeug in die Kiste, Bücher ins Regal, Teddy aufs Bett
 - [ ] **Hopsi zieht sich an**: Unterhemd, Hose, Pulli, Socken, Schuhe, Jacke, Mütze, in der richtigen Reihenfolge
 - [ ] **Brunos Wetterlied**: Sonne, Regen, Wind, Schnee, Gewitter, und was man dann anzieht
@@ -99,7 +99,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was ist im Winter?** (Schneemann, Mütze, Schlitten, Schneeflocke)
 - [x] **Rate mal! Was gehört ins Bad?** (Zahnbürste, Seife, Handtuch, Ente)
 - [x] **Wer bin ich? Die Liederwiese-Freunde** (Bella, Bruno, Hopsi, Mimi Katze, Fritz Frosch)
-- [ ] **Was schmeckt süß?** (Erdbeere, Banane, Plätzchen, Trauben)
+- [x] **Was schmeckt süß?** (Erdbeere, Banane, Plätzchen, Trauben)
 - [ ] **Rate mal! Fahrzeuge** (Feuerwehr, Bus, Zug, Traktor)
 - [ ] **Was fliegt?** (Biene, Vogel, Flugzeug, Drachen, Schmetterling)
 
@@ -141,3 +141,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-11-28 – Was gehört ins Bad? Rate mal mit Bruno Bär – `shorts/09_was_gehoert_ins_bad.json`
 - 2026-11-29 – O Tannenbaum – Weihnachtslied mit Bruno Bär (Klassiker-Agent) – `songs/13_bruno_baer_tannenbaum.json`
 - 2026-11-29 – Wer bin ich? Die Liederwiese-Freunde raten mit Hopsi Hase (Geräusch-Rätsel) – `shorts/10_wer_bin_ich_freunde.json`
+- 2026-11-29 – Die Tiere auf der Liederwiese – Tierstimmen-Lied mit Hopsi Hase (Lernlied-Agent) – `songs/14_hopsi_hase_tierstimmen.json`
+- 2026-11-29 – Was schmeckt süß? Rate mal mit Bella Biene (Schattenbild) – `shorts/11_was_schmeckt_suess.json`
