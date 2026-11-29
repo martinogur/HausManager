@@ -662,6 +662,22 @@ def connections(check: bool = False, db: Session = Depends(get_db), _: User = De
         {"key": "alerts", "name": "Alarme (Telegram/Webhook)",
          "configured": bool((s.telegram_bot_token and s.alert_telegram_chat_id) or s.alert_webhook_url)},
     ]
+    import os
+
+    from app.publishers.pinterest_ads import PinterestAdsClient
+    from app.sources.amazon_creators import AmazonCreatorsSource
+
+    items.append({"key": "amazon_creators", "name": "Amazon Creators API (Produktdaten)",
+                  "configured": AmazonCreatorsSource().is_configured(),
+                  "detail": "Creators-API-Zugangsdaten + Partner-Tag nötig (OAuth 2.0, Nachfolger PA-API 5)"})
+    ads = PinterestAdsClient(ad_account_id=os.environ.get("PINTEREST_AD_ACCOUNT_ID", ""))
+    ads_entry = {"key": "pinterest_ads", "name": "Pinterest Ads (Werbung)", "configured": ads.is_configured(),
+                 "detail": f"Tagesbudget {os.environ.get('PINTEREST_ADS_DAILY_BUDGET_EUR', '0')} €, "
+                           f"Monatsbudget {os.environ.get('PINTEREST_ADS_MONTHLY_BUDGET_EUR', '0')} €, "
+                           f"Auto-Aktivierung {os.environ.get('PINTEREST_ADS_AUTO_ACTIVATE', 'false')}"}
+    if check:
+        ads_entry["health"] = ads.health()
+    items.append(ads_entry)
     for pf, name in [("instagram", "Instagram (Meta Graph API)"), ("pinterest", "Pinterest API v5"),
                      ("telegram", "Telegram-Kanal (Bot API)"), ("whatsapp", "WhatsApp-Kanal (manuell)")]:
         pub = get_publisher(pf)

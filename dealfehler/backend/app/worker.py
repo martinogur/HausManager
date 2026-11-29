@@ -8,6 +8,7 @@ import redis
 from celery import Celery
 from celery.schedules import crontab
 
+from app.agents.ads import PinterestAdsAgent
 from app.agents.base import run_agent
 from app.agents.growth import GrowthAgent
 from app.agents.master import MasterAgent
@@ -28,6 +29,7 @@ celery.conf.update(
         "publisher": {"task": "dealfehler.publisher", "schedule": 60.0},  # jede Minute
         "price-watch": {"task": "dealfehler.price_watch", "schedule": 900.0},  # alle 15 min
         "growth": {"task": "dealfehler.growth", "schedule": crontab(hour=4, minute=17)},
+        "pinterest-ads": {"task": "dealfehler.pinterest_ads", "schedule": 3600.0},  # Ausgaben, Budget, Pausen
     },
 )
 log = logging.getLogger(__name__)
@@ -82,3 +84,8 @@ def price_watch_task():
 @celery.task(name="dealfehler.growth")
 def growth_task():
     return _run(GrowthAgent, "growth")
+
+
+@celery.task(name="dealfehler.pinterest_ads")
+def pinterest_ads_task():
+    return _run(PinterestAdsAgent, "pinterest_ads")

@@ -6,6 +6,7 @@ from datetime import datetime, timedelta
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
+from app.agents.ads import PinterestAdsAgent
 from app.agents.base import Agent, AgentContext, run_agent
 from app.agents.growth import GrowthAgent
 from app.agents.instagram_formats import InstagramFormatsAgent
@@ -20,7 +21,8 @@ from app.ops import send_alert
 
 PIPELINE = [DealHunterAgent, PriceCheckerAgent, AffiliateAgent, CreativeAgent, ComplianceAgent,
             MasterPriorityAgent, SchedulerAgent, InstagramFormatsAgent]
-ALL_AGENTS: dict[str, type[Agent]] = {a.name: a for a in [*PIPELINE, PublisherAgent, PriceWatchAgent, GrowthAgent]}
+ALL_AGENTS: dict[str, type[Agent]] = {a.name: a for a in [*PIPELINE, PublisherAgent, PriceWatchAgent, GrowthAgent,
+                                                          PinterestAdsAgent]}
 
 
 def daily_report(db: Session, day_start: datetime, day_end: datetime) -> dict:
