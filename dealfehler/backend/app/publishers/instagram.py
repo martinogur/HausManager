@@ -63,7 +63,10 @@ class InstagramPublisher(Publisher):
         if not r.is_success:
             return self._err(r)
         container = r.json()["id"]
-        for _ in range(self.max_polls):
+        # Videos (Reels) brauchen deutlich länger zur Verarbeitung als Bilder
+        interval, polls = ((self.poll_interval * 3, self.max_polls * 5) if req.format == "reel"
+                           else (self.poll_interval, self.max_polls))
+        for _ in range(polls):
             s = self.client.get(f"/{container}", params={"fields": "status_code", "access_token": self.token})
             if not s.is_success:
                 return self._err(s)
@@ -72,7 +75,7 @@ class InstagramPublisher(Publisher):
                 break
             if code in ("ERROR", "EXPIRED"):
                 return PublishResult(False, error=f"Container-Status {code}", retryable=False)
-            time.sleep(self.poll_interval)
+            time.sleep(interval)
         else:
             return PublishResult(False, error="Container nicht rechtzeitig fertig", retryable=True)
         p = self.client.post(f"/{self.user_id}/media_publish", data={"creation_id": container, "access_token": self.token})

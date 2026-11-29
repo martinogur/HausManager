@@ -8,6 +8,7 @@ from sqlalchemy.orm import Session
 
 from app.agents.base import Agent, AgentContext, run_agent
 from app.agents.growth import GrowthAgent
+from app.agents.instagram_formats import InstagramFormatsAgent
 from app.agents.pipeline import AffiliateAgent, ComplianceAgent, CreativeAgent, DealHunterAgent, PriceCheckerAgent
 from app.agents.publishing import MasterPriorityAgent, PriceWatchAgent, PublisherAgent, SchedulerAgent
 from app.domain.settings_store import get_value
@@ -18,7 +19,7 @@ from app.models import PublicationStatus as PS
 from app.ops import send_alert
 
 PIPELINE = [DealHunterAgent, PriceCheckerAgent, AffiliateAgent, CreativeAgent, ComplianceAgent,
-            MasterPriorityAgent, SchedulerAgent]
+            MasterPriorityAgent, SchedulerAgent, InstagramFormatsAgent]
 ALL_AGENTS: dict[str, type[Agent]] = {a.name: a for a in [*PIPELINE, PublisherAgent, PriceWatchAgent, GrowthAgent]}
 
 

@@ -10,7 +10,7 @@ from app.agents.instagram_formats import HTTPS_WARNING, InstagramFormatsAgent
 from app.agents.master import run_cycle
 from app.agents.publishing import PublisherAgent
 from app.config import get_settings
-from app.models import ComplianceCheck, Deal, ErrorLog, MediaAsset, PlatformState, Publication
+from app.models import AgentState, ComplianceCheck, Deal, ErrorLog, MediaAsset, PlatformState, Publication
 from app.models import PublicationStatus as PS
 
 needs_ffmpeg = pytest.mark.skipif(not shutil.which("ffmpeg"), reason="ffmpeg nicht installiert")
@@ -25,10 +25,14 @@ def https_media(monkeypatch):
 def _prepare(db, ctx, source, clock):
     source.add("B0AAAAAAA1", "Noise-Cancelling Kopfhörer Over-Ear", 10000, 2000)
     db.get(PlatformState, "instagram").enabled = True
+    # Im Master-Zyklus läuft der Agent automatisch mit – hier zunächst pausieren, um ihn gezielt zu testen
+    db.add(AgentState(name="instagram_formats", enabled=False))
     db.commit()
     run_cycle(db, ctx)
     clock.advance(minutes=11)
     run_cycle(db, ctx)
+    db.get(AgentState, "instagram_formats").enabled = True
+    db.commit()
     d = db.scalar(select(Deal).where(Deal.slug.like("noise%")))
     assert d.status.value == "geplant" and d.score >= 80
     return d

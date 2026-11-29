@@ -177,7 +177,8 @@ class PublisherAgent(Agent):
                 except OSError:
                     media_bytes = None
             req = PublishRequest(caption=p.caption, format=p.format, media_url=p.media.public_url if p.media else None,
-                                 media_bytes=media_bytes, media_content_type="image/png", link_url=p.link_url,
+                                 media_bytes=media_bytes,
+                                 media_content_type="video/mp4" if p.format == "reel" else "image/png", link_url=p.link_url,
                                  title=p.title, board=p.board)
             try:
                 r = pub.publish(req)
