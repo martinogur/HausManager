@@ -1309,6 +1309,27 @@ ANIMIERT.update({"kuh", "hund", "katze"})
 HINTERGRUND.update({"kuh": (232, 245, 233, 255), "hund": (255, 248, 225, 255)})
 
 
+def _stiefel(z, f, t):
+    """Zwei rote Winterstiefel mit Fellrand, die abwechselnd stampfen."""
+    rot, rand, fell = (229, 57, 53, 255), (183, 28, 28, 255), (255, 248, 225, 255)
+    for k, x in enumerate((26, 54)):
+        hub = max(0.0, math.sin(t * 6 + k * math.pi)) * 8
+        y = -hub
+        z.ell(x + 6, 86, 16, 3.5, (0, 0, 0, 35), outline=None)
+        z.poly([(x - 8, 36 + y), (x + 8, 36 + y), (x + 8, 70 + y), (x + 22, 72 + y), (x + 24, 84 + y),
+                (x - 8, 84 + y)], rot, outline=rand)
+        z.rrect(x - 10, 30 + y, x + 10, 40 + y, 4, fell, outline=(215, 204, 200, 255))
+        z.rrect(x - 8, 82 + y, x + 24, 87 + y, 2, (93, 64, 55, 255), outline=None)
+        z.ell(x + 2, 56 + y, 2, 2, (255, 255, 255, 200), outline=None)
+    if math.sin(t * 6) > 0.8:
+        for k in range(3):
+            _flocke_zeichnen(z, 20 + k * 30, 92, 3, (144, 202, 249, 255), breite=0.8)
+
+
+ZEICHNER["stiefel"] = _stiefel
+ANIMIERT.add("stiefel")
+
+
 def flocke_klein(groesse):
     """Kleine weiße Schneeflocke (für fallenden Schnee im Hintergrund)."""
     z = Zeichner(groesse)

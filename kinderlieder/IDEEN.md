@@ -67,7 +67,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 
 Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekannten Bewegungslieder nachbauen).
 
-- [ ] **Der Winter-Tanz** (Hopsi): frieren und zittern, Hände reiben, Schneeflocken fangen, Füße stampfen
+- [x] **Der Winter-Tanz** (Bella): frieren und zittern, Hände reiben, Schneeflocken fangen, Füße stampfen
 - [ ] **Wir schmücken den Weihnachtsbaum** (Bella): hoch strecken, Kugeln aufhängen, Stern ganz oben, drehen
 - [ ] **Klatsch mit Bella** (Bella): klatschen, stampfen, schnipsen, patschen auf die Knie
 - [ ] **Hopsi hüpft** (Hopsi): auf zwei Beinen, auf einem Bein, Hasensprung, ganz hoch
@@ -104,7 +104,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Was fliegt?** (Biene, Vogel, Flugzeug, Drachen, Schmetterling)
 
 - [ ] **Rate mal! Weihnachten** (Glocke, Kerze, Geschenk, Stern, Plätzchen; Schattenbild)
-- [ ] **Wie viele Kerzen?** (Zählen 1 bis 4, Adventskerzen; `anzahl`)
+- [x] **Wie viele Kerzen?** (Zählen 1 bis 4, Adventskerzen; `anzahl`)
 - [ ] **Was ist gelb?** (Banane, Sonne, Küken, Biene; Farben)
 - [ ] **Was leuchtet?** (Sonne, Mond, Sterne, Kerze, Nachtlicht)
 - [ ] **Was brauchen wir zum Backen?** (Mehl, Ei, Schüssel, Ofen)
@@ -143,3 +143,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-11-29 – Wer bin ich? Die Liederwiese-Freunde raten mit Hopsi Hase (Geräusch-Rätsel) – `shorts/10_wer_bin_ich_freunde.json`
 - 2026-11-29 – Die Tiere auf der Liederwiese – Tierstimmen-Lied mit Hopsi Hase (Lernlied-Agent) – `songs/14_hopsi_hase_tierstimmen.json`
 - 2026-11-29 – Was schmeckt süß? Rate mal mit Bella Biene (Schattenbild) – `shorts/11_was_schmeckt_suess.json`
+- 2026-11-29 – Der Winter-Tanz – Bewegungslied mit Bella Biene (Mitmach-Agent) – `songs/15_bella_biene_wintertanz.json`
+- 2026-11-29 – Wie viele Kerzen? Zählen im Advent mit Bruno Bär (Zählspiel) – `shorts/12_wie_viele_kerzen.json`
