@@ -3,6 +3,17 @@
 Jeder Agent nimmt jeden Morgen die **erste offene Idee** (`[ ]`) aus der Liste seiner Spur, setzt sie danach auf `[x]` und trägt
 Datum und Dateiname ein. Du kannst die Liste jederzeit umsortieren, ergänzen oder Ideen streichen.
 
+## Abwechslung (Ideen-Agent, Stand 2026-11-29)
+
+Auswertung der Lieder 07–15 und Shorts 04–12 (letzte 7 Tage):
+- **Figuren:** Bella 4×, Bruno 3×, Hopsi nur 2× → die nächsten Ideen sind öfter Hopsi zugeordnet.
+- **Tonart:** F 4× von 9 → öfter G, C, D oder E wählen.
+- **Begleitung:** Klavier 6× von 9 → öfter Gitarre oder andere Begleitung.
+- **Tempo:** dreimal 84 (ruhige Lieder) → bei den nächsten Liedern eher 100–116, Gute-Nacht-Lieder nur gelegentlich.
+- **Themen:** fast nur Winter/Advent – passt zur Jahreszeit, aber jedes zweite eigene Lied sollte ein ganzjähriges Thema haben.
+- **Shorts:** „Was ist das?“/Schattenbild 3×, Zählen 2×, Geräusch 2×, Farbe 1×, Form 1× → Farben und Formen sind als Nächstes eingeplant.
+- **Melodie-Vorlagen:** A, B, D je 2× – gut verteilt; Vorlage F erst einmal benutzt.
+
 ## Klassiker (Klassiker-Agent, gemeinfrei)
 
 Nur Lieder, deren Text- und Melodie-Urheber seit über 70 Jahren tot sind oder die volkstümlich (traditionell) sind.
@@ -15,26 +26,30 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] ~~**Morgen kommt der Weihnachtsmann**~~ (übersprungen: Originaltext nennt Gewehr, Säbel und „Kriegesheer“; entschärfte Fassungen evtl. noch geschützt) (alle drei) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich (französisch)
 - [x] **Kling, Glöckchen, klingelingeling** (Bella) – Text Karl Enslin (†1875), Melodie volkstümlich
 - [x] **O Tannenbaum** (Bruno) – Text Ernst Anschütz (†1861), Melodie volkstümlich
+- [ ] **Leise rieselt der Schnee** (Hopsi, Advent) – Text und Melodie Eduard Ebel (†1905), veröffentlicht 1895
+- [ ] **Alle Jahre wieder** (Bella, Advent) – Text Wilhelm Hey (†1854), Melodie Friedrich Silcher (†1860)
 - [ ] **Weißt du, wie viel Sternlein stehen** (Bruno, Gute Nacht) – Text Wilhelm Hey (†1854), Melodie volkstümlich
-- [ ] **Alle meine Entchen** (Bella) – volkstümlich
+- [ ] **Ihr Kinderlein, kommet** (Hopsi, vor Weihnachten) – Text Christoph von Schmid (†1854), Melodie Johann Abraham Peter Schulz (†1800)
+- [ ] **A, B, C, die Katze lief im Schnee** (Bella, Januar) – volkstümlich (Text meist Karl Simrock †1876 zugeschrieben, Melodie Volksweise aus Sachsen/Thüringen)
 - [ ] **Hänschen klein** (Hopsi) – Text Franz Wiedemann (†1882), Melodie volkstümlich
+- [ ] **Backe, backe Kuchen** (Bruno) – volkstümlich
+- [ ] **Schlaf, Kindlein, schlaf** (Bruno) – volkstümlich
+- [ ] **Alle meine Entchen** (Bella) – volkstümlich
+- [ ] **Bruder Jakob** (Bruno) – volkstümlich
 - [ ] **Summ, summ, summ, Bienchen summ herum** (Bella) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
 - [ ] **Häschen in der Grube** (Hopsi) – Text Friedrich Fröbel (†1852), Melodie volkstümlich
 - [ ] **Guten Abend, gut' Nacht** (Bruno) – Melodie Johannes Brahms (†1897), Text volkstümlich (Des Knaben Wunderhorn)
-- [ ] **Backe, backe Kuchen** (Bruno) – volkstümlich
-- [ ] **Bruder Jakob** (Bruno) – volkstümlich
 - [ ] **Grün, grün, grün sind alle meine Kleider** (Bella, Farben) – volkstümlich
-- [ ] **Hopp, hopp, hopp, Pferdchen lauf Galopp** (Hopsi) – Text Karl Hahn, Melodie Carl Gottlieb Hering (†1853)
+- [ ] **Hopp, hopp, hopp, Pferdchen lauf Galopp** (Hopsi) – Text Karl Hahn (Lebensdaten vor Verwendung prüfen), Melodie Carl Gottlieb Hering (†1853)
 - [ ] **Zeigt her eure Füße** (Hopsi) – volkstümlich
 - [ ] **Auf der Mauer, auf der Lauer** (Hopsi) – volkstümlich
 - [ ] **Wer will fleißige Handwerker sehn** (Bruno) – volkstümlich
 - [ ] **Kommt ein Vogel geflogen** (Bella) – volkstümlich
-- [ ] **Schlaf, Kindlein, schlaf** (Bruno) – volkstümlich
+- [ ] **Ein Vogel wollte Hochzeit machen** (Bella) – volkstümlich
 - [ ] **Winter ade** (Hopsi, Ende Februar) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
 - [ ] **Alle Vögel sind schon da** (Bella, Frühling) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
 - [ ] **Kuckuck, Kuckuck, ruft's aus dem Wald** (Hopsi, Frühling) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
 - [ ] **Ein Männlein steht im Walde** (Bruno, Herbst) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
-- [ ] **Ein Vogel wollte Hochzeit machen** (Bella) – volkstümlich
 
 ## Eigene Lieder (Lernlied-Agent)
 
@@ -43,11 +58,15 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] ~~**Hopsi wartet auf den Nikolaus**~~ (übersprungen: Thema und Figur schon im Nikolauslied `08`, Wiederholung vermeiden): Stiefel putzen, Nüsse, Mandarine, Apfel (rechtzeitig vor dem 6. Dezember)
 - [x] **Bruno backt Plätzchen**: Mehl, Eier, Teig rühren, ausstechen (Stern, Herz, Mond), Formen wiederholen
 - [x] **Die Tiere auf der Liederwiese**: Tierstimmen (Kuh muh, Hund wau, Katze miau, Ente quak, Schaf mäh)
-- [ ] **Bella räumt auf**: Aufräumlied, Spielzeug in die Kiste, Bücher ins Regal, Teddy aufs Bett
+- [ ] **Hopsis Adventskalender**: jeden Morgen ein Türchen öffnen, was steckt dahinter? (Stern, Glocke, Plätzchen, Kerze), bis 4 zählen
+- [ ] **Bella packt Geschenke ein**: Karton, Papier, Schleife, ein Geschenk für jeden Freund (Teilen und Freude machen)
 - [ ] **Hopsi zieht sich an**: Unterhemd, Hose, Pulli, Socken, Schuhe, Jacke, Mütze, in der richtigen Reihenfolge
+- [ ] **Bruno hält Winterschlaf**: warum Bären im Winter schlafen, Höhle, Schnee draußen, im Frühling aufwachen (Januar)
+- [ ] **Hallo, neues Jahr!** (alle drei, um den 30. Dezember): Uhr, zählen von 5 bis 1, Wünsche fürs neue Jahr (ohne Feuerwerk)
+- [ ] **Bella räumt auf**: Aufräumlied, Spielzeug in die Kiste, Bücher ins Regal, Teddy aufs Bett
 - [ ] **Brunos Wetterlied**: Sonne, Regen, Wind, Schnee, Gewitter, und was man dann anzieht
-- [ ] **Die Ampel-Lied mit Bella**: Rot = stehen, Gelb = warten, Grün = gehen (Verkehrssicherheit)
 - [ ] **Hopsis Gefühle**: fröhlich, traurig, wütend, müde, erschrocken, und was dann hilft
+- [ ] **Das Ampel-Lied mit Bella**: Rot = stehen, Gelb = warten, Grün = gehen (Verkehrssicherheit)
 - [ ] **Bitte und Danke**: Höflichkeitslied mit allen drei Freunden
 - [ ] **Groß und klein, laut und leise**: Gegensätze-Lied
 - [ ] **Die Wochentage mit Bella**: Montag bis Sonntag, jeden Tag ein anderes Erlebnis
@@ -60,35 +79,36 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [ ] **Geburtstag auf der Liederwiese**: eigenes Geburtstagslied mit Kuchen und Kerzen zählen
 - [ ] **Bella zählt Blumen**: 1 bis 10, jede Strophe eine neue Farbe
 - [ ] **Der Bauernhof**: Traktor, Heu, Eier, Milch, woher das Essen kommt
-- [ ] **Hopsi im Herbst**: Blätter, Kastanien, Drachen steigen lassen
 - [ ] **Gute Freunde**: teilen, trösten, zusammen spielen
+- [ ] **Hopsi im Herbst**: Blätter, Kastanien, Drachen steigen lassen
 
 ## Mitmach- und Bewegungslieder (Mitmach-Agent, eigene Lieder)
 
 Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekannten Bewegungslieder nachbauen).
 
 - [x] **Der Winter-Tanz** (Bella): frieren und zittern, Hände reiben, Schneeflocken fangen, Füße stampfen
-- [ ] **Wir schmücken den Weihnachtsbaum** (Bella): hoch strecken, Kugeln aufhängen, Stern ganz oben, drehen
-- [ ] **Klatsch mit Bella** (Bella): klatschen, stampfen, schnipsen, patschen auf die Knie
-- [ ] **Hopsi hüpft** (Hopsi): auf zwei Beinen, auf einem Bein, Hasensprung, ganz hoch
+- [ ] **Wir schmücken den Weihnachtsbaum** (Hopsi): hoch strecken, Kugeln aufhängen, Stern ganz oben, drehen
+- [ ] **Der Schneemann schmilzt** (Bruno): groß und stolz stehen, dann langsam zusammensinken
+- [ ] **Die Schlittenfahrt** (Hopsi): hinsetzen, festhalten, in die Kurve lehnen, bremsen, den Berg hinaufstapfen
 - [ ] **Brunos Bärentanz** (Bruno): stampfen, drehen, brummen, Tatzen hoch
+- [ ] **Hopsi hüpft** (Hopsi): auf zwei Beinen, auf einem Bein, Hasensprung, ganz hoch
+- [ ] **Klatsch mit Bella** (Bella): klatschen, stampfen, schnipsen, patschen auf die Knie
 - [ ] **Leise wie die Maus, laut wie der Bär** (Bruno): leise und laut singen, schleichen und stampfen
+- [ ] **Morgengymnastik mit Hopsi** (Hopsi): strecken, gähnen, recken, Zehen berühren
+- [ ] **Das Wackel-Lied** (Bruno): Kopf, Schultern, Bauch und Po wackeln
+- [ ] **Fünf kleine Finger** (Bella): Fingerspiel, jeder Finger winkt, zählen bis fünf
+- [ ] **Tanzen und Stopp!** (alle drei): tanzen, bei „Stopp“ ganz still stehen wie eine Statue
 - [ ] **Langsam wie die Schnecke, schnell wie der Hase** (Hopsi): Tempo-Spiel, langsam und schnell bewegen
 - [ ] **Arme hoch, Arme runter** (Bella): oben und unten, vorne und hinten, rechts und links
-- [ ] **Morgengymnastik mit Hopsi** (Hopsi): strecken, gähnen, recken, Zehen berühren
-- [ ] **Wir sind Flugzeuge** (Bella): Arme ausbreiten, fliegen, landen, Kurve fliegen
-- [ ] **Das Wackel-Lied** (Bruno): Kopf, Schultern, Bauch und Po wackeln
-- [ ] **Tanzen und Stopp!** (alle drei): tanzen, bei „Stopp“ ganz still stehen wie eine Statue
 - [ ] **Tiere bewegen sich** (Hopsi): watscheln wie die Ente, hüpfen wie der Frosch, schleichen wie die Katze
 - [ ] **Wir fahren Auto** (Bruno): lenken, hupen, bremsen, um die Kurve
-- [ ] **Der Regentanz** (Bella): Finger tropfen lassen, in Pfützen springen, Schirm aufspannen
+- [ ] **Wir sind Flugzeuge** (Bella): Arme ausbreiten, fliegen, landen, Kurve fliegen
 - [ ] **Hüpf so oft wie die Zahl** (Hopsi): Zahl sehen, so oft hüpfen (1 bis 5)
 - [ ] **Der Bienen-Summ-Tanz** (Bella): summen, flattern, von Blume zu Blume fliegen
 - [ ] **Mach mir nach!** (Bruno): Spiegel-Spiel, Grimassen, Bewegungen nachmachen
 - [ ] **Der Luftballon** (Hopsi): Ballon aufblasen (groß werden), fliegen lassen, sanft landen
-- [ ] **Fünf kleine Finger** (Bella): Fingerspiel, jeder Finger winkt, zählen bis fünf
-- [ ] **Der Schneemann schmilzt** (Bruno): groß und stolz stehen, dann langsam zusammensinken
 - [ ] **Kuscheltanz zum Schluss** (Bruno): ruhig, sanft schaukeln, sich selbst umarmen (zum Runterkommen)
+- [ ] **Der Regentanz** (Bella): Finger tropfen lassen, in Pfützen springen, Schirm aufspannen
 
 ## Shorts (3 pro Tag, je Agent eins, „Rate mal!“-Format; nächste offene Idee nehmen)
 
@@ -100,29 +120,30 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Rate mal! Was gehört ins Bad?** (Zahnbürste, Seife, Handtuch, Ente)
 - [x] **Wer bin ich? Die Liederwiese-Freunde** (Bella, Bruno, Hopsi, Mimi Katze, Fritz Frosch)
 - [x] **Was schmeckt süß?** (Erdbeere, Banane, Plätzchen, Trauben)
-- [ ] **Rate mal! Fahrzeuge** (Feuerwehr, Bus, Zug, Traktor)
-- [ ] **Was fliegt?** (Biene, Vogel, Flugzeug, Drachen, Schmetterling)
-
-- [ ] **Rate mal! Weihnachten** (Glocke, Kerze, Geschenk, Stern, Plätzchen; Schattenbild)
 - [x] **Wie viele Kerzen?** (Zählen 1 bis 4, Adventskerzen; `anzahl`)
+- [ ] **Rate mal! Weihnachten** (Glocke, Kerze, Geschenk, Stern, Plätzchen; Schattenbild)
 - [ ] **Was ist gelb?** (Banane, Sonne, Küken, Biene; Farben)
-- [ ] **Was leuchtet?** (Sonne, Mond, Sterne, Kerze, Nachtlicht)
-- [ ] **Was brauchen wir zum Backen?** (Mehl, Ei, Schüssel, Ofen)
-- [ ] **Wie viele Sterne?** (Zählen; `anzahl`)
-- [ ] **Was ist im Kinderzimmer?** (Ball, Bett, Buch, Kuscheltier)
 - [ ] **Wer macht Muh, Mäh und Wau?** (Geräusch raten; Kuh, Schaf, Hund – fehlende Tiere zeichnen)
-- [ ] **Was isst der Hase?** (Möhre, Blatt, Gras, Apfel)
-- [ ] **Was ist rund?** (Ball, Sonne, Kreis, Pizza)
-- [ ] **Wie viele Äpfel?** (Zählen; Apfel zeichnen)
-- [ ] **Was ist im Garten?** (Blume, Blatt, Frosch, Biene)
-- [ ] **Was ist blau?** (Fisch, Himmel, Meer, Handtuch; Farben)
-- [ ] **Rate mal! Musikinstrumente** (Glocke, Trommel, Flöte, Klavier – fehlende zeichnen)
-- [ ] **Was ist warm, was ist kalt?** (Sonne, Schneemann, Ofen, Schneeflocke)
-- [ ] **Wer schläft da?** (Figuren als Schattenbild im Bett)
-- [ ] **Wie viele Blumen?** (Zählen; `anzahl`)
-- [ ] **Was ist im Meer?** (Fisch, Meer, Muschel, Schiff – fehlende zeichnen)
+- [ ] **Welche Form hat das Plätzchen?** (Stern, Herz, Mond, Kreis; Formen)
+- [ ] **Wie viele Sterne?** (Zählen; `anzahl`)
 - [ ] **Was braucht der Schneemann?** (Möhre, Mütze, Schal, Knöpfe)
+- [ ] **Was leuchtet?** (Sonne, Mond, Sterne, Kerze, Nachtlicht)
 - [ ] **Was ist rot?** (Erdbeere, Feuerwehr, Herz, Apfel; Farben)
+- [ ] **Wer brummt da?** (Bär, Biene, Flugzeug, Auto; Geräusch raten – Auto/Flugzeug zeichnen)
+- [ ] **Was brauchen wir zum Backen?** (Mehl, Ei, Schüssel, Ofen)
+- [ ] **Was ist warm, was ist kalt?** (Sonne, Schneemann, Ofen, Schneeflocke)
+- [ ] **Wie viele Äpfel?** (Zählen; Apfel zeichnen)
+- [ ] **Was ist rund?** (Ball, Sonne, Kreis, Pizza)
+- [ ] **Rate mal! Fahrzeuge** (Feuerwehr, Bus, Zug, Traktor)
+- [ ] **Was ist blau?** (Fisch, Himmel, Meer, Handtuch; Farben)
+- [ ] **Wer schläft da?** (Figuren als Schattenbild im Bett)
+- [ ] **Was ist im Kinderzimmer?** (Ball, Bett, Buch, Kuscheltier)
+- [ ] **Was isst der Hase?** (Möhre, Blatt, Gras, Apfel)
+- [ ] **Was fliegt?** (Biene, Vogel, Flugzeug, Drachen, Schmetterling)
+- [ ] **Wie viele Blumen?** (Zählen; `anzahl`)
+- [ ] **Rate mal! Musikinstrumente** (Glocke, Trommel, Flöte, Klavier – fehlende zeichnen)
+- [ ] **Was ist im Garten?** (Blume, Blatt, Frosch, Biene)
+- [ ] **Was ist im Meer?** (Fisch, Meer, Muschel, Schiff – fehlende zeichnen)
 
 ## Erledigt
 
