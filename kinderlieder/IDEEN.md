@@ -14,7 +14,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Schneeflöckchen, Weißröckchen** (Bella) – Text Hedwig Haberkern (†1902), Melodie volkstümlich
 - [x] ~~**Morgen kommt der Weihnachtsmann**~~ (übersprungen: Originaltext nennt Gewehr, Säbel und „Kriegesheer“; entschärfte Fassungen evtl. noch geschützt) (alle drei) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich (französisch)
 - [x] **Kling, Glöckchen, klingelingeling** (Bella) – Text Karl Enslin (†1875), Melodie volkstümlich
-- [ ] **O Tannenbaum** (Bruno) – Text Ernst Anschütz (†1861), Melodie volkstümlich
+- [x] **O Tannenbaum** (Bruno) – Text Ernst Anschütz (†1861), Melodie volkstümlich
 - [ ] **Weißt du, wie viel Sternlein stehen** (Bruno, Gute Nacht) – Text Wilhelm Hey (†1854), Melodie volkstümlich
 - [ ] **Alle meine Entchen** (Bella) – volkstümlich
 - [ ] **Hänschen klein** (Hopsi) – Text Franz Wiedemann (†1882), Melodie volkstümlich
@@ -98,7 +98,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Welche Form ist das?** (Kreis, Dreieck, Viereck, Stern, Herz)
 - [x] **Was ist im Winter?** (Schneemann, Mütze, Schlitten, Schneeflocke)
 - [x] **Rate mal! Was gehört ins Bad?** (Zahnbürste, Seife, Handtuch, Ente)
-- [ ] **Wer bin ich? Die Liederwiese-Freunde** (Bella, Bruno, Hopsi, Mimi Katze, Fritz Frosch)
+- [x] **Wer bin ich? Die Liederwiese-Freunde** (Bella, Bruno, Hopsi, Mimi Katze, Fritz Frosch)
 - [ ] **Was schmeckt süß?** (Erdbeere, Banane, Plätzchen, Trauben)
 - [ ] **Rate mal! Fahrzeuge** (Feuerwehr, Bus, Zug, Traktor)
 - [ ] **Was fliegt?** (Biene, Vogel, Flugzeug, Drachen, Schmetterling)
@@ -139,3 +139,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-11-27 – Was ist im Winter? Rate mal mit Hopsi Hase – `shorts/08_was_ist_im_winter.json`
 - 2026-11-28 – Kling, Glöckchen, klingelingeling – Weihnachtslied mit Bella Biene – `songs/12_bella_biene_kling_gloeckchen.json`
 - 2026-11-28 – Was gehört ins Bad? Rate mal mit Bruno Bär – `shorts/09_was_gehoert_ins_bad.json`
+- 2026-11-29 – O Tannenbaum – Weihnachtslied mit Bruno Bär (Klassiker-Agent) – `songs/13_bruno_baer_tannenbaum.json`
+- 2026-11-29 – Wer bin ich? Die Liederwiese-Freunde raten mit Hopsi Hase (Geräusch-Rätsel) – `shorts/10_wer_bin_ich_freunde.json`

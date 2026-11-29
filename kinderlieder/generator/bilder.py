@@ -1220,6 +1220,26 @@ ANIMIERT.add("ente")
 HINTERGRUND["ente"] = (225, 245, 254, 255)
 
 
+def _tannenbaum(z, f, t):
+    """Geschmückter Tannenbaum mit Stern, Kugeln und funkelnden Lichtern."""
+    gruen, rand = (46, 125, 50, 255), (27, 94, 32, 255)
+    z.ell(50, 90, 26, 4, (0, 0, 0, 35), outline=None)
+    z.rrect(45, 78, 55, 90, 2, (121, 85, 72, 255))
+    for y0, b in ((24, 14), (40, 22), (58, 30)):
+        z.poly([(50, y0 - 12), (50 + b, y0 + 20), (50 - b, y0 + 20)], gruen, outline=rand)
+    farben = [(229, 57, 53, 255), (255, 202, 40, 255), (30, 136, 229, 255), (236, 64, 122, 255)]
+    for k, (x, y) in enumerate(((44, 36), (57, 40), (40, 54), (60, 58), (50, 48), (34, 72), (66, 72), (50, 68))):
+        z.ell(x, y, 3, 3, farben[k % 4])
+    for k, (x, y) in enumerate(((52, 30), (46, 46), (56, 52), (42, 64), (58, 66), (48, 74))):
+        h = 0.5 + 0.5 * math.sin(t * 4 + k * 1.7)
+        z.ell(x, y, 1.6 + h, 1.6 + h, (255, 241, 118, int(150 + 105 * h)), outline=None)
+    z.stern(50, 10, 8 * (1 + 0.06 * math.sin(t * 3)), (255, 214, 64, 255))
+
+
+ZEICHNER["tannenbaum"] = _tannenbaum
+ANIMIERT.add("tannenbaum")
+
+
 def flocke_klein(groesse):
     """Kleine weiße Schneeflocke (für fallenden Schnee im Hintergrund)."""
     z = Zeichner(groesse)
