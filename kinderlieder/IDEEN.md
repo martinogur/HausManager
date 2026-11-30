@@ -87,7 +87,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekannten Bewegungslieder nachbauen).
 
 - [x] **Der Winter-Tanz** (Bella): frieren und zittern, Hände reiben, Schneeflocken fangen, Füße stampfen
-- [ ] **Wir schmücken den Weihnachtsbaum** (Hopsi): hoch strecken, Kugeln aufhängen, Stern ganz oben, drehen
+- [x] **Wir schmücken den Weihnachtsbaum** (Hopsi): hoch strecken, Kugeln aufhängen, Stern ganz oben, drehen
 - [ ] **Der Schneemann schmilzt** (Bruno): groß und stolz stehen, dann langsam zusammensinken
 - [ ] **Die Schlittenfahrt** (Hopsi): hinsetzen, festhalten, in die Kurve lehnen, bremsen, den Berg hinaufstapfen
 - [ ] **Brunos Bärentanz** (Bruno): stampfen, drehen, brummen, Tatzen hoch
@@ -123,7 +123,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wie viele Kerzen?** (Zählen 1 bis 4, Adventskerzen; `anzahl`)
 - [x] **Rate mal! Weihnachten** (Tannenbaum, Glocke, Plätzchen, Nikolaus; Schattenbild)
 - [x] **Was ist gelb?** (Banane, Sonne, Küken, Biene; Farben)
-- [ ] **Wer macht Muh, Mäh und Wau?** (Geräusch raten; Kuh, Schaf, Hund – fehlende Tiere zeichnen)
+- [x] **Wer macht Muh, Mäh und Wau?** (Geräusch raten; Kuh, Hund, Ente, Schaf)
 - [ ] **Welche Form hat das Plätzchen?** (Stern, Herz, Mond, Kreis; Formen)
 - [ ] **Wie viele Sterne?** (Zählen; `anzahl`)
 - [ ] **Was braucht der Schneemann?** (Möhre, Mütze, Schal, Knöpfe)
@@ -170,3 +170,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-11-30 – Rate mal! Was gehört zu Weihnachten? Mit Hopsi Hase (Schattenbild) – `shorts/13_rate_mal_weihnachten.json`
 - 2026-11-30 – Brunos Adventskalender – Zählen von 1 bis 4 mit Bruno Bär (Lernlied-Agent) – `songs/17_bruno_baer_adventskalender.json`
 - 2026-11-30 – Was ist gelb? Farben-Rätsel mit Hinweisen mit Bella Biene – `shorts/14_was_ist_gelb.json`
+- 2026-11-30 – Wir schmücken den Weihnachtsbaum – Bewegungslied mit Hopsi Hase (Mitmach-Agent) – `songs/18_hopsi_hase_weihnachtsbaum.json`
+- 2026-11-30 – Wer macht Muh, Mäh und Wau? Bauernhof-Tiere raten mit Bruno Bär (Geräusch-Rätsel) – `shorts/15_muh_maeh_wau.json`

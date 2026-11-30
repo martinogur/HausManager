@@ -1424,3 +1424,28 @@ def _see(z, f, t):
 
 ZEICHNER["see"] = _see
 ANIMIERT.add("see")
+
+
+def _kugel(z, f, t):
+    """Glänzende Christbaumkugel am Zweig, die sanft pendelt."""
+    farbe = (229, 57, 53, 255) if f is None else f
+    w = math.sin(t * 2.2) * 6
+    z.poly([(8, 22), (55, 14), (92, 22), (55, 21)], (46, 125, 50, 255))                  # Tannenzweig
+    for x in range(16, 88, 8):
+        z.linie([(x, 19 + (x - 50) ** 2 / 600), (x + 5, 25 + (x - 50) ** 2 / 600)], (27, 94, 32, 255), 1.6)
+    ax, ay = 50, 20
+    cx, cy = ax + w * 0.9, 62
+    z.linie([(ax, ay), (cx, cy - 31)], (120, 120, 120, 255), 1.2)                       # Faden
+    z.rrect(cx - 6, cy - 33, cx + 6, cy - 25, 2, (255, 193, 7, 255))                    # Kappe
+    z.ell(cx, cy, 26, 26, farbe)
+    z.ell(cx, cy + 2, 23.5, 5, mischen(farbe, (255, 215, 64, 255), 0.7), outline=None)    # Goldband
+    for k in range(5):
+        z.ell(cx - 16 + k * 8, cy + 2, 1.6, 1.6, (255, 255, 255, 230), outline=None)
+    z.ell(cx - 10, cy - 12, 7, 4.5, (255, 255, 255, 170), outline=None, winkel=-35)     # Glanz
+    z.ell(cx + 12, cy + 14, 2.5, 2.5, (255, 255, 255, 120), outline=None)
+    funkel = 0.5 + 0.5 * math.sin(t * 5)
+    z.stern(cx + 24, cy - 22, 4 + 2 * funkel, (255, 235, 59, 255), zacken=4, innen=0.35)
+
+
+ZEICHNER["kugel"] = _kugel
+ANIMIERT.add("kugel")
