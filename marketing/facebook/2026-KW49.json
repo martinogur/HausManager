@@ -1,0 +1,58 @@
+{
+  "woche": "KW 49/2026 – Facebook (Di 01.12. - So 06.12.)",
+  "hinweis": "Facebook-Fassung der Instagram-Grafiken aus marketing/instagram/2026-KW49.json, Ansprache Sie (nur die Folien mit du-Ansprache geändert, Inhalte und Preise identisch). Preise aus portal/app/vertrieb/preisliste.json (Stand 2026-11-25), netto zzgl. 19 % MwSt., brutto für Privatkunden im Beitragstext. Keine konkreten Räumzeiten (Satzung). Allgemeine Infos, kein Rechtsrat. 05-stellen ist nur Entwurf (erst nach Freigabe der Stellenanzeigen). Rendern: python3 marketing/instagram/grafik.py marketing/facebook/2026-KW49.json",
+  "posts": [
+    {
+      "id": "01-raeumpflicht-check",
+      "format": "karussell",
+      "folien": [
+        {"art": "titel", "kicker": "Räumpflicht", "titel": "*5 Fragen* zur Räumpflicht", "text": "Für Vermieter und Eigentümer – haben Sie alles geklärt?"},
+        {"art": "punkt", "nr": "1", "titel": "Wer ist *zuständig*?", "text": "Meist der Eigentümer. Für Gehwege überträgt die Stadt die Pflicht per Satzung auf die Anlieger."},
+        {"art": "punkt", "nr": "2", "titel": "Welche *Flächen*?", "text": "Gehweg, Hauszugang, Wege zu den Mülltonnen, Treppen und Rampen am Haus."},
+        {"art": "punkt", "nr": "3", "titel": "Wer *macht* es?", "text": "Mieter nur mit wirksamer Regel im Mietvertrag – ein Aushang reicht meist nicht. Oder ein Winterdienst."},
+        {"art": "punkt", "nr": "4", "titel": "Wer *kontrolliert*?", "text": "Sie – auch wenn Sie die Aufgabe abgegeben haben. Stichprobenartig prüfen, ob geräumt wurde."},
+        {"art": "punkt", "nr": "5", "titel": "Ist es *belegt*?", "text": "Datum, Uhrzeit, Maßnahme: Im Schadensfall zählt der Nachweis."},
+        {"art": "liste", "titel": "So rechnen *wir* ab", "punkte": ["Bereitstellung: 125 € je Objekt und Saison", "Streuen: 25 € je Einsatz", "Räumen + Streuen bis 15 cm: 53 € je Einsatz", "bis 25 m · netto zzgl. 19 % MwSt."]},
+        {"art": "cta", "titel": "Lieber *abgeben*?", "text": "Winterdienst von November bis März – mit Einsatzprotokoll."}
+      ]
+    },
+    {
+      "id": "02-hausmeisterkosten-umlegen",
+      "format": "karussell",
+      "folien": [
+        {"art": "titel", "kicker": "Neu im Ratgeber", "titel": "Hausmeister: Was darf in die *Nebenkosten*?", "text": "Umlegbar oder nicht – der schnelle Überblick"},
+        {"art": "liste", "titel": "*Umlegbar*", "punkte": ["Treppenhausreinigung", "Garten- und Grünpflege", "Winterdienst", "Mülltonnen und Müllplatz", "Kontrollgänge: Licht, Türen, Technik"]},
+        {"art": "liste", "titel": "*Nicht* umlegbar", "punkte": ["Reparaturen, z. B. neues Türschloss", "Verwaltung: Übergaben, Handwerker beauftragen", "Erneuerung und Schönheitsreparaturen", "Notdienstpauschale (BGH 2019)"]},
+        {"art": "mythos", "mythos": "Alles vom Hausmeister zahlt der Mieter", "fakt": "Nur laufende Arbeiten nach § 2 Nr. 14 BetrKV – und nur, wenn der Mietvertrag es vorsieht."},
+        {"art": "mythos", "mythos": "Doppelt abrechnen fällt nicht auf", "fakt": "Dieselbe Arbeit darf nicht als Hausmeister und zusätzlich als Gebäudereinigung oder Gartenpflege stehen."},
+        {"art": "punkt", "titel": "Tipp: *getrennte* Rechnung", "text": "Je Kostenart ein eigener Betrag, Reparaturen separat. So übernehmen Sie die umlegbaren Kosten direkt."},
+        {"art": "cta", "titel": "So rechnen *wir* ab", "text": "Getrennt nach Kostenarten, Kleinreparaturen separat nach Stunden."}
+      ]
+    },
+    {
+      "id": "03-advent-treppenhaus",
+      "format": "karussell",
+      "folien": [
+        {"art": "titel", "kicker": "2. Advent", "titel": "Advent im *Treppenhaus*", "text": "5 Tipps für ein sauberes und sicheres Haus"},
+        {"art": "punkt", "nr": "1", "titel": "*Fluchtweg* frei", "text": "Das Treppenhaus ist Rettungsweg. Deko, Kinderwagen, Schuhe: Was erlaubt ist, regelt die Hausordnung."},
+        {"art": "punkt", "nr": "2", "titel": "Kein offenes *Feuer*", "text": "Echte Kerzen im Hausflur? Lieber LED – sicherer für alle."},
+        {"art": "punkt", "nr": "3", "titel": "*Nässe* an der Tür", "text": "Schnee und Matsch machen Fliesen glatt. Eine Sauberlaufmatte und regelmäßiges Wischen helfen."},
+        {"art": "punkt", "nr": "4", "titel": "*Licht* prüfen", "text": "Es wird früh dunkel: Defekte Lampen schnell melden. Bei uns ist die Sichtkontrolle bei jedem Einsatz dabei."},
+        {"art": "punkt", "nr": "5", "titel": "*Fester* Rhythmus", "text": "Weihnachtsbesuch kommt? Eine feste Reinigung spart Diskussionen in der Hausgemeinschaft."},
+        {"art": "liste", "titel": "Preis*beispiel*", "punkte": ["1 Treppenhaus, 3 Etagen, wöchentlich", "36 € je Reinigung (12 € + 3 × 8 €)", "≈ 156 € im Monat", "netto zzgl. 19 % MwSt."]},
+        {"art": "cta", "titel": "Sauber durch den *Advent*", "text": "Treppenhausreinigung in Gütersloh & Umgebung – wöchentlich oder 14-täglich."}
+      ]
+    },
+    {
+      "id": "04-stellen-entwurf",
+      "format": "karussell",
+      "folien": [
+        {"art": "titel", "kicker": "Jobs in Gütersloh", "titel": "Wir suchen *Verstärkung*", "text": "Minijob oder Teilzeit (m/w/d)", "schrift": 130},
+        {"art": "liste", "titel": "Minijob: *Aushilfe*", "punkte": ["Treppenhäuser reinigen", "Mülltonnen raus und rein", "Außenanlagen und Laub", "Im Winter: räumen und streuen"]},
+        {"art": "liste", "titel": "Teilzeit: *Hausmeister/in*", "punkte": ["Kleinreparaturen", "Objektkontrollen mit Fotoprotokoll", "Gartenpflege", "Winterdienst"]},
+        {"art": "punkt", "titel": "Was Sie *mitbringen*", "text": "Zuverlässigkeit, Lust auf Arbeit draußen – und im Winter auch mal frühes Aufstehen."},
+        {"art": "titel", "kicker": "Bewerben per WhatsApp", "titel": "05241 *3389748*", "schrift": 150, "text": "Eine kurze Nachricht reicht für den Anfang."}
+      ]
+    }
+  ]
+}
