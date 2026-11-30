@@ -32,7 +32,7 @@ vielen Dank für Ihre Anfrage. Für die folgenden Arbeiten an {{Objektadresse}} 
 | | zzgl. 19 % USt. | | | | {{€}} |
 | | **Summe brutto** | | | | **{{€}}** |
 
-Alle Preise netto zzgl. 19 % MwSt. (Preisliste vom 24.11.2026). Arbeitszeit 53,50 € je Stunde, abgerechnet
+Alle Preise netto zzgl. 19 % MwSt. (Preisliste, Stand 25.11.2026). Arbeitszeit 53,50 € je Stunde, abgerechnet
 je angefangene 15 Minuten (13,50 €), mindestens 30 Minuten (27,00 €) je Auftrag.
 [OFFEN: Kleinunternehmerregelung § 19 UStG mit Steuerberater klären.]
 

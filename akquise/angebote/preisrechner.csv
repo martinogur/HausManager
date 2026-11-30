@@ -6,7 +6,7 @@ E4;EINGABE Reinigungsintervall;1;1 oder 2;1 = wöchentlich (Normalpreis) / 2 = 1
 E5;EINGABE Gehweg + Zuwege Winterdienst;25;lfd. m;vor Ort messen
 E6;EINGABE Rasenfläche;150;m²;vor Ort messen
 E7;EINGABE Beete / Pflaster;20;m²;vor Ort messen
-E8;EINGABE Hecke;15;lfd. m;bis 2,5 m Höhe
+E8;EINGABE Hecke;15;lfd. m;nur Hecke bis 1,5 m Höhe (höhere Hecken nach Aufwand 53,50 EUR/h + 15 EUR Entsorgung je Schnitt, separat)
 E9;EINGABE Abfuhrtermine pro Monat;6;Termine;laut Abfuhrkalender (raus + rein = 1 Termin)
 E10;EINGABE Tonnen-Leerungen pro Monat;9;Leerungen;Summe aller Behälter je Monat
 E11;EINGABE Müllplatz kehren;1;1/0;1 = ja (wöchentlich) / 0 = nein
@@ -15,16 +15,16 @@ E13;EINGABE Treppenhausreinigung gewünscht;1;1/0;1 = ja / 0 = nein
 E14;EINGABE Mülltonnen-Service gewünscht;1;1/0;1 = ja / 0 = nein
 E15;EINGABE Gartenpflege gewünscht;1;1/0;1 = ja / 0 = nein
 E16;EINGABE Winterdienst gewünscht;1;1/0;1 = ja / 0 = nein
-S1;SATZ Treppenhaus Grundpreis;12;EUR netto/Treppenhaus/Reinigung;Preisliste 24.11.2026
-S2;SATZ Treppenhaus je Etage;8;EUR netto/Etage/Reinigung;Preisliste 24.11.2026
-S3;SATZ Aufzugkabine;4.45;EUR netto/Reinigung;Preisliste 24.11.2026
+S1;SATZ Treppenhaus Grundpreis;12;EUR netto/Treppenhaus/Reinigung;Preisliste 25.11.2026
+S2;SATZ Treppenhaus je Etage;8;EUR netto/Etage/Reinigung;Preisliste 25.11.2026
+S3;SATZ Aufzugkabine;4.45;EUR netto/Reinigung;Preisliste 25.11.2026
 S4;SATZ Zuschlag 14-täglich;15;%;je Reinigung, nur bei Intervall 2
-S5;SATZ Winterdienst Grundpauschale;220;EUR netto/Objekt/Saison;Saison Nov-März, inkl. Einsatzprotokoll
-S6;SATZ Winterdienst je lfd. Meter;9.5;EUR netto/lfm/Saison;inkl. Streugut
+S5;SATZ Winterdienst Option Saisonpauschale Grundpreis;220;EUR netto/Objekt/Saison;OPTION Saisonpauschale (alle Einsätze inkl.), Saison Nov-März, Standard = Bereitstellung + je Einsatz, siehe S18-S22
+S6;SATZ Winterdienst Option Saisonpauschale je lfd. Meter;9.5;EUR netto/lfm/Saison;inkl. Streugut, alle Einsätze
 S7;SATZ Garten je Einsatz;13.5;EUR netto/Gartengang;Rüstzeit
 S8;SATZ Rasen mähen;0.14;EUR netto/m²/Mahd;inkl. Kanten und Schnittgut
 S9;SATZ Beete / Pflaster;0.45;EUR netto/m²/Gang;
-S10;SATZ Heckenschnitt;1.78;EUR netto/lfm/Schnitt;bis 2,5 m
+S10;SATZ Heckenschnitt;1.78;EUR netto/lfm/Schnitt;nur bis 1,5 m Höhe
 S11;SATZ Laub;0.05;EUR netto/m²/Einsatz;auf Rasen + Beete
 S12;SATZ Grünschnitt-Entsorgung;0.11;EUR netto/m²/Jahr;auf Rasen + Beete
 S13;SATZ Mülltonnen je Abfuhrtermin;6.5;EUR netto/Termin;raus + rein
@@ -46,10 +46,18 @@ R5;Gartenpflege pro Jahr;=C16*(C39*C24+C35*C7*C25+C36*C8*C26+C37*C9*C27+C38*(C7+
 R6;Gartenpflege pro Monat;=C45/12;EUR netto;ganzjährig in 12 Raten
 R7;Objektkontrolle mit Fotoprotokoll pro Monat;=C13*C33;EUR netto;
 R8;MONATSPAUSCHALE ganzjährig netto;=C43+C44+C46+C47;EUR netto;ohne Winterdienst
-R9;Winterdienst Saisonpreis;=C17*(C22+C6*C23);EUR netto;eigener Saisonvertrag
+R9;Winterdienst Option Saisonpauschale;=C17*(C22+C6*C23);EUR netto;eigener Saisonvertrag
 R10;Winterdienst je Saisonmonat (5 Raten);=C49/5;EUR netto;Nov-März
 R11;Winterdienst auf 12 Monate verteilt;=C49/12;EUR netto;Alternative Zahlweise
-R12;GESAMT pro Monat inkl. Winterdienst (12-Monats-Verteilung) netto;=C48+C51;EUR netto;
+R12;GESAMT pro Monat inkl. Winterdienst Option Saisonpauschale (12-Monats-Verteilung) netto;=C48+C51;EUR netto;
 R13;zzgl. Umsatzsteuer 19 %;=C52*C34/100;EUR;
 R14;GESAMT pro Monat brutto;=C52+C53;EUR;
-X1;Hinweis;Preisliste 24.11.2026, alle Preise netto;;Abrechnung nach Aufwand, nicht pro Wohneinheit. Kleinreparaturen 53,50 EUR/h netto + Anfahrt (14,50 / 36,50 EUR) immer getrennt abrechnen. Formeln: Datei in Excel/LibreOffice mit Trennzeichen Semikolon öffnen. Beispielwerte = MFH 6 WE aus preiskalkulation.md (Ergebnis ca. 360 EUR netto/Monat)
+X1;Hinweis;Preisliste Stand 25.11.2026, alle Preise netto;;Abrechnung nach Aufwand, nicht pro Wohneinheit. Kleinreparaturen 53,50 EUR/h netto + Anfahrt (14,50 / 36,50 EUR) immer getrennt abrechnen. Formeln: Datei in Excel/LibreOffice mit Trennzeichen Semikolon öffnen. Beispielwerte = MFH 6 WE aus preiskalkulation.md (Ergebnis ca. 360 EUR netto/Monat mit Option Saisonpauschale). Gartenpreise: Faustregel 0,30-0,40 EUR/m²/Monat ist nur Richtwert, Angebot nach Besichtigung
+S18;SATZ Winterdienst Standard Bereitstellung;125;EUR netto/Objekt/Saison;STANDARD: Geräte, Streumittel, Wetterkontrolle, Einsatzprotokoll
+S19;SATZ Winterdienst Standard Streueinsatz bis 25 m;25;EUR netto/Einsatz;Glätte, Schnee bis 3 cm
+S20;SATZ Winterdienst Standard Streueinsatz je weiterer Meter;0.5;EUR netto/lfm/Einsatz;über 25 m
+S21;SATZ Winterdienst Standard Räumen + Streuen bis 25 m;53;EUR netto/Einsatz;Schnee 3-15 cm
+S22;SATZ Winterdienst Standard Räumen je weiterer Meter;1.2;EUR netto/lfm/Einsatz;über 25 m, über 15 cm Schnee nach Aufwand 53,50 EUR/h
+R15;Winterdienst Standard Bereitstellung je Saison;=C17*C56;EUR netto;STANDARD, einmalig je Saison
+R16;Winterdienst Standard je Streueinsatz;=C17*(C57+(C6>25)*(C6-25)*C58);EUR netto;abgerechnet laut Einsatzprotokoll
+R17;Winterdienst Standard je Räumeinsatz;=C17*(C59+(C6>25)*(C6-25)*C60);EUR netto;abgerechnet laut Einsatzprotokoll

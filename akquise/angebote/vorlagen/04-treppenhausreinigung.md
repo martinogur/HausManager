@@ -37,7 +37,7 @@ Aufzug {{ja/nein}} · Keller {{ja/nein}}
 Berechnung: Wöchentlich bedeutet 52 Reinigungen im Jahr, also im Schnitt 4,33 pro Monat.
 14-täglich bedeutet 26 Reinigungen im Jahr, im Schnitt 2,17 pro Monat.
 Beispiel: 1 Treppenhaus mit 3 Etagen, wöchentlich: (12 € + 3 × 8 €) × 4,33 ≈ 156 € netto im Monat.
-Alle Preise netto zzgl. 19 % MwSt. (Preisliste vom 24.11.2026). Abgerechnet wird nach Treppenhaus und Etage,
+Alle Preise netto zzgl. 19 % MwSt. (Preisliste, Stand 25.11.2026). Abgerechnet wird nach Treppenhaus und Etage,
 nicht pro Wohneinheit. [OFFEN: Kleinunternehmerregelung § 19 UStG mit Steuerberater klären.]
 
 Optional: Grundreinigung mit Einpflege der Böden einmalig für {{€}} netto [OFFEN: Satz] und

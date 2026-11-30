@@ -7,7 +7,7 @@ Eingabe: kunde.json mit "objekte": [{"adresse": …, "leistungen": {…}}]. Unte
                  (1.3.–30.9. nur schonender Form-/Pflegeschnitt; starker Rückschnitt nur 1.10.–28.2., § 39 BNatSchG)
   rasen:         {"qm": 20, "mahden": 18}
   winterdienst:  {"lfm": 18}  oder  {"lfm": null, "schaetzung_lfm": 40, "hinweis": "…"}
-Preise: Preisliste vom 24.11.2026 über portal/app/vertrieb/kalkulation.py (eine Quelle für Portal und Angebote).
+Preise: Preisliste (Stand 25.11.2026) über portal/app/vertrieb/kalkulation.py (eine Quelle für Portal und Angebote).
 Aufruf:  python3 akquise/angebote/objekt_angebot.py anfragen/<ordner>/kunde.json
 """
 
@@ -113,7 +113,7 @@ def seiten(kunde, objekt, nr, r, gueltig):
     s2 = f"""
 {winter_html}
 <p class="klein"><strong>Auf Wunsch zusätzlich:</strong> Mülltonnen-Service 6,50 € je Abfuhrtermin + 1,34 € je Leerung · Objektkontrolle mit Fotoprotokoll 27,00 € je Begehung · Kleinreparaturen 53,50 € je Stunde (15-Minuten-Takt, mind. 30 Min.), Material nach Beleg.</p>
-<p class="klein"><strong>Bedingungen:</strong> Angebot gültig bis {e(gueltig)}. Laufzeit 12 Monate, danach Verlängerung um jeweils 12 Monate, Kündigung mit 3 Monaten Frist zum Laufzeitende in Textform. Abrechnung monatlich (Winterdienst-Einsätze mit der Monatsrechnung), zahlbar innerhalb von 14 Tagen. Auf Wunsch getrennte Rechnungen je Objekt und Kostenart für die Betriebskostenabrechnung. Kleinreparaturen ab 250 € netto nur nach vorheriger Freigabe. Alle Preise zzgl. 19 % USt. (Preisliste vom 24.11.2026).</p>
+<p class="klein"><strong>Bedingungen:</strong> Angebot gültig bis {e(gueltig)}. Laufzeit 12 Monate, danach Verlängerung um jeweils 12 Monate, Kündigung mit 3 Monaten Frist zum Laufzeitende in Textform. Abrechnung monatlich (Winterdienst-Einsätze mit der Monatsrechnung), zahlbar innerhalb von 14 Tagen. Auf Wunsch getrennte Rechnungen je Objekt und Kostenart für die Betriebskostenabrechnung. Kleinreparaturen ab 250 € netto nur nach vorheriger Freigabe. Alle Preise zzgl. 19 % USt. (Preisliste, Stand 25.11.2026).</p>
 <div class="kasten"><p><strong>Beauftragung</strong></p>
 <p class="klein">☐ Monatspauschale (Pos. oben) &nbsp; ☐ Winterdienst &nbsp; {''.join(f'☐ {e(t.split(" (")[0])} &nbsp; ' for t, _, _ in r['optionen'])}</p>
 <p class="klein">Gewünschter Beginn: ____________________</p>
@@ -169,7 +169,7 @@ def main(pfad: str) -> None:
     zu_lang = [Path(o).name for o, over in ergebnis if any(over)]
     if zu_lang:
         notiz.append(f"⚠ Seite zu voll (Schrift verkleinert): {', '.join(zu_lang)}")
-    notiz += ["**Neu zur Bestätigung:** Winterdienst nach Marktmodell (Vergleichsangebot 03/2026): Bereitstellung 125 €, "
+    notiz += ["**Vom Inhaber freigegeben (25.11.2026):** Winterdienst Standard Bereitstellung 125 €, "
               "Streuen 25 €, Räumen+Streuen 53 € (bis 25 m, darüber +0,50 €/+1,20 € je Meter), >15 cm 53,50 €/Std.; "
               "Hecke über 1,5 m nach Aufwand (Std. × 53,50 € + 15 € Entsorgung).", "",
               f"**Nach Freigabe:** Antwort aus `antwort-email.md` mit `alle-angebote.pdf` aus dem IONOS-Postfach senden. Kontaktgrundlage: {kunde.get('kontaktgrundlage', 'Kunde hat angefragt')}."]

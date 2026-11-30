@@ -31,21 +31,39 @@ dokumentieren jeden Einsatz.
 | Lageplan als Anlage | ☐ beigefügt | | Flächen farbig markiert |
 
 ### 2. Preis
+Bitte eine Variante ankreuzen. Standard ist Variante 1.
+
+☐ **Variante 1 – Standard: Bereitstellung + Abrechnung je Einsatz**
+
+| Pos. | Leistung | Menge | Satz netto | Betrag netto |
+|---|---|---|---|---|
+| 1 | Bereitstellung je Objekt und Saison (01.11.–31.03.): Geräte, Vorhaltung Streumittel, Wetterkontrolle, Kontrollgänge, Einsatzprotokoll | 1 Objekt | 125,00 € je Saison | 125,00 € |
+| 2 | Streueinsatz bei Glätte und Schnee bis 3 cm, inkl. Streugut (Fall 1) | je Einsatz | 25,00 € bis 25 m, je weiterer Meter + 0,50 € → bei {{lfd. m}} m: {{€}} | lt. Einsatzprotokoll |
+| 3 | Räumen und Streuen bei Schnee ab 3 cm bis 15 cm, inkl. Streugut (Fall 2) | je Einsatz | 53,00 € bis 25 m, je weiterer Meter + 1,20 € → bei {{lfd. m}} m: {{€}} | lt. Einsatzprotokoll |
+| 4 | Mehraufwand bei mehr als 15 cm Schnee (Fall 3) | nach Aufwand | 53,50 € je Stunde | lt. Einsatzprotokoll |
+
+Je Einsatz wird nur ein Fall berechnet. Kontrollgänge ohne Einsatz sind in der Bereitstellung enthalten.
+Beispiel für 25 m Gehweg und Zuwege: Bereitstellung 125,00 €, jeder Streueinsatz 25,00 €, jeder Räumeinsatz 53,00 € netto.
+Zahlweise: Bereitstellung mit der ersten Rechnung der Saison, Einsätze monatlich nachträglich laut Einsatzprotokoll.
+[OFFEN: Bereitstellung bei Abschluss während der Saison voll oder anteilig?]
+
+☐ **Variante 2 – Option Saisonpauschale (alle Einsätze inklusive)**
+
 | Pos. | Leistung | Menge | Satz netto | Betrag netto |
 |---|---|---|---|---|
 | 1 | Grundpauschale je Objekt: Bereitschaft, Wetterkontrolle, Kontrollfahrten, Einsatzprotokoll, Saison 01.11.–31.03. | 1 Objekt | 220,00 € je Saison | 220,00 € |
-| 2 | Räumen und Streuen je laufender Meter Gehweg/Zuweg (Summe Abschnitt 1), inkl. Streugut | {{lfd. m}} | 9,50 € je lfd. Meter und Saison | {{m × 9,50}} € |
+| 2 | Räumen und Streuen je laufender Meter Gehweg/Zuweg (Summe Abschnitt 1), inkl. Streugut, alle Einsätze | {{lfd. m}} | 9,50 € je lfd. Meter und Saison | {{m × 9,50}} € |
 | | **Saisonpreis netto** | | | **{{€}}** |
 | | zzgl. 19 % USt. | | | {{€}} |
 | | **Saisonpreis brutto** | | | **{{€}}** |
 
 Beispiel: 25 m Gehweg und Zuwege = 220 € + 25 × 9,50 € = 457,50 € netto je Saison.
-Einzeleinsatz ohne Vertrag (bis 25 m, Gütersloh): 43,50 € netto je Einsatz.
-Alle Preise netto zzgl. 19 % MwSt. (Preisliste vom 24.11.2026). [OFFEN: Kleinunternehmerregelung § 19 UStG mit Steuerberater klären.]
-
 Zahlweise: {{5 Monatsraten Nov–März zu je … € netto}} oder {{einmalig zum 15.11.}} [OFFEN: Standard festlegen].
-Der Preis ist eine Pauschale. Er gilt unabhängig davon, wie oft es schneit, weil wir die ganze
-Saison über einsatzbereit sind.
+Die Saisonpauschale gilt unabhängig davon, wie oft es schneit, weil wir die ganze Saison über einsatzbereit sind.
+
+Einzeleinsatz ohne Vertrag (bis 25 m, Gütersloh): 43,50 € netto je Einsatz.
+Alle Preise netto zzgl. 19 % MwSt. (Preisliste, Stand 25.11.2026). Jede Rechnung nennt Nettobetrag, USt. und
+Bruttobetrag getrennt. [OFFEN: Kleinunternehmerregelung § 19 UStG mit Steuerberater klären.]
 
 ### 3. Leistungsumfang und Einsatzzeiten
 - **Auslöser:** Schneefall, Eisglätte oder Reifglätte. Bei vorhergesagter Glätte streuen wir vorbeugend.
@@ -80,7 +98,8 @@ für die vereinbarten Flächen.*
 ### 5. Vertragsbedingungen
 - **Angebot gültig bis:** {{Datum}} [OFFEN: Vorschlag 14 Tage, weil die Saison läuft]
 - **Laufzeit:** eine Saison, {{01.11.2026}} bis {{31.03.2027}}. Bei Abschluss während der Saison gilt
-  der Preis anteilig für die verbleibenden Monate.
+  die Saisonpauschale (Variante 2) anteilig für die verbleibenden Monate. Bei Variante 1 werden nur die
+  tatsächlichen Einsätze ab Vertragsbeginn berechnet.
 - **Verlängerung:** ☐ endet automatisch ☐ verlängert sich um eine Saison, wenn nicht bis
   {{31.07.}} in Textform gekündigt wird [OFFEN: Standard wählen; bei Verbrauchern § 309 Nr. 9 BGB beachten]
 - **Kündigung:** Während der Saison ist nur die außerordentliche Kündigung aus wichtigem Grund möglich.
@@ -89,7 +108,8 @@ für die vereinbarten Flächen.*
   nach Dringlichkeit. Zuerst sichern wir die Hauszugänge.
 
 ### 6. Dokumentation
-Das Einsatzprotokoll ist im Saisonpreis enthalten.
+Das Einsatzprotokoll ist in der Bereitstellung (Variante 1) bzw. im Saisonpreis (Variante 2) enthalten.
+Bei Variante 1 ist es zugleich die Abrechnungsgrundlage für jeden Einsatz.
 Für jeden Einsatz halten wir Datum, Uhrzeit, Wetterlage, Maßnahme, Streumittel und Kürzel fest,
 auf Wunsch mit Zeitstempelfoto. Den Nachweis bekommen Sie monatlich per {{E-Mail}}. Im Schadensfall
 erhalten Sie ihn sofort. Wir bewahren die Unterlagen {{3}} Jahre auf (regelmäßige

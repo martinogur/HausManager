@@ -5,7 +5,7 @@
 > Mit [OFFEN] markierte Punkte muss der Inhaber bestätigen.
 > **Vor Verwendung als Vertragsbestandteil rechtlich prüfen lassen.**
 
-**Preise (Preisliste vom 24.11.2026):** Alle Preise netto zzgl. 19 % MwSt. Abgerechnet wird nach Aufwand
+**Preise (Preisliste, Stand 25.11.2026):** Alle Preise netto zzgl. 19 % MwSt. Abgerechnet wird nach Aufwand
 (Treppenhaus/Etage, laufender Meter Gehweg, m² Grünfläche, Abfuhrtermin), nicht pro Wohneinheit.
 Der Hausverwaltung wird daraus ein fester Monatspreis pro Objekt genannt.
 
@@ -43,14 +43,17 @@ Graffiti oder starker Verschmutzung durch Bauarbeiten oder Umzüge (Abrechnung n
 ---
 
 ## 2. Winterdienst (Saison 01.11.–31.03.)
-Preis: 220 € netto Grundpauschale je Objekt und Saison + 9,50 € je laufender Meter Gehweg/Zuweg,
-inkl. Streugut und Einsatzprotokoll. Beispiel: 25 m ≈ 457,50 € netto je Saison.
-Einzeleinsatz ohne Vertrag: 43,50 € netto.
+Preis (Standard): Bereitstellung 125 € netto je Objekt und Saison (Geräte, Streumittel, Wetterkontrolle,
+Einsatzprotokoll) + je Einsatz: Streueinsatz (Glätte, Schnee bis 3 cm) 25 €, Räumen und Streuen bis 15 cm 53 €,
+jeweils bis 25 m, je weiterer Meter +0,50 € bzw. +1,20 €; über 15 cm Schnee nach Aufwand 53,50 €/h.
+Streugut inklusive, abgerechnet laut Einsatzprotokoll.
+Option Saisonpauschale (alle Einsätze inklusive): 220 € je Objekt + 9,50 € je laufender Meter Gehweg/Zuweg.
+Beispiel 25 m: 457,50 € netto je Saison. Einzeleinsatz ohne Vertrag: 43,50 € netto.
 
 | Leistung | Intervall |
 |---|---|
 | Einsatzbereitschaft, Wetterbeobachtung (DWD-Warnungen) | täglich in der Saison |
-| Kontrollgang bei Glättegefahr | morgens vor Beginn der Räumzeit |
+| Kontrollgang bei Glättegefahr (in der Bereitstellung enthalten) | morgens vor Beginn der Räumzeit |
 | Gehweg vor dem Grundstück räumen und streuen | bei Schnee / Glätte, werktags bis {{7:00}}, So/Feiertag bis {{9:00}} Uhr [OFFEN: lt. Satzung] |
 | Hauszugänge, Wege zu Mülltonnen und Fahrradraum räumen und streuen | wie oben |
 | Nachräumen / Nachstreuen | so oft wie nötig bis {{20:00}} Uhr |
@@ -65,14 +68,16 @@ Parkplätze und Zufahrten (optional), Flächen außerhalb des Lageplans, Frühja
 
 ## 3. Gartenpflege (Jahresvertrag)
 Preis nach Fläche (netto): 13,50 € je Einsatz + Rasen mähen 0,14 €/m² je Mahd, Beete/Pflaster 0,45 €/m²,
-Hecke 1,78 € je lfd. Meter und Schnitt, Laub 0,05 €/m² je Einsatz, Grünschnitt-Entsorgung 0,11 €/m² Grünfläche
-und Jahr. Als Jahrespauschale meist 0,30–0,40 € je m² Grünfläche und Monat, ganzjährig in 12 Raten.
+Hecke bis 1,5 m Höhe 1,78 € je lfd. Meter und Schnitt (höhere Hecken nach Aufwand: 53,50 €/h + 15 € Entsorgung
+je Schnitt), Laub 0,05 €/m² je Einsatz, Grünschnitt-Entsorgung 0,11 €/m² Grünfläche und Jahr. Abrechnung als
+Jahrespreis, ganzjährig in 12 Raten. **Richtwert, Angebot nach Besichtigung:** meist 0,30–0,40 € je m² Grünfläche
+und Monat (kein Festpreis) [OFFEN: Inhaber entscheidet, ob der Richtwert genannt wird].
 
 | Leistung | Intervall |
 |---|---|
 | Rasen mähen inkl. Schnittgut aufnehmen | April–Oktober {{14-täglich}} [OFFEN] |
 | Rasenkanten schneiden | monatlich in der Saison |
-| Hecken schneiden (bis {{2,5}} m Höhe) | 2× jährlich (Juni, September) |
+| Hecken schneiden (bis 1,5 m Höhe zum m-Preis, darüber nach Aufwand; Arbeitshöhe bis {{3}} m) | 2× jährlich (Juni nur schonender Formschnitt, September) |
 | Sträucher / Beete: Unkraut, Pflegeschnitt | monatlich in der Saison |
 | Wege und Pflaster: Unkraut entfernen (mechanisch, ohne Herbizide) | monatlich in der Saison |
 | Laub entfernen | Oktober–November {{2–4}} Einsätze |

@@ -1,6 +1,6 @@
 # Preisrechner – Hausmeister Helden
 
-> Grundlage: Preisliste vom 24.11.2026, freigegeben vom Inhaber (siehe `firma/profil.md`, Abschnitt „Preise“,
+> Grundlage: Preisliste `portal/app/vertrieb/preisliste.json`, Stand 25.11.2026, freigegeben vom Inhaber (siehe `firma/profil.md`, Abschnitt „Preise“,
 > und `preiskalkulation.md`). **Alle Preise netto zzgl. 19 % MwSt.**
 > Abgerechnet wird nach Aufwand (Treppenhaus/Etage, laufender Meter Gehweg, m² Grünfläche, Abfuhrtermin),
 > nicht pro Wohneinheit. Der Hausverwaltung nennen wir daraus einen festen Monatspreis pro Objekt.
@@ -26,8 +26,9 @@
 | Treppenhausreinigung | 12 € je Treppenhaus und Reinigung + 8 € je Etage, Aufzug + 4,45 € | (Treppenhäuser × (12 € + Etagen × 8 €) + Aufzüge × 4,45 €) × Reinigungen pro Monat (wöchentlich 52/12 = 4,33; 14-täglich 26/12 = 2,17) |
 | … 14-täglich | + 15 % je Reinigung | Preis je Reinigung × 1,15 |
 | Mülltonnen-Service | 6,50 € je Abfuhrtermin + 1,34 € je Leerung, Müllplatz kehren 4,45 €/Woche | Termine × 6,50 € + Leerungen × 1,34 € + 4,45 € × 4,33 |
-| Gartenpflege | 13,50 € je Einsatz + Rasen 0,14 €/m²/Mahd, Beet 0,45 €/m², Hecke 1,78 €/m, Laub 0,05 €/m², Grünschnitt 0,11 €/m²/Jahr | Jahressumme / 12 (Annahme: 18 Mähgänge, 7 Beetgänge, 2 Heckenschnitte, 3 Laub-Einsätze; Faustregel 0,30–0,40 € je m² Grünfläche und Monat) |
-| Winterdienst (Saison Nov–März) | 220 € Grundpauschale je Objekt + 9,50 € je lfd. Meter, inkl. Streugut und Einsatzprotokoll | Saison = 220 € + Meter × 9,50 €; zahlbar in 5 Raten (Nov–März) oder verteilt auf 12 Monate |
+| Gartenpflege | 13,50 € je Einsatz + Rasen 0,14 €/m²/Mahd, Beet 0,45 €/m², Hecke bis 1,5 m Höhe 1,78 €/m je Schnitt (höher: nach Aufwand 53,50 €/h + 15 € Entsorgung je Schnitt), Laub 0,05 €/m², Grünschnitt 0,11 €/m²/Jahr | Jahressumme / 12 (Annahme: 18 Mähgänge, 7 Beetgänge, 2 Heckenschnitte, 3 Laub-Einsätze). Faustregel 0,30–0,40 € je m² Grünfläche und Monat = **Richtwert, Angebot nach Besichtigung**, kein Festpreis [OFFEN: Inhaber entscheidet] |
+| Winterdienst **Standard** (Saison Nov–März) | Bereitstellung 125 € je Objekt und Saison; Streueinsatz (bis 3 cm) 25 €, Räumen + Streuen (bis 15 cm) 53 € je Einsatz bis 25 m, je weiterer Meter +0,50 € bzw. +1,20 €; über 15 cm 53,50 €/h | 125 € + Einsätze laut Einsatzprotokoll; Streueinsatz = 25 € + max(0; Meter − 25) × 0,50 €, Räumeinsatz = 53 € + max(0; Meter − 25) × 1,20 € |
+| Winterdienst **Option Saisonpauschale** | 220 € Grundpauschale je Objekt + 9,50 € je lfd. Meter, alle Einsätze inkl. Streugut und Einsatzprotokoll | Saison = 220 € + Meter × 9,50 €; zahlbar in 5 Raten (Nov–März) oder verteilt auf 12 Monate |
 | Winterdienst Einzeleinsatz ohne Vertrag | 43,50 € | je Einsatz |
 | Sichtkontrolle bei jedem Einsatz | inklusive | 0 € |
 | Objektkontrolle mit Fotoprotokoll (eigener Termin) | 27 € | je Begehung |
@@ -51,13 +52,19 @@ Objektdaten wie in `preiskalkulation.md` (Beispiel „MFH 6 WE“): 25 m Gehweg,
 | **Monatspauschale ganzjährig netto** | | **321,85 €** |
 
 **Winterdienst (eigener Saisonvertrag)**
+
+Standard (25 m): Bereitstellung 125,00 € je Saison, dazu je Streueinsatz 25,00 € und je Räumeinsatz 53,00 € netto,
+abgerechnet laut Einsatzprotokoll. Die Saisonsumme hängt vom Winter ab und ist deshalb nicht in der Monatspauschale enthalten.
+
+Option Saisonpauschale (alle Einsätze inklusive):
+
 | Position | Rechnung | Betrag netto |
 |---|---|---|
 | Saisonpreis 01.11.–31.03. | 220 € + 25 m × 9,50 € | 457,50 € |
 | als 5 Monatsraten (Nov–März) | 457,50 € / 5 | 91,50 € / Monat |
 | alternativ verteilt auf 12 Monate | 457,50 € / 12 | 38,13 € / Monat |
 
-**Alles zusammen, Winterdienst auf 12 Monate verteilt**
+**Alles zusammen, mit Option Saisonpauschale auf 12 Monate verteilt**
 | | Betrag |
 |---|---|
 | Gesamt pro Monat netto | **359,98 €** (rund 360 €) |
@@ -73,7 +80,7 @@ Objektdaten wie in `preiskalkulation.md` (Beispiel „MFH 6 WE“): 25 m Gehweg,
 | Kleinreparatur 45 Min. in Gütersloh: 3 × 13,50 € + 14,50 € Anfahrt (einmalig) | 55,00 € | 65,45 € |
 
 ### Weitere Richtwerte aus der Preiskalkulation (Monat netto, alle Bausteine, Winterdienst verteilt)
-| Objekt | Empfehlung netto |
+| Objekt | Empfehlung netto (Winterdienst als Option Saisonpauschale) |
 |---|---|
 | Wohnanlage 12 WE (1 Treppenhaus × 4 Etagen, 45 m Gehweg) | ca. 471 € |
 | Anlage 24 WE (2 Treppenhäuser × 4 Etagen, 90 m Gehweg) | ca. 799 € |
@@ -85,7 +92,7 @@ Objektdaten wie in `preiskalkulation.md` (Beispiel „MFH 6 WE“): 25 m Gehweg,
 - **Kleinreparaturen** nie in die Pauschale packen, sondern nach Aufwand getrennt abrechnen.
 - **Mülltonnen:** Der Preis setzt voraus, dass ein Weg (raus oder rein) mit einem anderen Termin am Objekt
   zusammenfällt. Sonst nach der Besichtigung anpassen.
-- **Winterdienst:** Der Preis rechnet mit rund 20 Einsätzen pro Saison. Nur so viele Objekte annehmen, wie
+- **Winterdienst:** Standard ist Bereitstellung + Abrechnung je Einsatz (Freigabe 25.11.2026). Die Saisonpauschale rechnet mit rund 20 Einsätzen pro Saison. Nur so viele Objekte annehmen, wie
   vor der Räumzeit zu schaffen sind.
 - **Rabatte:** Kein Treue- oder Mengenrabatt. Ein Einführungsangebot ist nicht freigegeben und wird nicht verwendet.
 - **Kleinunternehmerregelung (§ 19 UStG):** mit dem Steuerberater klären [OFFEN]. Bis dahin gilt: netto zzgl. 19 % MwSt.
