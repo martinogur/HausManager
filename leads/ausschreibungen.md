@@ -66,3 +66,15 @@ Neu geprüft (TED, service.bund.de, Vergabemarktplatz NRW, Gemeinde Herzebrock-C
 | 16.12.2026, 23:59 Uhr | Handwerkskammer OWL zu Bielefeld | „Außenanlagen“ Campus Handwerk: Neubau-Landschaftsbau (Erd-, Kanal-, Pflasterarbeiten) | Bielefeld | **nein**, Bauleistung, keine Pflege | TED 799846-2026, vergabe-westfalen.de/VMPSatellite/notice/CXPWYY3LKS9 |
 | 18.12.2026, 12:00 Uhr | Universität Paderborn | Grün- und Außenanlagenpflege, 48 Monate | Paderborn | **nein**, außerhalb des Umkreises, EU-Verfahren | TED 803377-2026, evergabe.nrw.de/VMPSatellite/notice/CXS0YYPDY5J1PJNP |
 | 07.01.2027 | Stadt Bielefeld (für Studieninstitut Westfalen-Lippe) | Unterhalts- und Ergänzungsreinigung, 2 Objekte | Münster | **nein**, Leistungsort Münster | service.bund.de, vergabe-westfalen.de/VMPSatellite/notice/CXX0YYDDYH0L9RLU |
+
+## Nachtrag 30.11.2026 (lead-finder, Tageslauf)
+Neu geprüft: TED-Such-API für NUTS DEA42 (Kreis Gütersloh), DEA41 (Bielefeld) und DEA47 (Paderborn), Veröffentlichungen ab 15.11.2026, gefiltert auf Reinigung, Winterdienst, Hausmeister, Grün-/Außenanlagen und Gebäude.
+**Ergebnis: Weiterhin keine offene Ausschreibung, die zu uns passt** (Hausmeister, Winterdienst, Treppenhausreinigung oder Grünpflege im Kreis Gütersloh). Regionale Portale unterhalb der EU-Schwelle (Vergabeportal OWL, evergabe.nrw) waren wie bisher nicht ohne Registrierung auswertbar.
+
+| Datum / Frist | Auftraggeber | Inhalt | Ort | Bedeutung für uns | Quelle |
+|---|---|---|---|---|---|
+| Zuschlag veröffentlicht am 30.11.2026 | Landschaftsverband Westfalen-Lippe (LWL) | **Vergeben:** Unterhaltsreinigung LWL-Klinikum Gütersloh mit Einrichtungen in Gütersloh, Hamm und Halle (Westf.). Den Zuschlag hat **Piepenbrock Dienstleistungen GmbH + Co. KG** erhalten. | Gütersloh | **Keine Bewerbung mehr möglich.** Piepenbrock steht als E004 auf der Liste. Möglicher Ansatz: als Subunternehmer für Außenanlagen und Winterdienst am Klinikum fragen. Vorher Inhaber fragen. | TED 830609-2026 |
+| Teilnahmeanträge bis 21.12.2026, 12:00 Uhr | conceptGT GmbH & Co. KG (Stadt Gütersloh) | Generalplanung Neubau Wohnquartier „grünEck“ (8 Mehrfamilienhäuser, bis zu 79 geförderte Wohnungen, Doheermanns Höhe) | Gütersloh | **Nicht für uns** (Planungsleistung). Das Projekt ist aber als Lead L056 aufgenommen, für die spätere Hausmeister-/Grünpflege-Vergabe. | TED 812024-2026 |
+| 27.11.2026 (Zuschlag) | Stadt Bielefeld, Amt für Zentrale Leistungen | Software für Straßenreinigung und Winterdienst (Umweltbetrieb) | Bielefeld | nein, Software | TED 827428-2026 |
+
+Die Fristen aus den früheren Nachträgen gelten unverändert: Universität Bielefeld Baureinigung bis 11.12.2026, Handwerkskammer OWL Außenanlagen bis 16.12.2026, Universität Paderborn Grünpflege bis 18.12.2026, BImA Reinigung bis 21.12.2026, Stadt Gütersloh Sinkkästen bis 14.01.2027. Keine davon empfehle ich.
