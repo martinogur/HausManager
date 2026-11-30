@@ -14,7 +14,7 @@
 
 **Betreff:** Unser Telefonat vom [Datum]: Winterdienst und Außenanlagen im Haus St. Hildegard
 
-[Sehr geehrte/r Frau/Herr … (Einrichtungsleitung, im Telefonat erfragen)]
+[Sehr geehrte/r Frau/Herr … (Einrichtungsleitung, im Telefonat erfragen)],
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
@@ -43,7 +43,7 @@ Wenn Sie keine weiteren E-Mails von uns wünschen, genügt eine kurze Nachricht.
 
 **Betreff:** AW: Winterdienst und Außenanlagen, Terminvorschlag
 
-[Sehr geehrte/r Frau/Herr … (Einrichtungsleitung, im Telefonat erfragen)]
+[Sehr geehrte/r Frau/Herr … (Name aus der Antwort übernehmen)],
 
 vielen Dank für Ihre Rückmeldung auf meinen Brief.
 

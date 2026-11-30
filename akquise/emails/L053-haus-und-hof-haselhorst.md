@@ -18,7 +18,7 @@ Sehr geehrter Herr Haselhorst,
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
-Wie besprochen, das Wichtigste in Kürze: Wir übernehmen Treppenhausreinigung, Winterdienst mit Einsatzprotokoll, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen aus einer Hand. Bei jedem Einsatz ist eine Sichtkontrolle inklusive, Auffälligkeiten melde ich Ihnen, bevor Mieter oder Eigentümer anrufen. Eine Objektkontrolle mit Fotoprotokoll gibt es als eigenen Termin, etwa vor einer Eigentümerversammlung. Ihr fester Ansprechpartner bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden.
+Wie besprochen, das Wichtigste in Kürze: Wir übernehmen Treppenhausreinigung, Winterdienst mit Einsatzprotokoll, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen aus einer Hand. Bei jedem Einsatz ist eine Sichtkontrolle inklusive, Auffälligkeiten melde ich Ihnen direkt. Eine Objektkontrolle mit Fotoprotokoll gibt es als eigenen Termin, etwa vor einer Eigentümerversammlung. Ihr fester Ansprechpartner bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden.
 
 Nennen Sie mir gern ein Objekt im Bielefelder Süden oder Westen: Ich sehe es mir kostenlos an und schicke Ihnen danach ein unverbindliches Angebot nach Aufwand. Passt Ihnen [Termin 1] oder [Termin 2]?
 

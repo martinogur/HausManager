@@ -42,7 +42,7 @@ Bei „Nein, keine Zeit“: „Wann passt es Ihnen besser?“ Termin notieren un
 
 **Unser Nutzen passend zur Antwort (nur, was im Profil steht):**
 - Unzuverlässigkeit: „Bei uns gibt es einen festen Ansprechpartner, mich selbst. Und wir reagieren innerhalb von 24 Stunden.“
-- Mieterbeschwerden: „Wir kontrollieren bei jedem Einsatz das Gebäude mit und melden Mängel, bevor die Mieter anrufen.“
+- Mieterbeschwerden: „Bei jedem Einsatz ist eine Sichtkontrolle inklusive. Auffälligkeiten melde ich Ihnen direkt.“
 - Fehlende Dokumentation: „Bei jedem Einsatz ist eine Sichtkontrolle inklusive, Auffälligkeiten melde ich Ihnen direkt. Wenn Sie es mit Fotos brauchen, etwa vor einer Eigentümerversammlung, mache ich eine Objektkontrolle mit Fotoprotokoll als eigenen Termin. Im Winterdienst steht jeder Einsatz im Einsatzprotokoll.“
 - Winterdienst: „Beim Winterdienst geht es um die Verkehrssicherungspflicht. Mit Einsatzprotokoll haben Sie jeden Einsatz schriftlich. Gern sehe ich mir Ihr Objekt kostenlos an.“
 - Preis: „Unsere Richtpreise stehen offen auf der Webseite, mit Preisrechner. Die Besichtigung ist kostenlos.“
@@ -105,7 +105,7 @@ Ein „Ja“ gilt für diesen Zusammenhang, nicht für Newsletter oder regelmä�
 ---
 
 ## 6. Verabschiedung
-> „Vielen Dank, Frau/Herr …. Bei Fragen erreichen Sie mich jederzeit per Telefon oder WhatsApp unter 05241 3389748. Bis [Termin]!“
+> „Vielen Dank, Frau/Herr …. Bei Fragen erreichen Sie mich Mo–Sa von 7 bis 20 Uhr per Telefon oder WhatsApp unter 05241 3389748. Bis [Termin]!“
 
 ## 7. Nach dem Anruf (2 Minuten)
 - Ergebnis in `akquise/anrufliste.md` eintragen: erreicht / nicht erreicht / Termin / Rückruf / kein Interesse / E-Mail-Einwilligung

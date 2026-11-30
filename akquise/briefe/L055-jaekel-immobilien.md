@@ -28,7 +28,7 @@ zu Ihren Aufgaben als WEG-Verwalter gehört laut Ihrem Leistungskatalog die Übe
 
 Hausmeister Helden aus Gütersloh macht Ihnen die Kontrolle leicht:
 
-- **Winterdienst mit Einsatzprotokoll:** Sie sehen jederzeit, wann geräumt und gestreut wurde.
+- **Winterdienst mit Einsatzprotokoll:** Sie können jederzeit nachweisen, wann geräumt und gestreut wurde.
 - **Sichtkontrolle bei jedem Einsatz inklusive:** Ich melde Ihnen Auffälligkeiten direkt.
 - **Aus einer Hand:** Treppenhausreinigung, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen für Ihre Objekte in Gütersloh, Steinhagen und Werther.
 - **Ein fester Ansprechpartner:** ich als Inhaber, Reaktion innerhalb von 24 Stunden per Telefon und WhatsApp.
