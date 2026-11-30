@@ -58,7 +58,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] ~~**Hopsi wartet auf den Nikolaus**~~ (übersprungen: Thema und Figur schon im Nikolauslied `08`, Wiederholung vermeiden): Stiefel putzen, Nüsse, Mandarine, Apfel (rechtzeitig vor dem 6. Dezember)
 - [x] **Bruno backt Plätzchen**: Mehl, Eier, Teig rühren, ausstechen (Stern, Herz, Mond), Formen wiederholen
 - [x] **Die Tiere auf der Liederwiese**: Tierstimmen (Kuh muh, Hund wau, Katze miau, Ente quak, Schaf mäh)
-- [ ] **Hopsis Adventskalender**: jeden Morgen ein Türchen öffnen, was steckt dahinter? (Stern, Glocke, Plätzchen, Kerze), bis 4 zählen
+- [x] **Hopsis Adventskalender** (als „Brunos Adventskalender“, weil Hopsi schon das Klassiker-Lied vom selben Tag singt): jeden Morgen ein Türchen öffnen, was steckt dahinter? (Stern, Glocke, Plätzchen, Kerze), bis 4 zählen
 - [ ] **Bella packt Geschenke ein**: Karton, Papier, Schleife, ein Geschenk für jeden Freund (Teilen und Freude machen)
 - [ ] **Hopsi zieht sich an**: Unterhemd, Hose, Pulli, Socken, Schuhe, Jacke, Mütze, in der richtigen Reihenfolge
 - [ ] **Bruno hält Winterschlaf**: warum Bären im Winter schlafen, Höhle, Schnee draußen, im Frühling aufwachen (Januar)
@@ -122,7 +122,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was schmeckt süß?** (Erdbeere, Banane, Plätzchen, Trauben)
 - [x] **Wie viele Kerzen?** (Zählen 1 bis 4, Adventskerzen; `anzahl`)
 - [x] **Rate mal! Weihnachten** (Tannenbaum, Glocke, Plätzchen, Nikolaus; Schattenbild)
-- [ ] **Was ist gelb?** (Banane, Sonne, Küken, Biene; Farben)
+- [x] **Was ist gelb?** (Banane, Sonne, Küken, Biene; Farben)
 - [ ] **Wer macht Muh, Mäh und Wau?** (Geräusch raten; Kuh, Schaf, Hund – fehlende Tiere zeichnen)
 - [ ] **Welche Form hat das Plätzchen?** (Stern, Herz, Mond, Kreis; Formen)
 - [ ] **Wie viele Sterne?** (Zählen; `anzahl`)
@@ -168,3 +168,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-11-29 – Wie viele Kerzen? Zählen im Advent mit Bruno Bär (Zählspiel) – `shorts/12_wie_viele_kerzen.json`
 - 2026-11-30 – Leise rieselt der Schnee – Adventslied mit Hopsi Hase (Klassiker-Agent, erstes Lied im 6/8-Takt) – `songs/16_hopsi_hase_leise_rieselt.json`
 - 2026-11-30 – Rate mal! Was gehört zu Weihnachten? Mit Hopsi Hase (Schattenbild) – `shorts/13_rate_mal_weihnachten.json`
+- 2026-11-30 – Brunos Adventskalender – Zählen von 1 bis 4 mit Bruno Bär (Lernlied-Agent) – `songs/17_bruno_baer_adventskalender.json`
+- 2026-11-30 – Was ist gelb? Farben-Rätsel mit Hinweisen mit Bella Biene – `shorts/14_was_ist_gelb.json`

@@ -244,7 +244,9 @@ class ShortSzene:
                 f = BI.schatten(f)
             img.alpha_composite(f, (int(self.gr * 0.09), int(self.gr * 0.1)))
         else:
-            img = BI.bild_sprite(bild, self.gr, d.get("farbe"), t, silhouette=sil)
+            # Die Sonne dreht sich in bild_sprite mit t; im Short nur sanft wiegen, damit das Gesicht aufrecht bleibt
+            tb = math.sin(t * 1.5) * 0.6 if bild == "sonne" else t
+            img = BI.bild_sprite(bild, self.gr, d.get("farbe"), tb, silhouette=sil)
         if not animiert:
             self.cache[key] = img
         return img
