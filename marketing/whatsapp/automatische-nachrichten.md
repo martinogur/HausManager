@@ -1,54 +1,103 @@
-# WhatsApp Business – automatische Nachrichten (Version 1)
+# WhatsApp Business – automatische Nachrichten (Version 2, Winter 2026/27)
+
+> Stand 30.11.2026 (KW 49) · **Entwurf – erst nach Freigabe des Inhabers in der App eintragen.**
+> Preise aus `portal/app/vertrieb/preisliste.json` (Stand 2026-11-25), für Privatkunden **brutto inkl. 19 % MwSt.**,
+> für Firmen/Verwaltungen zusätzlich netto. Bei Preisänderung diese Datei mit anpassen (Agent `preis-waechter`).
+> Annahme: Regelbesteuerung mit 19 % MwSt. – [OFFEN: Kleinunternehmerregelung § 19 UStG? Dann entfällt die MwSt. und alle Bruttopreise hier ändern sich.]
 
 Einrichten in der App: **Einstellungen → Unternehmenstools**.
-Platzhalter in `[eckigen Klammern]` ersetzen.
+Platzhalter in `[eckigen Klammern]` ersetzen, `[OFFEN: …]` vorher mit dem Inhaber klären.
 
 ## 1. Begrüßungsnachricht
 *Unternehmenstools → Begrüßungsnachricht → An alle neuen Kontakte*
 
-> Hallo und willkommen bei **Hausmeister Helden**! 👋
-> Schön, dass Sie sich melden. Damit wir Ihnen schnell helfen können, schicken Sie uns gern:
-> 1️⃣ Was soll gemacht werden? (z. B. Objektbetreuung, Winterdienst, Garten, Reparatur)
-> 2️⃣ Adresse bzw. Ort des Objekts
-> 3️⃣ Ein paar Fotos, falls möglich
-> Wir melden uns innerhalb von 24 Stunden bei Ihnen.
+> Hallo und willkommen bei **Hausmeister Helden** aus Gütersloh! 👋
+> Damit wir Ihnen schnell helfen können, schicken Sie uns gern:
+> 1. Was soll gemacht werden? (z. B. Winterdienst, Treppenhaus, Garten, Reparatur)
+> 2. Adresse bzw. Ort des Objekts
+> 3. Ein paar Fotos, falls möglich
+> Rückmeldung innerhalb von 24 Stunden. Um welche Adresse geht es?
 
 ## 2. Abwesenheitsnachricht
-*Unternehmenstools → Abwesenheitsnachricht → Außerhalb der Geschäftszeiten*
+*Unternehmenstools → Abwesenheitsnachricht → Planen: Außerhalb der Geschäftszeiten*
 
-> Danke für Ihre Nachricht an **Hausmeister Helden**! 🛠️
-> Wir sind gerade nicht im Büro. Unsere Zeiten: Mo–Sa, 7:00–20:00 Uhr.
-> Schreiben Sie uns schon mal, worum es geht, und senden Sie gern Fotos – wir melden uns gleich am nächsten Arbeitstag.
-> Bei einem Notfall (z. B. Wasserschaden): [Notdienst-Nummer].
+> Danke für Ihre Nachricht an **Hausmeister Helden**! ❄️
+> Wir sind Mo–Sa von 7:00–20:00 Uhr für Sie da. Rückmeldung innerhalb von 24 Stunden.
+> Schreiben Sie uns gern schon jetzt, worum es geht, mit Adresse und Fotos.
+> [OFFEN: Notdienst? Falls ja: „Bei Glätte oder einem Notfall an einem von uns betreuten Objekt: [Notdienst-Nummer]“ – sonst Zeile streichen.]
+
+### 2a. Feiertage – nur Entwurf, [OFFEN: Betriebsferien?]
+*Abwesenheitsnachricht → Planen: Benutzerdefinierter Zeitplan (Start/Ende eintragen) – danach wieder auf „Außerhalb der Geschäftszeiten“ stellen.*
+Erst eintragen, wenn der Inhaber festgelegt hat, ob und wann geschlossen ist und wie der Winterdienst an diesen Tagen läuft.
+
+**Weihnachten (Do 24.12. – Sa 26.12.2026):**
+> Frohe Weihnachten von **Hausmeister Helden**! 🎄
+> Vom 24. bis 26.12. ist unser Büro [OFFEN: geschlossen / eingeschränkt erreichbar]. Ab [OFFEN: Datum] sind wir wieder für Sie da, Rückmeldung innerhalb von 24 Stunden.
+> [OFFEN: Winterdienst für Vertragskunden läuft an den Feiertagen wie gewohnt? Nur schreiben, wenn es stimmt.]
+> Worum geht es und an welcher Adresse? Schreiben Sie es gern schon hier rein.
+
+**Jahreswechsel (Do 31.12.2026 – Fr 1.1.2027):**
+> Einen guten Rutsch wünscht **Hausmeister Helden**! 🎆
+> Am 31.12. und 1.1. ist unser Büro [OFFEN: geschlossen / eingeschränkt erreichbar]. Ab [OFFEN: Datum] sind wir wieder für Sie da, Rückmeldung innerhalb von 24 Stunden.
+> [OFFEN: Winterdienst für Vertragskunden wie gewohnt? Nur schreiben, wenn es stimmt.]
+> Schreiben Sie uns gern schon jetzt Adresse und Anliegen.
 
 ## 3. Schnellantworten
-*Unternehmenstools → Schnellantworten → +*
+*Unternehmenstools → Schnellantworten → +* (Kürzel ohne `/` eingeben, im Chat dann `/` tippen)
 
 | Kürzel | Text |
 |---|---|
-| `/angebot` | Gern erstellen wir Ihnen ein kostenloses Angebot! Bitte senden Sie mir: Adresse, Art der Leistung, ungefähre Größe (Treppenhäuser und Etagen, Meter Gehweg, m² Grünfläche) und gewünschten Starttermin. Wir melden uns innerhalb von 24 Stunden bei Ihnen. |
-| `/preis` | Wir rechnen nach Aufwand, nicht pro Wohnung. Beispiele (netto zzgl. 19 % MwSt.): Treppenhaus mit 3 Etagen wöchentlich ab ca. 156 € im Monat, Winterdienst ab 220 € je Saison + 9,50 € je Meter, Kleinreparaturen 53,50 € je Stunde. Damit ich Ihnen einen festen Preis nennen kann: Wie viele Treppenhäuser und Etagen, wie viele Meter Gehweg bzw. m² Grünfläche hat das Objekt, und welche Leistungen wünschen Sie? |
-| `/winter` | Winterdienst ❄️: Wir räumen und streuen zuverlässig nach Ihrer Räum- und Streupflicht, inklusive Streugut und Einsatzprotokoll. Preis: ab 220 € je Saison + 9,50 € je Meter (netto zzgl. 19 % MwSt.). Für welche Adresse und welche Gehweglänge darf ich Ihnen ein Saisonangebot machen? |
-| `/garten` | Gartenpflege 🌿: Rasen mähen, Hecken schneiden, Laub entfernen, Grünschnitt-Entsorgung – einmalig oder als Jahresvertrag. Schicken Sie mir gern ein paar Fotos der Fläche, dann nenne ich Ihnen den Preis. |
-| `/objekt` | Objektbetreuung 🏢: Fester Ansprechpartner, regelmäßige Kontrollgänge, Kleinreparaturen, Treppenhaus, Außenanlagen, Mülltonnen – alles mit Fotodokumentation. Wie viele Objekte betreuen Sie? Gern komme ich zu einer kostenlosen Objektbegehung vorbei. |
-| `/termin` | Perfekt, dann halte ich fest: **[Datum] um [Uhrzeit]** in **[Adresse]**. Wir melden uns kurz vorher. Bei Änderungen einfach hier schreiben. 👍 |
+| `/angebot` | Gern erstellen wir Ihnen ein kostenloses, unverbindliches Angebot. Bitte senden Sie mir: Adresse, gewünschte Leistung, ungefähre Größe (Treppenhäuser und Etagen, Meter Gehweg, m² Grünfläche) und Wunschtermin für den Start. Rückmeldung innerhalb von 24 Stunden. Wie lautet die Adresse des Objekts? |
+| `/preis` | Wir rechnen nach Aufwand, nicht pro Wohnung. Beispiele inkl. 19 % MwSt.: Winterdienst 148,75 € Bereitstellung je Saison + 29,75 € je Streueinsatz, Treppenhaus mit 3 Etagen wöchentlich ca. 185,64 € im Monat, Kleinreparaturen 63,67 € je Stunde, jeweils zzgl. Anfahrt ab 17,26 €. (Für Firmen netto: 125 € + 25 €, ca. 156 €/Monat, 53,50 €/h, Anfahrt ab 14,50 €.) Für einen festen Preis: Welche Leistung brauchen Sie und an welcher Adresse? |
+| `/winter` | Winterdienst ❄️ (Saison Nov–März): Wir räumen und streuen inkl. Streugut und Einsatzprotokoll, Sichtkontrolle bei jedem Einsatz inklusive. Preise inkl. 19 % MwSt.: Bereitstellung 148,75 € je Objekt und Saison, dazu je Einsatz bis 25 m Gehweg: Streuen 29,75 €, Räumen + Streuen (bis 15 cm Schnee) 63,07 €. Sie zahlen also nur, wenn wir wirklich raus müssen. Alternativ Saisonpauschale mit allen Einsätzen: 261,80 € + 11,31 € je Meter. (Firmen netto: 125 € + 25 € bzw. 53 € je Einsatz; Pauschale 220 € + 9,50 €/m.) Für welche Adresse und wie viele Meter Gehweg darf ich Ihnen ein Angebot machen? |
+| `/garten` | Gartenpflege 🌿: Rasen, Hecken, Beete, Laub und Grünschnitt – einmalig oder regelmäßig. Im Winter planen wir gern schon den Rückschnitt und die Saison ab März. Den Preis berechnen wir nach Fläche. Schicken Sie mir ein paar Fotos und die Adresse? |
+| `/objekt` | Objektbetreuung 🏢: Inhaber Martin Ogur als fester Ansprechpartner, Treppenhaus, Winterdienst, Außenanlagen, Mülltonnen und Kleinreparaturen aus einer Hand. Sichtkontrolle bei jedem Einsatz inklusive, Objektkontrolle mit Fotoprotokoll als eigener Termin möglich. Wie viele Objekte betreuen Sie? Gern komme ich zu einer kostenlosen Besichtigung – welcher Termin passt Ihnen? |
+| `/termin` | Danke, dann halte ich fest: **[Datum] um [Uhrzeit]** in **[Adresse]**. Bei Änderungen einfach hier schreiben. Passt das so für Sie? 👍 |
 | `/erinnerung` | Kurze Erinnerung: Morgen, [Datum], kommen wir um ca. [Uhrzeit] zu Ihnen in [Adresse]. Passt das weiterhin? |
-| `/fertig` | Erledigt ✅ Anbei die Fotos der durchgeführten Arbeiten. Wenn etwas nicht passt, sagen Sie bitte direkt Bescheid. Danke für Ihren Auftrag! |
-| `/bewertung` | Vielen Dank, dass Sie uns beauftragt haben! 🙏 Wenn Sie kurz Zeit haben, würden wir uns über Ihre ehrliche Bewertung bei Google freuen: https://www.haus-meister-helden.de/bewertung.html. Das dauert etwa 30 Sekunden. |
-| `/gebiet` | Wir sind in Gütersloh und Umgebung für Sie im Einsatz, u. a. in Rheda-Wiedenbrück, Verl, Harsewinkel und Herzebrock-Clarholz. Wo befindet sich Ihr Objekt? |
-| `/rechnung` | Die Rechnung für [Leistung] haben wir Ihnen per [E-Mail/Post] gesendet. Bei Fragen dazu melden Sie sich gern hier. |
-| `/danke` | Vielen Dank für Ihre Nachricht! Ich kümmere mich darum und melde mich schnellstmöglich bei Ihnen. |
+| `/fertig` | Erledigt ✅ Anbei die Fotos der durchgeführten Arbeiten. Passt alles für Sie, oder sollen wir noch etwas nacharbeiten? |
+| `/bewertung` | Vielen Dank für Ihren Auftrag! Wenn Sie zufrieden waren, freuen wir uns über Ihre ehrliche Bewertung bei Google: [OFFEN: Link https://www.haus-meister-helden.de/bewertung.html erst nach Freigabe der Webseite bzw. direkter Google-Bewertungslink]. Dürfen wir Ihnen den Link auch später noch einmal schicken? |
+| `/rechnung` | Die Rechnung für [Leistung] haben wir Ihnen per [E-Mail/Post] gesendet. Haben Sie dazu noch Fragen? |
+| `/gebiet` | Wir sind in Gütersloh und Umgebung im Einsatz, z. B. in Rheda-Wiedenbrück, Verl, Harsewinkel und Herzebrock-Clarholz. [OFFEN: Umkreis in km bestätigen] In welchem Ort liegt Ihr Objekt? |
+| `/job` | Danke für Ihr Interesse an einer Mitarbeit bei Hausmeister Helden! Wir suchen [OFFEN: aktuelle Stellen bestätigen] Unterstützung im Minijob oder in Teilzeit in Gütersloh und Umgebung. Schreiben Sie mir kurz: Wohnort, ab wann Sie anfangen können und wie viele Stunden pro Woche Sie sich vorstellen. Bitte schicken Sie hier keine Zeugnisse oder Ausweisdaten. Wann passt Ihnen ein kurzes Telefonat? |
+| `/danke` | Vielen Dank für Ihre Nachricht! Ich kümmere mich darum, Rückmeldung innerhalb von 24 Stunden. Gibt es noch Fotos oder Details, die ich vorab wissen sollte? |
 
-## 4. Nachfassen (wenn Kunde nach Angebot nicht antwortet)
-- **Tag 2:** „Hallo [Name], konnten Sie sich unser Angebot schon ansehen? Gern beantworte ich offene Fragen oder passe den Umfang an.“
-- **Tag 7:** „Hallo [Name], kurze Nachfrage zu unserem Angebot für [Adresse]. Soll ich Ihnen einen Termin für den Start reservieren? Unsere Kapazitäten für [Monat] werden gerade knapp.“ *(nur schreiben, wenn es stimmt)*
+## 4. Katalog
+*Unternehmenstools → Katalog → Artikel hinzufügen* (Bild: echtes Foto aus einem Einsatz, kein Stockfoto mit fremden Objekten)
+
+| Titel | Beschreibung | Preis |
+|---|---|---|
+| Winterdienst (Nov–März) | Räumen und Streuen von Gehwegen und Zuwegen inkl. Streugut und Einsatzprotokoll. Sichtkontrolle bei jedem Einsatz inklusive. Bereitstellung je Saison + Abrechnung je Einsatz, Saisonpauschale als Option. | ab 148,75 € je Saison inkl. MwSt. + 29,75 € je Streueinsatz (bis 25 m) |
+| Treppenhausreinigung | Treppenhäuser, Flure und Gemeinschaftsbereiche, wöchentlich oder 14-täglich. Sichtkontrolle bei jedem Einsatz inklusive. | Preis auf Anfrage – kostenlose Besichtigung |
+| Gartenpflege | Rasen mähen, Hecken schneiden, Beete, Laub und Grünschnitt – einmalig oder regelmäßig. | Preis auf Anfrage (nach Fläche) |
+| Kleinreparaturen | Türen, Beleuchtung und kleine Defekte im und am Haus. | 63,67 € je Stunde inkl. MwSt., zzgl. Anfahrt ab 17,26 € |
+| Mülltonnen-Service | Tonnen bereitstellen und zurückstellen, Müllplätze sauber halten. | Preis auf Anfrage |
+| Objektkontrolle mit Fotoprotokoll | Kontrollgang als eigener Termin mit Fotoprotokoll, z. B. bei Leerstand oder nach Sturm. | 32,13 € inkl. MwSt. zzgl. Anfahrt |
+
+Hinweis: Im Katalog kann man nur einen Preis-Wert eintragen. Bei Winterdienst, Kleinreparaturen und Objektkontrolle das Preisfeld leer lassen und den Preis wie oben in die Beschreibung schreiben.
 
 ## 5. Labels
 🟡 Neue Anfrage · 🔵 Angebot gesendet · 🟣 Termin · 🟢 Kunde · 🏢 Verwaltung · 🔁 Nachfassen · ⭐ Bewertung offen
+*Optional für den Winter:* ❄️ Winterdienst-Saison (Objekte mit Winterdienst-Vertrag) · 👷 Bewerbung
 
 ## 6. Unternehmensprofil
-- **Kategorie:** Haushaltsdienste / Dienstleistung
-- **Beschreibung:** Hausmeister Helden – Ihr zuverlässiger Hausmeisterservice in Gütersloh & Umgebung. Treppenhausreinigung, Winterdienst, Gartenpflege, Mülltonnen-Service & Kleinreparaturen für Hausverwaltungen, Eigentümer und Gewerbe. Inhaber Martin Ogur als fester Ansprechpartner, Antwort innerhalb von 24 Stunden, kostenlose Erstbesichtigung. 📲 Jetzt Angebot anfragen!
-- **Geschäftszeiten**, **Adresse**, **Webseite**, **E-Mail** eintragen.
+*Unternehmenstools → Profil*
+- **Kategorie:** Haushaltsdienste (zweite Kategorie, falls angeboten: Dienstleistung / Hausmeisterdienst)
+- **Beschreibung:** Hausmeister Helden – Ihr Hausmeisterservice in Gütersloh & Umgebung. Winterdienst (Nov–März), Treppenhausreinigung, Gartenpflege, Mülltonnen-Service und Kleinreparaturen für Hausverwaltungen, Eigentümer, Gewerbe und Privatkunden. Inhaber Martin Ogur als fester Ansprechpartner, Rückmeldung innerhalb von 24 Stunden, kostenlose Erstbesichtigung.
+- **Geschäftszeiten:** Mo–Sa 7:00–20:00 Uhr, So geschlossen
+- **Adresse:** Auf der Benkert 68, 33330 Gütersloh
+- **Webseite:** https://www.haus-meister-helden.de
+- **E-Mail:** info@haus-meister-helden.de
 
-> Hinweis: Die WhatsApp-Business-**App** automatisiert nur Begrüßung, Abwesenheit und Schnellantworten. Ein echter Chatbot, der rund um die Uhr Fragen beantwortet und Termine bucht, braucht die WhatsApp Business **Platform (API)** über einen Anbieter (monatliche Kosten). Das kann der Agent `whatsapp-business` bei Bedarf vorbereiten.
+## 7. Nachfass-Ablauf (Anfrage oder Angebot ohne Antwort)
+Label 🔁 Nachfassen setzen. Höchstens zwei Nachrichten, danach nicht weiter schreiben.
+- **Tag 2:** „Hallo [Name], konnten Sie sich unser Angebot für [Adresse] schon ansehen? Gern beantworte ich Fragen oder passe den Umfang an. Was ist für Sie noch offen?“
+- **Tag 7:** „Hallo [Name], kurze Nachfrage zu unserem Angebot für [Adresse]. Wenn der Winterdienst noch diese Saison starten soll, besprechen wir gern den Starttermin. Passt Ihnen ein kurzes Telefonat diese Woche?“
+- Bei „kein Interesse“: freundlich bedanken, Label entfernen, nicht weiter nachfassen.
+
+## 8. Regeln
+- Kurz, freundlich, höchstens 1–2 Emojis, jede Nachricht endet mit einer klaren Frage (Adresse, Fotos, Wunschtermin).
+- Keine Kapazitäts- oder Knappheitsversprechen („nur noch 2 Plätze frei“), keine Zusagen zu Einsatzzeiten, die nicht vertraglich geregelt sind.
+- Werbe-Broadcasts (z. B. Winterdienst-Aktion) nur an Kontakte, die ausdrücklich zugestimmt haben; Zustimmung mit Datum notieren.
+- Privatkunden: Preise immer brutto inkl. MwSt. nennen (PAngV); Firmen zusätzlich netto.
+
+> Hinweis: Die WhatsApp-Business-**App** automatisiert nur Begrüßung, Abwesenheit und Schnellantworten. Ein Chatbot, der rund um die Uhr Fragen beantwortet oder Winterdienst-Einsätze meldet, braucht die WhatsApp Business **Platform (API)** über einen Anbieter (z. B. 360dialog, Twilio, MessageBird/Bird). Kosten: Anbietergebühr pro Monat plus Gebühren von Meta je Nachricht bzw. Gespräch; aktuelle Preise vor einer Entscheidung beim Anbieter prüfen. Die bestehende Festnetznummer kann dann nicht gleichzeitig in der App genutzt werden.
