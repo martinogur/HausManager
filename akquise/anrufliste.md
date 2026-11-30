@@ -1,4 +1,4 @@
-# Anrufliste – Hausmeister Helden (Stand 28.11.2026)
+# Anrufliste – Hausmeister Helden (Stand 30.11.2026)
 
 > Reihenfolge: zuerst A-Leads, dann B, dann C. Innerhalb von A nach der Rangfolge im Lead-Finder-Bericht.
 > **Wann:** „sofort“ = Kanal Anruf laut Leadliste, ohne vorherigen Brief. „Tag 7“ = eine Woche nach Versand des Briefs.
@@ -75,9 +75,28 @@ Hinweise zur Ergänzung: Oelde-Leads (L025, L028, L029) Termine möglichst auf e
 
 Hinweise zur Ergänzung: Bei Autohäusern und Hotels **keine Uhrzeit für die Räumung zusagen** (z. B. „vor 7 Uhr“), bis der Inhaber frühe Einsätze bestätigt. Bei Vereinen (L045–L047) kein Verkaufsgespräch, nur Kooperation. Vortrag/Anzeige erst nach Zusage des Inhabers. L050 nur als Ergänzung zu bestehenden Dienstleistern ansprechen.
 
+## Ergänzung 30.11.2026 (L052–L062)
+
+| # | ID | Prio | Firma | Telefon | Ansprechpartner | Wann | Aufhänger (ein Satz) | Ergebnis | E-Mail-Einwilligung |
+|---|---|---|---|---|---|---|---|---|---|
+| 52 | L052 | A | Lia Pflege GmbH, Gütersloh (rund 10 Häuser/WGs im Kreis + Bielefeld-Ummeln) | 05241 7038550 | Anna Funk (Geschäftsführung) | Tag 7 | Ein Ansprechpartner für Winterdienst, Gartenpflege und Kleinreparaturen an allen Ihren Häusern, gern zuerst mit einem Haus als Pilot. | | |
+| 53 | L053 | A | Haus und Hof – Haselhorst Immoservice, Bielefeld-Gellershagen | 0521 5237283 | Jens Haselhorst (Inhaber) | Tag 7 | Bei rund 150 Objekten sind wir Ihre Augen vor Ort: Sichtkontrolle bei jedem Einsatz, Fotoprotokoll als eigener Termin. Welche Objekte liegen im Bielefelder Süden oder Westen? | | |
+| 54 | L057 | B | AWO OWL – Seniorenzentren Rosenhöhe (Brackwede) + Frieda-Nadig-Haus (Sennestadt) | 0521 4476-0 (Rosenhöhe), 05205 16-0 (Frieda-Nadig-Haus) | Lilija Schwabauer (Einrichtungsleitung Rosenhöhe) | **sofort** (vor dem Brief) | Wer ist bei Ihnen für Winterdienst und Außenanlagen der beiden Häuser zuständig, das Haus selbst oder der Bezirksverband? | | |
+| 55 | L060 | B | ArteCare – Pflegezentrum Harsewinkler Höfe, Harsewinkel | 05247 40440 | Birgit Vogelsang (Einrichtungsleitung) | **sofort** (vor dem Brief) | Wer kümmert sich bei Ihnen um Winterdienst, Müllplatz und Grünflächen, Sie vor Ort oder die ArteCare-Zentrale? | | |
+| 56 | L054 | B | Agopark Verwaltungs- und Betriebsgesellschaft mbH, Bielefeld-Brackwede | 0521 2383650 | Harald Sniehotta (Geschäftsführer) | Tag 7 | Sie versprechen feste Ansprechpartner und kurze Wege, genau so arbeitet unser inhabergeführter Hausmeisterbetrieb. | | |
+| 57 | L055 | B | Jäkel Immobilien e.K., Bielefeld-Senne (+ Büro Halle) | 0521 93846974 | Lars Jäkel (Inhaber) | Tag 7 | Sie überwachen die Vertragspartner Ihrer WEG, wir liefern Einsatzprotokoll und Sichtkontrolle, damit das leicht geht. | | |
+| 58 | L056 | B | conceptGT GmbH & Co. KG, Gütersloh | 05241 822903 | Albrecht Pförtner, besser: Vergabestelle / Immobilienmanagement erfragen | Tag 7 | Wer ist für Vergaben von Hausmeister-, Grünpflege- und Winterdienstleistungen zuständig, und welche Unterlagen brauchen Sie für die Bieterliste? (sachlich, kein Verkaufsgespräch) | | |
+| 59 | L058 | B | Caritas Seniorenheime – Haus St. Hildegard, Harsewinkel | 05247 9247-0 | Einrichtungsleitung (Name erfragen) | Tag 7 | Sichere Wege für Bewohner, Tagesgäste und Besucher: Wer entscheidet über Winterdienst und Außenanlagen, das Haus oder der Träger in Freckenhorst? | | |
+| 60 | L059 | B | CWW Paderborn – Seniorencentrum St. Johannes, Schloß Holte-Stukenbrock | 05207 917335 | Hausleitung (Name erfragen) | Tag 7 | Viele Wege zwischen Ihren Gebäuden am Pastorat: Wer entscheidet über Winterdienst und Außenanlagen, Sie vor Ort oder Paderborn? | | |
+| 61 | L062 | C | VKA – St. Josef Herzebrock-Clarholz | 05245 8418-0 | Hausleitung (Name erfragen) | **sofort** (vor dem Brief) | Nicht als Ersatz für Ihre VKA Service gGmbH, sondern nach Absprache als Ergänzung bei Schnee und Laub: Wer entscheidet das? | | |
+| 62 | L061 | C | Ev. Altenheim St. Jacobistift, Werther | 05203 901-0 | Iris Schwetje (Einrichtungsleitung) | Tag 7 | Winterdienst und Gartenpflege aus der Nähe: Entscheiden Sie das vor Ort oder die Verwaltung in Berlin? | | |
+
+Hinweise zur Ergänzung: Bei Pflege- und Seniorenhäusern zuerst die **Zuständigkeit** klären (Haus, Träger oder eigene Service-Gesellschaft) und klären, ob der Betreiber oder der Gebäudeeigentümer die Außenanlagen vergibt. **Keine Uhrzeit für die Räumung zusagen** und keine Vertretung bei Spitzen fest zusagen, bis der Inhaber Kapazität und frühe Einsätze bestätigt. L056 (conceptGT) ist ein öffentliches Unternehmen: nur Bieterliste und Unterlagen erfragen, keine Preise, kein Angebot außerhalb des Vergabeverfahrens. Bielefeld-Leads (L053, L054, L055, L057) möglichst auf einen Besichtigungstag legen.
+
 ## Heute möglich (ohne vorherigen Brief)
 Reihenfolge: L009 → L010 → L011 → L036 → L017 → L018 (L018 nur, wenn der Inhaber Kooperationen will).
 Neu 28.11.: L044 → L050 → L051 (Zuständigkeit bzw. Bestand klären, danach Brief anpassen und versenden). Hotels und Autohäuser sind meist auch samstags erreichbar.
+Neu 30.11.: L057 → L060 → L062 (Zuständigkeit Außenanlagen klären, danach Brief anpassen und versenden). Pflegeeinrichtungen am besten vormittags nach der Übergabe anrufen, nicht zu den Mahlzeiten.
 
 ## Tag-7-Anrufe
 Beginnen eine Woche nach dem tatsächlichen Versand der Briefe (Versanddatum trägt der Inhaber ein). Reihenfolge wie oben.

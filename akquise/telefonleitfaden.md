@@ -1,4 +1,4 @@
-# Telefonleitfaden – Hausmeister Helden (Version 1, 24.11.2026)
+# Telefonleitfaden – Hausmeister Helden (Version 2, 30.11.2026)
 
 > Für Martin Ogur. B2B-Anrufe sind bei mutmaßlichem Interesse erlaubt (§ 7 Abs. 2 Nr. 1 UWG).
 > Der Leitfaden ist ein Gerüst und kein Skript zum Ablesen. Natürlich sprechen und vor allem zuhören.
@@ -43,7 +43,7 @@ Bei „Nein, keine Zeit“: „Wann passt es Ihnen besser?“ Termin notieren un
 **Unser Nutzen passend zur Antwort (nur, was im Profil steht):**
 - Unzuverlässigkeit: „Bei uns gibt es einen festen Ansprechpartner, mich selbst. Und wir reagieren innerhalb von 24 Stunden.“
 - Mieterbeschwerden: „Wir kontrollieren bei jedem Einsatz das Gebäude mit und melden Mängel, bevor die Mieter anrufen.“
-- Fehlende Dokumentation: „Die Gebäudekontrolle mit Protokoll ist bei jeder Leistung kostenlos dabei. Sie haben alles schriftlich.“
+- Fehlende Dokumentation: „Bei jedem Einsatz ist eine Sichtkontrolle inklusive, Auffälligkeiten melde ich Ihnen direkt. Wenn Sie es mit Fotos brauchen, etwa vor einer Eigentümerversammlung, mache ich eine Objektkontrolle mit Fotoprotokoll als eigenen Termin. Im Winterdienst steht jeder Einsatz im Einsatzprotokoll.“
 - Winterdienst: „Beim Winterdienst geht es um die Verkehrssicherungspflicht. Mit Einsatzprotokoll haben Sie jeden Einsatz schriftlich. Gern sehe ich mir Ihr Objekt kostenlos an.“
 - Preis: „Unsere Richtpreise stehen offen auf der Webseite, mit Preisrechner. Die Besichtigung ist kostenlos.“
 
@@ -56,7 +56,7 @@ Bei „Nein, keine Zeit“: „Wann passt es Ihnen besser?“ Termin notieren un
 Bei Genossenschaften und Firmen mit eigenen Hausmeistern (L001, L018, L020): „Wir wollen Ihre Leute nicht ersetzen, sondern einspringen, wenn es eng wird.“
 
 **„Das ist uns zu teuer.“ / „Was kostet das?“**
-> „Verständlich. Wir rechnen nach Aufwand, nicht pauschal pro Wohnung. Ein Treppenhaus mit 3 Etagen kostet wöchentlich zum Beispiel ab ca. 156 € netto im Monat, Winterdienst ab 220 € je Saison plus 9,50 € je Meter, inklusive Einsatzprotokoll. Sie bekommen einen festen Monatspreis pro Objekt, aufgeteilt nach Betriebskostenarten. Was genau es bei Ihrem Objekt kostet, kann ich erst nach der kostenlosen Besichtigung seriös sagen. Wann passt es Ihnen?“
+> „Verständlich. Wir rechnen nach Aufwand, nicht pauschal pro Wohnung. Beim Winterdienst zum Beispiel: 125 € Bereitstellung je Objekt und Saison, dazu 25 € je Streueinsatz bis 25 m, netto zzgl. MwSt., mit Einsatzprotokoll. Auf Wunsch gibt es auch eine Saisonpauschale. Sie bekommen ein Angebot je Objekt, aufgeteilt nach Betriebskostenarten. Was genau es bei Ihrem Objekt kostet, kann ich erst nach der kostenlosen Besichtigung seriös sagen. Wann passt es Ihnen?“
 Keine Rabatte oder Sonderpreise am Telefon zusagen.
 
 **„Schicken Sie mir was per Mail.“**
@@ -111,6 +111,21 @@ Ein „Ja“ gilt für diesen Zusammenhang, nicht für Newsletter oder regelmä�
 - Ergebnis in `akquise/anrufliste.md` eintragen: erreicht / nicht erreicht / Termin / Rückruf / kein Interesse / E-Mail-Einwilligung
 - Nicht erreicht: höchstens 3 Versuche an verschiedenen Tagen und zu verschiedenen Uhrzeiten, danach Brief bzw. Postkarte
 - Den Status in `leads/leads.csv` ändert der Inhaber (z. B. `angeschrieben`, `termin`, `kein_bedarf`)
+
+---
+
+## Sonderfälle (neu in Version 2)
+
+**Pflege- und Seniorenhäuser (z. B. L035, L036, L052, L057–L062):**
+- Zuerst die Zuständigkeit klären: „Wer entscheidet bei Ihnen über Winterdienst und Außenanlagen, das Haus, der Träger oder eine eigene Service-Gesellschaft?“ Und: „Vergibt das der Betreiber oder der Eigentümer des Gebäudes?“
+- Nutzen: Verkehrssicherung im Winter für Bewohner, Angehörige, Besucher und Lieferanten, Gartenpflege, Kleinreparaturen. Keine Treppenhausreinigung anbieten, keine Pflege- oder Innenreinigungsthemen.
+- Keine Uhrzeit für die Räumung zusagen und keine Vertretung bei Spitzen fest zusagen, bis Martin Ogur Kapazität und frühe Einsätze bestätigt hat.
+- Gibt es eigene Haustechnik: „Ich möchte Ihre Leute nicht ersetzen. Nach Absprache unterstütze ich in Spitzenzeiten, etwa bei Schnee oder Laub.“
+
+**Öffentliche Unternehmen (z. B. L056 conceptGT):**
+- Sachlich bleiben, kein Verkaufsgespräch. Ziel: Aufnahme in die Bieterliste und Information über künftige Vergaben.
+- Fragen: „Wer ist für Vergaben von Hausmeister-, Grünpflege- und Winterdienstleistungen zuständig? Welche Unterlagen brauchen Sie? Wo machen Sie Vergaben bekannt?“
+- Keine Preise nennen und kein Angebot außerhalb des Vergabeverfahrens. Nachweise (Betriebshaftpflicht, Gewerbeanmeldung) erst zusagen, wenn sie vorliegen.
 
 ---
 
