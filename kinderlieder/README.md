@@ -74,7 +74,7 @@ Bitte Claude: *„Schreib ein neues Lied für den Kinderlieder-Generator über �
 
 - **Zeilen:** 7 Silben sind ideal (Melodie-Grundmaß), 5 bis 9 gehen auch (höchstens 15). Paarreime.
 - **Bilder** (`bild`): `blume`, `erdbeere`, `feuerwehr`, `sonne`, `banane`, `kueken`, `himmel`, `meer`, `fisch`,
-  `wecker`, `zahnbuerste`, `zahnpasta`, `zaehneputzen` (animiert), `mond`, `bett`, `sterne`, `moehre`, `haende`, `wasserhahn`, `seife`, `handtuch`, `regenbogen`, `blatt`, `frosch`, `traube`, `pflaume`, `kreis`, `dreieck`, `viereck`, `stern`, `formen`, `ball`, `partyhut`, `pizza`, `fenster`, `geschenk`, `kuscheltier` (Schäfchen), `schaf`, `lampe` (Nachtlicht), `buch`, `nikolaus`, `teller` (Nikolausteller), `herz`, `schneeflocke`, `schneemann`, `muetze`, `schal`, `mehl`, `ei`, `schuessel`, `teig`, `ofen`, `plaetzchen`, `schlitten`, `glocke`, `kerze`, `tuer`, `ente`, `tannenbaum`, `kuh`, `hund`, `katze`, `stiefel` (animiert)
+  `wecker`, `zahnbuerste`, `zahnpasta`, `zaehneputzen` (animiert), `mond`, `bett`, `sterne`, `moehre`, `haende`, `wasserhahn`, `seife`, `handtuch`, `regenbogen`, `blatt`, `frosch`, `traube`, `pflaume`, `kreis`, `dreieck`, `viereck`, `stern`, `formen`, `ball`, `partyhut`, `pizza`, `fenster`, `geschenk`, `kuscheltier` (Schäfchen), `schaf`, `lampe` (Nachtlicht), `buch`, `nikolaus`, `teller` (Nikolausteller), `herz`, `schneeflocke`, `schneemann`, `muetze`, `schal`, `mehl`, `ei`, `schuessel`, `teig`, `ofen`, `plaetzchen`, `schlitten`, `glocke`, `kerze`, `tuer`, `ente`, `tannenbaum`, `kuh`, `hund`, `katze`, `stiefel` (animiert), `see` (zugefrorener See, animiert)
 - **Teil-Optionen:**
   - `"zahlen": true` (für einen Teil oder eine einzelne Zeile): Jedes gesungene Zahlwort (eins … zwölf, null) erscheint groß mit genau so vielen Möhren. Mit `"zaehlobjekt": "punkt"` werden stattdessen Punkte gezeigt, mit `"schaf"` Schäfchen, mit einem anderen Bildnamen (z. B. `"schneeflocke"`) dieses Bild.
   - `"nacht": true`: Nachthimmel mit Mond und Sternen. Geht auch bei Sprechteilen (`{"sprich": "…", "nacht": true}`);
@@ -89,7 +89,7 @@ Bitte Claude: *„Schreib ein neues Lied für den Kinderlieder-Generator über �
   - `"zwischenspiele": false` (oberste Ebene): keine automatischen Zwischenspiele vor Strophen (für Klassiker, die
     ohne Pause durchgesungen werden). Bei Melodien mit Rhythmus sind auch halbe Achtel (Sechzehntel, `0.5`) und erhöhte
     Stufen (`3.5` = ♯4) möglich.
-  - `"takt": 3` (oberste Ebene): 3/4-Takt (Walzer-Begleitung), eine Liedzeile = 2 Takte. `"auftakt": 2`: Auftakt in Achteln
+  - `"takt": 3` (oberste Ebene): 3/4-Takt (Walzer-Begleitung), eine Liedzeile = 2 Takte. `"takt": "6/8"`: wiegender 6/8-Takt (Bass auf 1 und 4), eine Liedzeile = 2 Takte = 12 Achtel. `"auftakt": 2`: Auftakt in Achteln
     (die erste Silbe jeder Zeile beginnt so viel vor dem Taktstrich). Standard: 4/4 ohne Auftakt.
 - **Effekte** (`effekt`): `tatue`, `piep`, `boing`, `schrubb`, `glitzer`, `klingel`, `gaehn`, `summ`, `plopp`, `platsch`, `blubb`, `quak`.
   Bei jeder neuen Einblendung ertönt automatisch ein „Plopp“.

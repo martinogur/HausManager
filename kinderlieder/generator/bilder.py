@@ -1400,3 +1400,27 @@ def zahl_sprite(zahl, groesse, farbe, objekt="moehre"):
             y0 = H * (1.05 if reihen == 1 else 0.88) + r * feld * 0.85
             img.alpha_composite(m, (int(x0), int(y0)))
     return img.resize((B, H), Image.LANCZOS)
+
+
+def _see(z, f, t):
+    """Zugefrorener See im Winter: Eisfläche mit Glanz, Schneeufer, Tannen und rieselnde Flocken."""
+    z.ell(50, 34, 50, 22, (225, 240, 252, 255), outline=None)            # Himmel/Horizont-Schimmer
+    for x, h in ((14, 26), (26, 32), (80, 30), (90, 24)):                 # Tannen am Ufer
+        for k in range(3):
+            y = 50 - h + k * h / 3
+            z.poly([(x, y), (x - 6 - k * 2, y + h / 3 + 2), (x + 6 + k * 2, y + h / 3 + 2)], (46, 125, 50, 255))
+        z.poly([(x - 3, 50 - h), (x + 3, 50 - h + 3), (x - 5, 50 - h + 5)], (255, 255, 255, 230), outline=None)
+    z.ell(50, 66, 49, 22, (250, 252, 255, 255))                            # Schneeufer
+    z.ell(50, 66, 40, 15, (179, 229, 252, 255))                            # Eis
+    z.ell(50, 66, 30, 9, (207, 239, 255, 255), outline=None)
+    for k, (x0, y0) in enumerate(((30, 61), (52, 70), (64, 60))):          # Glanzstreifen auf dem Eis
+        glanz = 140 + int(100 * max(0.0, math.sin(t * 2 + k * 2)))
+        z.linie([(x0, y0), (x0 + 9, y0 - 2)], (255, 255, 255, glanz), 1.6)
+    for k in range(7):                                                     # leise rieselnder Schnee
+        fy = (k * 13 + t * 9) % 60
+        fx = (k * 29 + 7) % 96 + 2 + math.sin(t * 1.5 + k) * 2
+        z.ell(fx, fy, 1.9, 1.9, (255, 255, 255, 240), outline=(150, 190, 225, 255), breite=1)
+
+
+ZEICHNER["see"] = _see
+ANIMIERT.add("see")

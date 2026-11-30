@@ -272,7 +272,9 @@ class Lied:
     def __init__(self, cfg):
         self.cfg = cfg
         self.tempo = cfg.get("tempo", 100)
-        self.tb = int(cfg.get("takt", 4))              # Schläge pro Takt (4 = 4/4, 3 = 3/4)
+        # Schläge (Viertel) pro Takt: 4 = 4/4, 3 = 3/4; "6/8" = 3 Viertel pro Takt, aber zwei Schwerpunkte (wiegend)
+        self.sechsachtel = cfg.get("takt") == "6/8"
+        self.tb = 3 if self.sechsachtel else int(cfg.get("takt", 4))
         self.zb = 2 * self.tb                          # Schläge pro Liedzeile (2 Takte)
         self.auftakt = cfg.get("auftakt", 0) / 2.0     # Auftakt in Schlägen (Angabe in Achteln)
         self.grund = TONARTEN.get(cfg.get("tonart", "C"), 60)
@@ -512,6 +514,20 @@ def begleitung_midi(lied, pfad):
                 note(3, b + k, 0.9, m + 24, 45)
             for e in range(tb):
                 note(9, b + e, 0.1, 70, 30)
+            continue
+        if lied.sechsachtel:
+            # 6/8 (wiegend): Bass auf 1 und 4, Akkorde auf den Achteln 2-3 und 5-6
+            note(2, b, 1.4, wurzel - 12, 95)
+            note(2, b + 1.5, 1.4, wurzel - 12 + 7, 80)
+            for k in (0.5, 1.0, 2.0, 2.5):
+                for m in akk:
+                    note(1, b + k, 0.4, m, 58)
+            for m in akk:
+                note(1, b, 1.4, m, 46)
+            note(9, b, 0.2, 36, 80)
+            note(9, b + 1.5, 0.2, 36, 62)
+            for e in range(6):
+                note(9, b + e / 2, 0.1, 70 if art == "intro" else 42, 44 if e % 3 == 0 else 28)
             continue
         if tb == 3:
             # Walzer: Bass auf 1, Akkorde auf 2 und 3, Schlagzeug leicht

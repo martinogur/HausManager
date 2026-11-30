@@ -26,7 +26,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] ~~**Morgen kommt der Weihnachtsmann**~~ (übersprungen: Originaltext nennt Gewehr, Säbel und „Kriegesheer“; entschärfte Fassungen evtl. noch geschützt) (alle drei) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich (französisch)
 - [x] **Kling, Glöckchen, klingelingeling** (Bella) – Text Karl Enslin (†1875), Melodie volkstümlich
 - [x] **O Tannenbaum** (Bruno) – Text Ernst Anschütz (†1861), Melodie volkstümlich
-- [ ] **Leise rieselt der Schnee** (Hopsi, Advent) – Text und Melodie Eduard Ebel (†1905), veröffentlicht 1895
+- [x] **Leise rieselt der Schnee** (Hopsi, Advent) – Text und Melodie Eduard Ebel (†1905), veröffentlicht 1895
 - [ ] **Alle Jahre wieder** (Bella, Advent) – Text Wilhelm Hey (†1854), Melodie Friedrich Silcher (†1860)
 - [ ] **Weißt du, wie viel Sternlein stehen** (Bruno, Gute Nacht) – Text Wilhelm Hey (†1854), Melodie volkstümlich
 - [ ] **Ihr Kinderlein, kommet** (Hopsi, vor Weihnachten) – Text Christoph von Schmid (†1854), Melodie Johann Abraham Peter Schulz (†1800)
@@ -121,7 +121,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wer bin ich? Die Liederwiese-Freunde** (Bella, Bruno, Hopsi, Mimi Katze, Fritz Frosch)
 - [x] **Was schmeckt süß?** (Erdbeere, Banane, Plätzchen, Trauben)
 - [x] **Wie viele Kerzen?** (Zählen 1 bis 4, Adventskerzen; `anzahl`)
-- [ ] **Rate mal! Weihnachten** (Glocke, Kerze, Geschenk, Stern, Plätzchen; Schattenbild)
+- [x] **Rate mal! Weihnachten** (Tannenbaum, Glocke, Plätzchen, Nikolaus; Schattenbild)
 - [ ] **Was ist gelb?** (Banane, Sonne, Küken, Biene; Farben)
 - [ ] **Wer macht Muh, Mäh und Wau?** (Geräusch raten; Kuh, Schaf, Hund – fehlende Tiere zeichnen)
 - [ ] **Welche Form hat das Plätzchen?** (Stern, Herz, Mond, Kreis; Formen)
@@ -166,3 +166,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-11-29 – Was schmeckt süß? Rate mal mit Bella Biene (Schattenbild) – `shorts/11_was_schmeckt_suess.json`
 - 2026-11-29 – Der Winter-Tanz – Bewegungslied mit Bella Biene (Mitmach-Agent) – `songs/15_bella_biene_wintertanz.json`
 - 2026-11-29 – Wie viele Kerzen? Zählen im Advent mit Bruno Bär (Zählspiel) – `shorts/12_wie_viele_kerzen.json`
+- 2026-11-30 – Leise rieselt der Schnee – Adventslied mit Hopsi Hase (Klassiker-Agent, erstes Lied im 6/8-Takt) – `songs/16_hopsi_hase_leise_rieselt.json`
+- 2026-11-30 – Rate mal! Was gehört zu Weihnachten? Mit Hopsi Hase (Schattenbild) – `shorts/13_rate_mal_weihnachten.json`
