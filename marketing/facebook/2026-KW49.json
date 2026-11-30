@@ -1,6 +1,6 @@
 {
   "woche": "KW 49/2026 – Facebook (Di 01.12. - So 06.12.)",
-  "hinweis": "Facebook-Fassung der Instagram-Grafiken aus marketing/instagram/2026-KW49.json, Ansprache Sie (nur die Folien mit du-Ansprache geändert, Inhalte und Preise identisch). Preise aus portal/app/vertrieb/preisliste.json (Stand 2026-11-25), netto zzgl. 19 % MwSt., brutto für Privatkunden im Beitragstext. Keine konkreten Räumzeiten (Satzung). Allgemeine Infos, kein Rechtsrat. 05-stellen ist nur Entwurf (erst nach Freigabe der Stellenanzeigen). Rendern: python3 marketing/instagram/grafik.py marketing/facebook/2026-KW49.json",
+  "hinweis": "Facebook-Fassung der Instagram-Grafiken aus marketing/instagram/2026-KW49.json, Ansprache Sie (nur die Folien mit du-Ansprache geändert, Inhalte und Preise identisch). Preise aus portal/app/vertrieb/preisliste.json (Stand 2026-11-25), netto zzgl. 19 % MwSt., brutto für Privatkunden im Beitragstext. Keine konkreten Räumzeiten (Satzung). Allgemeine Infos, kein Rechtsrat. 04-stellen-entwurf ist nur Entwurf (erst nach Freigabe der Stellenanzeigen). Rendern: python3 marketing/instagram/grafik.py marketing/facebook/2026-KW49.json",
   "posts": [
     {
       "id": "01-raeumpflicht-check",
@@ -12,7 +12,7 @@
         {"art": "punkt", "nr": "3", "titel": "Wer *macht* es?", "text": "Mieter nur mit wirksamer Regel im Mietvertrag – ein Aushang reicht meist nicht. Oder ein Winterdienst."},
         {"art": "punkt", "nr": "4", "titel": "Wer *kontrolliert*?", "text": "Sie – auch wenn Sie die Aufgabe abgegeben haben. Stichprobenartig prüfen, ob geräumt wurde."},
         {"art": "punkt", "nr": "5", "titel": "Ist es *belegt*?", "text": "Datum, Uhrzeit, Maßnahme: Im Schadensfall zählt der Nachweis."},
-        {"art": "liste", "titel": "So rechnen *wir* ab", "punkte": ["Bereitstellung: 125 € je Objekt und Saison", "Streuen: 25 € je Einsatz", "Räumen + Streuen bis 15 cm: 53 € je Einsatz", "bis 25 m · netto zzgl. 19 % MwSt."]},
+        {"art": "liste", "titel": "So rechnen *wir* ab", "punkte": ["Bereitstellung: 125 € je Objekt und Saison", "Streuen: 25 € je Einsatz", "Räumen + Streuen bis 15 cm: 53 € je Einsatz", "bis 25 m · netto zzgl. 19 % MwSt.", "Privat brutto: 148,75 € · 29,75 € · 63,07 €"]},
         {"art": "cta", "titel": "Lieber *abgeben*?", "text": "Winterdienst von November bis März – mit Einsatzprotokoll."}
       ]
     },
@@ -39,7 +39,7 @@
         {"art": "punkt", "nr": "3", "titel": "*Nässe* an der Tür", "text": "Schnee und Matsch machen Fliesen glatt. Eine Sauberlaufmatte und regelmäßiges Wischen helfen."},
         {"art": "punkt", "nr": "4", "titel": "*Licht* prüfen", "text": "Es wird früh dunkel: Defekte Lampen schnell melden. Bei uns ist die Sichtkontrolle bei jedem Einsatz dabei."},
         {"art": "punkt", "nr": "5", "titel": "*Fester* Rhythmus", "text": "Weihnachtsbesuch kommt? Eine feste Reinigung spart Diskussionen in der Hausgemeinschaft."},
-        {"art": "liste", "titel": "Preis*beispiel*", "punkte": ["1 Treppenhaus, 3 Etagen, wöchentlich", "36 € je Reinigung (12 € + 3 × 8 €)", "≈ 156 € im Monat", "netto zzgl. 19 % MwSt."]},
+        {"art": "liste", "titel": "Preis*beispiel*", "punkte": ["1 Treppenhaus, 3 Etagen, wöchentlich", "36 € je Reinigung (12 € + 3 × 8 €)", "≈ 156 € im Monat", "netto zzgl. 19 % MwSt.", "Privat brutto: 42,84 € · ca. 186 €/Monat"]},
         {"art": "cta", "titel": "Sauber durch den *Advent*", "text": "Treppenhausreinigung in Gütersloh & Umgebung – wöchentlich oder 14-täglich."}
       ]
     },

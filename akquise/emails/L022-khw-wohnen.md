@@ -18,7 +18,7 @@ Sehr geehrte/r [Herr Lippelt / Name],
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
-Wie besprochen, schlage ich ein Pilotobjekt in Gütersloh oder Verl vor. Dort übernehmen wir den Winterdienst mit Einsatzprotokoll, sodass Sie jederzeit nachweisen können, wann geräumt und gestreut wurde. Auf Wunsch kommen Grünpflege, Treppenhausreinigung und Mülltonnen-Service dazu. Sie haben mit mir einen festen Ansprechpartner, der innerhalb von 24 Stunden reagiert. Abgerechnet wird transparent nach Aufwand, z. B. Winterdienst 220 € Grundpauschale je Objekt und Saison plus 9,50 € je laufendem Meter (netto).
+Wie besprochen, schlage ich ein Pilotobjekt in Gütersloh oder Verl vor. Dort übernehmen wir den Winterdienst mit Einsatzprotokoll, sodass Sie jederzeit nachweisen können, wann geräumt und gestreut wurde. Auf Wunsch kommen Grünpflege, Treppenhausreinigung und Mülltonnen-Service dazu. Sie haben mit mir einen festen Ansprechpartner, der innerhalb von 24 Stunden reagiert. Abgerechnet wird transparent nach Aufwand, z. B. Winterdienst 125 € Bereitstellung je Objekt und Saison, dazu 25 € je Streueinsatz bis 25 m Gehweg (netto zzgl. 19 % MwSt.).
 
 Ich sehe mir das Pilotobjekt kostenlos an und schicke Ihnen danach ein unverbindliches Angebot. Passt Ihnen [Termin 1] oder [Termin 2]? Eine kurze Antwort genügt.
 

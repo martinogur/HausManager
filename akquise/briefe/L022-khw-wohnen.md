@@ -31,7 +31,7 @@ Bei so vielen Wegen und Zugängen zählt im Winter jede Stunde. Ist nicht rechtz
 - **Winterdienst mit Einsatzprotokoll:** Sie können jederzeit nachweisen, wann geräumt und gestreut wurde.
 - **Ein fester Ansprechpartner:** ich als Inhaber, Reaktion innerhalb von 24 Stunden per Telefon und WhatsApp.
 - **Aus einer Hand:** Grünpflege, Treppenhausreinigung, Mülltonnen-Service und Kleinreparaturen.
-- **Transparente Preise nach Aufwand:** z. B. Winterdienst 220 € Grundpauschale je Objekt und Saison plus 9,50 € je laufendem Meter, netto.
+- **Transparente Preise nach Aufwand:** z. B. Winterdienst 125 € Bereitstellung je Objekt und Saison, dazu 25 € je Streueinsatz bis 25 m Gehweg (netto zzgl. 19 % MwSt.).
 
 **Mein Vorschlag:** Testen Sie uns an einem Pilotobjekt in Gütersloh oder Verl. Ich sehe mir die Anlage kostenlos an und schicke Ihnen ein unverbindliches Angebot.
 

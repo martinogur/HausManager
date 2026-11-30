@@ -49,7 +49,8 @@
             "Bereitstellung: 125 € je Objekt und Saison",
             "Streuen: 25 € je Einsatz",
             "Räumen + Streuen bis 15 cm: 53 € je Einsatz",
-            "bis 25 m · netto zzgl. 19 % MwSt."
+            "bis 25 m · netto zzgl. 19 % MwSt.",
+            "Privat brutto: 148,75 € · 29,75 € · 63,07 €"
           ]
         },
         {
@@ -205,7 +206,8 @@
             "1 Treppenhaus, 3 Etagen, wöchentlich",
             "36 € je Reinigung (12 € + 3 × 8 €)",
             "≈ 156 € im Monat",
-            "netto zzgl. 19 % MwSt."
+            "netto zzgl. 19 % MwSt.",
+            "Privat brutto: 42,84 € · ≈ 185,64 €/Monat"
           ]
         },
         {
@@ -235,9 +237,9 @@
       "folien": [
         {
           "art": "liste",
-          "titel": "Winterdienst *ab 125 €*",
+          "titel": "Winterdienst-*Preise*",
           "punkte": [
-            "Bereitstellung 125 € je Saison",
+            "Bereitstellung 125 € je Objekt und Saison",
             "Streuen 25 € je Einsatz",
             "Räumen + Streuen 53 € je Einsatz",
             "bis 25 m · netto zzgl. 19 % MwSt.",
