@@ -88,7 +88,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 
 - [x] **Der Winter-Tanz** (Bella): frieren und zittern, Hände reiben, Schneeflocken fangen, Füße stampfen
 - [x] **Wir schmücken den Weihnachtsbaum** (Hopsi): hoch strecken, Kugeln aufhängen, Stern ganz oben, drehen
-- [ ] **Der Schneemann schmilzt** (Bruno): groß und stolz stehen, dann langsam zusammensinken
+- [x] **Der Schneemann schmilzt** (Bruno): groß und stolz stehen, dann langsam zusammensinken
 - [ ] **Die Schlittenfahrt** (Hopsi): hinsetzen, festhalten, in die Kurve lehnen, bremsen, den Berg hinaufstapfen
 - [ ] **Brunos Bärentanz** (Bruno): stampfen, drehen, brummen, Tatzen hoch
 - [ ] **Hopsi hüpft** (Hopsi): auf zwei Beinen, auf einem Bein, Hasensprung, ganz hoch
@@ -126,7 +126,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wer macht Muh, Mäh und Wau?** (Geräusch raten; Kuh, Hund, Ente, Schaf)
 - [x] **Welche Form hat das Plätzchen?** (Stern, Herz, Mond, Kreis; Formen)
 - [x] **Wie viele Sterne?** (Zählen; `anzahl`)
-- [ ] **Was braucht der Schneemann?** (Möhre, Mütze, Schal, Knöpfe)
+- [x] **Was braucht der Schneemann?** (Möhre, Mütze, Schal, Schnee)
 - [ ] **Was leuchtet?** (Sonne, Mond, Sterne, Kerze, Nachtlicht)
 - [ ] **Was ist rot?** (Erdbeere, Feuerwehr, Herz, Apfel; Farben)
 - [ ] **Wer brummt da?** (Bär, Biene, Flugzeug, Auto; Geräusch raten – Auto/Flugzeug zeichnen)
@@ -176,3 +176,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-12-01 – Welche Form hat das Plätzchen? Formen raten mit Hopsi Hase – `shorts/16_plaetzchen_formen.json`
 - 2026-12-01 – Hopsi packt Geschenke ein – Reihenfolge-Lied mit Hopsi Hase (Lernlied-Agent) – `songs/20_hopsi_hase_geschenke.json`
 - 2026-12-01 – Wie viele Sterne? Zählen bis 5 mit Bruno Bär (Zählspiel) – `shorts/17_wie_viele_sterne.json`
+- 2026-12-01 – Der Schneemann schmilzt – Bewegungslied mit Bruno Bär (Mitmach-Agent) – `songs/21_bruno_baer_schneemann_schmilzt.json`
+- 2026-12-01 – Was braucht der Schneemann? Rate mal mit Hopsi Hase (Schattenbild) – `shorts/18_was_braucht_der_schneemann.json`

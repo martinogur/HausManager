@@ -1559,3 +1559,24 @@ def _schleife(z, f, t):
 for _n, _fz in (("schachtel", _schachtel), ("papier", _papier), ("schleife", _schleife)):
     ZEICHNER[_n] = _fz
     ANIMIERT.add(_n)
+
+
+def _pfuetze(z, f, t):
+    """Geschmolzener Schneemann: Pfütze mit Mütze, Möhre und Kohleknöpfen, kleine Wellen und Tropfen."""
+    z.ell(50, 70, 37, 13, (144, 202, 249, 255))
+    z.ell(50, 70, 28, 8, (187, 222, 251, 255), outline=None)
+    for k in range(2):
+        r = ((t * 0.8 + k * 0.5) % 1) * 24
+        z.ell(36, 70, r, r * 0.3, (0, 0, 0, 0), outline=(255, 255, 255, int(200 * (1 - r / 24))), breite=2)
+    for x, y in ((40, 74), (48, 77), (30, 71)):                                  # Kohleknöpfe
+        z.ell(x, y, 2.2, 2.2, (55, 55, 55, 255), outline=None)
+    z.ell(30, 58, 15, 5, (229, 57, 53, 255))                                     # Mütze, umgekippt
+    z.poly([(18, 58), (24, 42), (36, 40), (42, 58)], (229, 57, 53, 255))
+    z.ell(33, 38, 4.5, 4.5, (255, 255, 255, 255))
+    _moehre(z, f, t, x=66, y=64, s=0.5, winkel=-10)                              # Möhre
+    tropfen = (t * 1.2) % 1
+    z.ell(72, 30 + tropfen * 34, 2.6, 3.6, (144, 202, 249, 255), outline=(100, 160, 220, 255), breite=1)
+
+
+ZEICHNER["pfuetze"] = _pfuetze
+ANIMIERT.add("pfuetze")
