@@ -18,7 +18,7 @@ Sehr geehrter Herr Manss,
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
-Wie besprochen, übernehmen wir für Ihre Mietwohnungen in Gütersloh die Treppenhausreinigung zu festen Terminen, z. B. 1 Treppenhaus mit 3 Etagen wöchentlich für ca. 156 € netto im Monat. Dazu kommen der Mülltonnen-Service und der Winterdienst, bei dem Sie zu jedem Einsatz ein Protokoll erhalten. Da wir ebenfalls in Gütersloh sitzen, kostet die Anfahrt nur 14,50 € netto. Sie haben mit mir einen festen Ansprechpartner, der innerhalb von 24 Stunden reagiert.
+Wie besprochen, übernehmen wir für Ihre Mietwohnungen in Gütersloh die Treppenhausreinigung zu festen Terminen, z. B. 1 Treppenhaus mit 3 Etagen wöchentlich für ca. 156 € netto im Monat. Dazu kommen der Mülltonnen-Service und der Winterdienst, bei dem Sie zu jedem Einsatz ein Protokoll erhalten. Da wir ebenfalls in Gütersloh sitzen, sind wir schnell vor Ort. Sie haben mit mir einen festen Ansprechpartner, der innerhalb von 24 Stunden reagiert.
 
 Ich sehe mir gern eines Ihrer Häuser kostenlos an und schicke Ihnen danach ein unverbindliches Angebot. Passt Ihnen [Termin 1] oder [Termin 2]?
 

@@ -13,8 +13,8 @@ Für alle Leistungen gilt: **Die Sichtkontrolle ist bei jedem Einsatz inklusive.
 von Beleuchtung, Türen, Fluchtwegen und Müllplatz sowie die Mängelmeldung am selben Tag.
 Eine Objektkontrolle mit Fotoprotokoll als eigener Termin kostet 27 € netto.
 
-**Arbeitsstunde und Anfahrt** (für alle Arbeiten nach Aufwand): 53,50 € netto/h, Abrechnung je angefangene
-15 Min. (13,50 €), mindestens 30 Min. (27 €). Anfahrt Gütersloh bis 10 km 14,50 €, Umland 10–25 km 36,50 €.
+**Arbeitsstunde** (für alle Arbeiten nach Aufwand): 53,50 € netto/h, Abrechnung je angefangene
+15 Min. (13,50 €), mindestens 30 Min. (27 €).
 
 ---
 
@@ -128,7 +128,7 @@ Sachkundige (Rauchmelder-Wartung nach DIN 14676, Spielplätze, Elektro-Prüfung 
 
 ## 6. Kleinreparaturen / Einzelaufträge
 Preis: 53,50 € netto je Stunde, Abrechnung je angefangene 15 Min. (13,50 €), mindestens 30 Min. (27 €).
-Material nach Beleg. Anfahrt Gütersloh bis 10 km 14,50 €, Umland 10–25 km 36,50 €.
+Material nach Beleg.
 
 Typische Arbeiten: Türen und Schlösser einstellen, Türschließer justieren, Leuchtmittel und
 Bewegungsmelder tauschen (nur Tausch, keine Installation) [OFFEN: Umfang Elektro], Silikonfugen erneuern,
@@ -144,4 +144,4 @@ Regalmontage.
 Leistung: Räumen von Keller, Dachboden, Wohnung oder Garage. Sortieren nach Wertstoff, Restmüll und
 Sperrmüll, Transport zum Wertstoffhof, besenreine Übergabe.
 **Nicht enthalten:** Sondermüll, Asbest, Ölreste, Kühlgeräte [OFFEN], Renovierung, Wertgutachten.
-Preis: Arbeitszeit 53,50 €/h netto plus Anfahrt plus Entsorgung nach Beleg oder pauschal je m³ [OFFEN].
+Preis: Arbeitszeit 53,50 €/h netto plus Entsorgung nach Beleg oder pauschal je m³ [OFFEN].

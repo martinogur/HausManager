@@ -73,9 +73,9 @@ def bewerte(m: LeadMerkmale) -> Bewertung:
     elif m.entfernung_km is None:
         gruende.append(("Entfernung noch nicht geprüft", 3))
     elif m.entfernung_km <= 10:
-        gruende.append(("Nah (≤ 10 km, Anfahrtszone 1)", 15))
+        gruende.append(("Nah (≤ 10 km)", 15))
     elif m.entfernung_km <= 25:
-        gruende.append(("Mittel (≤ 25 km, Anfahrtszone 2)", 10))
+        gruende.append(("Mittel (≤ 25 km)", 10))
     else:
         gruende.append(("Randlage des Einsatzgebiets", 4))
 

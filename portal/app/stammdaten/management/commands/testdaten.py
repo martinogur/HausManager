@@ -64,8 +64,8 @@ LEISTUNGEN = [
     # code, name, einheit, preis_netto_cent, betriebskostenart
     ("STD", "Arbeitsstunde (Kleinreparaturen, Sonderarbeiten)", "Std.", 5350, "Hauswart"),
     ("STD-15", "Arbeitszeit je angefangene 15 Min. (mind. 30 Min.)", "je 15 Min.", 1350, "Hauswart"),
-    ("ANF-NAH", "Anfahrt Gütersloh bis 10 km", "je Anfahrt", 1450, None),
-    ("ANF-UMLAND", "Anfahrt Umland 10–25 km", "je Anfahrt", 3650, None),
+    ("ANF-NAH", "Anfahrt Gütersloh bis 10 km (nur nach Ansage Inhaber)", "je Anfahrt", 1450, None),
+    ("ANF-UMLAND", "Anfahrt Umland 10–25 km (nur nach Ansage Inhaber)", "je Anfahrt", 3650, None),
     ("TH-REINIGUNG", "Treppenhausreinigung", "je Treppenhaus und Reinigung", 1200, "Gebäudereinigung"),
     ("TH-ETAGE", "Treppenhausreinigung je Etage", "je Etage und Reinigung", 800, "Gebäudereinigung"),
     ("TH-AUFZUG", "Aufzugsreinigung", "je Reinigung", 445, "Gebäudereinigung"),
@@ -385,7 +385,8 @@ class Command(BaseCommand):
             )
 
         # Rechnung (Spiegel, wie sie aus Lexware käme) für den erledigten Auftrag
-        netto = 2 * leistungen["STD"].preis_netto_cent + leistungen["ANF-NAH"].preis_netto_cent
+        # Ohne Anfahrt: wird standardmäßig nicht berechnet (Entscheidung Inhaber 01.12.2026)
+        netto = 2 * leistungen["STD"].preis_netto_cent
         Rechnung.objects.get_or_create(
             rechnungsnummer="TEST-RE-0001",
             defaults={

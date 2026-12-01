@@ -6,7 +6,7 @@
 | kanal | Brief (Post), danach Tag 7 Anruf |
 | variante | Kleines Altenheim, Verwaltung in Berlin: Betrieb aus der Nähe für Winterdienst und Gartenpflege |
 | grund (Leadliste) | Familiär geführtes Altenheim in Werther, dessen Verwaltung in Berlin sitzt – ein Betrieb aus der Nähe kann Winterdienst und Gartenpflege vor Ort übernehmen |
-| vor Versand prüfen | Werther im Einsatzgebiet? (Umkreis im Profil offen, erster Lead in Werther). Anfahrt Umland 10–25 km laut Preisliste |
+| vor Versand prüfen | Werther im Einsatzgebiet? (Umkreis im Profil offen, erster Lead in Werther). Anfahrt wird standardmäßig nicht berechnet (Inhaber 01.12.2026) |
 
 ---
 

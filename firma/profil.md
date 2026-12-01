@@ -44,12 +44,13 @@
 5. Privatkunden (Garten, Winterdienst, Entrümpelung)
 
 <!-- PREISE:START (automatisch aus preisliste.json – nicht von Hand ändern) -->
-## Preise (Stand 2026-11-25 – netto zzgl. 19 % MwSt.)
+## Preise (Stand 2026-12-01 – netto zzgl. 19 % MwSt.)
 Einzige Quelle: `portal/app/vertrieb/preisliste.json`. Herleitung: `akquise/angebote/preiskalkulation.md`. Abrechnung nach Aufwand, nicht pro Wohneinheit.
 - Freigabe 2026-11-24: Preisliste vom Inhaber freigegeben (akquise/angebote/preiskalkulation.md)
 - Freigabe 2026-11-25: Inhaber – Winterdienst als Bereitstellung + je Einsatz (Standard), Saisonpauschale bleibt Option; Hecke über 1,5 m nach Aufwand
+- Freigabe 2026-12-01: Inhaber – Anfahrt standardmäßig nicht berechnen, nur nach seiner Ansage
 - Arbeitsstunde (Kleinreparaturen, Sonderarbeiten): 53,50 €/h, je angefangene 15 Min. 13,50 €, mindestens 30 Min. (27,00 €)
-- Anfahrt: Gütersloh bis 10 km 14,50 €, Umland 10–25 km 36,50 €
+- Anfahrt: wird standardmäßig nicht berechnet – nur im Einzelfall nach Ansage des Inhabers (interne Sätze in preisliste.json)
 - Treppenhausreinigung: 12,00 € je Treppenhaus und Reinigung + 8,00 € je Etage; Aufzug 4,45 €; 14-täglich +15 % je Reinigung (Beispiel: 1 Treppenhaus, 3 Etagen, wöchentlich ≈ 156 €/Monat)
 - Winterdienst (Standard, Saison Nov–März): Bereitstellung 125,00 € je Objekt und Saison; Streueinsatz (Glätte, Schnee bis 3 cm) 25,00 €; Räumen + Streuen bis 15 cm 53,00 € je Einsatz (bis 25 m; je weiterer Meter +0,50 € bzw. +1,20 €); über 15 cm nach Aufwand 53,50 €/h
 - Winterdienst (Option Saisonpauschale, alle Einsätze inkl.): 220,00 € je Objekt + 9,50 € je lfd. Meter; Einzeleinsatz ohne Vertrag 43,50 €

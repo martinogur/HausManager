@@ -190,12 +190,18 @@ def kalkuliere(o: Objektdaten, ausfuehrung: str = "inhaber", ziel_marge_prozent:
                        selbstkosten, marge, marge_prozent, warnungen)
 
 
-def einzelauftrag(minuten: int, zone: int | None) -> dict:
-    """Kleinreparatur/Sonderarbeit: je angefangene 15 Min., mindestens 30 Min., plus Anfahrt."""
+def einzelauftrag(minuten: int, zone: int | None = None, *, anfahrt_berechnen: bool = False) -> dict:
+    """Kleinreparatur/Sonderarbeit: je angefangene 15 Min., mindestens 30 Min.
+
+    Anfahrt wird standardmäßig NICHT berechnet (Entscheidung Inhaber 01.12.2026). Nur wenn der Inhaber es im
+    Einzelfall ansagt, mit anfahrt_berechnen=True und Zone 1/2 die internen Sätze aus preisliste.json aufschlagen.
+    """
     if minuten <= 0:
         raise ValueError("Arbeitszeit muss positiv sein")
     viertel = -(-minuten // 15)
     arbeit = max(viertel * PREISE["viertelstunde"], PREISE["mindestauftrag"])
+    if not anfahrt_berechnen:
+        return {"arbeit_cent": arbeit, "anfahrt_cent": 0, "netto_cent": arbeit, "hinweis": ""}
     if zone not in (1, 2):
         return {"arbeit_cent": arbeit, "anfahrt_cent": None, "netto_cent": None,
                 "hinweis": "Anfahrt außerhalb Zone 1/2 – Einzelfall, Inhaber entscheidet."}

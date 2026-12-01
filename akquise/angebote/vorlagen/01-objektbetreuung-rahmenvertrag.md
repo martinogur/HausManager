@@ -62,8 +62,7 @@ inkl. Streugut. **Standard:** Bereitstellung 125,00 € netto je Objekt und Sais
 
 Kleinreparaturen außerhalb der Pauschale rechnen wir nach Aufwand und getrennt ab (meist nicht auf Mieter
 umlegbar): 53,50 € netto je Stunde, Abrechnung je angefangene 15 Minuten (13,50 €), mindestens 30 Minuten
-(27,00 €), Material nach Beleg. Anfahrt bei Einzelaufträgen: Gütersloh bis 10 km 14,50 €, Umland 10–25 km
-36,50 €. Ab einem Betrag von {{z. B. 250 €}} netto holen wir vorher Ihre Freigabe ein.
+(27,00 €), Material nach Beleg. Ab einem Betrag von {{z. B. 250 €}} netto holen wir vorher Ihre Freigabe ein.
 
 > **Preisangaben:** Alle Preise sind netto zzgl. 19 % MwSt. (Preisliste, Stand 25.11.2026). Abgerechnet wird
 > nach Aufwand (Treppenhaus/Etage, m² Grünfläche, Abfuhrtermin), nicht pro Wohneinheit. Gartenpreise

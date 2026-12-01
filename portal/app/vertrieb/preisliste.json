@@ -1,10 +1,15 @@
 {
   "_hinweis": "EINZIGE Quelle aller Preise (netto, Cent). Änderungen nur nach Freigabe des Inhabers, danach: python3 werkzeuge/preise.py --schreiben (Profil, Webseite) und --pruefen. Siehe .claude/agents/preis-waechter.md",
-  "stand": "2026-11-25",
+  "stand": "2026-12-01",
   "freigaben": [
     "2026-11-24: Preisliste vom Inhaber freigegeben (akquise/angebote/preiskalkulation.md)",
-    "2026-11-25: Inhaber – Winterdienst als Bereitstellung + je Einsatz (Standard), Saisonpauschale bleibt Option; Hecke über 1,5 m nach Aufwand"
+    "2026-11-25: Inhaber – Winterdienst als Bereitstellung + je Einsatz (Standard), Saisonpauschale bleibt Option; Hecke über 1,5 m nach Aufwand",
+    "2026-12-01: Inhaber – Anfahrt standardmäßig nicht berechnen, nur nach seiner Ansage"
   ],
+  "anfahrt": {
+    "standard_berechnen": false,
+    "hinweis": "Entscheidung Inhaber 01.12.2026: Anfahrt wird standardmäßig nicht berechnet und in Kundentexten nicht genannt. anfahrt_zone1/anfahrt_zone2 sind nur interne Sätze für den Einzelfall nach Ansage des Inhabers (Portal: kalkulation.einzelauftrag(anfahrt_berechnen=True))."
+  },
   "preise": {
     "stunde": 5350,
     "viertelstunde": 1350,
@@ -45,7 +50,14 @@
     "(?<![\\d,])35 ?€ ?(/h|/Std|je Stunde|pro Stunde)",
     "€/WE/Woche",
     "(?<![\\d,])8 € je Wohneinheit",
-    "Winterdienst[^.\\n]{0,80}Oktober bis März"
+    "Winterdienst[^.\\n]{0,80}Oktober bis März",
+    "[Zz]zgl\\.?[^.\\n|]{0,30}Anfahrt",
+    "(plus|\\+) Anfahrt",
+    "Anfahrt[^.\\n|]{0,40}(14,50|36,50|17,26|43,44)",
+    "(14,50|36,50|17,26|43,44) ?€[^.\\n|]{0,15}Anfahrt",
+    "Anfahrtszone",
+    "Anfahrt nach Entfernung",
+    "günstige Anfahrt"
   ],
   "veraltet_ausnahmen": [
     "portal/app/vertrieb/preisliste.json",

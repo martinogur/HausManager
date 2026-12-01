@@ -48,7 +48,7 @@ Erst eintragen, wenn der Inhaber festgelegt hat, ob und wann geschlossen ist und
 | Kürzel | Text |
 |---|---|
 | `/angebot` | Gern erstellen wir Ihnen ein kostenloses, unverbindliches Angebot. Bitte senden Sie mir: Adresse, gewünschte Leistung, ungefähre Größe (Treppenhäuser und Etagen, Meter Gehweg, m² Grünfläche) und Wunschtermin für den Start. Rückmeldung innerhalb von 24 Stunden. Wie lautet die Adresse des Objekts? |
-| `/preis` | Wir rechnen nach Aufwand, nicht pro Wohnung. Beispiele inkl. 19 % MwSt.: Winterdienst 148,75 € Bereitstellung je Saison + 29,75 € je Streueinsatz, Treppenhaus mit 3 Etagen wöchentlich ca. 185,64 € im Monat, Kleinreparaturen 63,67 € je Stunde, jeweils zzgl. Anfahrt ab 17,26 €. (Für Firmen netto: 125 € + 25 €, ca. 156 €/Monat, 53,50 €/h, Anfahrt ab 14,50 €.) Für einen festen Preis: Welche Leistung brauchen Sie und an welcher Adresse? |
+| `/preis` | Wir rechnen nach Aufwand, nicht pro Wohnung. Beispiele inkl. 19 % MwSt.: Winterdienst 148,75 € Bereitstellung je Saison + 29,75 € je Streueinsatz, Treppenhaus mit 3 Etagen wöchentlich ca. 185,64 € im Monat, Kleinreparaturen 63,67 € je Stunde. (Für Firmen netto: 125 € + 25 €, ca. 156 €/Monat, 53,50 €/h.) Für einen festen Preis: Welche Leistung brauchen Sie und an welcher Adresse? |
 | `/winter` | Winterdienst ❄️ (Saison Nov–März): Wir räumen und streuen inkl. Streugut und Einsatzprotokoll, Sichtkontrolle bei jedem Einsatz inklusive. Preise inkl. 19 % MwSt.: Bereitstellung 148,75 € je Objekt und Saison, dazu je Einsatz bis 25 m Gehweg: Streuen 29,75 €, Räumen + Streuen (bis 15 cm Schnee) 63,07 €. Die Einsätze zahlen Sie also nur, wenn wir wirklich raus müssen. Alternativ Saisonpauschale mit allen Einsätzen: 261,80 € + 11,31 € je Meter. (Firmen netto: 125 € + 25 € bzw. 53 € je Einsatz; Pauschale 220 € + 9,50 €/m.) Für welche Adresse und wie viele Meter Gehweg darf ich Ihnen ein Angebot machen? |
 | `/garten` | Gartenpflege 🌿: Rasen, Hecken, Beete, Laub und Grünschnitt – einmalig oder regelmäßig. Im Winter planen wir gern schon den Rückschnitt und die Saison ab März. Den Preis berechnen wir nach Fläche. Schicken Sie mir ein paar Fotos und die Adresse? |
 | `/objekt` | Objektbetreuung 🏢: Inhaber Martin Ogur als fester Ansprechpartner, Treppenhaus, Winterdienst, Außenanlagen, Mülltonnen und Kleinreparaturen aus einer Hand. Sichtkontrolle bei jedem Einsatz inklusive, Objektkontrolle mit Fotoprotokoll als eigener Termin möglich. Wie viele Objekte betreuen Sie? Gern komme ich zu einer kostenlosen Besichtigung – welcher Termin passt Ihnen? |
@@ -69,9 +69,9 @@ Erst eintragen, wenn der Inhaber festgelegt hat, ob und wann geschlossen ist und
 | Winterdienst (Nov–März) | Räumen und Streuen von Gehwegen und Zuwegen inkl. Streugut und Einsatzprotokoll. Sichtkontrolle bei jedem Einsatz inklusive. Bereitstellung je Saison + Abrechnung je Einsatz, Saisonpauschale als Option. | ab 148,75 € je Saison inkl. MwSt. + 29,75 € je Streueinsatz (bis 25 m) |
 | Treppenhausreinigung | Treppenhäuser, Flure und Gemeinschaftsbereiche, wöchentlich oder 14-täglich. Sichtkontrolle bei jedem Einsatz inklusive. | Preis auf Anfrage – kostenlose Besichtigung |
 | Gartenpflege | Rasen mähen, Hecken schneiden, Beete, Laub und Grünschnitt – einmalig oder regelmäßig. | Preis auf Anfrage (nach Fläche) |
-| Kleinreparaturen | Türen, Beleuchtung und kleine Defekte im und am Haus. | 63,67 € je Stunde inkl. MwSt., zzgl. Anfahrt ab 17,26 € |
+| Kleinreparaturen | Türen, Beleuchtung und kleine Defekte im und am Haus. | 63,67 € je Stunde inkl. MwSt. |
 | Mülltonnen-Service | Tonnen bereitstellen und zurückstellen, Müllplätze sauber halten. | Preis auf Anfrage |
-| Objektkontrolle mit Fotoprotokoll | Kontrollgang als eigener Termin mit Fotoprotokoll, z. B. bei Leerstand oder nach Sturm. | 32,13 € inkl. MwSt. zzgl. Anfahrt |
+| Objektkontrolle mit Fotoprotokoll | Kontrollgang als eigener Termin mit Fotoprotokoll, z. B. bei Leerstand oder nach Sturm. | 32,13 € inkl. MwSt. |
 
 Hinweis: Im Katalog kann man nur einen Preis-Wert eintragen. Bei Winterdienst, Kleinreparaturen und Objektkontrolle das Preisfeld leer lassen und den Preis wie oben in die Beschreibung schreiben.
 

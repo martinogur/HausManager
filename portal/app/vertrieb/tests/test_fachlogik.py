@@ -54,9 +54,16 @@ def test_minijob_senkt_selbstkosten_und_warnung_bei_unterdeckung():
 
 
 def test_einzelauftrag_takt_minimum_und_anfahrt():
-    assert k.einzelauftrag(10, 1) == {"arbeit_cent": 2700, "anfahrt_cent": 1450, "netto_cent": 4150, "hinweis": ""}
+    # Standard: keine Anfahrt (Entscheidung Inhaber 01.12.2026), auch ohne bekannte Zone
+    assert k.einzelauftrag(10, 1) == {"arbeit_cent": 2700, "anfahrt_cent": 0, "netto_cent": 2700, "hinweis": ""}
+    assert k.einzelauftrag(10) == k.einzelauftrag(10, None) == k.einzelauftrag(10, 1)
     assert k.einzelauftrag(50, 2)["arbeit_cent"] == 4 * 1350
-    assert k.einzelauftrag(50, None)["netto_cent"] is None
+    assert k.einzelauftrag(50, 2)["netto_cent"] == 4 * 1350
+    # Nur per ausdrücklichem Schalter (Ansage des Inhabers) mit den internen Sätzen aus der Preisliste
+    assert k.einzelauftrag(10, 1, anfahrt_berechnen=True) == {"arbeit_cent": 2700, "anfahrt_cent": 1450,
+                                                              "netto_cent": 4150, "hinweis": ""}
+    assert k.einzelauftrag(50, 2, anfahrt_berechnen=True)["anfahrt_cent"] == k.PREISE["anfahrt_zone2"]
+    assert k.einzelauftrag(50, None, anfahrt_berechnen=True)["netto_cent"] is None
     with pytest.raises(ValueError):
         k.einzelauftrag(0, 1)
 

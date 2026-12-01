@@ -28,7 +28,7 @@ auf Ihrer Webseite schreiben Sie, dass ein Verwalterwechsel zum Jahresende mögl
 
 Hausmeister Helden aus Gütersloh unterstützt Sie dabei:
 
-- **Objektkontrolle mit Fotoprotokoll als eigener Termin:** 27 € je Kontrolle (netto zzgl. 19 % MwSt. und Anfahrt). So halten Sie den Zustand bei der Übernahme schriftlich fest.
+- **Objektkontrolle mit Fotoprotokoll als eigener Termin:** 27 € je Kontrolle (netto zzgl. 19 % MwSt.). So halten Sie den Zustand bei der Übernahme schriftlich fest.
 - **Aus einer Hand:** Winterdienst mit Einsatzprotokoll, Treppenhausreinigung, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen.
 - **Sichtkontrolle bei jedem Einsatz inklusive:** Auffälligkeiten melde ich Ihnen direkt. Das passt zu Ihrem Anspruch, Anliegen dokumentiert zu bearbeiten.
 - **Ein fester Ansprechpartner:** ich als Inhaber, Reaktion innerhalb von 24 Stunden per Telefon und WhatsApp.

@@ -31,6 +31,12 @@ def profil_abschnitt(pl: dict) -> str:
     p, w = pl["preise"], pl["winterdienst_staffel"]
     th = round((p["th_grund"] + 3 * p["th_etage"]) * 52 / 12)
     hoehe = str(pl["hecke"]["hoehe_pauschal_bis_m"]).replace(".", ",")
+    # Entscheidung Inhaber 01.12.2026: Anfahrt standardmäßig nicht berechnen (Sätze bleiben intern in der Preisliste)
+    if pl.get("anfahrt", {}).get("standard_berechnen", True):
+        anfahrt_zeile = f"- Anfahrt: Gütersloh bis 10 km {eur(p['anfahrt_zone1'])}, Umland 10–25 km {eur(p['anfahrt_zone2'])}"
+    else:
+        anfahrt_zeile = ("- Anfahrt: wird standardmäßig nicht berechnet – nur im Einzelfall nach Ansage des Inhabers "
+                         "(interne Sätze in preisliste.json)")
     zeilen = [
         START,
         f"## Preise (Stand {pl['stand']} – netto zzgl. 19 % MwSt.)",
@@ -39,7 +45,7 @@ def profil_abschnitt(pl: dict) -> str:
         *[f"- Freigabe {f}" for f in pl["freigaben"]],
         f"- Arbeitsstunde (Kleinreparaturen, Sonderarbeiten): {eur(p['stunde'])}/h, je angefangene 15 Min. {eur(p['viertelstunde'])}, "
         f"mindestens 30 Min. ({eur(p['mindestauftrag'])})",
-        f"- Anfahrt: Gütersloh bis 10 km {eur(p['anfahrt_zone1'])}, Umland 10–25 km {eur(p['anfahrt_zone2'])}",
+        anfahrt_zeile,
         f"- Treppenhausreinigung: {eur(p['th_grund'])} je Treppenhaus und Reinigung + {eur(p['th_etage'])} je Etage; "
         f"Aufzug {eur(p['th_aufzug'])}; 14-täglich +{round(float(p['th_zuschlag_14taegig']) * 100)} % je Reinigung "
         f"(Beispiel: 1 Treppenhaus, 3 Etagen, wöchentlich ≈ {eur(th, 0)}/Monat)",

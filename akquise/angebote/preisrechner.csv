@@ -52,7 +52,7 @@ R11;Winterdienst auf 12 Monate verteilt;=C49/12;EUR netto;Alternative Zahlweise
 R12;GESAMT pro Monat inkl. Winterdienst Option Saisonpauschale (12-Monats-Verteilung) netto;=C48+C51;EUR netto;
 R13;zzgl. Umsatzsteuer 19 %;=C52*C34/100;EUR;
 R14;GESAMT pro Monat brutto;=C52+C53;EUR;
-X1;Hinweis;Preisliste Stand 25.11.2026, alle Preise netto;;Abrechnung nach Aufwand, nicht pro Wohneinheit. Kleinreparaturen 53,50 EUR/h netto + Anfahrt (14,50 / 36,50 EUR) immer getrennt abrechnen. Formeln: Datei in Excel/LibreOffice mit Trennzeichen Semikolon öffnen. Beispielwerte = MFH 6 WE aus preiskalkulation.md (Ergebnis ca. 360 EUR netto/Monat mit Option Saisonpauschale). Gartenpreise: Faustregel 0,30-0,40 EUR/m²/Monat ist nur Richtwert, Angebot nach Besichtigung
+X1;Hinweis;Preisliste Stand 25.11.2026, alle Preise netto;;Abrechnung nach Aufwand, nicht pro Wohneinheit. Kleinreparaturen 53,50 EUR/h netto immer getrennt abrechnen. Anfahrt: Standard keine (0 EUR), nur nach Absprache mit dem Inhaber. Formeln: Datei in Excel/LibreOffice mit Trennzeichen Semikolon öffnen. Beispielwerte = MFH 6 WE aus preiskalkulation.md (Ergebnis ca. 360 EUR netto/Monat mit Option Saisonpauschale). Gartenpreise: Faustregel 0,30-0,40 EUR/m²/Monat ist nur Richtwert, Angebot nach Besichtigung
 S18;SATZ Winterdienst Standard Bereitstellung;125;EUR netto/Objekt/Saison;STANDARD: Geräte, Streumittel, Wetterkontrolle, Einsatzprotokoll
 S19;SATZ Winterdienst Standard Streueinsatz bis 25 m;25;EUR netto/Einsatz;Glätte, Schnee bis 3 cm
 S20;SATZ Winterdienst Standard Streueinsatz je weiterer Meter;0.5;EUR netto/lfm/Einsatz;über 25 m

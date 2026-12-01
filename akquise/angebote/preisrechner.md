@@ -33,7 +33,7 @@
 | Sichtkontrolle bei jedem Einsatz | inklusive | 0 € |
 | Objektkontrolle mit Fotoprotokoll (eigener Termin) | 27 € | je Begehung |
 | Kleinreparaturen / Sonderarbeiten | 53,50 €/h, je angefangene 15 Min. 13,50 €, mindestens 30 Min. (27 €) | nach Aufwand, **immer getrennt von der Pauschale** (meist nicht auf Mieter umlegbar) |
-| Anfahrt (Einzelaufträge) | Gütersloh bis 10 km 14,50 €, Umland 10–25 km 36,50 € | je Fahrt |
+| Anfahrt | Standard: keine – nur nach Absprache, wenn der Inhaber es im Einzelfall ansagt (Entscheidung 01.12.2026; interne Sätze in `preisliste.json`) | 0 € |
 | USt. | 19 % | Netto × 0,19 |
 
 Die Beispielpreise sind Richtwerte. Den Festpreis legt der Inhaber nach der kostenlosen Besichtigung fest.
@@ -77,7 +77,7 @@ Option Saisonpauschale (alle Einsätze inklusive):
 |---|---|---|
 | Nur Treppenhaus wöchentlich + Mülltonnen (typisches Einstiegspaket) | 226,34 € | 269,34 € |
 | Treppenhaus **14-täglich**: (12 € + 3 × 8 €) × 1,15 × 26/12 = 89,70 € | 89,70 € | 106,74 € |
-| Kleinreparatur 45 Min. in Gütersloh: 3 × 13,50 € + 14,50 € Anfahrt (einmalig) | 55,00 € | 65,45 € |
+| Kleinreparatur 45 Min. in Gütersloh: 3 × 13,50 € (einmalig, ohne Anfahrt) | 40,50 € | 48,20 € |
 
 ### Weitere Richtwerte aus der Preiskalkulation (Monat netto, alle Bausteine, Winterdienst verteilt)
 | Objekt | Empfehlung netto (Winterdienst als Option Saisonpauschale) |

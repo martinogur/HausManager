@@ -69,7 +69,7 @@ Ortsnamen. Solche „Doorway Pages“ wertet Google ab. Jede Ortsseite braucht m
 1. **`hausmeisterservice-rheda-wiedenbrueck.html`** (P1)
    - Title: „Hausmeisterservice Rheda-Wiedenbrück – Winterdienst & Treppenhausreinigung | Hausmeister Helden“
    - H1: „Hausmeisterservice in Rheda-Wiedenbrück“
-   - Inhalt: alle Leistungen kurz, Anfahrt aus Gütersloh (kurze Wege, 24-h-Rückmeldung), Ortsteile Rheda, Wiedenbrück, Lintel, Batenhorst, St. Vit nennen,
+   - Inhalt: alle Leistungen kurz, Betrieb aus Gütersloh (kurze Wege, 24-h-Rückmeldung), Ortsteile Rheda, Wiedenbrück, Lintel, Batenhorst, St. Vit nennen,
      FAQ „Übernehmen Sie Winterdienst in Rheda-Wiedenbrück?“, Preisrechner, Kontakt
    - Ortsspezifisch: Hinweis auf die Straßenreinigungssatzung der Stadt Rheda-Wiedenbrück (nur verlinken, nicht abschreiben) [vor Veröffentlichung prüfen]
 2. **`hausmeisterservice-verl.html`** (P1): gleiche Struktur, Ortsteile Verl, Sürenheide, Kaunitz, Bornholte, Sende, Österwiehe

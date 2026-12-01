@@ -27,7 +27,6 @@ SEITEN_NAMEN = {
     "impressum.html": "Impressum", "karriere.html": "Jobs & Karriere", "datenschutz.html": "Datenschutz", "404.html": "Fehlerseite (404)",
 }
 OFFENE_PUNKTE = [
-    "Anfahrt: Wann fällt sie an – nur bei Einzelaufträgen (Kleinreparatur, Objektkontrolle, einmalige Gartenarbeit, Winterdienst-Einzeleinsatz) oder auch bei laufenden Verträgen? Die Webseite nennt sie bisher nur bei Kleinreparaturen",
     "Garten-Richtwert 0,30–0,40 € je m² und Monat weiter auf der Webseite nennen (jetzt als Richtwert gekennzeichnet) oder streichen?",
     "Kleinunternehmerregelung (§ 19 UStG): Alle Privatpreise rechnen mit 19 % MwSt. – bitte mit dem Steuerberater bestätigen",
     "Gebäudekontrolle: Soll „Kontrolle mit Protokoll bei jeder Leistung kostenlos“ wieder versprochen werden? Bis zur Entscheidung steht überall „Sichtkontrolle bei jedem Einsatz inklusive“",

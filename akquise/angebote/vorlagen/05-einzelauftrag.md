@@ -25,9 +25,8 @@ vielen Dank für Ihre Anfrage. Für die folgenden Arbeiten an {{Objektadresse}} 
 | 1 | {{z. B. Haustür nachstellen, Schließblech justieren}} | {{1,5}} | Std. | 53,50 € | {{€}} |
 | 2 | {{z. B. 3 Leuchtmittel / Bewegungsmelder tauschen}} | {{1}} | Std. | 53,50 € | {{€}} |
 | 3 | Material lt. Beleg (geschätzt) | | | | {{€}} |
-| 4 | Anfahrt ☐ Gütersloh bis 10 km ☐ Umland 10–25 km | 1 | Fahrt | 14,50 € / 36,50 € | {{€}} |
-| 5 | *Entrümpelung:* Arbeitszeit | {{Personen × Std.}} | Std. | 53,50 € | {{€}} |
-| 6 | *Entrümpelung:* Entsorgung (Volumen ca. {{m³}}) | | | [OFFEN: Satz je m³ / nach Beleg] | {{€}} |
+| 4 | *Entrümpelung:* Arbeitszeit | {{Personen × Std.}} | Std. | 53,50 € | {{€}} |
+| 5 | *Entrümpelung:* Entsorgung (Volumen ca. {{m³}}) | | | [OFFEN: Satz je m³ / nach Beleg] | {{€}} |
 | | **Summe netto** | | | | **{{€}}** |
 | | zzgl. 19 % USt. | | | | {{€}} |
 | | **Summe brutto** | | | | **{{€}}** |
@@ -44,7 +43,7 @@ je angefangene 15 Minuten (13,50 € netto). Wird der Betrag voraussichtlich um 
 ### 2. Nicht enthalten
 Arbeiten, für die ein Meisterbetrieb oder eine Fachfirma nötig ist (z. B. Elektroinstallation
 an der Hausverteilung, Gas, Heizung, Statik), außerdem Schadstoffe (Asbest, Öltanks,
-Sondermüll) und alles, was nicht unter Pos. 1–6 steht. Solche Arbeiten vermitteln wir auf Wunsch an
+Sondermüll) und alles, was nicht unter Pos. 1–5 steht. Solche Arbeiten vermitteln wir auf Wunsch an
 Partnerbetriebe. [OFFEN: Gibt es Partnerbetriebe? Welche Elektroarbeiten darf Hausmeister Helden selbst
 ausführen?]
 

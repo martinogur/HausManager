@@ -103,7 +103,11 @@ def pruefe_gebiet(ort_text: str | None, zentrum: tuple[float, float] = ORTE["gü
 
 
 def anfahrtszone(entfernung_km: float | None) -> int | None:
-    """Zone 1 bis 10 km, Zone 2 10–25 km (Preisliste); darüber Einzelfall (None)."""
+    """Zone 1 bis 10 km, Zone 2 10–25 km (Preisliste); darüber Einzelfall (None).
+
+    Nur Einordnung der Entfernung. Anfahrt wird standardmäßig nicht berechnet (Inhaber 01.12.2026),
+    siehe kalkulation.einzelauftrag(anfahrt_berechnen=...).
+    """
     if entfernung_km is None:
         return None
     if entfernung_km <= 10:

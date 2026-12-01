@@ -5,7 +5,7 @@
 | status | entwurf – wartet auf Freigabe durch Martin Ogur |
 | kanal | Brief (Post), danach Tag 7 Anruf |
 | variante | Privater Bestandshalter in Gütersloh: kurze Wege, Treppenhaus/Tonnen/Winter |
-| grund (Leadliste) | Private Hausverwaltung mit eigenen 2- bis 4-Zimmer-Mietwohnungen in Gütersloh, Anfahrt unter 10 km |
+| grund (Leadliste) | Private Hausverwaltung mit eigenen 2- bis 4-Zimmer-Mietwohnungen in Gütersloh, Entfernung unter 10 km |
 | vor Versand prüfen | – |
 
 ---
@@ -24,14 +24,14 @@ Gütersloh, [Datum bei Versand]
 
 Sehr geehrter Herr Manss,
 
-Sie vermieten 2- bis 4-Zimmer-Wohnungen in Gütersloh. Wir sind ebenfalls in Gütersloh zu Hause. Kurze Wege bedeuten für Sie: schnelle Reaktion und eine günstige Anfahrt.
+Sie vermieten 2- bis 4-Zimmer-Wohnungen in Gütersloh. Wir sind ebenfalls in Gütersloh zu Hause. Kurze Wege bedeuten für Sie: schnelle Reaktion und wir sind rasch vor Ort.
 
 Was Mieter am meisten stört, sind ein schmutziges Treppenhaus, volle Tonnen am falschen Tag und ein glatter Gehweg. Genau das übernehmen wir:
 
 - **Treppenhausreinigung** zu festen Terminen. Beispiel: 1 Treppenhaus mit 3 Etagen wöchentlich ca. 156 € netto im Monat.
 - **Mülltonnen-Service:** bereitstellen, zurückstellen, Müllplatz sauber halten.
 - **Winterdienst mit Einsatzprotokoll:** der Nachweis, falls es einmal Ärger gibt.
-- **Ein fester Ansprechpartner:** ich als Inhaber, Reaktion innerhalb von 24 Stunden. Anfahrt in Gütersloh nur 14,50 € netto.
+- **Ein fester Ansprechpartner:** ich als Inhaber, Reaktion innerhalb von 24 Stunden.
 
 **Mein Vorschlag:** Ich sehe mir eines Ihrer Häuser kostenlos an und schicke Ihnen ein unverbindliches Angebot nach Aufwand.
 
