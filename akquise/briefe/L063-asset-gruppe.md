@@ -27,7 +27,7 @@ Sehr geehrter Herr Severins,
 
 Sie verwalten Ihren Bestand selbst, darunter das Wohn- und Geschäftshaus Kökerstraße 6–8 mit 28 Wohnungen und Gewerbe in der Gütersloher Innenstadt. In einem solchen Haus bemerken Mieter, Gewerbemieter und Kunden schnell, wenn das Treppenhaus nicht gereinigt, die Tonnen nicht rausgestellt oder der Gehweg nicht gestreut ist. Beim Winterdienst geht es zudem um Ihre Verkehrssicherungspflicht.
 
-Hausmeister Helden sitzt ebenfalls in Gütersloh und übernimmt für Sie:
+Hausmeister Helden sitzt in Gütersloh und übernimmt für Sie:
 
 - **Winterdienst mit Einsatzprotokoll:** Sie können jederzeit nachweisen, wann geräumt und gestreut wurde.
 - **Treppenhausreinigung und Mülltonnen-Service** einschließlich Müllplatz, nach festem Plan.
