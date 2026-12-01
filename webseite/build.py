@@ -31,6 +31,15 @@ def eur(cent, stellen=2) -> str:
     return f"{text} €"
 
 
+MWST = 1.19  # Bruttopreise für Privatkunden (PAngV); § 19 UStG ist beim Inhaber noch offen
+
+
+def brutto(cent, stellen=2) -> str:
+    """Nettopreis in Cent → Bruttopreis inkl. 19 % MwSt. als Euro-Text (für Privatkunden)."""
+    from decimal import Decimal, ROUND_HALF_UP
+    return eur((Decimal(str(cent)) * Decimal(str(MWST))).quantize(Decimal("1"), ROUND_HALF_UP), stellen)  # auf volle Cent, kaufmännisch
+
+
 def cent_m(wert) -> str:
     """Cent-Werte mit Nachkomma (z. B. „14“ = 0,14 €) als Euro-Text."""
     return eur(float(wert), 2)
@@ -106,6 +115,8 @@ LEISTUNGEN = [
         "kurz": "Regelmäßige Reinigung von Treppenhäusern, Fluren und Gemeinschaftsbereichen – sauber, zuverlässig, termingerecht.",
         "preis": f"ab {eur(TH_BEISPIEL, 0)}", "einheit": "netto / Monat · wöchentlich, 3 Etagen",
         "preisdetail": f"{eur(P['th_grund'], 0)} je Treppenhaus und Reinigung plus {eur(P['th_etage'], 0)} je Etage (netto). Aufzugkabine {eur(P['th_aufzug'])} je Reinigung. Bei 14-täglicher Reinigung {round(float(P['th_zuschlag_14taegig']) * 100)} % Aufschlag je Reinigung. Beispiel: 1 Treppenhaus mit 3 Etagen, wöchentlich = ca. {eur(TH_BEISPIEL, 0)} netto im Monat.",
+        "brutto": f"privat ca. {brutto(TH_BEISPIEL, 0)} inkl. 19 % MwSt.",
+        "brutto_detail": f"{brutto(P['th_grund'])} je Treppenhaus und Reinigung plus {brutto(P['th_etage'])} je Etage, Aufzugkabine {brutto(P['th_aufzug'])}; Beispiel 1 Treppenhaus mit 3 Etagen, wöchentlich = ca. {brutto(TH_BEISPIEL, 0)} im Monat.",
         "titel": "Treppenhausreinigung in Gütersloh",
         "intro": "Ein sauberes Treppenhaus ist die Visitenkarte jedes Mehrfamilienhauses. Wir reinigen Treppen, Flure, Handläufe, Eingangsbereiche und Kellergänge nach festem Plan – damit Mieter zufrieden sind und Sie keine Beschwerden mehr bearbeiten müssen.",
         "umfang": ["Treppenstufen und Podeste kehren und feucht wischen", "Handläufe, Geländer, Lichtschalter und Türgriffe reinigen",
@@ -114,7 +125,7 @@ LEISTUNGEN = [
         "fuer": "Hausverwaltungen, WEG-Verwaltungen, Vermieter und Eigentümergemeinschaften in Gütersloh und Umgebung.",
         "faq": [("Wie oft wird gereinigt?", "Wöchentlich, 14-täglich oder monatlich – ganz nach Bedarf. Den günstigsten Preis je Reinigung haben Sie bei wöchentlicher Reinigung."),
                 ("Bringen Sie Reinigungsmittel mit?", "Ja, Material und Reinigungsmittel bringen wir mit."),
-                ("Was passiert, wenn etwas kaputt ist?", "Wir melden Schäden sofort mit Foto und beheben Kleinigkeiten auf Wunsch direkt mit.")],
+                ("Was passiert, wenn etwas kaputt ist?", "Wir melden Ihnen Schäden mit Foto und beheben Kleinigkeiten auf Wunsch direkt mit.")],
     },
     {
         "slug": "winterdienst-guetersloh", "icon": "winter", "name": "Winterdienst",
@@ -126,6 +137,11 @@ LEISTUNGEN = [
                         f"je weiterer Meter {eur(WD['streu_je_weiterer_m'])} bzw. {eur(WD['raeum_je_weiterer_m'])}), darüber nach Aufwand {eur(P['stunde'])} je Stunde. "
                         f"Planbar statt nach Einsatz: Saisonpauschale {eur(P['wd_grund'], 0)} + {eur(P['wd_lfm'])} je Meter, alle Einsätze inklusive "
                         f"(25 m = {eur(WD_BEISPIEL_SAISON)}). Alle Preise netto, Saison November–März. Einzeleinsatz ohne Vertrag ab {eur(P['wd_einzeleinsatz'])}."),
+        "brutto": f"privat {brutto(WD['bereitstellung'])} + ab {brutto(WD['streu_bis_25m'])} inkl. 19 % MwSt.",
+        "brutto_detail": (f"Bereitstellung {brutto(WD['bereitstellung'])} je Objekt und Saison, Streueinsatz {brutto(WD['streu_bis_25m'])}, "
+                          f"Räumen und Streuen bis 15 cm {brutto(WD['raeum_bis_25m'])} je Einsatz (bis {WD['grund_meter']} m; je weiterer Meter "
+                          f"{brutto(WD['streu_je_weiterer_m'])} bzw. {brutto(WD['raeum_je_weiterer_m'])}), darüber {brutto(P['stunde'])} je Stunde. "
+                          f"Saisonpauschale {brutto(P['wd_grund'])} + {brutto(P['wd_lfm'])} je Meter. Einzeleinsatz ohne Vertrag ab {brutto(P['wd_einzeleinsatz'])}."),
         "titel": "Winterdienst in Gütersloh",
         "intro": "Als Eigentümer oder Verwalter tragen Sie die Verkehrssicherungspflicht – rutscht jemand vor Ihrem Haus aus, kann das teuer werden. Wir übernehmen das Räumen und Streuen zuverlässig und dokumentieren jeden Einsatz, damit Sie im Ernstfall einen Nachweis haben.",
         "umfang": ["Räumen von Gehwegen, Hauszugängen, Treppen und Mülltonnenplätzen", "Streuen mit abstumpfenden bzw. zulässigen Streumitteln",
@@ -139,10 +155,15 @@ LEISTUNGEN = [
     {
         "slug": "gartenpflege-guetersloh", "icon": "garten", "name": "Gartenarbeit",
         "kurz": "Rasenmähen, Heckenpflege, Laub entfernen – Ihre Grünanlagen gepflegt das ganze Jahr über.",
-        "preis": "ab 0,30 €", "einheit": "netto je m² Grünfläche / Monat",
+        "preis": "ab 0,30 €", "einheit": "netto je m² Grünfläche / Monat · Richtwert",
         "preisdetail": (f"Abrechnung nach Fläche statt pauschal: {eur(P['ga_gang'])} je Einsatz plus z. B. {cent_m(P['ga_rasen_qm'])} je m² Rasen und Mahd, "
                         f"{cent_m(P['ga_beet_qm'])} je m² Beet, Hecke bis {HECKE_BIS_M} m Höhe {cent_m(P['ga_hecke_lfm'])} je Meter, höhere Hecken nach Aufwand "
-                        f"({eur(P['stunde'])} je Stunde + Entsorgung) (netto). Als Jahrespauschale ergibt das meist 0,30–0,40 € je m² Grünfläche und Monat."),
+                        f"({eur(P['stunde'])} je Stunde + Entsorgung) (netto). Richtwert für eine Jahrespauschale: etwa 0,30–0,40 € netto je m² Grünfläche und Monat – "
+                        f"kein Festpreis, das genaue Angebot erhalten Sie nach der Besichtigung."),
+        "brutto": "privat ab 0,36 € inkl. 19 % MwSt.",
+        "brutto_detail": (f"{brutto(P['ga_gang'])} je Einsatz, Rasen {brutto(P['ga_rasen_qm'])} je m² und Mahd, Beet {brutto(P['ga_beet_qm'])} je m², "
+                          f"Hecke bis {HECKE_BIS_M} m {brutto(P['ga_hecke_lfm'])} je Meter, höhere Hecken {brutto(P['stunde'])} je Stunde + Entsorgung. "
+                          f"Richtwert Jahrespauschale etwa 0,36–0,48 € je m² und Monat."),
         "titel": "Gartenpflege in Gütersloh",
         "intro": "Gepflegte Außenanlagen steigern den Wert einer Immobilie und sorgen für zufriedene Mieter. Wir kümmern uns um Rasen, Hecken, Beete und Laub – regelmäßig und ohne dass Sie daran denken müssen.",
         "umfang": ["Rasen mähen und Kanten schneiden", "Hecken- und Strauchschnitt", "Laub entfernen im Herbst",
@@ -156,12 +177,14 @@ LEISTUNGEN = [
         "kurz": "Türen, Beleuchtung, kleine Defekte – wir beheben Schäden schnell und fachgerecht, bevor sie größer werden.",
         "preis": eur(P["stunde"]), "einheit": "netto / Stunde",
         "preisdetail": f"{eur(P['stunde'])} netto je Stunde, abgerechnet je angefangene 15 Minuten (mindestens 30 Minuten). Anfahrt Gütersloh {eur(P['anfahrt_zone1'])}, Umland bis 25 km {eur(P['anfahrt_zone2'])} (netto). Material nach Verbrauch.",
+        "brutto": f"privat {brutto(P['stunde'])} inkl. 19 % MwSt.",
+        "brutto_detail": f"{brutto(P['stunde'])} je Stunde, je angefangene 15 Minuten {brutto(P['viertelstunde'])}, mindestens {brutto(P['mindestauftrag'])}. Anfahrt Gütersloh {brutto(P['anfahrt_zone1'])}, Umland bis 25 km {brutto(P['anfahrt_zone2'])}.",
         "titel": "Kleinreparaturen & Hausmeister-Arbeiten in Gütersloh",
         "intro": "Eine klemmende Tür, ein defektes Licht im Flur, eine lose Leiste – kleine Schäden werden schnell zu großen Ärgernissen. Wir erledigen Kleinreparaturen zügig und melden Ihnen, was gemacht wurde.",
         "umfang": ["Leuchtmittel tauschen, Bewegungsmelder prüfen", "Türen, Türschließer und Schlösser einstellen",
                    "Kleine Montagen und Ausbesserungen", "Silikonfugen, Leisten, Griffe", "Meldung größerer Schäden mit Foto an die Verwaltung"],
         "fuer": "Hausverwaltungen, Vermieter und Gewerbekunden – auch als Ergänzung zur laufenden Objektbetreuung.",
-        "faq": [("Wie schnell sind Sie vor Ort?", "Wir reagieren innerhalb von 24 Stunden und vereinbaren kurzfristig einen Termin."),
+        "faq": [("Wie schnell sind Sie vor Ort?", "Sie erhalten innerhalb von 24 Stunden eine Rückmeldung, dann stimmen wir den Termin mit Ihnen ab."),
                 ("Machen Sie auch Elektro- oder Sanitärarbeiten?", "Arbeiten, die einen Meisterbetrieb erfordern, übernehmen wir nicht – wir melden sie Ihnen und koordinieren auf Wunsch mit einem Fachbetrieb.")],
     },
     {
@@ -169,6 +192,8 @@ LEISTUNGEN = [
         "kurz": "Bereitstellen, zurückstellen und Sauberhalten der Müllbereiche – ohne dass Sie daran denken müssen.",
         "preis": eur(P["mu_termin"]), "einheit": "netto je Abfuhrtermin",
         "preisdetail": f"{eur(P['mu_termin'])} je Abfuhrtermin (Bereitstellen und Zurückstellen) plus {eur(P['mu_leerung'])} je Tonnen-Leerung, Müllplatz kehren {eur(P['mu_platz_woche'])} je Woche (netto). Für ein typisches Mehrfamilienhaus meist 70–100 € im Monat.",
+        "brutto": f"privat {brutto(P['mu_termin'])} inkl. 19 % MwSt.",
+        "brutto_detail": f"{brutto(P['mu_termin'])} je Abfuhrtermin plus {brutto(P['mu_leerung'])} je Tonnen-Leerung, Müllplatz kehren {brutto(P['mu_platz_woche'])} je Woche.",
         "titel": "Mülltonnen-Service in Gütersloh",
         "intro": "Volle Tonnen, die nicht rausgestellt wurden, und unordentliche Müllplätze sind ein Dauerthema in Mehrfamilienhäusern. Wir stellen die Tonnen zu den Abfuhrterminen bereit, holen sie zurück und halten den Müllplatz sauber.",
         "umfang": ["Bereitstellen der Tonnen zu den Abfuhrterminen", "Zurückstellen nach der Leerung", "Müllplatz sauber halten",
@@ -179,7 +204,8 @@ LEISTUNGEN = [
     {
         "slug": None, "icon": "kontrolle", "name": "Objektkontrolle", "feature": True,
         "kurz": "Sichtkontrolle bei jedem Einsatz inklusive – fällt uns etwas auf, melden wir es Ihnen. Ausführliche Objektkontrolle mit Fotoprotokoll als eigener Termin.",
-        "preis": "27 €", "einheit": "netto je Kontrolltermin mit Fotoprotokoll",
+        "preis": eur(P["kontrolle"], 0), "einheit": "netto je Kontrolltermin mit Fotoprotokoll",
+        "brutto": f"privat {brutto(P['kontrolle'])} inkl. 19 % MwSt.",
     },
 ]
 
@@ -354,7 +380,7 @@ def leistung_cards(link_prefix=""):
   <div class="icon">{icon(l['icon'])}</div>
   <h3>{l['name']}</h3>
   <p>{l['kurz']}</p>
-  <div class="price"><span><b>{l['preis']}</b> <small>{l['einheit']}</small></span>{more}</div>
+  <div class="price"><span><b>{l['preis']}</b> <small>{l['einheit']}</small><small class="brutto">{l.get('brutto', '')}</small></span>{more}</div>
 </article>""")
     return "\n".join(out)
 
@@ -406,7 +432,7 @@ def startseite(artikel):
   <div class="section-head"><span class="eyebrow">Was wir tun</span><h2>Alles aus einer Hand</h2>
   <p class="lead">Ein Dienstleister statt fünf: Wir übernehmen die laufende Betreuung Ihrer Immobilie – planbar, dokumentiert und zu transparenten Preisen.</p></div>
   <div class="grid grid-3">{leistung_cards()}</div>
-  <div class="note">{icon('euro')} Fairer Festpreis nach Aufwand – nicht pauschal pro Wohnung. Für Hausverwaltungen getrennt nach Betriebskostenarten, damit Sie direkt umlegen können. Alle Preise netto zzgl. 19 % MwSt.</div>
+  <div class="note">{icon('euro')} Fairer Festpreis nach Aufwand – nicht pauschal pro Wohnung. Für Hausverwaltungen getrennt nach Betriebskostenarten, damit Sie direkt umlegen können. Preise netto zzgl. 19 % MwSt., für Privatkunden steht der Preis inkl. MwSt. jeweils darunter.</div>
 </div></section>
 
 <section class="section dark" id="verwaltungen"><div class="container split">
@@ -463,7 +489,7 @@ def startseite(artikel):
         <div class="field" data-for="garten"><label for="r-qm">Grünfläche (m²)</label><input type="number" id="r-qm" min="0" max="10000" value="200" inputmode="numeric"></div>
         <div class="field" data-for="muell"><label for="r-ab">Abfuhrtermine pro Monat</label><input type="number" id="r-ab" min="1" max="20" value="6" inputmode="numeric"></div>
       </div>
-      <p style="color:var(--muted);font-size:.9rem;margin:0">Sichtkontrolle bei jedem Einsatz inklusive. Kleinreparaturen {eur(P['stunde'])}/Std. netto nach Aufwand.</p>
+      <p style="color:var(--muted);font-size:.9rem;margin:0">Sichtkontrolle bei jedem Einsatz inklusive. Kleinreparaturen {eur(P['stunde'])}/Std. netto ({brutto(P['stunde'])} inkl. MwSt.) nach Aufwand. Gartenpflege als Richtwert, das genaue Angebot gibt es nach der Besichtigung.</p>
     </div>
     <div class="calc-out" aria-live="polite">
       <span class="eyebrow" style="color:#7ccc13">Richtwert pro Monat (netto)</span>
@@ -565,7 +591,8 @@ def leistungsseite(l):
     <h2>Preis</h2>
     <p><strong>{l['preis']} {l['einheit']}</strong></p>
     <p>{e(l.get('preisdetail', ''))}</p>
-    <p>Alle Preise netto zzgl. 19 % MwSt. Das genaue Festpreis-Angebot erstellen wir nach einer kostenlosen Besichtigung. Eine Sichtkontrolle ist bei jedem Einsatz inklusive.</p>
+    <p><strong>Für Privatkunden (inkl. 19 % MwSt.):</strong> {e(l.get('brutto_detail', ''))}</p>
+    <p>Preise netto zzgl. 19 % MwSt., für Privatkunden inkl. MwSt. wie oben angegeben. Das genaue Festpreis-Angebot erstellen wir nach einer kostenlosen Besichtigung. Eine Sichtkontrolle ist bei jedem Einsatz inklusive.</p>
     <h2>Häufige Fragen</h2>
     {faq_html(l['faq'])}
     <h2>Weitere Leistungen</h2>
@@ -574,7 +601,7 @@ def leistungsseite(l):
   <aside class="aside-card">
     <div class="icon" style="background:rgba(124,204,19,.14);color:#7ccc13">{icon(l['icon'])}</div>
     <h3>{l['name']}</h3>
-    <p><b style="color:#fff;font-size:1.4rem">{l['preis']}</b> {l['einheit']}</p>
+    <p><b style="color:#fff;font-size:1.4rem">{l['preis']}</b> {l['einheit']}<br><small>{l.get('brutto', '')}</small></p>
     <ul class="checklist" style="margin:16px 0 24px">
       <li>Rückmeldung innerhalb von 24 Stunden</li><li>Besichtigung kostenlos</li><li>Sichtkontrolle bei jedem Einsatz</li></ul>
     <a class="btn btn-primary" style="width:100%" href="tel:{FIRMA['tel_link']}">{icon('phone')} {FIRMA['tel']}</a>

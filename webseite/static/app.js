@@ -50,6 +50,7 @@
         rows.push(["Winterdienst: Bereitstellung je Saison", eur2(WD.bereitstellung / 100)]);
         rows.push(["… je Streueinsatz / Räumen + Streuen (" + lfm + " m)", eur2(streu) + " / " + eur2(raeum)]);
         rows.push(["… oder Saisonpauschale, alle Einsätze inkl.", eur2((PR.wd_grund + PR.wd_lfm * lfm) / 100)]);
+        rows.push(["… privat inkl. 19 % MwSt.: Bereitstellung / je Streueinsatz", eur2(WD.bereitstellung / 100 * 1.19) + " / " + eur2(streu * 1.19)]);
         wtxt = " + Winterdienst (Bereitstellung " + eur2(WD.bereitstellung / 100) + "/Saison + " + eur2(streu) + " je Einsatz)";
         text.push("Winterdienst " + lfm + " m");
       }
