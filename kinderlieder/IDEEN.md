@@ -27,7 +27,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Kling, Glöckchen, klingelingeling** (Bella) – Text Karl Enslin (†1875), Melodie volkstümlich
 - [x] **O Tannenbaum** (Bruno) – Text Ernst Anschütz (†1861), Melodie volkstümlich
 - [x] **Leise rieselt der Schnee** (Hopsi, Advent) – Text und Melodie Eduard Ebel (†1905), veröffentlicht 1895
-- [ ] **Alle Jahre wieder** (Bella, Advent) – Text Wilhelm Hey (†1854), Melodie Friedrich Silcher (†1860)
+- [x] **Alle Jahre wieder** (Bella, Advent) – Text Wilhelm Hey (†1854), Melodie Friedrich Silcher (†1860)
 - [ ] **Weißt du, wie viel Sternlein stehen** (Bruno, Gute Nacht) – Text Wilhelm Hey (†1854), Melodie volkstümlich
 - [ ] **Ihr Kinderlein, kommet** (Hopsi, vor Weihnachten) – Text Christoph von Schmid (†1854), Melodie Johann Abraham Peter Schulz (†1800)
 - [ ] **A, B, C, die Katze lief im Schnee** (Bella, Januar) – volkstümlich (Text meist Karl Simrock †1876 zugeschrieben, Melodie Volksweise aus Sachsen/Thüringen)
@@ -124,7 +124,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Rate mal! Weihnachten** (Tannenbaum, Glocke, Plätzchen, Nikolaus; Schattenbild)
 - [x] **Was ist gelb?** (Banane, Sonne, Küken, Biene; Farben)
 - [x] **Wer macht Muh, Mäh und Wau?** (Geräusch raten; Kuh, Hund, Ente, Schaf)
-- [ ] **Welche Form hat das Plätzchen?** (Stern, Herz, Mond, Kreis; Formen)
+- [x] **Welche Form hat das Plätzchen?** (Stern, Herz, Mond, Kreis; Formen)
 - [ ] **Wie viele Sterne?** (Zählen; `anzahl`)
 - [ ] **Was braucht der Schneemann?** (Möhre, Mütze, Schal, Knöpfe)
 - [ ] **Was leuchtet?** (Sonne, Mond, Sterne, Kerze, Nachtlicht)
@@ -172,3 +172,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-11-30 – Was ist gelb? Farben-Rätsel mit Hinweisen mit Bella Biene – `shorts/14_was_ist_gelb.json`
 - 2026-11-30 – Wir schmücken den Weihnachtsbaum – Bewegungslied mit Hopsi Hase (Mitmach-Agent) – `songs/18_hopsi_hase_weihnachtsbaum.json`
 - 2026-11-30 – Wer macht Muh, Mäh und Wau? Bauernhof-Tiere raten mit Bruno Bär (Geräusch-Rätsel) – `shorts/15_muh_maeh_wau.json`
+- 2026-12-01 – Alle Jahre wieder – Weihnachtslied mit Bella Biene (Klassiker-Agent) – `songs/19_bella_biene_alle_jahre_wieder.json`
+- 2026-12-01 – Welche Form hat das Plätzchen? Formen raten mit Hopsi Hase – `shorts/16_plaetzchen_formen.json`

@@ -1449,3 +1449,63 @@ def _kugel(z, f, t):
 
 ZEICHNER["kugel"] = _kugel
 ANIMIERT.add("kugel")
+
+
+def _keks_form(form):
+    """Plätzchen in einer Form (Stern, Herz, Mond, Kreis): Mürbeteig mit Rand, Zuckerguss-Punkten und Streuseln."""
+    teig, rand = (232, 178, 102, 255), (196, 132, 62, 255)
+
+    def umriss(r):
+        if form == "stern":
+            pts = []
+            for k in range(10):
+                a = math.radians(-90 + k * 36)
+                rr = r if k % 2 == 0 else r * 0.48
+                pts.append((50 + rr * math.cos(a), 52 + rr * math.sin(a)))
+            return pts
+        if form == "herz":
+            return [(50 + r / 16 * 16 * math.sin(u) ** 3,
+                     50 - r / 16 * (13 * math.cos(u) - 5 * math.cos(2 * u) - 2 * math.cos(3 * u) - math.cos(4 * u)))
+                    for u in [k * 2 * math.pi / 72 for k in range(72)]]  # r ~ halbe Breite
+        if form == "mond":
+            # Sichel: Außenkreis (Mitte 50/50, Radius r) minus versetzter Innenkreis; Schnittpunkte exakt berechnet
+            dx, dy, ir = r * 0.5, -r * 0.12, r * 0.82
+            d = math.hypot(dx, dy)
+            a = (r * r - ir * ir + d * d) / (2 * d)
+            h = math.sqrt(max(0.0, r * r - a * a))
+            mx, my = a * dx / d, a * dy / d
+            p1 = (mx + h * dy / d, my - h * dx / d)
+            p2 = (mx - h * dy / d, my + h * dx / d)
+            oben, unten = (p1, p2) if p1[1] < p2[1] else (p2, p1)
+            ta, tb = math.atan2(unten[1], unten[0]), math.atan2(oben[1], oben[0]) % (2 * math.pi)
+            aussen = [(50 + r * math.cos(ta + (tb - ta) * k / 40), 50 + r * math.sin(ta + (tb - ta) * k / 40))
+                      for k in range(41)]
+            fa = math.atan2(oben[1] - dy, oben[0] - dx) % (2 * math.pi)
+            fb = math.atan2(unten[1] - dy, unten[0] - dx) % (2 * math.pi)
+            innen = [(50 + dx + ir * math.cos(fa + (fb - fa) * k / 40), 50 + dy + ir * math.sin(fa + (fb - fa) * k / 40))
+                     for k in range(41)]
+            return aussen + innen
+        return [(50 + r * math.cos(math.radians(a)), 51 + r * math.sin(math.radians(a))) for a in range(0, 360, 6)]
+
+    def zeichnen(z, f, t):
+        hub = math.sin(t * 2.5) * 1.5
+        if form == "mond":  # bei der Sichel ergäbe eine verkleinerte Innenschicht versetzte Spitzen
+            z.poly([(x, y + hub) for x, y in umriss(38)], (236, 186, 112, 255))
+        else:
+            z.poly([(x, y + 2 + hub) for x, y in umriss(38)], rand)
+            z.poly([(x, y + hub) for x, y in umriss(38)], teig)
+            z.poly([(x, y + hub) for x, y in umriss(30)], (241, 196, 128, 255), outline=None)
+        farben = [(229, 57, 53, 255), (67, 160, 71, 255), (30, 136, 229, 255), (255, 255, 255, 255), (253, 216, 53, 255)]
+        punkte = {"stern": [(50, 34), (40, 54), (60, 54), (50, 60)], "herz": [(38, 38), (62, 38), (50, 52), (50, 66)],
+                  "mond": [(30, 38), (26, 52), (30, 66), (40, 76)], "kreis": [(40, 40), (60, 42), (44, 60), (62, 60), (52, 51)]}[form]
+        for k, (x, y) in enumerate(punkte):
+            z.ell(x, y + hub, 2.6, 2.6, farben[k % len(farben)], outline=None)
+        glanz = 120 + int(100 * max(0.0, math.sin(t * 3)))
+        gx, gy = (24, 50) if form == "mond" else (40, 40)
+        z.ell(gx, gy + hub, 4, 2, (255, 255, 255, glanz), outline=None, winkel=-30)
+    return zeichnen
+
+
+for _f in ("stern", "herz", "mond", "kreis"):
+    ZEICHNER["keks_" + _f] = _keks_form(_f)
+    ANIMIERT.add("keks_" + _f)
