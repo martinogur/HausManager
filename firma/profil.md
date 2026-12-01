@@ -22,6 +22,8 @@
 
 ## Einsatzgebiet
 - Hauptstadt / Region: Gütersloh & Umgebung (Kreis Gütersloh)
+- Randorte (ca. 25 km, z. B. Spenge, Bad Rothenfelde): nur, wenn dort mehrere Aufträge zusammenkommen (Inhaber 01.12.2026)
+- Anfahrtskosten werden in Kundentexten nie genannt (Inhaber 01.12.2026)
 - Umkreis in km: [OFFEN] (Vorschlag: 25 km – Rheda-Wiedenbrück, Harsewinkel, Verl, Herzebrock-Clarholz, Steinhagen, Halle, Schloß Holte-Stukenbrock, Bielefeld-Süd)
 - Wichtige Stadtteile / Nachbarorte: [OFFEN]
 
