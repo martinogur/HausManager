@@ -1,4 +1,4 @@
-# Anrufliste – Hausmeister Helden (Stand 30.11.2026)
+# Anrufliste – Hausmeister Helden (Stand 01.12.2026)
 
 > Reihenfolge: zuerst A-Leads, dann B, dann C. Innerhalb von A nach der Rangfolge im Lead-Finder-Bericht.
 > **Wann:** „sofort“ = Kanal Anruf laut Leadliste, ohne vorherigen Brief. „Tag 7“ = eine Woche nach Versand des Briefs.
@@ -92,6 +92,16 @@ Hinweise zur Ergänzung: Bei Autohäusern und Hotels **keine Uhrzeit für die R�
 | 62 | L061 | C | Ev. Altenheim St. Jacobistift, Werther | 05203 901-0 | Iris Schwetje (Einrichtungsleitung) | Tag 7 | Winterdienst und Gartenpflege aus der Nähe: Entscheiden Sie das vor Ort oder die Verwaltung in Berlin? | | |
 
 Hinweise zur Ergänzung: Bei Pflege- und Seniorenhäusern zuerst die **Zuständigkeit** klären (Haus, Träger oder eigene Service-Gesellschaft) und klären, ob der Betreiber oder der Gebäudeeigentümer die Außenanlagen vergibt. **Keine Uhrzeit für die Räumung zusagen** und keine Vertretung bei Spitzen fest zusagen, bis der Inhaber Kapazität und frühe Einsätze bestätigt. L056 (conceptGT) ist ein öffentliches Unternehmen: nur Bieterliste und Unterlagen erfragen, keine Preise, kein Angebot außerhalb des Vergabeverfahrens. Bielefeld-Leads (L053, L054, L055, L057) möglichst auf einen Besichtigungstag legen.
+
+## Ergänzung 01.12.2026 (L063–L065)
+
+| # | ID | Prio | Firma | Telefon | Ansprechpartner | Wann | Aufhänger (ein Satz) | Ergebnis | E-Mail-Einwilligung |
+|---|---|---|---|---|---|---|---|---|---|
+| 63 | L063 | A | Asset Gruppe (Asset Immobilien GmbH & Co. KG), Rheda-Wiedenbrück | 05242 931070 | David Severins (Geschäftsführer, Brief z. Hd.), Mit-GF Stefan Heimann, Daniel Nottbrock – Zuständigkeit Verwaltung erfragen | Tag 7 | Für Ihr Haus Kökerstraße 6–8 (28 Wohnungen + Gewerbe) in Gütersloh biete ich Treppenhaus, Tonnen und Winterdienst mit Einsatzprotokoll an, gern zuerst als Pilotobjekt. Welche weiteren Objekte haben Sie im Kreis? | | |
+| 64 | L064 | B | Trialog Makler Gruppe GmbH – Trialog Hausverwaltung, Gütersloh (+ Harsewinkel) | 05241 9642400 | Zuständige Person Hausverwaltung erfragen (GF: Daniel Lippa, Marcel Liebetrau, Nurhak Dogukan Yilmaz) | Tag 7 | Sie übernehmen Objekte zum Jahreswechsel und nehmen Neubauten in Betrieb: Wir halten den Zustand per Fotoprotokoll fest und übernehmen Winterdienst, Treppenhaus und Tonnen. | | |
+| 65 | L065 | B | StadtBlick Hausverwaltung, Gütersloh | 05241 2338631 | Inhaber/in Böttger (Impressum nennt nur den Nachnamen, Namen und Anrede erfragen) | Tag 7 | Ein Ansprechpartner für Treppenhaus, Winterdienst mit Protokoll und Garten in all Ihren Gemeinschaften rund um Gütersloh, von Inhaber zu Inhaber. | | |
+
+Hinweise zur Ergänzung: Kein „sofort“-Anruf, erst nach Versand des Briefs (Wochenplan: neue Briefe erst nach den offenen Etappen, L063 darf vorgezogen werden). Bei L065 Rietberg nicht zusagen, solange das Einsatzgebiet offen ist. Bei L064 keine Übernahme „ab Tag 1“ zusagen, nur Besichtigung und Angebot. Keine Uhrzeit für die Räumung zusagen.
 
 ## Heute möglich (ohne vorherigen Brief)
 Reihenfolge: L009 → L010 → L011 → L036 → L017 → L018 (L018 nur, wenn der Inhaber Kooperationen will).
