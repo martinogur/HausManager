@@ -1,0 +1,20 @@
+{
+  "titel": "Wie viele Sterne? Zählen bis 5 mit Bruno Bär 🐻 Zählspiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "WIE VIELE?",
+  "akzent": "#3949ab",
+  "palette": 3,
+  "tempo": 108,
+  "tonart": "E",
+  "instrument": "celesta",
+  "dinge": [
+    {"bild": "stern", "anzahl": 3, "frage": "Wie viele gelbe Sterne sind das? Zähl mit!", "wort": "DREI", "antwort": "Drei Sterne! Eins, zwei, drei!", "farbe": "#f9a825"},
+    {"bild": "stern", "anzahl": 5, "frage": "Und wie viele blaue Sterne?", "wort": "FÜNF", "antwort": "Fünf Sterne! Eins, zwei, drei, vier, fünf!", "farbe": "#1e88e5"},
+    {"bild": "stern", "anzahl": 2, "frage": "Wie viele rote Sterne siehst du?", "wort": "ZWEI", "antwort": "Zwei rote Sterne! Toll!", "farbe": "#e53935"},
+    {"bild": "stern", "anzahl": 4, "frage": "Und die grünen Sterne? Wie viele?", "wort": "VIER", "antwort": "Vier grüne Sterne! Super gezählt!", "farbe": "#43a047"}
+  ],
+  "ende": "Toll gezählt! Wie viele hattest du richtig?",
+  "beschreibung": "Wie viele gelbe, blaue, rote und grüne Sterne siehst du? Zähl mit Bruno Bär von eins bis fünf! 3, 2, 1 – und los! Ein Zählspiel mit Farben für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Zählen lernen Kinder", "Zählen bis 5", "Zahlen lernen Kleinkinder", "Zählspiel für Kinder"],
+  "tags": ["Ratespiel für Kinder", "Zahlen lernen", "Farben", "Kinder Quiz", "Liederwiese"]
+}

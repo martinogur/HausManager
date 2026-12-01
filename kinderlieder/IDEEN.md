@@ -59,7 +59,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Bruno backt Plätzchen**: Mehl, Eier, Teig rühren, ausstechen (Stern, Herz, Mond), Formen wiederholen
 - [x] **Die Tiere auf der Liederwiese**: Tierstimmen (Kuh muh, Hund wau, Katze miau, Ente quak, Schaf mäh)
 - [x] **Hopsis Adventskalender** (als „Brunos Adventskalender“, weil Hopsi schon das Klassiker-Lied vom selben Tag singt): jeden Morgen ein Türchen öffnen, was steckt dahinter? (Stern, Glocke, Plätzchen, Kerze), bis 4 zählen
-- [ ] **Bella packt Geschenke ein**: Karton, Papier, Schleife, ein Geschenk für jeden Freund (Teilen und Freude machen)
+- [x] **Bella packt Geschenke ein** (als „Hopsi packt Geschenke ein“, weil Bella das Klassiker-Lied vom selben Tag singt): Karton, Papier, Schleife, ein Geschenk für jeden Freund (Teilen und Freude machen)
 - [ ] **Hopsi zieht sich an**: Unterhemd, Hose, Pulli, Socken, Schuhe, Jacke, Mütze, in der richtigen Reihenfolge
 - [ ] **Bruno hält Winterschlaf**: warum Bären im Winter schlafen, Höhle, Schnee draußen, im Frühling aufwachen (Januar)
 - [ ] **Hallo, neues Jahr!** (alle drei, um den 30. Dezember): Uhr, zählen von 5 bis 1, Wünsche fürs neue Jahr (ohne Feuerwerk)
@@ -125,7 +125,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was ist gelb?** (Banane, Sonne, Küken, Biene; Farben)
 - [x] **Wer macht Muh, Mäh und Wau?** (Geräusch raten; Kuh, Hund, Ente, Schaf)
 - [x] **Welche Form hat das Plätzchen?** (Stern, Herz, Mond, Kreis; Formen)
-- [ ] **Wie viele Sterne?** (Zählen; `anzahl`)
+- [x] **Wie viele Sterne?** (Zählen; `anzahl`)
 - [ ] **Was braucht der Schneemann?** (Möhre, Mütze, Schal, Knöpfe)
 - [ ] **Was leuchtet?** (Sonne, Mond, Sterne, Kerze, Nachtlicht)
 - [ ] **Was ist rot?** (Erdbeere, Feuerwehr, Herz, Apfel; Farben)
@@ -174,3 +174,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-11-30 – Wer macht Muh, Mäh und Wau? Bauernhof-Tiere raten mit Bruno Bär (Geräusch-Rätsel) – `shorts/15_muh_maeh_wau.json`
 - 2026-12-01 – Alle Jahre wieder – Weihnachtslied mit Bella Biene (Klassiker-Agent) – `songs/19_bella_biene_alle_jahre_wieder.json`
 - 2026-12-01 – Welche Form hat das Plätzchen? Formen raten mit Hopsi Hase – `shorts/16_plaetzchen_formen.json`
+- 2026-12-01 – Hopsi packt Geschenke ein – Reihenfolge-Lied mit Hopsi Hase (Lernlied-Agent) – `songs/20_hopsi_hase_geschenke.json`
+- 2026-12-01 – Wie viele Sterne? Zählen bis 5 mit Bruno Bär (Zählspiel) – `shorts/17_wie_viele_sterne.json`

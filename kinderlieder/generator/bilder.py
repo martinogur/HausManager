@@ -1509,3 +1509,53 @@ def _keks_form(form):
 for _f in ("stern", "herz", "mond", "kreis"):
     ZEICHNER["keks_" + _f] = _keks_form(_f)
     ANIMIERT.add("keks_" + _f)
+
+
+def _schachtel(z, f, t):
+    """Offene Geschenkschachtel, deren Deckel auf- und zuklappt."""
+    braun, dunkel = (215, 160, 98, 255), (176, 122, 66, 255)
+    z.ell(50, 86, 34, 5, (0, 0, 0, 40), outline=None)
+    z.poly([(20, 44), (80, 44), (76, 84), (24, 84)], braun)
+    z.poly([(20, 44), (80, 44), (72, 38), (28, 38)], dunkel)
+    for k in range(3):
+        z.linie([(30 + k * 20, 50), (30 + k * 20, 78)], (196, 140, 80, 255), 1.2)
+    auf = (math.sin(t * 2.2) + 1) / 2                     # 0 = zu, 1 = offen
+    hy = 38 - auf * 14
+    z.poly([(16, hy + 4), (84, hy + 4), (80, hy - 6), (20, hy - 6)], (229, 57, 53, 255))
+    z.rrect(46, hy - 6, 54, hy + 4, 1, (255, 213, 79, 255))
+    if auf > 0.6:
+        z.stern(50, 30, 4 * auf, (255, 235, 59, 255), zacken=4, innen=0.35)
+
+
+def _papier(z, f, t):
+    """Rolle Geschenkpapier mit Sternen, die sich ein Stück abrollt."""
+    rot = (229, 57, 53, 255)
+    lang = 26 + 10 * (math.sin(t * 1.8) + 1) / 2
+    z.poly([(28, 46), (28 + lang + 20, 46), (28 + lang + 24, 78), (28, 78)], rot)
+    for k in range(int(lang / 12) + 1):
+        z.stern(40 + k * 12, 62 + (k % 2) * 6 - 3, 3.2, (255, 235, 59, 255), zacken=5)
+    z.rrect(14, 34, 34, 82, 4, rot)
+    z.ell(24, 34, 10, 4, (198, 40, 40, 255))
+    z.ell(24, 34, 4, 1.6, (255, 236, 179, 255), outline=None)
+    for y in (46, 58, 70):
+        z.stern(24, y, 3.2, (255, 235, 59, 255), zacken=5)
+
+
+def _schleife(z, f, t):
+    """Große Schleife auf einem Geschenk, die leicht wippt."""
+    farbe = (233, 30, 99, 255) if f is None else f
+    w = math.sin(t * 3) * 2
+    z.rrect(22, 56, 78, 82, 3, (30, 136, 229, 255))
+    z.rrect(45, 56, 55, 82, 1, farbe)
+    z.ell(32, 46 - w, 17, 11, farbe, winkel=-15)
+    z.ell(68, 46 - w, 17, 11, farbe, winkel=15)
+    z.ell(32, 46 - w, 8, 4.5, mischen(farbe, (0, 0, 0, 255), 0.25), outline=None, winkel=-15)
+    z.ell(68, 46 - w, 8, 4.5, mischen(farbe, (0, 0, 0, 255), 0.25), outline=None, winkel=15)
+    z.poly([(46, 52), (38, 66), (44, 64)], farbe)
+    z.poly([(54, 52), (62, 66), (56, 64)], farbe)
+    z.ell(50, 50 - w * 0.5, 7, 6.5, farbe)
+
+
+for _n, _fz in (("schachtel", _schachtel), ("papier", _papier), ("schleife", _schleife)):
+    ZEICHNER[_n] = _fz
+    ANIMIERT.add(_n)
