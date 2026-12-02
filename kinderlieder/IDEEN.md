@@ -60,7 +60,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Die Tiere auf der Liederwiese**: Tierstimmen (Kuh muh, Hund wau, Katze miau, Ente quak, Schaf mäh)
 - [x] **Hopsis Adventskalender** (als „Brunos Adventskalender“, weil Hopsi schon das Klassiker-Lied vom selben Tag singt): jeden Morgen ein Türchen öffnen, was steckt dahinter? (Stern, Glocke, Plätzchen, Kerze), bis 4 zählen
 - [x] **Bella packt Geschenke ein** (als „Hopsi packt Geschenke ein“, weil Bella das Klassiker-Lied vom selben Tag singt): Karton, Papier, Schleife, ein Geschenk für jeden Freund (Teilen und Freude machen)
-- [ ] **Hopsi zieht sich an**: Unterhemd, Hose, Pulli, Socken, Schuhe, Jacke, Mütze, in der richtigen Reihenfolge
+- [x] **Hopsi zieht sich an**: Unterhemd, Hose, Pulli, Socken, Schuhe, Jacke, Mütze, in der richtigen Reihenfolge
 - [ ] **Bruno hält Winterschlaf**: warum Bären im Winter schlafen, Höhle, Schnee draußen, im Frühling aufwachen (Januar)
 - [ ] **Hallo, neues Jahr!** (alle drei, um den 30. Dezember): Uhr, zählen von 5 bis 1, Wünsche fürs neue Jahr (ohne Feuerwerk)
 - [ ] **Bella räumt auf**: Aufräumlied, Spielzeug in die Kiste, Bücher ins Regal, Teddy aufs Bett
@@ -128,7 +128,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wie viele Sterne?** (Zählen; `anzahl`)
 - [x] **Was braucht der Schneemann?** (Möhre, Mütze, Schal, Schnee)
 - [x] **Was leuchtet?** (Sonne, Mond, Kerze, Stern)
-- [ ] **Was ist rot?** (Erdbeere, Feuerwehr, Herz, Apfel; Farben)
+- [x] **Was ist rot?** (Erdbeere, Feuerwehr, Herz, Weihnachtskugel; Farben)
 - [ ] **Wer brummt da?** (Bär, Biene, Flugzeug, Auto; Geräusch raten – Auto/Flugzeug zeichnen)
 - [ ] **Was brauchen wir zum Backen?** (Mehl, Ei, Schüssel, Ofen)
 - [ ] **Was ist warm, was ist kalt?** (Sonne, Schneemann, Ofen, Schneeflocke)
@@ -180,3 +180,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-12-01 – Was braucht der Schneemann? Rate mal mit Hopsi Hase (Schattenbild) – `shorts/18_was_braucht_der_schneemann.json`
 - 2026-12-02 – Weißt du, wie viel Sternlein stehen – Schlaflied mit Bella Biene (Klassiker-Agent) – `songs/22_bella_biene_sternlein.json`
 - 2026-12-02 – Was leuchtet? Rate mal mit Bruno Bär (Hinweis-Rätsel) – `shorts/19_was_leuchtet.json`
+- 2026-12-02 – Hopsi zieht sich an – Anziehlied mit Hopsi Hase (Lernlied-Agent) – `songs/23_hopsi_hase_anziehen.json`
+- 2026-12-02 – Was ist rot? Farben lernen mit Bella Biene – `shorts/20_was_ist_rot.json`

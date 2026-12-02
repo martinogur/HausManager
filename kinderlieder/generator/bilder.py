@@ -1582,3 +1582,67 @@ def _pfuetze(z, f, t):
 
 ZEICHNER["pfuetze"] = _pfuetze
 ANIMIERT.add("pfuetze")
+
+
+def _kleid_wippen(t):
+    return math.sin(t * 2.4) * 2
+
+
+def _unterhemd(z, f, t):
+    """Weißes Unterhemd mit Trägern."""
+    d = _kleid_wippen(t)
+    z.poly([(32, 22 + d), (40, 22 + d), (44, 34 + d), (56, 34 + d), (60, 22 + d), (68, 22 + d),
+            (70, 44 + d), (72, 84 + d), (28, 84 + d), (30, 44 + d)], (250, 250, 250, 255))
+    z.linie([(30, 76 + d), (70, 76 + d)], (144, 202, 249, 255), 2)
+    z.stern(50, 56 + d, 5, (144, 202, 249, 255))
+
+
+def _hose(z, f, t):
+    """Blaue Hose mit Taschen, die leicht schwingt."""
+    d = _kleid_wippen(t)
+    blau = (30, 136, 229, 255)
+    z.poly([(28, 18), (72, 18), (78, 86 + d), (56, 86 + d), (50, 40), (44, 86 - d), (22, 86 - d)], blau)
+    z.rrect(28, 16, 72, 24, 2, (21, 101, 192, 255))
+    z.linie([(36, 26), (42, 34)], (21, 101, 192, 255), 1.6)
+    z.linie([(64, 26), (58, 34)], (21, 101, 192, 255), 1.6)
+    z.ell(50, 20, 2, 2, (255, 213, 79, 255), outline=None)
+
+
+def _pulli(z, f, t):
+    """Kuscheliger Pulli mit Streifen und Stern."""
+    d = _kleid_wippen(t)
+    farbe = (67, 160, 71, 255)
+    z.poly([(36, 20), (64, 20), (84, 30), (90, 74 + d), (78, 76 + d), (72, 44), (72, 84), (28, 84), (28, 44), (22, 76 - d), (10, 74 - d), (16, 30)], farbe)
+    z.ell(50, 21, 9, 4, (46, 125, 50, 255))
+    for y in (66, 74):
+        z.linie([(29, y), (71, y)], (255, 255, 255, 220), 2)
+    z.stern(50, 44, 7, (255, 235, 59, 255))
+
+
+def _socken(z, f, t):
+    """Zwei geringelte Socken, die abwechselnd hüpfen."""
+    for k, x in enumerate((30, 58)):
+        h = max(0.0, math.sin(t * 5 + k * math.pi)) * 5
+        farbe = (229, 57, 53, 255)
+        z.poly([(x, 20 - h), (x + 16, 20 - h), (x + 16, 62 - h), (x + 26, 70 - h), (x + 26, 82 - h), (x + 2, 82 - h), (x, 70 - h)], farbe)
+        for y in (30, 42, 54):
+            z.linie([(x + 1, y - h), (x + 15, y - h)], (255, 255, 255, 230), 2.4)
+        z.rrect(x - 1, 16 - h, x + 17, 22 - h, 2, (255, 255, 255, 255))
+
+
+def _jacke(z, f, t):
+    """Gelbe Winterjacke mit Reißverschluss und Kapuze."""
+    d = _kleid_wippen(t)
+    gelb = (255, 193, 7, 255)
+    z.ell(50, 22, 14, 9, (255, 160, 0, 255))
+    z.poly([(34, 24), (66, 24), (84, 34), (90, 78 + d), (78, 80 + d), (72, 48), (72, 86), (28, 86), (28, 48), (22, 80 - d), (10, 78 - d), (16, 34)], gelb)
+    z.linie([(50, 26), (50, 86)], (120, 90, 20, 255), 1.6)
+    z.rrect(47, 40 + d, 53, 48 + d, 1.5, (180, 180, 180, 255))
+    for y in (56, 70):
+        z.rrect(32, y, 44, y + 6, 1.5, (255, 160, 0, 255))
+        z.rrect(56, y, 68, y + 6, 1.5, (255, 160, 0, 255))
+
+
+for _n, _fz in (("unterhemd", _unterhemd), ("hose", _hose), ("pulli", _pulli), ("socken", _socken), ("jacke", _jacke)):
+    ZEICHNER[_n] = _fz
+    ANIMIERT.add(_n)
