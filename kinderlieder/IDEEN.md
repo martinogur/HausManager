@@ -91,7 +91,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Der Schneemann schmilzt** (Bruno): groß und stolz stehen, dann langsam zusammensinken
 - [x] **Die Schlittenfahrt** (Bruno, weil Bella und Hopsi am selben Tag schon singen): hinsetzen, festhalten, in die Kurve lehnen, bremsen, den Berg hinaufstapfen
 - [ ] **Brunos Bärentanz** (Bruno): stampfen, drehen, brummen, Tatzen hoch
-- [ ] **Hopsi hüpft** (Hopsi): auf zwei Beinen, auf einem Bein, Hasensprung, ganz hoch
+- [x] **Hopsi hüpft** (Hopsi): auf zwei Beinen, auf einem Bein, Hasensprung, ganz hoch
 - [ ] **Klatsch mit Bella** (Bella): klatschen, stampfen, schnipsen, patschen auf die Knie
 - [ ] **Leise wie die Maus, laut wie der Bär** (Bruno): leise und laut singen, schleichen und stampfen
 - [ ] **Morgengymnastik mit Hopsi** (Hopsi): strecken, gähnen, recken, Zehen berühren
@@ -131,7 +131,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was ist rot?** (Erdbeere, Feuerwehr, Herz, Stiefel; Farben)
 - [x] **Wer brummt da?** (Bär, Biene, Flugzeug, Auto; Geräusch raten – Auto/Flugzeug zeichnen)
 - [x] **Was brauchen wir zum Backen?** (Mehl, Ei, Schüssel, Ofen)
-- [ ] **Was ist warm, was ist kalt?** (Sonne, Schneemann, Ofen, Schneeflocke)
+- [x] **Was ist warm, was ist kalt?** (Sonne, Schneemann, Ofen, Schneeflocke)
 - [ ] **Wie viele Äpfel?** (Zählen; Apfel zeichnen)
 - [ ] **Was ist rund?** (Ball, Sonne, Kreis, Pizza)
 - [ ] **Rate mal! Fahrzeuge** (Feuerwehr, Bus, Zug, Traktor)
@@ -186,3 +186,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-12-02 – Wer brummt da? Geräusche raten mit Hopsi Hase (Geräusch-Rätsel) – `shorts/21_wer_brummt_da.json`
 - 2026-12-02 – Bella räumt auf – Aufräumlied mit Bella Biene (Zusatzlauf 11 Uhr) – `songs/25_bella_biene_aufraeumen.json`
 - 2026-12-02 – Was brauchen wir zum Backen? Rate mal mit Bruno Bär (Schattenbild) – `shorts/22_was_brauchen_wir_zum_backen.json`
+- 2026-12-02 – Hopsi hüpft – Bewegungslied mit Hopsi Hase (Zusatzlauf 13 Uhr; „Brunos Bärentanz“ bleibt offen, weil Bruno heute schon sang) – `songs/26_hopsi_hase_huepft.json`
+- 2026-12-02 – Warm oder kalt? Rate mal mit Bella Biene (Zuordnungs-Rätsel) – `shorts/23_warm_oder_kalt.json`
