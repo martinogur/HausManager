@@ -1,0 +1,72 @@
+{
+  "_hinweis": "Grafik-Spec zur Stellenanzeige personal/stellen/vertrieb-kundenbetreuung.md. Rendern: python3 marketing/instagram/grafik.py personal/stellen/vertrieb.json -> personal/stellen/grafiken/vertrieb/. ENTWURF – erst nach Freigabe durch den Inhaber posten. AGG: durchgehend geschlechtsneutral (m/w/d).",
+  "posts": [
+    {
+      "id": "karussell-vertrieb",
+      "format": "karussell",
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Job in Gütersloh",
+          "titel": "*Vertrieb* & Kunden\u00adbetreuung (m/w/d)",
+          "text": "Für unseren Hausmeisterservice – im Minijob, in Teilzeit oder Vollzeit.",
+          "schrift": 104
+        },
+        {
+          "art": "liste",
+          "titel": "Deine *Aufgaben*",
+          "punkte": [
+            "Hausverwaltungen, Vermieter und Gewerbe anrufen",
+            "Besichtigungstermine vereinbaren",
+            "Angebote mit dem Inhaber vorbereiten und nachhalten",
+            "Anfragen per Telefon, WhatsApp und E-Mail beantworten",
+            "Kundendaten im Portal pflegen"
+          ]
+        },
+        {
+          "art": "liste",
+          "titel": "Das bringst du *mit*",
+          "punkte": [
+            "Gutes Deutsch in Wort und Schrift",
+            "Freundlich am Telefon",
+            "Organisationstalent",
+            "Sicher mit Smartphone und PC",
+            "Erfahrung in Vertrieb oder Immobilien: von\u00a0Vorteil"
+          ]
+        },
+        {
+          "art": "liste",
+          "titel": "Das *bieten* wir",
+          "punkte": [
+            "Vergütung nach Vereinbarung",
+            "Minijob, Teilzeit oder Vollzeit – Stunden nach Absprache",
+            "Einarbeitung durch den Inhaber",
+            "Inhaber als fester Ansprechpartner",
+            "Bezahlter Urlaub, Lohn auch bei Krankheit"
+          ]
+        },
+        {
+          "art": "titel",
+          "kicker": "Bewerben per WhatsApp",
+          "titel": "05241 *3389748*",
+          "schrift": 150,
+          "text": "Kein Anschreiben nötig – eine kurze Nachricht reicht. Unterlagen bitte per E‑Mail an info@haus-meister-helden.de"
+        }
+      ]
+    },
+    {
+      "id": "story-vertrieb",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Job in Gütersloh",
+          "titel": "*Vertrieb* & Kunden\u00adbetreuung (m/w/d)",
+          "text": "Minijob, Teilzeit oder Vollzeit · Hausverwaltungen anrufen, Termine vereinbaren, Anfragen beantworten · Einarbeitung durch den Inhaber. Meld dich per WhatsApp: 05241 3389748",
+          "schrift": 112
+        }
+      ]
+    }
+  ]
+}

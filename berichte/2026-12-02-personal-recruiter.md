@@ -116,3 +116,53 @@ Nichts veröffentlicht, nichts committet, keine Personalentscheidung getroffen.
 4. Ersetzt die Allrounder-Anzeige die beiden bisherigen Anzeigen oder läuft sie parallel? Steuerberater: Gebäudereinigung ja/nein, also Lohnuntergrenze 2027 (Branchenmindestlohn ab 2027 nicht belegt) und Minijob-Grenze 2027 (voraussichtlich 633 €)
 
 Hinweis: WhatsApp als Bewerbungsweg steht im Auftrag. Damit ist Checklistenpunkt A12 aus meiner Sicht beantwortet (nur Kontakt, Unterlagen per E-Mail).
+
+---
+
+## Abschnitt Vertrieb (Auftrag des Inhabers 02.12.2026, zweiter Nachtrag)
+
+Auftrag: „Ich suche mehrere Mitarbeiter, deswegen können alle Anzeigen drin stehen bleiben (Aushilfe, Teilzeit-Hausmeister, Allrounder).
+Ich suche noch eine Mitarbeiterin (Vertrieb).“ Die drei bisherigen Anzeigen bleiben unverändert stehen (damit ist Punkt 4 der Allrounder-Fragen,
+„ersetzen oder parallel“, beantwortet: parallel). Nichts veröffentlicht, nichts committet, keine Personalentscheidung getroffen.
+
+### Warum die Anzeige nicht „Mitarbeiterin“ heißt
+Eine Stellenanzeige nur für Frauen benachteiligt Bewerber wegen des Geschlechts. Das verbietet § 11 i. V. m. § 7 Abs. 1 AGG.
+Eine Ausnahme (§ 8 AGG) gibt es nur, wenn das Geschlecht für die Tätigkeit unverzichtbar ist. Das ist im Vertrieb nicht der Fall.
+Schon die Formulierung der Anzeige kann sonst Entschädigungsansprüche abgelehnter Bewerber auslösen (§ 15 AGG, bis zu drei Monatsgehälter).
+Deshalb heißt die Stelle **„Mitarbeiter (m/w/d) Vertrieb & Kundenbetreuung“** und ist in allen Varianten, Grafiken und im Aushang
+geschlechtsneutral. Auch bei der Auswahl darf das Geschlecht keine Rolle spielen. Entscheidend sind die Anforderungen aus der Anzeige. (Keine Rechtsberatung.)
+
+### Was gemacht wurde
+- **Neue Anzeige** `personal/stellen/vertrieb-kundenbetreuung.md`, Aufbau wie die Allrounder-Anzeige:
+  - (a) Langfassung für BA-Jobbörse, Indeed und Karriereseite (Sie-Form)
+  - (b) Caption für Instagram/Facebook (du-Form, 539 Zeichen inkl. Hashtags)
+  - (c) Aushangtext mit Abreißstreifen
+- Aufgaben: Nachfass-Anrufe bei Hausverwaltungen, WEGs, Vermietern und Gewerbe (z. B. zur Briefaktion bzw. zum Kennenlern-Angebot),
+  Besichtigungstermine vereinbaren, Angebote mit dem Inhaber vorbereiten und nachhalten, Anfragen per Telefon/WhatsApp/E-Mail beantworten,
+  Kundendaten im Verwaltungsportal pflegen, je nach Interesse Social Media mit betreuen (in Absprache mit dem Inhaber).
+- Angeboten wird nur Bestätigtes: Vergütung nach Vereinbarung, Minijob/Teilzeit/Vollzeit nach Absprache, Einarbeitung durch den Inhaber,
+  Inhaber als fester Ansprechpartner, gesetzlicher Urlaub und Lohnfortzahlung. Homeoffice, Büroarbeitsplatz, Provision, Arbeitsmittel stehen
+  bewusst **nicht** in der Anzeige.
+- **Interner Rechtsrahmen** für die Tätigkeit (in der Datei, nicht in der Anzeige): B2B-Anrufe nur bei mutmaßlichem Interesse; Privatpersonen
+  (auch private Vermieter) nur mit dokumentierter vorheriger Einwilligung (§ 7, § 7a UWG); keine Werbe-E-Mails/-WhatsApps ohne Einwilligung;
+  Sperrliste und bewusst ausgenommene Firmen; DSGVO und Vertraulichkeitsverpflichtung; keine Preis- oder Vertragszusagen ohne Inhaber.
+- **Grafiken** (Spec `personal/stellen/vertrieb.json`, gerendert mit `marketing/instagram/grafik.py`):
+  Karussell 4:5 mit 5 Folien `personal/stellen/grafiken/vertrieb/karussell-vertrieb/`, Story 9:16
+  `personal/stellen/grafiken/vertrieb/story-vertrieb/folie-01.png`, Übersicht `personal/stellen/grafiken/vertrieb/uebersicht.jpg`.
+  Ich habe die Grafiken angesehen. Ein unschöner Umbruch („kein / Muss“) ist behoben.
+- **Aushang** A4 mit 10 Abreißstreifen („Job Vertrieb (m/w/d)“): `personal/stellen/aushang-vertrieb.pdf`.
+  `personal/stellen/aushang_pdf.py` kann jetzt beide Varianten (`python3 personal/stellen/aushang_pdf.py vertrieb`; ohne Argument wie bisher
+  Allrounder). Der Allrounder-Aushang ist pixelgleich geblieben (verglichen). Überlauf-Check ohne Warnung, Ergebnis selbst angesehen.
+
+### Was Freigabe braucht
+- Anzeige (a), (b), (c), Karussell, Story und Aushang Vertrieb; Aushänge nur mit Erlaubnis des Marktes, Facebook-Gruppen nur, wo erlaubt.
+
+### Offene Entscheidungen (Vertrieb)
+1. **Vergütung:** Stundenlohn oder Festgehalt, Höhe je Modell (mindestens 14,60 €/h ab 01.01.2027; der Rahmen 15–16 € gilt bisher nur für
+   gewerbliche Mitarbeiter)? Zusätzlich Provision, z. B. je vereinbartem Besichtigungstermin oder Auftrag? Provision nur zusätzlich zum
+   Mindestlohn; im Minijob zählt sie zur Verdienstgrenze. Soll eine Zahl in die Anzeige?
+2. **Arbeitsort:** [OFFEN] Büro des Inhabers in Gütersloh, „Homeoffice-Anteile nach Absprache möglich“ oder beides? Werden Diensthandy/Laptop
+   gestellt? Das ist aus Datenschutzgründen wichtig, weil Kundendaten nicht auf Privatgeräte gehören.
+3. **Befugnisse:** Was darf die Person allein: Besichtigungstermine fest zusagen, Preise aus der Preisliste nennen, freigegebene Angebote
+   verschicken, Social-Media-Beiträge einplanen? Welche Rechte bekommt sie im Portal?
+4. **Rahmen:** Stunden, Start, Befristung/Probezeit, Urlaubstage; Freigabe der Kanäle (BA-Jobbörse, Indeed, Aushang, Instagram/Facebook).

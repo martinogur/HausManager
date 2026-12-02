@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
-"""Aushang A4 mit Abreißstreifen für die Allrounder-Stelle (Entwurf, erst nach Freigabe aushängen).
+"""Aushang A4 mit Abreißstreifen für Stellenanzeigen (Entwurf, erst nach Freigabe aushängen).
 
-Text aus personal/stellen/allrounder-aushilfe-teilzeit-vollzeit.md, Variante (c).
-Aufruf: python3 personal/stellen/aushang_pdf.py
-Ergebnis: personal/stellen/aushang-allrounder.pdf (warnt, falls die Kontaktbox in die Fußzeile ragt)
+Varianten:
+  allrounder (Standard) – Text aus personal/stellen/allrounder-aushilfe-teilzeit-vollzeit.md, Variante (c)
+  vertrieb              – Text aus personal/stellen/vertrieb-kundenbetreuung.md, Variante (c)
+Aufruf: python3 personal/stellen/aushang_pdf.py [allrounder|vertrieb]
+Ergebnis: personal/stellen/aushang-<variante>.pdf (warnt, falls die Kontaktbox in die Fußzeile ragt)
 Druck: hell gehalten (wenig Tinte), schwarz-weiß gut lesbar.
 """
 import json
 import subprocess
+import sys
 from pathlib import Path
 
 HIER = Path(__file__).resolve().parent
@@ -19,11 +22,39 @@ HOUSE = ('<svg viewBox="0 0 64 48" class="house"><path d="M5 31L29 9l10 9v-8h7v1
          'stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><g fill="#5a9c0c"><rect x="21" y="25" width="5" height="5" rx="1"/>'
          '<rect x="28" y="25" width="5" height="5" rx="1"/><rect x="21" y="32" width="5" height="5" rx="1"/><rect x="28" y="32" width="5" height="5" rx="1"/></g></svg>')
 
-AUFGABEN = ["Winterdienst: räumen &amp; streuen", "Treppenhäuser reinigen", "Garten, Außenanlagen &amp; Mülltonnen",
-            "Kleinreparaturen &amp; Kontrollen mit Fotoprotokoll"]
 STREIFEN = 10
 
-HTML = f"""<!doctype html><html lang="de"><head><meta charset="utf-8"><style>
+VARIANTEN = {
+    "allrounder": {
+        "h1": '<em>Allrounder</em><br>gesucht <span class="mwd">(m/w/d)</span>',
+        "unter": "für unseren Hausmeisterservice in Gütersloh &amp; Umgebung",
+        "modelle": "Aushilfe (Minijob) · Teilzeit · Vollzeit",
+        "aufgaben": ["Winterdienst: räumen &amp; streuen", "Treppenhäuser reinigen", "Garten, Außenanlagen &amp; Mülltonnen",
+                     "Kleinreparaturen &amp; Kontrollen mit Fotoprotokoll"],
+        "lohn": "15–16&nbsp;€ / Std.",
+        "lohn_text": "je nach Erfahrung · Stunden nach Absprache<br>Einarbeitung durch den Inhaber · Schutzausrüstung stellen wir",
+        "ehrlich": ("<b>Ehrlich gesagt:</b> Im Winter geht es bei Schnee und Glätte früh morgens los – die Wege müssen\n"
+                    "  werktags bis 7 Uhr frei sein. Je nach Wetter auch am Wochenende oder an Feiertagen."),
+        "streifen": "Job Allrounder (m/w/d)",
+        "extra_css": "",
+    },
+    "vertrieb": {
+        "h1": '<em>Vertrieb &amp;</em><br>Kundenbetreuung<br><span class="mwd">Mitarbeiter (m/w/d) gesucht</span>',
+        "unter": "für unseren Hausmeisterservice in Gütersloh",
+        "modelle": "Minijob · Teilzeit · Vollzeit",
+        "aufgaben": ["Hausverwaltungen, Vermieter &amp; Gewerbe anrufen", "Besichtigungstermine vereinbaren",
+                     "Angebote mit dem Inhaber vorbereiten &amp; nachhalten", "Anfragen per Telefon, WhatsApp &amp; E-Mail beantworten"],
+        "lohn": "Vergütung nach Vereinbarung",
+        "lohn_text": "Stunden nach Absprache<br>Einarbeitung durch den&nbsp;Inhaber",
+        "ehrlich": ("<b>Sie bringen mit:</b> gutes Deutsch in Wort und Schrift, Freundlichkeit am Telefon, Organisationstalent,\n"
+                    "  sicher mit Smartphone &amp; PC. Erfahrung in Vertrieb oder Immobilien ist von Vorteil."),
+        "streifen": "Job Vertrieb (m/w/d)",
+        "extra_css": ".band{margin:3mm 0 5mm}h1{font-size:42pt}.mwd{font-size:22pt}ul{margin-top:5mm}.lohn{margin-top:5mm;padding:3mm 6mm}.lohn b{font-size:21pt}.ehrlich{margin-top:3mm}.kontakt{margin-top:4mm;padding:4mm 6mm}",
+    },
+}
+
+def html_fuer(v):
+    return f"""<!doctype html><html lang="de"><head><meta charset="utf-8"><style>
 @font-face{{font-family:A;src:url("{(FONTS / 'archivo.woff2').as_uri()}");font-weight:100 900;font-stretch:62% 125%}}
 @font-face{{font-family:I;src:url("{(FONTS / 'inter.woff2').as_uri()}");font-weight:100 900}}
 @page{{size:A4;margin:0}}
@@ -62,17 +93,17 @@ li:before{{content:"✓";flex:none;width:7mm;height:7mm;border-radius:1.6mm;back
 .s .t1{{font-size:8.5pt;font-weight:600}}
 .s .t2{{font-family:A;font-stretch:84%;font-weight:850;font-size:13pt}}
 .s .t3{{font-size:7.5pt;color:#444}}
+{v["extra_css"]}
 </style></head><body>
 <div class="oben">
   <div class="kopf">{HOUSE}<div>HAUSMEISTER<small>HELDEN</small></div><span class="ort">Gütersloh &amp; Umgebung</span></div>
   <div class="band"></div>
-  <h1><em>Allrounder</em><br>gesucht <span class="mwd">(m/w/d)</span></h1>
-  <p class="unter">für unseren Hausmeisterservice in Gütersloh &amp; Umgebung</p>
-  <span class="modelle">Aushilfe (Minijob) · Teilzeit · Vollzeit</span>
-  <ul>{''.join(f'<li>{a}</li>' for a in AUFGABEN)}</ul>
-  <div class="lohn"><b>15–16&nbsp;€ / Std.</b><span>je nach Erfahrung · Stunden nach Absprache<br>Einarbeitung durch den Inhaber · Schutzausrüstung stellen wir</span></div>
-  <p class="ehrlich"><b>Ehrlich gesagt:</b> Im Winter geht es bei Schnee und Glätte früh morgens los – die Wege müssen
-  werktags bis 7 Uhr frei sein. Je nach Wetter auch am Wochenende oder an Feiertagen.</p>
+  <h1>{v["h1"]}</h1>
+  <p class="unter">{v["unter"]}</p>
+  <span class="modelle">{v["modelle"]}</span>
+  <ul>{''.join(f'<li>{a}</li>' for a in v["aufgaben"])}</ul>
+  <div class="lohn"><b>{v["lohn"]}</b><span>{v["lohn_text"]}</span></div>
+  <p class="ehrlich">{v["ehrlich"]}</p>
   <div class="kontakt">
     <p>Kein Anschreiben nötig – einfach anrufen oder per WhatsApp melden:</p>
     <div class="tel">{TEL}</div>
@@ -82,15 +113,16 @@ li:before{{content:"✓";flex:none;width:7mm;height:7mm;border-radius:1.6mm;back
 </div>
 <div class="fuss"><span>Hausmeister Helden · Inhaber Martin Ogur · Auf der Benkert 68 · 33330 Gütersloh</span><span>www.haus-meister-helden.de</span></div>
 <div class="streifen"><span class="schere">✂</span>
-{''.join(f'<div class="s"><div><span class="t1">Job Allrounder (m/w/d)</span><br><span class="t2">{TEL}</span><br><span class="t3">Tel. / WhatsApp · Hausmeister Helden</span></div></div>' for _ in range(STREIFEN))}
+{''.join(f'<div class="s"><div><span class="t1">{v["streifen"]}</span><br><span class="t2">{TEL}</span><br><span class="t3">Tel. / WhatsApp · Hausmeister Helden</span></div></div>' for _ in range(STREIFEN))}
 </div>
 </body></html>"""
 
 
-def main():
-    src = HIER / "_aushang-allrounder.html"
-    src.write_text(HTML, encoding="utf-8")
-    pdf = HIER / "aushang-allrounder.pdf"
+def main(name="allrounder"):
+    v = VARIANTEN[name]
+    src = HIER / f"_aushang-{name}.html"
+    src.write_text(html_fuer(v), encoding="utf-8")
+    pdf = HIER / f"aushang-{name}.pdf"
     js = """const {chromium}=require('playwright');const [src,out]=JSON.parse(process.argv[process.argv.length-1]);(async()=>{const b=await chromium.launch();
 const p=await b.newPage();await p.goto('file://'+src);await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(150);
 const ueber=await p.evaluate(()=>{const o=document.querySelector('.oben');const k=document.querySelector('.kontakt').getBoundingClientRect();
@@ -104,4 +136,4 @@ await p.pdf({path:out,format:'A4',printBackground:true,preferCSSPageSize:true});
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[1] if len(sys.argv) > 1 else "allrounder")
