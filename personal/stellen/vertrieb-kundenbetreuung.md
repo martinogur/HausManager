@@ -6,6 +6,9 @@
 > `akquise/telefonleitfaden.md`, `berichte/2026-12-02-mac-stand.md` (Briefaktion 25.11.2026), Aufbau wie
 > `allrounder-aushilfe-teilzeit-vollzeit.md`, Checkliste `personal/entscheidungen-vor-veroeffentlichung.md`.
 >
+> **Inhaber-Entscheidungen 02.12.2026:** Grundgehalt plus Provision für jeden gewonnenen Auftrag (Höhe nicht festgelegt, daher keine Beträge),
+> Arbeitsort vor Ort in Gütersloh, Befugnis: Preise laut Preisliste nennen, Angebote/Verträge erstellen und Verträge selbstständig abschließen.
+>
 > **Grundsatz:** In den Anzeigentexten stehen nur bestätigte Angaben. Unentschiedenes ist so formuliert, dass es nichts
 > verspricht („nach Absprache“, „nach Vereinbarung“, „von Vorteil“). Offene Entscheidungen stehen am Ende der Datei.
 >
@@ -25,7 +28,7 @@
 ## (a) Langfassung – Jobbörse der Bundesagentur für Arbeit, Indeed, Karriereseite
 
 **Titel:** Mitarbeiter (m/w/d) Vertrieb & Kundenbetreuung – Minijob, Teilzeit oder Vollzeit
-**Arbeitsort:** 33330 Gütersloh
+**Arbeitsort:** 33330 Gütersloh (Arbeit vor Ort)
 **Arbeitszeitmodelle:** Minijob, Teilzeit oder Vollzeit nach Absprache
 
 Hausmeister Helden ist ein Hausmeisterservice aus Gütersloh. Für Hausverwaltungen, Eigentümergemeinschaften,
@@ -40,12 +43,14 @@ Damit mehr Hausverwaltungen und Vermieter uns kennenlernen und unsere Kunden sch
 - **Telefonisch nachfassen:** Sie rufen Hausverwaltungen, Wohnungseigentümergemeinschaften, Vermieter und
   Gewerbebetriebe an, die wir angeschrieben haben, z. B. zu unserem Kennenlern-Angebot
 - **Termine vereinbaren:** Sie stimmen Besichtigungstermine für Objekte ab und tragen sie in den Kalender ein
-- **Angebote begleiten:** Sie bereiten Angebote gemeinsam mit dem Inhaber vor und fragen nach, wie es weitergeht
+- **Angebote erstellen und Verträge abschließen:** Sie erstellen Angebote nach unserer Preisliste und schließen Verträge
+  selbstständig ab. Bei offenen Angeboten fragen Sie nach, wie es weitergeht
 - **Kundenanfragen beantworten:** per Telefon, WhatsApp und E-Mail, freundlich und zügig
 - **Kundendaten pflegen:** Gesprächsergebnisse, Termine und Kontaktdaten in unserem Verwaltungsportal festhalten
 - **Je nach Interesse:** unsere Beiträge in den sozialen Medien in Absprache mit dem Inhaber mit betreuen
 
-Sie arbeiten eng mit dem Inhaber zusammen. Preise, Verträge und Zusagen an Kunden stimmen Sie mit ihm ab.
+Sie arbeiten eng mit dem Inhaber zusammen. Preise nennen Sie nach unserer Preisliste. Abweichungen davon, zum Beispiel
+Rabatte, stimmen Sie mit dem Inhaber ab.
 
 ### Arbeitszeiten
 - Minijob, Teilzeit oder Vollzeit: Wie viele Stunden Sie arbeiten, sprechen wir gemeinsam ab.
@@ -60,7 +65,8 @@ Sie arbeiten eng mit dem Inhaber zusammen. Preise, Verträge und Zusagen an Kund
 - Erfahrung im Vertrieb, in der Kundenbetreuung oder im Immobilienbereich ist von Vorteil, aber keine Voraussetzung
 
 ### Was wir bieten
-- Vergütung nach Vereinbarung
+- Grundgehalt plus Provision für jeden gewonnenen Auftrag
+- Fester Arbeitsort vor Ort in Gütersloh
 - Minijob, Teilzeit oder Vollzeit, Stunden nach Absprache
 - Einarbeitung durch den Inhaber
 - Der Inhaber ist Ihr fester Ansprechpartner, ohne lange Dienstwege
@@ -68,6 +74,7 @@ Sie arbeiten eng mit dem Inhaber zusammen. Preise, Verträge und Zusagen an Kund
 
 ### Hinweis zum Minijob
 Im Minijob dürfen Sie 2026 höchstens **603 € im Monat** verdienen. Am 01.01.2027 steigt die Grenze mit dem Mindestlohn.
+Die Provision zählt dabei zum Verdienst dazu.
 
 ### So bewerben Sie sich
 Ein Anschreiben brauchen Sie nicht. Eine kurze Nachricht reicht: Welches Modell möchten Sie (Minijob, Teilzeit oder
@@ -91,12 +98,12 @@ Hausmeister Helden · Martin Ogur · Auf der Benkert 68 · 33330 Gütersloh · w
 
 ---
 
-## (b) Kurzfassung – Facebook-/Instagram-Caption (du-Form, 539 Zeichen inkl. Hashtags und Zeilenumbrüchen)
+## (b) Kurzfassung – Facebook-/Instagram-Caption (du-Form, 654 Zeichen inkl. Hashtags und Zeilenumbrüchen)
 
 > Wir suchen Verstärkung im Vertrieb & in der Kundenbetreuung (m/w/d) in Gütersloh – im Minijob, in Teilzeit oder Vollzeit.
-> Du telefonierst gern, rufst Hausverwaltungen & Vermieter an, vereinbarst Besichtigungen, beantwortest Anfragen und behältst Angebote im Blick.
+> Du telefonierst gern, rufst Hausverwaltungen & Vermieter an, vereinbarst Besichtigungen und beantwortest Anfragen. Angebote erstellst du nach unserer Preisliste, Verträge schließt du selbstständig ab.
 > Wichtig: gutes Deutsch, freundlich am Telefon, gut organisiert.
-> Vergütung nach Vereinbarung, Einarbeitung durch den Inhaber.
+> Grundgehalt plus Provision für jeden gewonnenen Auftrag, Arbeit vor Ort in Gütersloh, Einarbeitung durch den Inhaber.
 > Kein Anschreiben nötig – schreib uns per WhatsApp: 05241 3389748
 > #Gütersloh #JobsGütersloh #KreisGütersloh #Vertrieb #Kundenservice #MinijobGütersloh
 
@@ -112,12 +119,12 @@ Hausmeister Helden · Martin Ogur · Auf der Benkert 68 · 33330 Gütersloh · w
 >
 > - Hausverwaltungen, Vermieter & Gewerbe anrufen
 > - Besichtigungstermine vereinbaren
-> - Angebote mit dem Inhaber vorbereiten & nachhalten
+> - Angebote nach unserer Preisliste erstellen & Verträge selbstständig abschließen
 > - Anfragen per Telefon, WhatsApp & E-Mail beantworten
 >
 > **Sie bringen mit:** gutes Deutsch in Wort und Schrift, Freundlichkeit am Telefon, Organisationstalent, sicher mit Smartphone & PC.
 > Vertriebs- oder Immobilienerfahrung von Vorteil.
-> **Vergütung nach Vereinbarung** · Stunden nach Absprache · Einarbeitung durch den Inhaber
+> **Grundgehalt plus Provision für jeden gewonnenen Auftrag** · Arbeit vor Ort in Gütersloh · Stunden nach Absprache · Einarbeitung durch den Inhaber
 >
 > **Kein Anschreiben nötig – einfach anrufen oder per WhatsApp melden: 05241 3389748**
 > Hausmeister Helden · Martin Ogur · info@haus-meister-helden.de · www.haus-meister-helden.de
@@ -130,11 +137,36 @@ Hausmeister Helden · Martin Ogur · Auf der Benkert 68 · 33330 Gütersloh · w
 
 ## Interne Notizen (nicht Teil der Anzeige)
 
-**Vergütung:** Der Lohnrahmen 15–16 €/h gilt für die gewerblichen Mitarbeiter. Für den Vertrieb ist nichts entschieden,
-deshalb steht in der Anzeige „Vergütung nach Vereinbarung“. Untergrenze ist in jedem Fall der gesetzliche Mindestlohn
-(13,90 €/h 2026, 14,60 €/h ab 01.01.2027) für jede gearbeitete Stunde. Eine Provision darf nur **zusätzlich** gezahlt werden;
-sie zählt im Minijob zum Monatsverdienst (Grenze 603 €/2026, voraussichtlich 633 €/2027). Provisionsregeln
-(wofür, wann fällig, was bei Storno) müssen schriftlich im Vertrag stehen. Mit dem Steuerberater klären.
+**Vergütung (Inhaber 02.12.2026): Grundgehalt plus Provision für jeden gewonnenen Auftrag.** Beträge sind nicht festgelegt und stehen
+deshalb nicht in der Anzeige. Zu klären mit Steuerberater/Anwalt (keine Rechtsberatung):
+- **Mindestlohn:** Das Grundgehalt allein muss für jede gearbeitete Stunde mindestens den gesetzlichen Mindestlohn decken
+  (§ 1 MiLoG; 13,90 €/h 2026, 14,60 €/h ab 01.01.2027). Die Provision kommt nur **zusätzlich** dazu und darf keine Lücke zum Mindestlohn füllen.
+  Arbeitszeit aufzeichnen (bei Minijob Pflicht nach § 17 MiLoG).
+- **Minijob:** Die Provision ist Arbeitsentgelt und zählt zur Verdienstgrenze (603 €/Monat 2026, voraussichtlich 633 €/Monat 2027).
+  Grundgehalt im Minijob so bemessen, dass mit der zu erwartenden Provision die Jahresgrenze nicht überschritten wird; gelegentliches,
+  nicht vorhersehbares Überschreiten ist nur eng begrenzt zulässig. Mit dem Steuerberater festlegen.
+- **Provisionsregel schriftlich** im Arbeitsvertrag oder einer Provisionsvereinbarung: Höhe (fester Betrag oder % vom Netto-Auftragswert,
+  bei Daueraufträgen z. B. nur auf die ersten Monate?), was ein „gewonnener Auftrag“ ist (von der Person akquiriert und abgeschlossen,
+  Abgrenzung zu Kunden, die der Inhaber selbst gewinnt), **Zeitpunkt** (Vorschlag: fällig erst nach Eingang der ersten bezahlten Rechnung),
+  **Stornoregel** (keine Provision bzw. Rückforderung, wenn der Kunde widerruft, in der Probezeit kündigt oder nicht zahlt), Abrechnung mit
+  dem Monatslohn, Provisionsübersicht für die Person. Für angestellte Vertriebsmitarbeiter gelten ggf. § 65 i. V. m. §§ 87 ff. HGB
+  (Entstehung, Abrechnung, Buchauszug) – vom Anwalt prüfen lassen.
+
+**Vollmacht/Vertretungsbefugnis (Inhaber 02.12.2026: darf Preise laut Preisliste nennen, Angebote/Verträge erstellen und abschließen):**
+- Schriftlich im Arbeitsvertrag bzw. als gesonderte Vollmacht festhalten (Vertretung nach §§ 164 ff. BGB; ggf. Handlungsvollmacht § 54 HGB),
+  mit klarem **Umfang**: Preise nur gemäß `portal/app/vertrieb/preisliste.json` (aktueller Stand, über das Portal), nur die Leistungen aus der
+  Preisliste, nur mit den Vertragsvorlagen von `angebots-profi` (`akquise/angebote/`).
+- **Abweichungen, Rabatte, Sonderleistungen, Laufzeiten/Kündigungsfristen außerhalb der Vorlage, Kennenlern-Angebote über das Bestätigte hinaus:
+  nur mit Zustimmung des Inhabers.** Ggf. Obergrenze je Vertrag (z. B. Auftragswert) festlegen.
+- Kunden gegenüber auftreten als „Mitarbeiter/in von Hausmeister Helden“; Verträge im Namen von Hausmeister Helden. Vollmacht bei Ende des
+  Arbeitsverhältnisses widerrufen, Portalzugang sperren.
+- Der Inhaber sollte abgeschlossene Verträge regelmäßig ansehen (Einsatzplanung: kann das Team den Auftrag leisten?). Mit Anwalt prüfen.
+
+**Hinweis für `portal-entwickler` (Portal-Rolle „Vertrieb“, nichts davon ist umgesetzt):**
+- Darf: Leads/Kunden ansehen und pflegen, Termine eintragen, **Angebote und Verträge aus der Preisliste erstellen** und als abgeschlossen markieren.
+- Darf nicht: **Preise oder die Preisliste ändern** (`preisliste.json` bleibt beim Inhaber/`preis-waechter`), Rabatte ohne Inhaber-Freigabe
+  (Abweichung → Freigabe-Warteschlange), Benutzer/Rechte verwalten, Lohn-/Personaldaten sehen, Löschungen von Kundendaten.
+- Protokoll: Wer hat welches Angebot/welchen Vertrag wann erstellt (auch Grundlage für die Provisionsabrechnung).
 
 **Rechtsrahmen für die Tätigkeit (Einarbeitung, nicht in die Anzeige):**
 - **Telefon:** Anrufe bei Firmen (Hausverwaltungen, Wohnungsunternehmen, Gewerbe) nur bei mutmaßlichem Interesse
@@ -151,11 +183,12 @@ sie zählt im Minijob zum Monatsverdienst (Grenze 603 €/2026, voraussichtlich 
 - **DSGVO:** Nur geschäftliche Kontaktdaten aus öffentlichen Quellen (Impressum, Webseite) mit Quellenangabe; keine privaten Daten sammeln.
   Kundendaten nur im Verwaltungsportal bzw. den freigegebenen Werkzeugen, nicht auf privaten Geräten oder in privaten Chats.
   Schriftliche **Verpflichtung auf Vertraulichkeit** am ersten Arbeitstag, Portalzugang nur mit den nötigen Rechten.
-- **Keine Zusagen ohne Inhaber:** Preise nur aus der Preisliste bzw. dem Telefonleitfaden nennen, keine Rabatte, keine Vertragsabschlüsse,
-  keine Veröffentlichung von Social-Media-Beiträgen ohne Freigabe des Inhabers (CLAUDE.md Regel 1).
+- **Grenzen der Befugnis:** Preise nur aus der Preisliste nennen; Angebote und Verträge nach Preisliste und Vorlage darf die Person selbst
+  erstellen und abschließen. Keine Rabatte oder Abweichungen ohne Inhaber, keine Veröffentlichung von Social-Media-Beiträgen ohne
+  Freigabe des Inhabers (CLAUDE.md Regel 1). Werbe-E-Mails mit Angeboten nur an Kontakte mit Anfrage oder Einwilligung.
 
-**Was bewusst nicht in der Anzeige steht, weil es nicht bestätigt ist:** Höhe der Vergütung, Provision, Homeoffice,
-Büroarbeitsplatz, Diensthandy/Laptop, feste Wochenstunden, Startdatum, Befristung/Probezeit, Urlaubstage über das gesetzliche
+**Was bewusst nicht in der Anzeige steht, weil es nicht bestätigt ist:** Höhe von Grundgehalt und Provision, Homeoffice (Arbeit ist
+vor Ort in Gütersloh), Ausstattung des Arbeitsplatzes, Diensthandy/Laptop, feste Wochenstunden, Startdatum, Befristung/Probezeit, Urlaubstage über das gesetzliche
 Minimum hinaus, Führerschein/Außentermine (die Besichtigungen macht laut Auftrag der Inhaber; die Stelle vereinbart nur Termine).
 
 **Bewerbung per WhatsApp:** wie bei der Allrounder-Anzeige (Checkliste A12): Kontakt ja, Unterlagen per E-Mail.
@@ -167,12 +200,14 @@ Bewerberdaten werden 6 Monate nach Absage gelöscht. Keine KI-Bewertung von Bewe
 - [x] Keine Altersangaben, kein „junges Team“, keine Mindest-Berufsjahre; Erfahrung nur „von Vorteil“
 - [x] „Gutes Deutsch in Wort und Schrift“ ist durch die Tätigkeit begründet (Telefonate, schriftliche Kundenkommunikation); keine Muttersprache verlangt
 - [x] Kein Foto, keine Angaben zu Familienstand, Herkunft, Religion, Behinderung verlangt
-- [x] Keine unbestätigten Leistungen, keine Zusage zu Vergütungshöhe, Wochenstunden oder Homeoffice
+- [x] Keine unbestätigten Leistungen, keine Zusage zu Vergütungshöhe, Wochenstunden oder Ausstattung; Grundgehalt + Provision und Arbeitsort Gütersloh vom Inhaber bestätigt (02.12.2026)
+- [x] Nachtrag 02.12.2026 erneut geprüft: alle Varianten, Grafiken und Aushang weiter „(m/w/d)“ bzw. ohne Geschlechtsbezug
 
 ## Offene Entscheidungen des Inhabers (vor Veröffentlichung)
-1. **Vergütung:** Stundenlohn oder Festgehalt, Höhe je Modell (mind. 14,60 €/h ab 2027)? Zusätzlich Provision (wofür, wie viel)? Soll eine Zahl in die Anzeige?
-2. **Arbeitsort und Arbeitsmittel:** Arbeit im Büro des Inhabers in Gütersloh, Homeoffice-Anteile nach Absprache möglich oder beides?
-   Wird ein Diensthandy/Laptop gestellt (wichtig für Datenschutz: Kundendaten nicht auf Privatgeräten)?
-3. **Befugnisse:** Was darf die Person allein: Besichtigungstermine fest zusagen, Preise aus der Preisliste nennen, freigegebene Angebote verschicken,
-   Social-Media-Beiträge einplanen? Welche Portal-Rechte bekommt sie?
+Entschieden am 02.12.2026: Vergütungsmodell (Grundgehalt + Provision je gewonnenem Auftrag), Arbeitsort (vor Ort in Gütersloh),
+Befugnis (Preise laut Preisliste, Angebote/Verträge erstellen und abschließen).
+1. **Höhe:** Grundgehalt je Modell (mind. Mindestlohn je Stunde, 14,60 €/h ab 2027) und Provision (Betrag oder %, Fälligkeit, Storno)?
+   Soll eine Zahl in die Anzeige? Provisionsregel und Vollmacht mit Steuerberater/Anwalt abstimmen.
+2. **Arbeitsmittel:** Wird ein Diensthandy/Laptop gestellt (Datenschutz: Kundendaten nicht auf Privatgeräten)? Wo genau ist der Arbeitsplatz?
+3. **Grenzen der Vollmacht:** Obergrenze je Vertrag? Welche Vorlagen gelten? Darf die Person Social-Media-Beiträge einplanen?
 4. **Rahmen und Freigabe:** Wie viele Stunden, ab wann, Befristung/Probezeit, Urlaubstage? Freigabe von Anzeige, Grafiken, Aushang und Kanälen (BA-Jobbörse, Indeed, Aushang, Instagram/Facebook).

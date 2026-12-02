@@ -20,6 +20,7 @@
 - Gegründet: [OFFEN]
 - Anzahl Mitarbeiter: [OFFEN]
 - Personal: Stundenlohn individuell, Einstieg 15–16 €/h (Inhaber 02.12.2026)
+- Vertrieb: Grundgehalt + Provision je gewonnenem Auftrag, vor Ort in Gütersloh, darf Preise laut Preisliste nennen und Verträge abschließen (Inhaber 02.12.2026)
 
 ## Einsatzgebiet
 - Hauptstadt / Region: Gütersloh & Umgebung (Kreis Gütersloh)

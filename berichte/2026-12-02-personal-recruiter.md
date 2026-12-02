@@ -157,12 +157,29 @@ geschlechtsneutral. Auch bei der Auswahl darf das Geschlecht keine Rolle spielen
 ### Was Freigabe braucht
 - Anzeige (a), (b), (c), Karussell, Story und Aushang Vertrieb; Aushänge nur mit Erlaubnis des Marktes, Facebook-Gruppen nur, wo erlaubt.
 
-### Offene Entscheidungen (Vertrieb)
-1. **Vergütung:** Stundenlohn oder Festgehalt, Höhe je Modell (mindestens 14,60 €/h ab 01.01.2027; der Rahmen 15–16 € gilt bisher nur für
-   gewerbliche Mitarbeiter)? Zusätzlich Provision, z. B. je vereinbartem Besichtigungstermin oder Auftrag? Provision nur zusätzlich zum
-   Mindestlohn; im Minijob zählt sie zur Verdienstgrenze. Soll eine Zahl in die Anzeige?
-2. **Arbeitsort:** [OFFEN] Büro des Inhabers in Gütersloh, „Homeoffice-Anteile nach Absprache möglich“ oder beides? Werden Diensthandy/Laptop
-   gestellt? Das ist aus Datenschutzgründen wichtig, weil Kundendaten nicht auf Privatgeräte gehören.
-3. **Befugnisse:** Was darf die Person allein: Besichtigungstermine fest zusagen, Preise aus der Preisliste nennen, freigegebene Angebote
-   verschicken, Social-Media-Beiträge einplanen? Welche Rechte bekommt sie im Portal?
-4. **Rahmen:** Stunden, Start, Befristung/Probezeit, Urlaubstage; Freigabe der Kanäle (BA-Jobbörse, Indeed, Aushang, Instagram/Facebook).
+### Nachtrag Vertrieb: Inhaber-Entscheidungen vom 02.12.2026 eingearbeitet
+Entschieden: (1) Grundgehalt plus Provision für jeden gewonnenen Auftrag (ohne Beträge), (2) Arbeit vor Ort in Gütersloh,
+(3) die Person darf Preise laut Preisliste nennen, Angebote/Verträge erstellen und Verträge selbstständig abschließen.
+- `personal/stellen/vertrieb-kundenbetreuung.md`, alle Varianten:
+  - Aufgaben: „Angebote nach unserer Preisliste erstellen und Verträge selbstständig abschließen“ statt „Angebote mit dem Inhaber vorbereiten“;
+    Abweichungen von der Preisliste und Rabatte nur mit dem Inhaber.
+  - Das bieten wir: „Grundgehalt plus Provision für jeden gewonnenen Auftrag“ und „Fester Arbeitsort vor Ort in Gütersloh“
+    (nur als Arbeitsort, keine Ausstattung versprochen). „Vergütung nach Vereinbarung“ entfällt. Minijob-Hinweis: Provision zählt zum Verdienst.
+  - Caption (b) jetzt 654 Zeichen (mit Python gezählt), Aushangtext (c) angepasst. AGG weiter neutral (m/w/d).
+  - Interne Notizen neu: Mindestlohn muss allein durch das Grundgehalt gedeckt sein (§ 1 MiLoG), Provision zählt im Minijob zur Verdienstgrenze;
+    Provisionsregel schriftlich (Höhe, was ein „gewonnener Auftrag“ ist, Fälligkeit z. B. erst nach erster bezahlter Rechnung, Stornoregel);
+    schriftliche Vollmacht/Vertretungsbefugnis im Arbeitsvertrag (Preise nur gemäß `portal/app/vertrieb/preisliste.json`, Abweichungen/Rabatte
+    nur mit Inhaber). Mit Steuerberater/Anwalt prüfen, keine Rechtsberatung.
+  - **Hinweis für `portal-entwickler`:** Rolle „Vertrieb“ darf Angebote/Verträge aus der Preisliste erstellen, darf keine Preise ändern;
+    Abweichungen in die Freigabe-Warteschlange; Protokoll, wer welches Angebot/welchen Vertrag erstellt hat (Grundlage Provision). Nicht umgesetzt.
+- Grafiken: `personal/stellen/vertrieb.json` (Folie 2 „Deine Aufgaben“, Folie 4 „Das bieten wir“, Story-Text) neu gerendert,
+  `personal/stellen/grafiken/vertrieb/uebersicht.jpg` neu. Angesehen: keine Überläufe.
+- Aushang `personal/stellen/aushang-vertrieb.pdf` neu (`aushang_pdf.py`, Variante vertrieb; Vergütungskasten untereinander gesetzt, damit
+  nichts unschön umbricht). Angesehen, eine Seite. Die Allrounder-PDF ist unverändert (gleiche Prüfsumme).
+- `firma/profil.md` unter Personal ergänzt (Vertrieb, Inhaber 02.12.2026).
+
+### Offene Entscheidungen (Vertrieb, Stand nach Nachtrag)
+1. **Höhe** von Grundgehalt (mind. Mindestlohn je Stunde, 14,60 €/h ab 01.01.2027) und Provision (Betrag/%, Fälligkeit, Storno)? Zahl in die Anzeige?
+2. **Arbeitsmittel:** Diensthandy/Laptop gestellt (Datenschutz)? Wo genau ist der Arbeitsplatz?
+3. **Grenzen der Vollmacht:** Obergrenze je Vertrag, welche Vertragsvorlagen, Social Media einplanen ja/nein?
+4. **Rahmen:** Stunden, Start, Befristung/Probezeit, Urlaubstage; Freigabe von Anzeige, Grafiken, Aushang und Kanälen.

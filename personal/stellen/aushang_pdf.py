@@ -43,13 +43,13 @@ VARIANTEN = {
         "unter": "für unseren Hausmeisterservice in Gütersloh",
         "modelle": "Minijob · Teilzeit · Vollzeit",
         "aufgaben": ["Hausverwaltungen, Vermieter &amp; Gewerbe anrufen", "Besichtigungstermine vereinbaren",
-                     "Angebote mit dem Inhaber vorbereiten &amp; nachhalten", "Anfragen per Telefon, WhatsApp &amp; E-Mail beantworten"],
-        "lohn": "Vergütung nach Vereinbarung",
-        "lohn_text": "Stunden nach Absprache<br>Einarbeitung durch den&nbsp;Inhaber",
+                     "Angebote nach Preisliste erstellen &amp; Verträge abschließen", "Anfragen per Telefon, WhatsApp &amp; E-Mail beantworten"],
+        "lohn": "Grundgehalt + Provision",
+        "lohn_text": "Provision für jeden gewonnenen Auftrag · Arbeit vor Ort in Gütersloh<br>Stunden nach Absprache · Einarbeitung durch den&nbsp;Inhaber",
         "ehrlich": ("<b>Sie bringen mit:</b> gutes Deutsch in Wort und Schrift, Freundlichkeit am Telefon, Organisationstalent,\n"
                     "  sicher mit Smartphone &amp; PC. Erfahrung in Vertrieb oder Immobilien ist von Vorteil."),
         "streifen": "Job Vertrieb (m/w/d)",
-        "extra_css": ".band{margin:3mm 0 5mm}h1{font-size:42pt}.mwd{font-size:22pt}ul{margin-top:5mm}.lohn{margin-top:5mm;padding:3mm 6mm}.lohn b{font-size:21pt}.ehrlich{margin-top:3mm}.kontakt{margin-top:4mm;padding:4mm 6mm}",
+        "extra_css": ".band{margin:3mm 0 5mm}h1{font-size:42pt}.mwd{font-size:22pt}ul{margin-top:5mm}.lohn{margin-top:5mm;padding:3mm 6mm;flex-direction:column;align-items:flex-start;gap:1mm}.lohn b{font-size:21pt}.ehrlich{margin-top:3mm}.kontakt{margin-top:4mm;padding:4mm 6mm}",
     },
 }
 
