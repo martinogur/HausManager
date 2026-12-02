@@ -51,7 +51,7 @@ Dafür suchen wir Verstärkung: eine Hausmeisterin oder einen Hausmeister in Tei
 - Umgang mit dem Smartphone (Einsatzplanung mit Craftnote, Fotoprotokolle)
 
 ### Was wir bieten
-- **Stundenlohn: [OFFEN: Inhaber – mind. gesetzlicher Mindestlohn 13,90 €/h (2026) bzw. 14,60 €/h (ab 2027); ggf. Branchenmindestlohn Gebäudereinigung; marktüblich für Hausmeister mit Handwerkserfahrung eher darüber, siehe Infobox]**
+- **Stundenlohn: 15–16 € pro Stunde, je nach Erfahrung** (Inhaber 02.12.2026: individuell, Einstieg max. 15–16 €/h; liegt über Mindestlohn 2026/2027 und Branchenmindestlohn Gebäudereinigung 2026)
 - [OFFEN: befristet/unbefristet? Probezeit z. B. 6 Monate?]
 - [OFFEN: Urlaubstage – gesetzliches Minimum bei 5-Tage-Woche: 20 Tage]
 - Schutzausrüstung (z. B. Warnweste, Handschuhe, Gehörschutz für Gartengeräte) stellen wir

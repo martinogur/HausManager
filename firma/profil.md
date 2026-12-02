@@ -19,12 +19,13 @@
 - Google-Unternehmensprofil vorhanden? [OFFEN] (ja/nein, Link)
 - Gegründet: [OFFEN]
 - Anzahl Mitarbeiter: [OFFEN]
+- Personal: Stundenlohn individuell, Einstieg 15–16 €/h (Inhaber 02.12.2026)
 
 ## Einsatzgebiet
 - Hauptstadt / Region: Gütersloh & Umgebung (Kreis Gütersloh)
 - Randorte (ca. 25 km, z. B. Spenge, Bad Rothenfelde): nur, wenn dort mehrere Aufträge zusammenkommen (Inhaber 01.12.2026)
 - Anfahrtskosten werden in Kundentexten nie genannt (Inhaber 01.12.2026)
-- Umkreis in km: [OFFEN] (Vorschlag: 25 km – Rheda-Wiedenbrück, Harsewinkel, Verl, Herzebrock-Clarholz, Steinhagen, Halle, Schloß Holte-Stukenbrock, Bielefeld-Süd)
+- Umkreis: ca. 25 km – Gütersloh, Rheda-Wiedenbrück, Harsewinkel, Verl, Herzebrock-Clarholz, Steinhagen, Halle, Schloß Holte-Stukenbrock, Bielefeld-Süd (Inhaber 02.12.2026: so lassen)
 - Wichtige Stadtteile / Nachbarorte: [OFFEN]
 
 ## Leistungen (laut Webseite)

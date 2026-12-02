@@ -53,7 +53,7 @@ Sie arbeiten direkt mit dem Inhaber Martin Ogur zusammen, ohne lange Dienstwege.
 
 ### Was wir bieten
 - Minijob bis zur gesetzlichen Verdienstgrenze (2026: 603 € im Monat; ab 01.01.2027 steigt sie mit dem Mindestlohn)
-- **Stundenlohn: [OFFEN: Inhaber – mind. gesetzlicher Mindestlohn 13,90 €/h (2026) bzw. 14,60 €/h (ab 2027); ggf. Branchenmindestlohn Gebäudereinigung, siehe Infobox]**
+- **Stundenlohn: 15–16 € pro Stunde, je nach Erfahrung** (Inhaber 02.12.2026: individuell, Einstieg max. 15–16 €/h; liegt über Mindestlohn 2026/2027 und Branchenmindestlohn Gebäudereinigung 2026)
 - Einsätze planbar über unseren Einsatzplan – im Winter zusätzlich wetterabhängig
 - Einarbeitung: Die ersten Einsätze machen wir gemeinsam [OFFEN: Inhaber bestätigen – „bezahlte Einarbeitung“ und „bezahltes Probearbeiten“ nur schreiben, wenn so entschieden]
 - Schutzausrüstung für die Arbeit (z. B. Warnweste, Handschuhe) stellen wir; Reinigungsmittel, Streugut und Geräte ebenfalls
