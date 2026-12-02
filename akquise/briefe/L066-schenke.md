@@ -33,7 +33,7 @@ Hausmeister Helden sitzt in Gütersloh, Ihre Märkte in der Stadt liegen bei uns
 - **Winterdienst an Eingängen und Wegen** mit Einsatzprotokoll, damit Sie nachweisen können, wann geräumt und gestreut wurde.
 - **Müllplätze sauber halten** und Tonnen bereitstellen, nach festem Plan.
 - **Grünflächen und Kleinreparaturen:** Rasen, Hecken, Beete, Laub, dazu etwa Außenbeleuchtung oder Türen.
-- **Gebäudekontrolle mit Fotoprotokoll** bei jedem Auftrag inklusive, Auffälligkeiten melde ich Ihnen direkt. Nur Kontrolle ohne weiteren Auftrag: 27 € netto pauschal.
+- **Gebäudekontrolle mit Fotoprotokoll** bei jedem Auftrag inklusive, Auffälligkeiten melde ich Ihnen direkt. Nur Kontrolle ohne weiteren Auftrag: Preis auf Anfrage.
 - **Ein fester Ansprechpartner:** ich als Inhaber, Reaktion innerhalb von 24 Stunden.
 
 **Mein Vorschlag:** Wir starten mit einem Markt als Pilot, zum Beispiel Spexard. Ich sehe mir die Außenbereiche kostenlos an und schicke Ihnen ein unverbindliches Angebot nach Aufwand.
