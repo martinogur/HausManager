@@ -61,11 +61,23 @@ Die Zugangsdaten (YouTube, ElevenLabs) liegen nur als **GitHub-Secrets** vor, ni
 2. Profil → „API Keys“ → neuen Schlüssel erstellen (Rechte: Text to Speech, Music, Forced Alignment).
 3. GitHub → Settings → Secrets and variables → Actions:
    - **Secret** `ELEVENLABS_API_KEY` = der Schlüssel
-   - **Variable** `ELEVENLABS_STIMME` = `voice_id` der Sprechstimme (freundliche, warme, deutsche Erzählerstimme aus der
-     Voice Library; die ID steht in der Stimm-Ansicht). Optional je Figur: `ELEVENLABS_STIMME_BIENE`,
-     `ELEVENLABS_STIMME_BAER`, `ELEVENLABS_STIMME_HASE`.
+   - **Variable** `ELEVENLABS_STIMME` = `voice_id` der Sprechstimme. **Kinderstimme finden:** ElevenLabs →
+     „Voices“ → „Voice Library“ (bzw. „Explore“), Filter **Sprache: Deutsch**, Suche nach „Kind“, „child“, „kid“ oder
+     „cartoon“; Kategorie „Characters/Animation“ passt gut. Eine fröhliche, klare, kindlich-helle Stimme wählen, die
+     Hörprobe auf Deutsch anhören, „Add to my voices“ und die **Voice ID** kopieren (Stimm-Ansicht → „ID“).
+     Nur Stimmen aus der Library nutzen, nie eine echte Kinderstimme klonen. Optional je Figur eine eigene Stimme:
+     `ELEVENLABS_STIMME_BIENE` (hell, fröhlich), `ELEVENLABS_STIMME_BAER` (etwas tiefer, gemütlich),
+     `ELEVENLABS_STIMME_HASE` (flink, quirlig) – fehlt eine, wird `ELEVENLABS_STIMME` genommen.
 4. Fertig. Der nächste Push erzeugt Lied und Short mit ElevenLabs. Im Workflow-Ergebnis steht je Lied die
    „Abweichung“ der Wortsynchronisation (kleiner ist besser); bei auffällig hohen Werten das Video kurz prüfen.
+
+**Klangmodi** (automatisch gewählt, sobald der Schlüssel existiert):
+- **Eigene Lieder:** Gesang **und** Sprache von ElevenLabs (Eleven Music singt mit heller Kinderstimme und kleinem
+  Kinderchor im Refrain; die Melodie komponiert ElevenLabs passend zum Text).
+- **Klassiker (`herkunft` gesetzt):** „Mischung“ – Gesang notengenau nach der traditionellen Melodie (kostenlose
+  Stimme), alle Sprechteile mit der ElevenLabs-Stimme. So bleibt das bekannte Lied erkennbar (wichtig für die Suche).
+- Pro Lied überschreibbar mit `"klang": "elevenlabs"`, `"mischung"` oder `"synth"`.
+- Shorts sprechen mit der ElevenLabs-Stimme.
 
 **Solange kein ElevenLabs-Schlüssel eingetragen ist** (aktueller Stand), nutzen Tagesagent und GitHub Actions
 automatisch die bisherige kostenlose Stimme (MBROLA). Es muss dafür nichts umgestellt werden; sobald das Secret
@@ -200,6 +212,17 @@ Instrumente, Farben, Themen und Short-Formate. Lieber ein Video weniger als eine
    Danach `vorschau.mp4` löschen.
 4. Ergebnis je Lied: `video.mp4`, `lied.mp3`, `vorschaubild.png`, `beschreibung.txt`, `meta.json`.
    Je Short: `short.mp4`, `beschreibung.txt`, `meta.json`.
+
+### 3b. Letzten Upload kontrollieren (automatisch, jeder Agent)
+- Mit `gh api "repos/martinogur/hausmanager/actions/runs?branch=claude/brave-lovelace-klsf6s&per_page=5"` die
+  letzten Läufe von „Liederwiese YouTube“ ansehen. Ist ein Lauf fehlgeschlagen: Log des Jobs lesen
+  (`gh api repos/martinogur/hausmanager/actions/jobs/<id>/logs`), Ursache im Bericht nennen; bei einem vorübergehenden
+  Fehler (Netzwerk, Zeitüberschreitung, Quota) einmal `gh api -X POST …/actions/runs/<id>/rerun-failed-jobs`.
+  Liegt der Fehler im Generator, ihn beheben (bestehende Lieder dürfen sich nicht ändern) und mitcommitten.
+- Im Log nachsehen, welche Stimme benutzt wurde (`Stimme: …`, `Musik, Stimme und Geräusche (…)`) und ob
+  `ELEVENLABS_API_KEY` gesetzt ist (im Log steht dann `***`). Im Bericht kurz sagen: „ElevenLabs aktiv“ oder
+  „noch kostenlose Stimme“. Bei ElevenLabs die „Abweichung“ der Ausrichtung nennen und bei hohen Werten warnen.
+- Keine Secrets lesen oder setzen; Secrets kann nur der Nutzer eintragen.
 
 ### 4. Abschließen
 - In `IDEEN.md` beide Ideen auf `[x]` setzen und unter „Erledigt“ eintragen: `JJJJ-MM-TT – Titel – Datei`.

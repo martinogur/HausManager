@@ -68,7 +68,7 @@ Bitte Claude: *„Schreib ein neues Lied für den Kinderlieder-Generator über �
   "suchbegriffe": ["…"],       // Begriffe, nach denen Eltern suchen (kommen zuerst in die Tags)
   "herkunft": "…",             // nur bei gemeinfreien Klassikern: Urheber + Todesjahr bzw. „volkstümlich“
   "stil": ["…"],               // optional: zusätzliche (englische) Stilangaben für ElevenLabs
-  "klang": "auto"              // auto | elevenlabs | synth
+  "klang": "auto"              // auto | elevenlabs | mischung | synth
 }
 ```
 
@@ -105,8 +105,9 @@ Bitte Claude: *„Schreib ein neues Lied für den Kinderlieder-Generator über �
 
 ## Grenzen
 
-- ElevenLabs erzeugt die Melodie selbst. Bei Klassikern wird die traditionelle Melodie im Stil verlangt, aber nicht
-  garantiert; die ersten Klassiker daher anhören. Ohne passenden Gesang: `"klang": "synth"` setzen.
+- ElevenLabs erzeugt die Melodie selbst. Deshalb nutzen Klassiker (`herkunft` gesetzt) automatisch `"mischung"`:
+  Gesang notengenau mit der kostenlosen Stimme, Sprechteile mit der ElevenLabs-Stimme. Mit `"klang": "elevenlabs"`
+  kann ein Klassiker trotzdem ganz von ElevenLabs gesungen werden (Melodie dann nicht garantiert).
 
 ## Grenzen der kostenlosen Version
 

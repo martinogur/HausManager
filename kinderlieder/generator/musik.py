@@ -323,6 +323,8 @@ class Lied:
     def _sprechen(self, t, text, nacht=False):
         pho = sprache_pho(text, self.cfg.get("sprechtempo", 145))
         dauer = sum(d for _, d, _ in pho) / 1000.0
+        if self.cfg.get("_sprech_dauern") is not None:  # echte Länge der ElevenLabs-Sprechstimme (Mischmodus)
+            dauer = self.cfg["_sprech_dauern"][len(self.sprache)]
         takt = self.sek(self.tb)
         takte = max(2, math.ceil((dauer + 0.9) / takt))
         start = self.sek(t) + 0.35
@@ -437,6 +439,8 @@ class Lied:
         if cfg.get("tschuess"):
             pho = sprache_pho(cfg["tschuess"], cfg.get("sprechtempo", 145))
             dauer = sum(d for _, d, _ in pho) / 1000.0
+            if cfg.get("_sprech_dauern") is not None:
+                dauer = cfg["_sprech_dauern"][len(self.sprache)]
             start = self.sek(t + 2 * zb + 1)
             self.sprache.append({"start": start, "ende": start + dauer, "text": cfg["tschuess"], "pho": pho})
             self.ende_beat = max(self.ende_beat, self.beat(start + dauer + 0.8))
@@ -584,7 +588,7 @@ def begleitung_rendern(midi_pfad, wav_pfad):
 # Stimme (MBROLA) – Gesang und Sprechen in einer Spur
 # --------------------------------------------------------------------------
 
-def stimme_pho(lied, pfad):
+def stimme_pho(lied, pfad, mit_sprache=True):
     """Schreibt eine MBROLA-.pho-Datei. Zeiten/Tonhöhen werden für die Kinderstimme
     vorverzerrt (Dauer * KIND, Tonhöhe / KIND) und später um KIND beschleunigt."""
     zeilen = []
@@ -609,7 +613,9 @@ def stimme_pho(lied, pfad):
         raus(name, dauer, pts)
 
     # Ereignisse (Silben und Sprechsätze) nach Zeit sortieren
-    ereignisse = [("silbe", s["start"], s) for s in lied.silben] + [("satz", sp["start"], sp) for sp in lied.sprache]
+    ereignisse = [("silbe", s["start"], s) for s in lied.silben]
+    if mit_sprache:
+        ereignisse += [("satz", sp["start"], sp) for sp in lied.sprache]
     ereignisse.sort(key=lambda e: e[1])
     sil = lied.silben
     sil_index = {id(s): i for i, s in enumerate(sil)}

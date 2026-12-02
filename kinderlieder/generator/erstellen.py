@@ -91,11 +91,15 @@ def anzeigen_planen(lied):
 # --------------------------------------------------------------------------
 
 def klang_modus(cfg):
-    """'elevenlabs' (natürlicher Gesang, braucht ELEVENLABS_API_KEY) oder 'synth' (kostenlos, MBROLA)."""
+    """'elevenlabs' (natürlicher Gesang + Sprache, braucht ELEVENLABS_API_KEY), 'mischung' (Gesang notengenau mit der
+    kostenlosen Stimme, Sprechteile von ElevenLabs – Standard für Klassiker, damit die traditionelle Melodie exakt
+    bleibt) oder 'synth' (alles kostenlos, MBROLA)."""
     wunsch = os.environ.get("LIEDERWIESE_KLANG") or cfg.get("klang") or "auto"
     if wunsch == "auto":
-        return "elevenlabs" if EL.verfuegbar() else "synth"
-    if wunsch == "elevenlabs" and not EL.verfuegbar():
+        if not EL.verfuegbar():
+            return "synth"
+        return "mischung" if cfg.get("herkunft") else "elevenlabs"
+    if wunsch in ("elevenlabs", "mischung") and not EL.verfuegbar():
         print("  ⚠ ELEVENLABS_API_KEY fehlt – nutze die kostenlose Stimme")
         return "synth"
     return wunsch
@@ -132,6 +136,65 @@ def audio_elevenlabs(cfg, lied, tmp, ordner):
                     f"apad=whole_dur={d:.2f},atrim=0:{d:.2f}", tmp / "roh_mix2.wav"], check=True)
     T.mastern(tmp / "roh_mix2.wav", tmp / "mix.wav", d, ausblenden=2.0)
     return anzeigen
+
+
+def sprechtexte(cfg):
+    """Alle Sprechtexte in der Reihenfolge, in der musik.Lied sie anlegt (Sprechteile, dann Abschied)."""
+    texte = [a["sprich"] for a in cfg["ablauf"] if isinstance(a, dict) and a.get("sprich")]
+    return texte + ([cfg["tschuess"]] if cfg.get("tschuess") else [])
+
+
+def audio_mischung(lied, anzeigen, tmp, sprach_wavs):
+    """Gesang notengenau (MBROLA + Begleitung) und natürliche ElevenLabs-Sprechstimme in den Sprechpausen."""
+    M.begleitung_midi(lied, tmp / "begleitung.mid")
+    M.begleitung_rendern(tmp / "begleitung.mid", tmp / "begleitung.wav")
+    M.stimme_pho(lied, tmp / "gesang.pho", mit_sprache=False)
+    M.stimme_rendern(tmp / "gesang.pho", tmp / "gesang_roh.wav")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", tmp / "gesang_roh.wav", "-af", T.STIMM_FILTER, "-ar", "44100",
+                    "-ac", "1", tmp / "gesang.wav"], check=True)
+    with wave.open(str(tmp / "gesang.wav")) as w:
+        gesang = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
+    n = max(len(gesang), int((lied.dauer + 1) * 44100))
+    sprache = np.zeros(n, np.float32)
+    for (wav, _), sp in zip(sprach_wavs, lied.sprache):
+        with wave.open(str(wav)) as w:
+            x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
+            x = x.reshape(-1, w.getnchannels()).mean(axis=1)
+        i0 = int(sp["start"] * 44100)
+        x = x[: max(0, n - i0)]
+        sprache[i0:i0 + len(x)] += x
+
+    def pegel(x):  # RMS der lauten Stellen
+        a = np.abs(x)
+        laut = x[a > 0.02]
+        return float(np.sqrt(np.mean(laut * laut))) if len(laut) else 0.0
+    if pegel(sprache) > 0 and pegel(gesang) > 0:
+        sprache *= 0.9 * pegel(gesang) / pegel(sprache)
+    with wave.open(str(tmp / "sprache_roh.wav"), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(44100)
+        w.writeframes((np.clip(sprache, -1, 1) * 32767).astype(np.int16).tobytes())
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", tmp / "sprache_roh.wav", "-af",
+                    "highpass=f=80,acompressor=threshold=-20dB:ratio=2.5:attack=5:release=120:makeup=1.5",
+                    tmp / "sprache.wav"], check=True)
+    with wave.open(str(tmp / "sprache.wav")) as w:
+        sp_x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
+    stimme = np.zeros(n, np.float32)
+    stimme[:len(gesang)] += gesang[:n]
+    stimme[:len(sp_x)] += sp_x[:n]
+    with wave.open(str(tmp / "stimme.wav"), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(44100)
+        w.writeframes((np.clip(stimme, -1, 1) * 32767).astype(np.int16).tobytes())
+    effekte = list(lied.effekte) + [(a["start"] + 0.05, "plopp") for a in anzeigen]
+    M.effekte_rendern(effekte, lied.dauer, tmp / "effekte.wav")
+    d = lied.dauer
+    T.mischen(tmp / "begleitung.wav", tmp / "stimme.wav", tmp / "effekte.wav", tmp / "roh_mix.wav", tmp)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", tmp / "roh_mix.wav", "-af",
+                    f"apad=whole_dur={d:.2f},atrim=0:{d:.2f}", tmp / "roh_mix2.wav"], check=True)
+    T.mastern(tmp / "roh_mix2.wav", tmp / "mix.wav", d)
 
 
 def audio_erstellen(lied, anzeigen, tmp):
@@ -621,13 +684,23 @@ def erstellen(song_pfad, vorschau=False, nur_audio=False):
     W, H, fps = (640, 360, 20) if vorschau else (*T.groesse_quer(), 30)
     t0 = time.time()
     print(f"▶ {cfg['titel']}")
-    lied = M.Lied(cfg)
     modus = klang_modus(cfg)
+    sprach_wavs = []
+    if modus == "mischung":
+        stimme = EL.stimme_fuer(cfg)
+        (ziel / "elevenlabs").mkdir(parents=True, exist_ok=True)
+        sprach_wavs = [EL.sprechen(t, stimme, ziel / "elevenlabs") for t in sprechtexte(cfg)]
+        print(f"  • ElevenLabs-Sprechstimme: {len(sprach_wavs)} Sprechteile")
+        cfg = dict(cfg, _sprech_dauern=[d for _, d in sprach_wavs])
+    lied = M.Lied(cfg)
     with tempfile.TemporaryDirectory() as td:
         tmp = Path(td)
         print(f"  • Musik, Stimme und Geräusche ({modus}) …")
         if modus == "elevenlabs":
             anzeigen = audio_elevenlabs(cfg, lied, tmp, ziel / "elevenlabs")
+        elif modus == "mischung":
+            anzeigen = anzeigen_planen(lied)
+            audio_mischung(lied, anzeigen, tmp, sprach_wavs)
         else:
             anzeigen = anzeigen_planen(lied)
             audio_erstellen(lied, anzeigen, tmp)

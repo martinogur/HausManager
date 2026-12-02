@@ -109,7 +109,7 @@ def _stile(cfg):
     nacht = any(t.get("nacht") for t in cfg["teile"].values())
     instr = [INSTRUMENT_STIL.get(cfg.get("instrument", ""), ""), INSTRUMENT_STIL.get(cfg.get("begleitung", ""), "")]
     pos = ["children's song for toddlers and preschoolers", "German lyrics, very clear German pronunciation",
-           "warm, bright young female lead vocal, friendly and smiling, sung clearly and not too fast",
+           "bright, cheerful kids' vocal with a small children's choir joining on the chorus, friendly and smiling, sung clearly and not too fast",
            "simple, catchy sing-along melody", f"{int(cfg.get('tempo', 100))} BPM",
            "polished modern kids music production, high quality, warm mix"]
     pos += [f"{i} accents" for i in instr if i]
