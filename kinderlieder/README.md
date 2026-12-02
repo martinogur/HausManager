@@ -78,7 +78,7 @@ Bitte Claude: *„Schreib ein neues Lied für den Kinderlieder-Generator über �
 - **Teil-Optionen:**
   - `"zahlen": true` (für einen Teil oder eine einzelne Zeile): Jedes gesungene Zahlwort (eins … zwölf, null) erscheint groß mit genau so vielen Möhren. Mit `"zaehlobjekt": "punkt"` werden stattdessen Punkte gezeigt, mit `"schaf"` Schäfchen, mit einem anderen Bildnamen (z. B. `"schneeflocke"`) dieses Bild.
   - `"nacht": true`: Nachthimmel mit Mond und Sternen. Geht auch bei Sprechteilen (`{"sprich": "…", "nacht": true}`);
-    `"ende_nacht": true` (oberste Ebene) zeigt auch den Schluss nachts.
+    `"ende_nacht": true` (oberste Ebene) zeigt auch den Schluss nachts, `"anfang_nacht": true` den Anfang (Titel).
   - `"putzen": true`: Die Figur putzt sich mit einer Zahnbürste die Zähne.
   - `"seifenblasen": true`: Seifenblasen steigen im ganzen Bild auf.
   - `"schnee": true`: Schneeflocken fallen im ganzen Bild. Mit `"winter": true` (oberste Ebene) wird das ganze Lied

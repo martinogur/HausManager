@@ -190,7 +190,7 @@ class Szene:
         for a0, a1, name, art, teil in lied.abschnitte:
             if name in self.pal:
                 continue
-            if teil.get("nacht"):
+            if teil.get("nacht") or (art == "intro" and cfg.get("anfang_nacht")):
                 self.pal[name] = "nacht"
             elif teil.get("winter") or cfg.get("winter"):
                 self.pal[name] = "winter"

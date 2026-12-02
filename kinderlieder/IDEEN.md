@@ -28,7 +28,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **O Tannenbaum** (Bruno) – Text Ernst Anschütz (†1861), Melodie volkstümlich
 - [x] **Leise rieselt der Schnee** (Hopsi, Advent) – Text und Melodie Eduard Ebel (†1905), veröffentlicht 1895
 - [x] **Alle Jahre wieder** (Bella, Advent) – Text Wilhelm Hey (†1854), Melodie Friedrich Silcher (†1860)
-- [ ] **Weißt du, wie viel Sternlein stehen** (Bruno, Gute Nacht) – Text Wilhelm Hey (†1854), Melodie volkstümlich
+- [x] **Weißt du, wie viel Sternlein stehen** (Bella, Gute Nacht) – Text Wilhelm Hey (†1854), Melodie volkstümlich
 - [ ] **Ihr Kinderlein, kommet** (Hopsi, vor Weihnachten) – Text Christoph von Schmid (†1854), Melodie Johann Abraham Peter Schulz (†1800)
 - [ ] **A, B, C, die Katze lief im Schnee** (Bella, Januar) – volkstümlich (Text meist Karl Simrock †1876 zugeschrieben, Melodie Volksweise aus Sachsen/Thüringen)
 - [ ] **Hänschen klein** (Hopsi) – Text Franz Wiedemann (†1882), Melodie volkstümlich
@@ -127,7 +127,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Welche Form hat das Plätzchen?** (Stern, Herz, Mond, Kreis; Formen)
 - [x] **Wie viele Sterne?** (Zählen; `anzahl`)
 - [x] **Was braucht der Schneemann?** (Möhre, Mütze, Schal, Schnee)
-- [ ] **Was leuchtet?** (Sonne, Mond, Sterne, Kerze, Nachtlicht)
+- [x] **Was leuchtet?** (Sonne, Mond, Kerze, Nachtlicht)
 - [ ] **Was ist rot?** (Erdbeere, Feuerwehr, Herz, Apfel; Farben)
 - [ ] **Wer brummt da?** (Bär, Biene, Flugzeug, Auto; Geräusch raten – Auto/Flugzeug zeichnen)
 - [ ] **Was brauchen wir zum Backen?** (Mehl, Ei, Schüssel, Ofen)
@@ -178,3 +178,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-12-01 – Wie viele Sterne? Zählen bis 5 mit Bruno Bär (Zählspiel) – `shorts/17_wie_viele_sterne.json`
 - 2026-12-01 – Der Schneemann schmilzt – Bewegungslied mit Bruno Bär (Mitmach-Agent) – `songs/21_bruno_baer_schneemann_schmilzt.json`
 - 2026-12-01 – Was braucht der Schneemann? Rate mal mit Hopsi Hase (Schattenbild) – `shorts/18_was_braucht_der_schneemann.json`
+- 2026-12-02 – Weißt du, wie viel Sternlein stehen – Schlaflied mit Bella Biene (Klassiker-Agent) – `songs/22_bella_biene_sternlein.json`
+- 2026-12-02 – Was leuchtet? Rate mal mit Bruno Bär (Hinweis-Rätsel) – `shorts/19_was_leuchtet.json`
