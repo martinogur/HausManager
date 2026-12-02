@@ -1,0 +1,449 @@
+{
+ "zeitraum": "Zweiter Feed-Beitrag pro Tag, Fr 04.12. - So 13.12.2026, Vorschlag 12:00 Uhr (Mac-Beitrag bleibt 18:00 bzw. Sa/So 10:00)",
+ "hinweis": "Entwurf instagram-manager 02.12.2026. Nur Grafiken, keine Fotos, keine Referenzen/Kundenstimmen/erfundenen Zahlen. Preise aus portal/app/vertrieb/preisliste.json (Stand 2026-12-01), netto zzgl. 19 % MwSt., brutto fuer Privatkunden. Satzungs-Fakten: Strassenreinigungs- und Gebuehrensatzung Guetersloh, Lesefassung inkl. XIX. Nachtrag vom 18.12.2025 (https://www.guetersloh.de/de-wAssets/docs/fachbereich-70-stadtreinigung/Strassenreinigungssatzung.pdf). Themen bewusst ausserhalb des Mac-Redaktionsplans 03.-16.12.",
+ "posts": [
+  {
+   "id": "01-probereinigung-verwaltungen",
+   "format": "karussell",
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Für Hausverwaltungen",
+     "titel": "Probereinigung *kostenlos*",
+     "text": "Lerne uns kennen – an einem Treppenhaus aus deinem Bestand.",
+     "schrift": 112
+    },
+    {
+     "art": "punkt",
+     "nr": "1",
+     "titel": "Du *schreibst* uns",
+     "text": "Per WhatsApp oder DM: Objekt, Ort und Anzahl der Etagen."
+    },
+    {
+     "art": "punkt",
+     "nr": "2",
+     "titel": "Wir *stimmen* den Termin ab",
+     "text": "Termin und Zugang klären wir vorher kurz mit dir."
+    },
+    {
+     "art": "punkt",
+     "nr": "3",
+     "titel": "Wir *reinigen* – kostenlos",
+     "text": "Treppenhaus und Flure wie bei einer regulären Reinigung. Sichtkontrolle inklusive."
+    },
+    {
+     "art": "punkt",
+     "nr": "4",
+     "titel": "Du *entscheidest*",
+     "text": "Passt es, bekommst du ein Angebot nach Aufwand. Wenn nicht, ist nichts passiert."
+    },
+    {
+     "art": "liste",
+     "titel": "Die *Bedingungen*",
+     "punkte": [
+      "1 Treppenhaus je Verwaltung",
+      "Anfrage bis 31.01.2027",
+      "Gütersloh & Umgebung (ca. 25 km)",
+      "Termin nach Absprache"
+     ]
+    },
+    {
+     "art": "cta",
+     "titel": "Jetzt *Probe* anfragen",
+     "text": "Schreib „Probe“ per WhatsApp – Antwort innerhalb von 24 Stunden."
+    }
+   ]
+  },
+  {
+   "id": "02-wusstest-du-raeumzeiten-reel",
+   "format": "reel",
+   "story_rand": true,
+   "sekunden_pro_folie": 3.5,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Wusstest du?",
+     "titel": "Räumpflicht in *Gütersloh*",
+     "text": "3 Fakten aus der städtischen Satzung",
+     "schrift": 124
+    },
+    {
+     "art": "punkt",
+     "nr": "1",
+     "titel": "Tagsüber: *sofort*",
+     "text": "Schnee und Glätte zwischen 7 und 20 Uhr: unverzüglich nach Ende des Schneefalls beseitigen."
+    },
+    {
+     "art": "punkt",
+     "nr": "2",
+     "titel": "Abends: bis *7 Uhr*",
+     "text": "Nach 20 Uhr gefallen? Werktags bis 7 Uhr am nächsten Morgen weg – sonn- und feiertags bis 9 Uhr."
+    },
+    {
+     "art": "punkt",
+     "nr": "3",
+     "titel": "*1,50 m* frei",
+     "text": "So breit muss der Gehweg geräumt sein. In Fußgängerzonen 2 Meter."
+    },
+    {
+     "art": "cta",
+     "titel": "Wir *räumen* für dich",
+     "text": "Winterdienst mit Einsatzprotokoll. Quelle: Straßenreinigungssatzung Gütersloh, § 4."
+    }
+   ]
+  },
+  {
+   "id": "03-hausmeister-jahreskalender",
+   "format": "karussell",
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Saison-Kalender",
+     "titel": "Dein Haus *durchs Jahr*",
+     "text": "Was wann ansteht – für Vermieter und Eigentümer"
+    },
+    {
+     "art": "liste",
+     "titel": "*Winter* · Dez–Feb",
+     "punkte": [
+      "Räumen und streuen nach Satzung",
+      "Wege, Treppen und Müllplatz sicher halten",
+      "Eingang und Treppenhaus sauber halten"
+     ]
+    },
+    {
+     "art": "liste",
+     "titel": "*Frühjahr* · März–Mai",
+     "punkte": [
+      "Winterdienst-Saison endet im März",
+      "Streugut-Reste kehren",
+      "Beete vorbereiten, erster Rasenschnitt"
+     ]
+    },
+    {
+     "art": "liste",
+     "titel": "*Sommer* · Juni–Aug",
+     "punkte": [
+      "Rasen mähen",
+      "Hecken in Form schneiden (Formschnitt)",
+      "Unkraut auf Wegen entfernen"
+     ]
+    },
+    {
+     "art": "liste",
+     "titel": "*Herbst* · Sep–Nov",
+     "punkte": [
+      "Laub von Gehweg und Zugängen",
+      "Starker Heckenrückschnitt erst ab 1. Oktober",
+      "Winterdienst ab November bereitstellen"
+     ]
+    },
+    {
+     "art": "punkt",
+     "titel": "Das ganze *Jahr*",
+     "text": "Treppenhaus, Mülltonnen, Sichtkontrolle bei jedem Einsatz. Kleinreparaturen nach Aufwand."
+    },
+    {
+     "art": "cta",
+     "titel": "Ein Kalender, *ein Kontakt*",
+     "text": "Wir übernehmen, was ansteht – in Gütersloh & Umgebung."
+    }
+   ]
+  },
+  {
+   "id": "04-nebenkosten-mythen",
+   "format": "karussell",
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Mythos vs. Fakt",
+     "titel": "3 Mythen zu *Nebenkosten*",
+     "text": "Rund um Hausmeister, Reinigung und Winterdienst"
+    },
+    {
+     "art": "mythos",
+     "mythos": "Den Hausmeister zahlt immer der Mieter",
+     "fakt": "Nur, wenn der Mietvertrag die Umlage vereinbart (§ 556 BGB). Sonst trägt sie der Vermieter."
+    },
+    {
+     "art": "mythos",
+     "mythos": "Egal wie teuer – wird ja umgelegt",
+     "fakt": "Es gilt das Wirtschaftlichkeitsgebot (§ 556 Abs. 3 BGB): Die Kosten müssen angemessen sein."
+    },
+    {
+     "art": "mythos",
+     "mythos": "Mieter haben von der Abrechnung nichts",
+     "fakt": "Ihr Anteil zählt als haushaltsnahe Dienstleistung: 20 % der Arbeitskosten, max. 4.000 € Ermäßigung im Jahr (§ 35a EStG)."
+    },
+    {
+     "art": "punkt",
+     "titel": "Unser *Tipp*",
+     "text": "Rechnung getrennt nach Leistung: Reinigung, Winterdienst, Garten, Mülltonnen. So lässt sich alles sauber zuordnen."
+    },
+    {
+     "art": "cta",
+     "titel": "Klar *abgerechnet*",
+     "text": "Nach Aufwand, getrennt nach Leistung. Allgemeine Infos, kein Rechts- oder Steuerrat."
+    }
+   ]
+  },
+  {
+   "id": "05-drei-fehler-vergabe-reel",
+   "format": "reel",
+   "story_rand": true,
+   "sekunden_pro_folie": 3.5,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Für Verwaltungen",
+     "titel": "3 Fehler bei der *Vergabe*",
+     "text": "Hausmeisterservice beauftragen – darauf achten"
+    },
+    {
+     "art": "punkt",
+     "nr": "1",
+     "titel": "Keine *Leistungsliste*",
+     "text": "Ohne klare Liste (was, wie oft) ist später unklar, was geschuldet ist."
+    },
+    {
+     "art": "punkt",
+     "nr": "2",
+     "titel": "Eine *Pauschale* für alles",
+     "text": "Nicht umlegbare Anteile musst du dann selbst herausrechnen."
+    },
+    {
+     "art": "punkt",
+     "nr": "3",
+     "titel": "Kein *Nachweis*",
+     "text": "Gerade im Winterdienst zählt das Protokoll: Datum, Uhrzeit, Maßnahme."
+    },
+    {
+     "art": "cta",
+     "titel": "So machen *wir* es",
+     "text": "Leistungen getrennt, Winterdienst mit Einsatzprotokoll."
+    }
+   ]
+  },
+  {
+   "id": "06-treppenhaus-checkliste",
+   "format": "karussell",
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Checkliste statt Filter",
+     "titel": "Treppenhaus: *Vorher/ Nachher*",
+     "text": "Woran du eine gründliche Reinigung erkennst – ganz ohne Fotos"
+    },
+    {
+     "art": "liste",
+     "titel": "*Vorher* oft zu sehen",
+     "punkte": [
+      "Sand und Streugut auf den Stufen",
+      "Fingerspuren am Geländer",
+      "Staub auf den Fensterbänken",
+      "Spinnweben in den Ecken"
+     ]
+    },
+    {
+     "art": "liste",
+     "titel": "*Nachher* prüfen",
+     "punkte": [
+      "Stufen und Podeste gewischt",
+      "Handlauf und Geländer abgewischt",
+      "Fensterbänke staubfrei",
+      "Ecken und Kanten mitgenommen"
+     ]
+    },
+    {
+     "art": "liste",
+     "titel": "Oft *vergessen*",
+     "punkte": [
+      "Briefkastenanlage",
+      "Lichtschalter und Klingeltableau",
+      "Kellertreppe",
+      "Eingangstür innen und außen"
+     ]
+    },
+    {
+     "art": "punkt",
+     "titel": "Ehrlich *gesagt*",
+     "text": "Hier gibt es keine geschönten Vorher/Nachher-Fotos – nur die Liste, mit der du jede Reinigung selbst prüfen kannst."
+    },
+    {
+     "art": "cta",
+     "titel": "Prüf *uns*",
+     "text": "Für Hausverwaltungen: Probereinigung eines Treppenhauses kostenlos – Anfrage bis 31.01.2027."
+    }
+   ]
+  },
+  {
+   "id": "07-treppenhaus-preis",
+   "format": "karussell",
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Hinter den Kulissen",
+     "titel": "So entsteht dein *Preis*",
+     "text": "Treppenhausreinigung – transparent erklärt"
+    },
+    {
+     "art": "punkt",
+     "nr": "12 €",
+     "titel": "je *Treppenhaus*",
+     "text": "Grundpreis pro Reinigung. Wir rechnen nach Aufwand, nicht pro Wohnung."
+    },
+    {
+     "art": "punkt",
+     "nr": "8 €",
+     "titel": "je *Etage*",
+     "text": "Pro Etage und Reinigung. Mit Aufzug kommen 4,45 € dazu."
+    },
+    {
+     "art": "punkt",
+     "nr": "+15 %",
+     "titel": "bei *14-täglich*",
+     "text": "Seltener heißt mehr Schmutz pro Termin – daher ein Aufschlag je Reinigung."
+    },
+    {
+     "art": "liste",
+     "titel": "*Beispiel*: 3 Etagen",
+     "punkte": [
+      "1 Treppenhaus, wöchentlich",
+      "36 € je Reinigung netto",
+      "≈ 156 € im Monat netto",
+      "Privat brutto: 42,84 € je Reinigung, ≈ 185,64 € im Monat"
+     ]
+    },
+    {
+     "art": "cta",
+     "titel": "Dein Haus *durchrechnen*?",
+     "text": "Schick uns Etagen und Rhythmus. Alle Preise netto zzgl. 19 % MwSt."
+    }
+   ]
+  },
+  {
+   "id": "08-gehweg-reinigung-satzung",
+   "format": "karussell",
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Wusstest du?",
+     "titel": "Gehweg: Pflicht auch *ohne Schnee*",
+     "text": "Was die Gütersloher Satzung zur Reinigung sagt"
+    },
+    {
+     "art": "punkt",
+     "nr": "1",
+     "titel": "*Einmal* pro Woche",
+     "text": "Gehwege nach Bedarf reinigen – mindestens einmal in der Woche."
+    },
+    {
+     "art": "punkt",
+     "nr": "2",
+     "titel": "Die *ganze* Breite",
+     "text": "Gehwege sind in ihrer gesamten Breite zu reinigen."
+    },
+    {
+     "art": "punkt",
+     "nr": "3",
+     "titel": "Auch *Unkraut & Moos*",
+     "text": "Dazu zählen Gras, Unkraut, Laub, Algen und Moos – egal, wer den Schmutz verursacht hat."
+    },
+    {
+     "art": "punkt",
+     "nr": "4",
+     "titel": "Nicht in die *Rinne*",
+     "text": "Kehricht darf nicht in Straßenrinnen gefegt oder in Gräben geschüttet werden."
+    },
+    {
+     "art": "punkt",
+     "titel": "Wer ist *zuständig*?",
+     "text": "Die Eigentümer der angrenzenden Grundstücke. Wie deine Straße eingestuft ist, steht im Straßenverzeichnis der Stadt."
+    },
+    {
+     "art": "cta",
+     "titel": "Wir *kehren* mit",
+     "text": "Gehweg, Zugänge, Müllplatz. Quelle: Straßenreinigungssatzung Gütersloh, § 2 und § 3."
+    }
+   ]
+  },
+  {
+   "id": "09-jobs-verstaerkung-reel",
+   "format": "reel",
+   "story_rand": true,
+   "sekunden_pro_folie": 3,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Jobs in Gütersloh",
+     "titel": "Wir suchen *Verstärkung*",
+     "text": "Minijob oder Teilzeit (m/w/d)",
+     "schrift": 130
+    },
+    {
+     "art": "liste",
+     "titel": "Das *machst* du",
+     "punkte": [
+      "Winterdienst: räumen und streuen",
+      "Treppenhäuser reinigen",
+      "Mülltonnen und Außenanlagen"
+     ]
+    },
+    {
+     "art": "punkt",
+     "titel": "*15–16 €* pro Stunde",
+     "text": "Je nach Erfahrung. Du arbeitest direkt mit dem Inhaber zusammen."
+    },
+    {
+     "art": "punkt",
+     "titel": "Ehrlich *gesagt*",
+     "text": "Winterdienst heißt: früh raus, bei jedem Wetter – auch mal am Wochenende."
+    },
+    {
+     "art": "cta",
+     "titel": "*Interesse*?",
+     "text": "Schreib „Job“ per WhatsApp oder DM."
+    }
+   ]
+  },
+  {
+   "id": "10-fragen-aus-der-praxis-reel",
+   "format": "reel",
+   "story_rand": true,
+   "sekunden_pro_folie": 3,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Fragen & Antworten",
+     "titel": "*4 Fragen* an deinen Hausmeister",
+     "text": "Kurz und ehrlich beantwortet"
+    },
+    {
+     "art": "punkt",
+     "titel": "Wie schnell *antwortet* ihr?",
+     "text": "Innerhalb von 24 Stunden – per Telefon oder WhatsApp."
+    },
+    {
+     "art": "punkt",
+     "titel": "Kostet die *Besichtigung*?",
+     "text": "Nein. Besichtigung und Angebot sind kostenlos und unverbindlich."
+    },
+    {
+     "art": "punkt",
+     "titel": "Rechnet ihr *pro Wohnung* ab?",
+     "text": "Nein – nach Aufwand, getrennt nach Leistung."
+    },
+    {
+     "art": "punkt",
+     "titel": "Wo seid ihr *unterwegs*?",
+     "text": "Gütersloh und ca. 25 km Umkreis, z. B. Rheda-Wiedenbrück, Verl, Harsewinkel, Steinhagen."
+    },
+    {
+     "art": "cta",
+     "titel": "Deine *Frage*?",
+     "text": "Schreib sie uns per DM – wir antworten in einer Story."
+    }
+   ]
+  }
+ ]
+}

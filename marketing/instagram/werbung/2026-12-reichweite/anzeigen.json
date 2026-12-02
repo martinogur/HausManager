@@ -1,0 +1,236 @@
+{
+ "kampagne": "Meta-Anzeigen Instagram + Facebook - Reichweite Dez. 2026 (Motive 1-3)",
+ "hinweis": "Entwurf instagram-manager 02.12.2026, ersetzt werbung/anzeigen.json (veraltet). Du-Form. Preise aus preisliste.json Stand 2026-12-01, netto + brutto. feed 1080x1350, story 1080x1920 (Einzelbild), reel 1080x1920 Text-Video 12 s ohne Ton.",
+ "posts": [
+  {
+   "id": "1-winterdienst-feed",
+   "format": "karussell",
+   "folien": [
+    {
+     "art": "anzeige",
+     "kicker": "Winterdienst Gütersloh",
+     "titel": "Bis *7 Uhr* geräumt?",
+     "text": "Für Vermieter und Hausverwaltungen: Wir räumen und streuen Gehwege und Zugänge.",
+     "punkte": [
+      "Einsatzprotokoll bei jedem Einsatz",
+      "Sichtkontrolle bei jedem Einsatz inklusive",
+      "Besichtigung kostenlos"
+     ],
+     "button": "Jetzt Nachricht senden"
+    }
+   ]
+  },
+  {
+   "id": "1-winterdienst-story",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "anzeige",
+     "kicker": "Winterdienst Gütersloh",
+     "titel": "Bis *7 Uhr* geräumt?",
+     "text": "Für Vermieter und Hausverwaltungen: Wir räumen und streuen Gehwege und Zugänge.",
+     "punkte": [
+      "Einsatzprotokoll bei jedem Einsatz",
+      "Sichtkontrolle bei jedem Einsatz inklusive",
+      "Besichtigung kostenlos"
+     ],
+     "button": "Jetzt Nachricht senden"
+    }
+   ]
+  },
+  {
+   "id": "1-winterdienst-reel",
+   "format": "reel",
+   "story_rand": true,
+   "sekunden_pro_folie": 3,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Räumpflicht Gütersloh",
+     "titel": "Schnee bis *7 Uhr* weg?",
+     "text": "Nachts gefallener Schnee muss werktags bis 7 Uhr geräumt sein."
+    },
+    {
+     "art": "liste",
+     "titel": "Das übernehmen *wir*",
+     "punkte": [
+      "Gehwege und Hauszugänge",
+      "Wege zu den Mülltonnen",
+      "Einsatzprotokoll bei jedem Einsatz"
+     ]
+    },
+    {
+     "art": "liste",
+     "titel": "Klare *Preise*",
+     "punkte": [
+      "Bereitstellung 125 € je Saison",
+      "Streuen 25 € · Räumen 53 € je Einsatz",
+      "netto zzgl. MwSt., bis 25 m",
+      "brutto 148,75 € · 29,75 € · 63,07 €"
+     ]
+    },
+    {
+     "art": "cta",
+     "titel": "Winterdienst *anfragen*",
+     "text": "Besichtigung kostenlos. Antwort innerhalb von 24 Stunden."
+    }
+   ]
+  },
+  {
+   "id": "2-probereinigung-feed",
+   "format": "karussell",
+   "folien": [
+    {
+     "art": "anzeige",
+     "kicker": "Für Hausverwaltungen & WEG",
+     "titel": "Probereinigung *kostenlos*",
+     "schrift": 102,
+     "text": "Lerne uns an einem Treppenhaus aus deinem Bestand kennen.",
+     "punkte": [
+      "1 Treppenhaus je Verwaltung",
+      "Anfrage bis 31.01.2027",
+      "Gütersloh + ca. 25 km"
+     ],
+     "button": "Jetzt Probe anfragen"
+    }
+   ]
+  },
+  {
+   "id": "2-probereinigung-story",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "anzeige",
+     "kicker": "Für Hausverwaltungen & WEG",
+     "titel": "Probereinigung *kostenlos*",
+     "schrift": 112,
+     "text": "Lerne uns an einem Treppenhaus aus deinem Bestand kennen.",
+     "punkte": [
+      "1 Treppenhaus je Verwaltung",
+      "Anfrage bis 31.01.2027",
+      "Gütersloh + ca. 25 km"
+     ],
+     "button": "Jetzt Probe anfragen"
+    }
+   ]
+  },
+  {
+   "id": "2-probereinigung-reel",
+   "format": "reel",
+   "story_rand": true,
+   "sekunden_pro_folie": 3,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Für Hausverwaltungen & WEG",
+     "titel": "Erst *testen*, dann entscheiden",
+     "text": "Kostenlose Probereinigung eines Treppenhauses"
+    },
+    {
+     "art": "liste",
+     "titel": "So *geht's*",
+     "punkte": [
+      "Nachricht mit Objekt und Ort",
+      "Termin nach Absprache",
+      "Probereinigung, kostenlos",
+      "Danach entscheidest du"
+     ]
+    },
+    {
+     "art": "liste",
+     "titel": "Die *Bedingungen*",
+     "punkte": [
+      "1 Treppenhaus je Verwaltung",
+      "Anfrage bis 31.01.2027",
+      "Gütersloh + ca. 25 km"
+     ]
+    },
+    {
+     "art": "cta",
+     "titel": "Jetzt *Probe* anfragen",
+     "text": "Antwort innerhalb von 24 Stunden."
+    }
+   ]
+  },
+  {
+   "id": "3-treppenhaus-preis-feed",
+   "format": "karussell",
+   "folien": [
+    {
+     "art": "anzeige",
+     "kicker": "Treppenhausreinigung Gütersloh",
+     "titel": "Sauberes Treppenhaus, *klarer Preis*",
+     "schrift": 104,
+     "text": "Beispiel: 1 Treppenhaus, 3 Etagen, wöchentlich",
+     "punkte": [
+      "42,84 € je Reinigung inkl. MwSt.",
+      "≈ 185,64 € im Monat inkl. MwSt.",
+      "netto 36 € bzw. ≈ 156 € zzgl. MwSt."
+     ],
+     "button": "Jetzt Nachricht senden"
+    }
+   ]
+  },
+  {
+   "id": "3-treppenhaus-preis-story",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "anzeige",
+     "kicker": "Treppenhausreinigung Gütersloh",
+     "titel": "Sauberes Treppenhaus, *klarer Preis*",
+     "schrift": 104,
+     "text": "Beispiel: 1 Treppenhaus, 3 Etagen, wöchentlich",
+     "punkte": [
+      "42,84 € je Reinigung inkl. MwSt.",
+      "≈ 185,64 € im Monat inkl. MwSt.",
+      "netto 36 € bzw. ≈ 156 € zzgl. MwSt."
+     ],
+     "button": "Jetzt Nachricht senden"
+    }
+   ]
+  },
+  {
+   "id": "3-treppenhaus-preis-reel",
+   "format": "reel",
+   "story_rand": true,
+   "sekunden_pro_folie": 3,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Für private Vermieter",
+     "titel": "Was kostet dein *Treppenhaus*?",
+     "text": "Treppenhausreinigung in Gütersloh & Umgebung"
+    },
+    {
+     "art": "liste",
+     "titel": "So *rechnen* wir",
+     "punkte": [
+      "12 € je Treppenhaus und Reinigung",
+      "+ 8 € je Etage",
+      "nach Aufwand, nicht pro Wohnung",
+      "netto zzgl. 19 % MwSt."
+     ]
+    },
+    {
+     "art": "liste",
+     "titel": "*Beispiel*: 3 Etagen",
+     "punkte": [
+      "wöchentlich gereinigt",
+      "42,84 € je Reinigung inkl. MwSt.",
+      "≈ 185,64 € im Monat inkl. MwSt.",
+      "(netto 36 € bzw. ≈ 156 €)"
+     ]
+    },
+    {
+     "art": "cta",
+     "titel": "Dein *Angebot*",
+     "text": "Besichtigung kostenlos. Sichtkontrolle bei jedem Einsatz inklusive."
+    }
+   ]
+  }
+ ]
+}

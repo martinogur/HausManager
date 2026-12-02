@@ -1,0 +1,354 @@
+{
+ "zeitraum": "Zusatz-Storys Sa 05.12. - Mi 09.12.2026, je 5 (zusaetzlich zu den 10 Mac-Storys)",
+ "hinweis": "Entwurf instagram-manager 02.12.2026. 1080x1920 mit Story-Rand; Antworten per DM statt Sticker (Sticker kann der Inhaber/Mac optional ergaenzen, platz_unten haelt Raum frei). Satzung Guetersloh: https://www.guetersloh.de/de-wAssets/docs/fachbereich-70-stadtreinigung/Strassenreinigungssatzung.pdf",
+ "posts": [
+  {
+   "id": "05-1-schnee-nach-20-uhr",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Wusstest du?",
+     "titel": "Schnee nach *20 Uhr*?",
+     "text": "Dann muss er werktags bis 7 Uhr am nächsten Morgen weg sein. Quelle: Straßenreinigungssatzung Gütersloh § 4"
+    }
+   ]
+  },
+  {
+   "id": "05-2-hydranten-freihalten",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Wusstest du?",
+     "titel": "Hydranten *freihalten*",
+     "text": "Auch Einläufe der Kanalisation müssen frei von Schnee und Eis sein. Quelle: Straßenreinigungssatzung Gütersloh § 4 Abs. 1"
+    }
+   ]
+  },
+  {
+   "id": "05-3-quiz-schnee-strasse",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Quiz",
+     "titel": "Schnee auf die *Straße* schieben?",
+     "text": "Antworte per DM: A Erlaubt · B Verboten",
+     "schrift": 120,
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "05-4-aufloesung-verboten",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "punkt",
+     "titel": "B: *Verboten*",
+     "text": "Schnee und Eis vom Grundstück dürfen nicht auf die Straße. Quelle: Straßenreinigungssatzung Gütersloh § 4 Abs. 1"
+    }
+   ]
+  },
+  {
+   "id": "05-5-reel-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "3 Fakten zur *Räumpflicht*",
+     "text": "Jetzt das Reel ansehen – und an Nachbarn weiterleiten, die es wissen sollten.",
+     "schrift": 110
+    }
+   ]
+  },
+  {
+   "id": "06-1-salz-verboten",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Wusstest du?",
+     "titel": "Salz auf dem *Gehweg*?",
+     "text": "In Gütersloh grundsätzlich verboten. Gestreut wird abstumpfend, z. B. mit Splitt oder Sand."
+    }
+   ]
+  },
+  {
+   "id": "06-2-salz-ausnahmen",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "liste",
+     "titel": "Salz *erlaubt* nur",
+     "punkte": [
+      "bei Eisregen u. Ä., wenn Splitt nicht reicht",
+      "an Treppen und Rampen",
+      "an starkem Gefälle oder Steigungen",
+      "Quelle: Satzung Gütersloh § 4 Abs. 2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "06-3-baumscheiben",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Wusstest du?",
+     "titel": "Kein Salz-Schnee aufs *Beet*",
+     "text": "Salzhaltigen Schnee nicht auf Baumscheiben oder Grünflächen lagern. Quelle: Straßenreinigungssatzung Gütersloh § 4 Abs. 1",
+     "schrift": 120
+    }
+   ]
+  },
+  {
+   "id": "06-4-dm-streugut",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Antworte per DM",
+     "titel": "Womit *streust* du?",
+     "text": "A Splitt · B Sand · C Granulat · D Salz",
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "06-5-kontakt-winterdienst",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Winterdienst",
+     "titel": "Streuen *abgeben*?",
+     "text": "Wir räumen und streuen in Gütersloh & Umgebung. WhatsApp 05241 3389748",
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "07-1-quiz-steuer",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Quiz für Vermieter",
+     "titel": "Hausmeister-Anteil von der *Steuer*?",
+     "text": "Kann dein Mieter ihn angeben? Antworte per DM: A Ja · B Nein",
+     "schrift": 110,
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "07-2-aufloesung-ja",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "punkt",
+     "titel": "A: *Ja*",
+     "text": "Als haushaltsnahe Dienstleistung: 20 % der Arbeitskosten, max. 4.000 € Ermäßigung im Jahr. Quelle: § 35a EStG"
+    }
+   ]
+  },
+  {
+   "id": "07-3-tipp-ausweisen",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Tipp",
+     "titel": "Arbeitskosten *ausweisen*",
+     "text": "Dafür muss der Anteil in der Abrechnung erkennbar sein. Getrennte Rechnungen helfen.",
+     "schrift": 110
+    }
+   ]
+  },
+  {
+   "id": "07-4-feed-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "3 Mythen zu *Nebenkosten*",
+     "text": "Jetzt im Karussell – speichern für die nächste Abrechnung.",
+     "schrift": 110
+    }
+   ]
+  },
+  {
+   "id": "07-5-dm-abrechnung",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Antworte per DM",
+     "titel": "Was nervt dich an der *Abrechnung*?",
+     "text": "Schreib uns ein Stichwort – wir greifen Fragen in einer Story auf.",
+     "schrift": 110,
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "08-1-probereinigung",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Für Hausverwaltungen",
+     "titel": "Probereinigung *kostenlos*",
+     "text": "1 Treppenhaus je Verwaltung · Anfrage bis 31.01.2027",
+     "schrift": 112
+    }
+   ]
+  },
+  {
+   "id": "08-2-so-gehts",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "liste",
+     "titel": "So *geht's*",
+     "punkte": [
+      "Nachricht mit Objekt und Ort",
+      "Termin nach Absprache",
+      "Probereinigung, kostenlos",
+      "Danach entscheidest du"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "08-3-gebiet",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Wo?",
+     "titel": "Gütersloh + *25 km*",
+     "text": "z. B. Rheda-Wiedenbrück, Verl, Harsewinkel, Steinhagen, Halle, Bielefeld-Süd"
+    }
+   ]
+  },
+  {
+   "id": "08-4-reel-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "3 Fehler bei der *Vergabe*",
+     "text": "Das Reel für alle, die einen Hausmeisterservice beauftragen."
+    }
+   ]
+  },
+  {
+   "id": "08-5-kontakt-probe",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Jetzt anfragen",
+     "titel": "Schreib *„Probe“*",
+     "text": "WhatsApp 05241 3389748 – Antwort innerhalb von 24 Stunden.",
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "09-1-protokoll",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Hinter den Kulissen",
+     "titel": "Was im *Protokoll* steht",
+     "text": "Bei jedem Winterdienst-Einsatz: Datum, Uhrzeit, Maßnahme."
+    }
+   ]
+  },
+  {
+   "id": "09-2-rechnung",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Hinter den Kulissen",
+     "titel": "Rechnung *klar getrennt*",
+     "text": "Reinigung, Winterdienst, Garten, Mülltonnen – jeweils ein eigener Posten."
+    }
+   ]
+  },
+  {
+   "id": "09-3-feed-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "Treppenhaus: *Vorher/ Nachher*",
+     "text": "Die Checkliste zum Prüfen jeder Reinigung – ohne geschönte Fotos.",
+     "schrift": 120
+    }
+   ]
+  },
+  {
+   "id": "09-4-jobs",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Jobs in Gütersloh",
+     "titel": "*15–16 €* pro Stunde",
+     "text": "Minijob oder Teilzeit (m/w/d), je nach Erfahrung. Leite die Story an Interessierte weiter."
+    }
+   ]
+  },
+  {
+   "id": "09-5-dm-rhythmus",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Antworte per DM",
+     "titel": "Treppenhaus: wie *oft*?",
+     "text": "A wöchentlich · B 14-täglich · C nach Bedarf – wie ist es bei dir?",
+     "platz_unten": 380,
+     "schrift": 110
+    }
+   ]
+  }
+ ]
+}
