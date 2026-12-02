@@ -1,5 +1,7 @@
 # Stellenanzeige: Hausmeister/Hausmeisterin (m/w/d) in Teilzeit
 
+> **Status: vom Inhaber freigegeben am 02.12.2026 („Stellen freigeben“).** Veröffentlichen auf Karriereseite (nach Webseiten-Freigabe), BA-Jobbörse, Indeed (kostenlos), Aushang, Instagram/Facebook. Freigabe Inhaber 02.12.2026
+
 > **Status:** Entwurf, wird erst nach Freigabe durch den Inhaber veröffentlicht.
 > **Gesucht:** 1 Person · **Ort:** Gütersloh & Umgebung (Kreis Gütersloh) · **Stand:** 02.12.2026 (Winterfassung)
 > Zu entscheiden sind alle Stellen mit `[OFFEN]`. Vor Veröffentlichung: Checkliste

@@ -1,5 +1,7 @@
 # Stellenanzeige: Mitarbeiter (m/w/d) Vertrieb & Kundenbetreuung – Minijob, Teilzeit oder Vollzeit
 
+> **Status: vom Inhaber freigegeben am 02.12.2026 („Stellen freigeben“).** Veröffentlichen auf Karriereseite (nach Webseiten-Freigabe), BA-Jobbörse, Indeed (kostenlos), Aushang, Instagram/Facebook. Freigabe Inhaber 02.12.2026
+
 > **Status:** Entwurf vom 02.12.2026 (Auftrag des Inhabers). Wird erst veröffentlicht, wenn der Inhaber ihn freigibt.
 > **Ort:** Gütersloh
 > **Grundlage:** `firma/profil.md` (Zielkunden, Kennenlern-Angebot Probereinigung bis 31.01.2027, Erreichbarkeit),
