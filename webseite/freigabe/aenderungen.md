@@ -7,3 +7,4 @@
 - Jede Karte endet mit „So bewerben Sie sich“: WhatsApp, Telefon oder E-Mail, kein Anschreiben nötig, Unterlagen nur per E-Mail, Link zum Datenschutz für Bewerber. Neu ist der Hinweis, dass bei WhatsApp auch WhatsApp/Meta Daten verarbeitet
 - Nicht auf der Seite (weil bei Ihnen noch offen): Wochenstunden, genaue Uhrzeiten, Arbeitskleidung/Werkzeug/Fahrzeug/Diensthandy, bezahlte Einarbeitung, Zuschläge, Provisionshöhe
 - Google-Beschreibung und Seitentitel der Karriereseite nennen jetzt alle vier Jobs und die Bezahlung
+- Gebäudekontrolle ohne Preis: Auf Startseite und Seite für Hausverwaltungen steht jetzt „Gebäudekontrolle mit Fotoprotokoll – bei jedem Auftrag inklusive. Nur Kontrolle ohne weiteren Auftrag: Preis auf Anfrage.“ Die bisherigen Beträge (27 € netto / 32,13 € inkl. MwSt.) sind überall auf der Webseite entfernt. Alle anderen Preise bleiben gleich

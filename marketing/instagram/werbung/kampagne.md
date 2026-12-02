@@ -1,6 +1,6 @@
 > **VERALTET (02.12.2026) – nicht mehr verwenden.** Ersetzt durch `marketing/instagram/werbung/2026-12-reichweite/kampagne.md`.
 > Gründe: „keine Preise“ ist überholt (Preisliste seit 24.11. freigegeben), und die Kontrolle heißt seit der Entscheidung des Inhabers
-> vom 02.12.2026 einheitlich „Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag“ (nur Kontrolle ohne weiteren Auftrag: 27 € netto pauschal).
+> vom 02.12.2026 einheitlich „Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag“ (nur Kontrolle ohne weiteren Auftrag: Preis auf Anfrage – Kontrollpreis öffentlich nicht nennen).
 > Die Grafiken in `werbung/grafiken/anzeigen/` dürfen nicht geschaltet werden.
 
 # Instagram-Werbekampagne (Meta-Anzeigen) – Hausmeister Helden

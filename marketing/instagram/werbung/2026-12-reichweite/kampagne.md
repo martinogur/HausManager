@@ -3,7 +3,7 @@
 > Entwurf vom 02.12.2026 (`instagram-manager`). **Nichts ist geschaltet.** Der Inhaber legt die Anzeigen selbst an und zahlt selbst.
 > Ersetzt den alten Entwurf `marketing/instagram/werbung/kampagne.md` + `anzeigen.json` vom 24.11. (**veraltet**).
 > Kontrolle einheitlich nach Entscheidung des Inhabers vom 02.12.2026: „Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag“
-> (nur Kontrolle ohne weiteren Auftrag: 27 € netto pauschal, 32,13 € inkl. MwSt.). Winterdienst „werktags bis 7 Uhr“ ist vom Inhaber bestätigt.
+> (nur Kontrolle ohne weiteren Auftrag: Preis auf Anfrage – Kontrollpreis öffentlich nicht nennen, Inhaber 02.12.2026). Winterdienst „werktags bis 7 Uhr“ ist vom Inhaber bestätigt.
 > Motiv 2 (Kennenlern-Angebot) gilt laut Inhaber für Hausverwaltungen, WEGs (auch selbstverwaltete) und private Vermieter, die ihre Häuser selbst verwalten.
 > Preise aus `portal/app/vertrieb/preisliste.json` (Stand 01.12.2026), netto zzgl. 19 % MwSt. + brutto. Ansprache „du“ (wie auf Instagram).
 > Keine erfundenen Ergebnisse, keine Kundenstimmen, keine Kapazitätsversprechen. Meta kennzeichnet Anzeigen automatisch als „Gesponsert“.

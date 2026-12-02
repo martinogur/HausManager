@@ -77,7 +77,7 @@ Der Inhaber möchte nicht selbst im Bild sein und hat derzeit keine Aufträge zu
 
 | Reihenfolge | Highlight | Cover-Datei | Inhalt |
 |---|---|---|---|
-| 1 | Leistungen | `marketing/instagram/grafiken/2026-KW48/00-highlight-cover/folie-01.png` | Je 1 Text-Story pro Leistung: Treppenhaus, Winterdienst, Garten, Kleinreparaturen, Mülltonnen, Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag (nur Kontrolle ohne weiteren Auftrag: 27 € netto pauschal, 32,13 € inkl. MwSt.) |
+| 1 | Leistungen | `marketing/instagram/grafiken/2026-KW48/00-highlight-cover/folie-01.png` | Je 1 Text-Story pro Leistung: Treppenhaus, Winterdienst, Garten, Kleinreparaturen, Mülltonnen, Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag (nur Kontrolle ohne weiteren Auftrag: Preis auf Anfrage) |
 | 2 | Ablauf | `…/00-highlight-cover/folie-02.png` | Karussell „So betreuen wir dein Haus“ (KW48, Post 4) als Stories: melden → kostenlose Besichtigung → Angebot → Betreuung |
 | 3 | Winterdienst | `…/00-highlight-cover/folie-03.png` | Karussells „3 Pflichten“ und „4 Mythen“, Reel „Wer räumt vor deinem Haus?“, Umfrage-/Quiz-Stories |
 | 4 | FAQ | `…/00-highlight-cover/folie-04.png` | Antworten auf Fragen-Sticker (ohne Namen/Profilbild der Fragenden), z. B. „Wie schnell meldet ihr euch?“ – „Innerhalb von 24 Stunden.“ |

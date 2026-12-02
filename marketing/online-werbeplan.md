@@ -12,7 +12,7 @@
 - Preise nur aus `preisliste.json`. Für Privatkunden **immer zuerst brutto inkl. 19 % MwSt.**, für Firmen zusätzlich netto. Fahrtkosten werden nie genannt.
 - Keine Kapazitätsversprechen („sofort startklar“, „noch Plätze frei“, „auch zwischen den Jahren“). Einzige erlaubte Uhrzeit-Zusage für Räumeinsätze: **„werktags bis 7 Uhr geräumt und gestreut“** (vom Inhaber am 02.12.2026 bestätigt).
 - Keine Haftungszusage („Wir übernehmen Ihre Räumpflicht“). Stattdessen: „Wir räumen und streuen für Sie, jeder Einsatz mit Protokoll.“
-- Kontrolle einheitlich (Entscheidung Inhaber 02.12.2026): **„Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen). Nur Kontrolle ohne weiteren Auftrag: 27 € netto pauschal (32,13 € inkl. MwSt.).“**
+- Kontrolle einheitlich (Entscheidung Inhaber 02.12.2026): **„Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen). Nur Kontrolle ohne weiteren Auftrag: Preis auf Anfrage.“** Den Kontrollpreis öffentlich nicht nennen (Inhaber 02.12.2026).
 - Kennenlern-Angebot: kostenlose Probereinigung eines Treppenhauses, Anfrage bis 31.01.2027 – für Hausverwaltungen, WEGs (auch selbstverwaltete) und private Vermieter, die ihre Häuser selbst verwalten.
 - Bruttopreise gelten nur bei Regelbesteuerung. `[OFFEN: Kleinunternehmerregelung § 19 UStG? Dann entfällt die MwSt. und alle Bruttopreise hier ändern sich.]`
 
@@ -99,7 +99,7 @@ Quelle aller Werte: `portal/app/vertrieb/preisliste.json`, Stand 2026-12-01. Bru
 | Gartenpflege | ab 16,07 € | Rasen, Hecken, Beete, Laub. 16,07 € je Einsatz + Rasen 0,17 €/m² je Mahd, Hecke bis 1,5 m 2,12 €/m (inkl. MwSt.). Firmen netto: 13,50 € + 0,14 €/m² bzw. 1,78 €/m. Höhere Hecken nach Aufwand. |
 | Kleinreparaturen | 63,67 € je Stunde | Türen einstellen, Leuchtmittel, kleine Defekte. 63,67 €/h, je angefangene 15 Min. 16,07 €, mindestens 32,13 € (inkl. MwSt.). Firmen netto: 53,50 €/h, 13,50 €, mind. 27 €. |
 | Mülltonnen-Service | ab 7,74 € | Tonnen bereitstellen und zurückstellen, Müllplatz sauber halten. 7,74 € je Abfuhrtermin + 1,59 € je Leerung, Müllplatz kehren 5,30 €/Woche (inkl. MwSt.). Firmen netto: 6,50 € + 1,34 €, 4,45 €/Woche. |
-| Gebäudekontrolle mit Fotoprotokoll | 32,13 € | Bei jedem Auftrag inklusive (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen). Nur Kontrolle ohne weiteren Auftrag, z. B. bei Leerstand: 32,13 € pauschal inkl. MwSt. (Firmen netto 27 €). |
+| Gebäudekontrolle mit Fotoprotokoll | (leer lassen) | Bei jedem Auftrag inklusive (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen). Nur Kontrolle ohne weiteren Auftrag, z. B. bei Leerstand: Preis auf Anfrage. |
 | Kostenlose Objektbesichtigung | kostenlos | Wir sehen uns Ihr Objekt vor Ort an und erstellen ein unverbindliches Angebot. |
 
 Vollständige Preisliste (alle Staffeln) für Rückfragen:
@@ -121,7 +121,7 @@ Vollständige Preisliste (alle Staffeln) für Rückfragen:
 | Arbeitsstunde / je angefangene 15 Min. / Mindestauftrag | 63,67 € / 16,07 € / 32,13 € | 53,50 € / 13,50 € / 27,00 € |
 | Mülltonnen je Abfuhrtermin + je Leerung | 7,74 € + 1,59 € | 6,50 € + 1,34 € |
 | Müllplatz kehren je Woche | 5,30 € | 4,45 € |
-| Gebäudekontrolle mit Fotoprotokoll – nur Kontrolle ohne weiteren Auftrag (sonst inklusive) | 32,13 € | 27,00 € |
+| Gebäudekontrolle mit Fotoprotokoll – nur Kontrolle ohne weiteren Auftrag (sonst inklusive) | Preis auf Anfrage | Preis auf Anfrage |
 
 **Wichtig:** Ändert sich die Preisliste, muss der `preis-waechter` diese Tabelle und die Einträge im Google-Profil mit anpassen. Preise im Profil trägt der Inhaber von Hand ein; das ist erlaubt, weil sie 1:1 aus der Preisliste stammen.
 
@@ -185,7 +185,7 @@ Typ: Neuigkeit · Button: **Anrufen** · Bild: Foto Klemmbrett/Kontrollgang am H
 
 > Leere Wohnung, Frost draußen, und niemand schaut nach? Über Weihnachten und den Jahreswechsel stehen viele Häuser und Wohnungen ein paar Tage leer.
 > Wir sehen für Sie nach: Heizung an, Fenster zu, keine Feuchtigkeit, Wasser an Außenhähnen abgestellt, Briefkasten nicht übervoll. Sie bekommen ein Fotoprotokoll.
-> Haben Sie bei uns schon einen Auftrag (z. B. Winterdienst, Treppenhaus oder Garten), ist die Gebäudekontrolle mit Fotoprotokoll inklusive. Nur Kontrolle ohne weiteren Auftrag: 32,13 € pauschal inkl. 19 % MwSt. (Firmen netto 27 €).
+> Haben Sie bei uns schon einen Auftrag (z. B. Winterdienst, Treppenhaus oder Garten), ist die Gebäudekontrolle mit Fotoprotokoll inklusive. Nur Kontrolle ohne weiteren Auftrag: Preis auf Anfrage.
 > Den Termin stimmen wir vorher mit Ihnen ab. Rufen Sie an oder schreiben Sie per WhatsApp: 05241 3389748.
 > Hausmeister Helden – Ihr Haus. Unsere Pflicht.
 

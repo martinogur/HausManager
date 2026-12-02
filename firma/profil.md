@@ -36,6 +36,7 @@
 - Kleinreparaturen (Türen, Beleuchtung, kleine Defekte)
 - Mülltonnen-Service (Bereitstellen, Zurückstellen, Müllplätze sauber halten)
 - Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen). Nur Kontrolle ohne weiteren Auftrag: 27 € netto pauschal (32,13 € inkl. MwSt.) (Inhaber 02.12.2026)
+  - **Kontrollpreis wird öffentlich nicht genannt (Inhaber 02.12.2026).** Webseite, Google-Profil, Social Media, WhatsApp: „Gebäudekontrolle mit Fotoprotokoll – bei jedem Auftrag inklusive. Nur Kontrolle ohne weiteren Auftrag: Preis auf Anfrage.“ Der Betrag bleibt intern (Preisliste, Angebote).
 - Kostenloser Ersttermin / Objektbesichtigung, Angebot unverbindlich
 - Kennenlern-Angebot: kostenlose Probereinigung eines Treppenhauses, Anfrage bis 31.01.2027 – gilt für Hausverwaltungen, WEGs (auch selbstverwaltete) und private Vermieter, die ihre Häuser selbst verwalten (Inhaber 02.12.2026)
 - Notdienst: [OFFEN]

@@ -202,11 +202,11 @@ LEISTUNGEN = [
         "faq": [("Kennen Sie die Abfuhrtermine?", "Ja, wir richten uns nach dem Abfuhrkalender Ihrer Stadt.")],
     },
     {
-        # Entscheidung Inhaber 02.12.2026: inklusive bei jedem Auftrag, Pauschale nur ohne weiteren Auftrag
+        # Entscheidung Inhaber 02.12.2026: inklusive bei jedem Auftrag; Kontrollpreis wird öffentlich nicht genannt
         "slug": None, "icon": "kontrolle", "name": "Gebäudekontrolle", "feature": True,
-        "kurz": "Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen) – fällt uns etwas auf, melden wir es Ihnen.",
-        "preis": eur(P["kontrolle"], 0), "einheit": "netto pauschal, nur Kontrolle ohne weiteren Auftrag",
-        "brutto": f"privat {brutto(P['kontrolle'])} inkl. 19 % MwSt.",
+        "kurz": "Gebäudekontrolle mit Fotoprotokoll – bei jedem Auftrag inklusive (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen). Fällt uns etwas auf, melden wir es Ihnen.",
+        "preis": "Inklusive", "einheit": "bei jedem Auftrag",
+        "brutto": "Nur Kontrolle ohne weiteren Auftrag: Preis auf Anfrage",
     },
 ]
 
@@ -633,7 +633,7 @@ def verwaltungsseite():
   <div class="section-head"><span class="eyebrow">Ihr Vorteil</span><h2>Was Verwaltungen an uns schätzen</h2></div>
   <div class="grid grid-3">
     <article class="card reveal"><div class="icon">{icon('user')}</div><h3>Ein Ansprechpartner</h3><p>Inhaber {FIRMA['inhaber']} ist direkt für Sie da – für alle Objekte, ohne Weiterleitung.</p></article>
-    <article class="card reveal"><div class="icon">{icon('kontrolle')}</div><h3>Gebäudekontrolle mit Fotoprotokoll</h3><p>Inklusive bei jedem Auftrag (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen) – ideal für Eigentümer und Beirat. Nur Kontrolle ohne weiteren Auftrag: {eur(P['kontrolle'], 0)} netto pauschal.</p></article>
+    <article class="card reveal"><div class="icon">{icon('kontrolle')}</div><h3>Gebäudekontrolle mit Fotoprotokoll</h3><p>Inklusive bei jedem Auftrag (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen) – ideal für Eigentümer und Beirat. Nur Kontrolle ohne weiteren Auftrag: Preis auf Anfrage.</p></article>
     <article class="card reveal"><div class="icon">{icon('bolt')}</div><h3>Schnelle Reaktion</h3><p>Rückmeldung innerhalb von 24 Stunden, erreichbar {FIRMA['zeiten']}.</p></article>
     <article class="card reveal"><div class="icon">{icon('shield')}</div><h3>Winterdienst mit Nachweis</h3><p>Jeder Einsatz dokumentiert – für Ihre Verkehrssicherungspflicht.</p></article>
     <article class="card reveal"><div class="icon">{icon('euro')}</div><h3>Planbare Kosten</h3><p>Fester Monatspreis nach Aufwand, getrennt nach Betriebskostenarten – direkt umlegbar.</p></article>

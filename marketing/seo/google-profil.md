@@ -70,7 +70,7 @@ Preise nur eintragen, wenn geklärt ist, ob sie **netto oder brutto** sind. [OFF
 | Gartenpflege | Rasen mähen, Hecken schneiden, Laub entfernen, Beete und Außenanlagen pflegen. | nach Fläche, ca. 0,30–0,40 € je m² / Monat (netto) |
 | Kleinreparaturen | Türen einstellen, Leuchtmittel wechseln, kleine Defekte beheben – schnell und unkompliziert. | 53,50 € / Stunde (netto) |
 | Mülltonnen-Service | Tonnen zur Abfuhr bereitstellen und zurückstellen, Müllplätze sauber halten. | 6,50 € je Abfuhrtermin + 1,34 € je Leerung (netto) |
-| Gebäudekontrolle mit Fotoprotokoll | Bei jedem Auftrag inklusive (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen): Wir prüfen das Objekt und halten Auffälligkeiten mit Foto fest. Nur Kontrolle ohne weiteren Auftrag: Pauschalpreis. | bei Auftrag inklusive; nur Kontrolle 27 € netto pauschal (32,13 € inkl. MwSt.) |
+| Gebäudekontrolle mit Fotoprotokoll | Bei jedem Auftrag inklusive (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen): Wir prüfen das Objekt und halten Auffälligkeiten mit Foto fest. Nur Kontrolle ohne weiteren Auftrag: Preis auf Anfrage. | bei jedem Auftrag inklusive; nur Kontrolle: Preis auf Anfrage |
 | Kostenlose Objektbesichtigung | Wir schauen uns Ihr Objekt vor Ort an und erstellen ein unverbindliches Angebot. | kostenlos |
 
 Unter „Attribute“, falls angeboten: „Termin vor Ort“, „Kostenlose Kostenvoranschläge“, „Online-Terminvereinbarung“ (nur wenn das Formular funktioniert).
@@ -114,7 +114,7 @@ Ja, Hausverwaltungen und Eigentümergemeinschaften sind unser Schwerpunkt. Sie h
 Das hängt vom Objekt ab. Richtwerte (netto zzgl. MwSt.): Treppenhausreinigung mit 3 Etagen wöchentlich ca. 156 € im Monat, Winterdienst ab 220 € je Saison plus 9,50 € je Meter Gehweg, Kleinreparaturen 53,50 € pro Stunde. Mit dem Preisrechner auf www.haus-meister-helden.de bekommen Sie eine erste Einschätzung, das genaue Angebot nach einer kostenlosen Besichtigung.
 
 **5. Was ist die Gebäudekontrolle mit Fotoprotokoll?**
-Bei jedem Auftrag, ob Treppenhaus, Winterdienst, Garten, Mülltonnen oder Reparaturen, achten wir auf Schäden und Auffälligkeiten, z. B. defekte Beleuchtung, Feuchtigkeit oder beschädigte Türen, und halten das mit Fotos im Protokoll fest. So erfahren Sie davon, bevor ein Mieter anruft oder ein größerer Schaden entsteht. Das ist bei jedem Auftrag inklusive. Möchten Sie nur die Kontrolle ohne weiteren Auftrag, kostet sie 27 € netto pauschal (32,13 € inkl. MwSt.).
+Bei jedem Auftrag, ob Treppenhaus, Winterdienst, Garten, Mülltonnen oder Reparaturen, achten wir auf Schäden und Auffälligkeiten, z. B. defekte Beleuchtung, Feuchtigkeit oder beschädigte Türen, und halten das mit Fotos im Protokoll fest. So erfahren Sie davon, bevor ein Mieter anruft oder ein größerer Schaden entsteht. Das ist bei jedem Auftrag inklusive. Möchten Sie nur die Kontrolle ohne weiteren Auftrag, nennen wir Ihnen den Preis gern auf Anfrage.
 
 **6. Wie schnell sind Sie erreichbar?**
 Montag bis Samstag von 7 bis 20 Uhr per Telefon und WhatsApp unter 05241 3389748 oder per E-Mail an info@haus-meister-helden.de. Auf Anfragen antworten wir innerhalb von 24 Stunden.
@@ -188,7 +188,7 @@ Typ: Neuigkeit · Button: **Anrufen** · Foto: ordentlicher Müllplatz
 
 **Für alle Beiträge gilt:** keine Preise (netto/brutto für Privatkunden ist noch offen, PAngV), kein „Wir übernehmen die Räum- und Streupflicht“
 (Haftung ist noch offen), kein „sofort startklar“ (Kapazität ist noch offen). Zur Kontrolle gilt seit der Entscheidung des Inhabers vom 02.12.2026 einheitlich: **„Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag“**
-(nur Kontrolle ohne weiteren Auftrag: 27 € netto pauschal, 32,13 € inkl. MwSt.). Beitrag 3 ist entsprechend angepasst.
+(nur Kontrolle ohne weiteren Auftrag: Preis auf Anfrage – der Kontrollpreis wird öffentlich nicht genannt, Inhaber 02.12.2026). Beitrag 3 ist entsprechend angepasst.
 Winterdienst: „werktags bis 7 Uhr geräumt und gestreut“ darf genannt werden (vom Inhaber bestätigt), andere Uhrzeiten nicht.
 
 ---

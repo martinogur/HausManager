@@ -136,7 +136,7 @@ und Gehwege ohne Gehsteig. Beide Artikel verlinken aufeinander. So konkurrieren 
 - Keine Rechtsberatung, Hinweis „ohne Gewähr, Stand: Datum“, Satzung verlinken statt abschreiben.
 - Saison immer „November bis März“ (der vorhandene Ratgeber sagt noch „Oktober bis März“ und muss nach dem Bericht des Qualitätsprüfers korrigiert werden).
 - Keine Haftungszusage („Wir übernehmen die Räum- und Streupflicht“), solange die Betriebshaftpflicht offen ist. Stattdessen: „Wir räumen und streuen für Sie, jeder Einsatz mit Protokoll.“
-- Kontrolle einheitlich als „Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag“ formulieren (Entscheidung Inhaber 02.12.2026; nur Kontrolle ohne weiteren Auftrag: 27 € netto pauschal, 32,13 € inkl. MwSt.).
+- Kontrolle einheitlich als „Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag“ formulieren (Entscheidung Inhaber 02.12.2026; nur Kontrolle ohne weiteren Auftrag: Preis auf Anfrage – Kontrollpreis öffentlich nicht nennen, Inhaber 02.12.2026).
 
 **Danach (Januar):** Artikel #3 „Streusalz, Splitt oder Sand: Was ist in Gütersloh erlaubt?“ (Keyword „Streusalz erlaubt Gütersloh“) baut auf derselben Satzung auf. Also alles in einem Arbeitsgang recherchieren.
 **Alternative, falls die Satzung nicht rechtzeitig vorliegt:** Artikel #8 vorziehen, „Leerstand im Winter: Frostschäden vermeiden“ (Keyword „Frostschutz Leerstand“). Der braucht keine Ortssatzung.
