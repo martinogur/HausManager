@@ -865,6 +865,8 @@ def bild_sprite(typ, groesse, farbe=None, t=0.0, silhouette=False):
     z = Zeichner(groesse)
     rahmen = f or (255, 183, 77, 255)
     hg = HINTERGRUND.get(typ, WEISS)
+    if silhouette and sum(hg[:3]) < 3 * 110:  # dunkles Schattenbild auf dunklem Grund wäre unsichtbar
+        hg = WEISS
     z.ell(50, 51.5, 47, 47, (0, 0, 0, 45), outline=None)
     z.ell(50, 50, 47, 47, hg, outline=rahmen, breite=int(2.6 * z.u))
     if typ == "sonne":

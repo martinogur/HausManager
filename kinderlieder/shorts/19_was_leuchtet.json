@@ -1,6 +1,8 @@
 {
   "titel": "Was leuchtet? Rate mal mit Bruno Bär 🐻 Ratespiel für Kinder",
-  "figur": {"typ": "baer"},
+  "figur": {
+    "typ": "baer"
+  },
   "banner": "WAS LEUCHTET?",
   "akzent": "#ff8f00",
   "palette": 0,
@@ -9,13 +11,47 @@
   "instrument": "musikbox",
   "start": "Was leuchtet so schön hell? Rate mal!",
   "dinge": [
-    {"bild": "sonne", "frage": "Es leuchtet am Tag ganz hoch am Himmel. Was ist das?", "wort": "SONNE", "antwort": "Die Sonne! Sie macht uns warm!", "farbe": "#ffb300"},
-    {"bild": "mond", "frage": "Es leuchtet in der Nacht und ist manchmal krumm. Was ist das?", "wort": "MOND", "antwort": "Der Mond! Gute Nacht, Mond!", "farbe": "#3949ab"},
-    {"bild": "kerze", "frage": "Es hat eine kleine Flamme. Was ist das?", "wort": "KERZE", "antwort": "Eine Kerze! Ganz vorsichtig!", "farbe": "#e53935"},
-    {"bild": "lampe", "frage": "Es leuchtet im Kinderzimmer, wenn du schläfst. Was ist das?", "wort": "NACHTLICHT", "antwort": "Das Nachtlicht! Schön gemütlich!", "farbe": "#8e24aa"}
+    {
+      "bild": "sonne",
+      "frage": "Es leuchtet am Tag ganz hoch am Himmel. Was ist das?",
+      "wort": "SONNE",
+      "antwort": "Die Sonne! Sie macht uns warm!",
+      "farbe": "#ffb300"
+    },
+    {
+      "bild": "mond",
+      "frage": "Es leuchtet in der Nacht und ist manchmal krumm. Was ist das?",
+      "wort": "MOND",
+      "antwort": "Der Mond! Gute Nacht, Mond!",
+      "farbe": "#3949ab"
+    },
+    {
+      "bild": "kerze",
+      "frage": "Es hat eine kleine Flamme. Was ist das?",
+      "wort": "KERZE",
+      "antwort": "Eine Kerze! Ganz vorsichtig!",
+      "farbe": "#e53935"
+    },
+    {
+      "bild": "stern",
+      "frage": "Es funkelt nachts am Himmel und hat Zacken. Was ist das?",
+      "wort": "STERN",
+      "antwort": "Ein Stern! Funkel, funkel!",
+      "farbe": "#f9a825"
+    }
   ],
   "ende": "Was leuchtet bei dir zu Hause?",
-  "beschreibung": "Sonne, Mond, Kerze oder Nachtlicht? Rate mit Bruno Bär, was da so schön leuchtet! Ein Ratespiel mit Hinweisen für Kinder ab 2 Jahren. 3, 2, 1 – und los!",
-  "suchbegriffe": ["Ratespiel Kinder", "Rate mal Kinder", "Kinder Quiz", "Was ist das Kinder"],
-  "tags": ["Ratespiel für Kinder", "Licht", "Kinder Quiz", "Liederwiese"]
+  "beschreibung": "Sonne, Mond, Kerze oder Stern? Rate mit Bruno Bär, was da so schön leuchtet! Ein Ratespiel mit Hinweisen für Kinder ab 2 Jahren. 3, 2, 1 – und los!",
+  "suchbegriffe": [
+    "Ratespiel Kinder",
+    "Rate mal Kinder",
+    "Kinder Quiz",
+    "Was ist das Kinder"
+  ],
+  "tags": [
+    "Ratespiel für Kinder",
+    "Licht",
+    "Kinder Quiz",
+    "Liederwiese"
+  ]
 }

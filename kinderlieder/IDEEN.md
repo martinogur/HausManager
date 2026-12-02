@@ -127,7 +127,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Welche Form hat das Plätzchen?** (Stern, Herz, Mond, Kreis; Formen)
 - [x] **Wie viele Sterne?** (Zählen; `anzahl`)
 - [x] **Was braucht der Schneemann?** (Möhre, Mütze, Schal, Schnee)
-- [x] **Was leuchtet?** (Sonne, Mond, Kerze, Nachtlicht)
+- [x] **Was leuchtet?** (Sonne, Mond, Kerze, Stern)
 - [ ] **Was ist rot?** (Erdbeere, Feuerwehr, Herz, Apfel; Farben)
 - [ ] **Wer brummt da?** (Bär, Biene, Flugzeug, Auto; Geräusch raten – Auto/Flugzeug zeichnen)
 - [ ] **Was brauchen wir zum Backen?** (Mehl, Ei, Schüssel, Ofen)
