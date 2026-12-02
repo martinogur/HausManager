@@ -66,6 +66,8 @@ FIRMA = {
     "url": "https://www.haus-meister-helden.de",
     "zeiten": "Mo–Sa, 7:00–20:00 Uhr",
     "slogan": "Ihr Haus. Unsere Pflicht.",
+    # Microsoft Clarity (Besucherstatistik). Lädt nur nach Einwilligung im Banner. Leer = aus, kein Banner.
+    "clarity_id": "",
     # Google-Bewertungslink (aus dem Google-Unternehmensprofil: „Bewertungen erhalten“ → Link kopieren).
     # Solange leer, zeigt /bewertung.html eine Danke-Seite mit Kontaktmöglichkeit statt der Weiterleitung.
     "google_bewertung": "",
@@ -301,6 +303,7 @@ def page(slug, title, desc, body, schema=(), nav_home=False):
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v={ASSET_V}">
+{f'<meta name="hh-clarity" content="{e(FIRMA["clarity_id"])}">' if FIRMA["clarity_id"] else ""}
 {schemas}
 </head>
 <body>
@@ -356,7 +359,7 @@ def footer():
     <li>{FIRMA['zeiten']}</li></ul></div>
 </div>
 <div class="legal"><span>© {HEUTE.year} {FIRMA['name']} · Inhaber {FIRMA['inhaber']}</span>
-<span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="ratgeber.html">Ratgeber</a> · <a href="karriere.html">Jobs</a></span></div>
+<span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a>{' · <a href="#" data-statistik>Statistik-Einstellungen</a>' if FIRMA["clarity_id"] else ""} · <a href="ratgeber.html">Ratgeber</a> · <a href="karriere.html">Jobs</a></span></div>
 </div></footer>"""
 
 
@@ -565,6 +568,13 @@ def startseite(artikel):
     <div class="btn-row">
       <button class="btn btn-wa" type="submit" value="wa">{WA_SVG} Per WhatsApp senden</button>
       <button class="btn btn-dark" type="submit" value="mail">{icon('mail')} Per E-Mail senden</button>
+    </div>
+    <div class="anfrage-hilfe" id="anfrage-hilfe" hidden role="status">
+      <b>Hat sich kein E-Mail-Programm geöffnet?</b> Kein Problem – so erreicht uns Ihre Anfrage trotzdem:
+      <div class="btn-row"><a class="btn btn-wa" id="hilfe-wa" href="{wa()}" target="_blank" rel="noopener">{WA_SVG} Per WhatsApp senden</a>
+      <a class="btn btn-dark" href="tel:{FIRMA['tel_link']}">{icon('phone')} {FIRMA['tel']}</a>
+      <button class="btn btn-ghost" type="button" id="hilfe-kopieren">Text kopieren</button></div>
+      <span>Kopierten Text einfach in eine E-Mail an <a href="mailto:{FIRMA['mail']}">{FIRMA['mail']}</a> einfügen.</span>
     </div>
     <small>Ihre Angaben werden nicht auf dieser Webseite gespeichert, sondern öffnen eine fertige Nachricht in WhatsApp oder Ihrem E-Mail-Programm. Mehr in der <a href="datenschutz.html">Datenschutzerklärung</a>.</small>
   </form>
@@ -948,19 +958,27 @@ def impressum():
     return page("impressum.html", "Impressum | Hausmeister Helden", "Impressum von Hausmeister Helden, Gütersloh.", body)
 
 
+STATISTIK_VORAB = """<p>Diese Webseite setzt ohne Ihre Einwilligung <strong>keine Cookies</strong> und lädt <strong>keine Analyse- oder Werbetools</strong>. Schriften und Bilder werden zusammen mit der Webseite ausgeliefert. Nur wenn Sie im Hinweisfenster „Statistik erlauben“ wählen, wird die Besucherstatistik Microsoft Clarity geladen (siehe <a href="#statistik">Abschnitt 4a</a>). Ihre Auswahl speichern wir dafür im lokalen Speicher Ihres Browsers.</p>"""
+
+STATISTIK_ABSCHNITT = """<h2 id="statistik">4a. Besucherstatistik mit Microsoft Clarity (nur mit Einwilligung)</h2>
+<p>Wenn Sie einwilligen, nutzen wir Microsoft Clarity, einen Dienst der Microsoft Ireland Operations Limited, One Microsoft Place, South County Business Park, Leopardstown, Dublin 18, Irland. Clarity zeigt uns, wie unsere Webseite genutzt wird – z. B. welche Seiten aufgerufen werden, wie weit gescrollt wird, wohin geklickt wird und an welcher Stelle Besucher abbrechen. Dazu werden Nutzungsdaten (u. a. IP-Adresse, Gerät, Browser, Klicks, Mausbewegungen, Scrolltiefe, aufgerufene Seiten, Herkunftsseite) erfasst und Cookies gesetzt; Sitzungen können als Ablauf wiedergegeben werden. Eingaben in Formularfelder werden von Clarity standardmäßig ausgeblendet. Wir nutzen die Daten nur, um die Webseite zu verbessern.</p>
+<p>Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Ohne Einwilligung wird Clarity nicht geladen. Sie können die Einwilligung jederzeit mit Wirkung für die Zukunft über den Link „Statistik-Einstellungen“ unten auf jeder Seite widerrufen. Eine Übermittlung in die USA ist möglich; Microsoft ist nach dem EU-US Data Privacy Framework zertifiziert (Art. 45 DSGVO). Weitere Informationen: <a href="https://privacy.microsoft.com/de-de/privacystatement" rel="noopener">Datenschutzerklärung von Microsoft</a>.</p>"""
+
+
 def datenschutz():
     body = f"""<section class="page-hero"><div class="container"><h1>Datenschutzerklärung</h1></div></section>
 <section class="section"><div class="container prose">
 <h2>1. Verantwortlicher</h2>
 <p>{FIRMA['name']}, Inhaber {FIRMA['inhaber']}, {FIRMA['strasse']}, {FIRMA['plz']} {FIRMA['ort']}, Telefon {FIRMA['tel']}, E-Mail <a href="mailto:{FIRMA['mail']}">{FIRMA['mail']}</a>.</p>
 <h2>2. Das Wichtigste vorab</h2>
-<p>Diese Webseite setzt <strong>keine Cookies</strong>, verwendet <strong>keine Analyse- oder Werbetools</strong> und lädt <strong>keine Inhalte von Drittanbietern</strong> (Schriften und Bilder werden zusammen mit der Webseite ausgeliefert).</p>
+{STATISTIK_VORAB if FIRMA["clarity_id"] else '<p>Diese Webseite setzt <strong>keine Cookies</strong>, verwendet <strong>keine Analyse- oder Werbetools</strong> und lädt <strong>keine Inhalte von Drittanbietern</strong> (Schriften und Bilder werden zusammen mit der Webseite ausgeliefert).</p>'}
 <h2>3. Hosting und Server-Logfiles</h2>
 <p>Die Webseite wird über GitHub Pages bereitgestellt, einen Dienst der GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Niederlande (ein Unternehmen der GitHub, Inc., USA). Beim Aufruf verarbeitet GitHub technisch notwendige Daten (z. B. IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser), um die Seite sicher und stabil auszuliefern (Art. 6 Abs. 1 lit. f DSGVO). Dabei ist eine Übermittlung in die USA möglich; GitHub, Inc. ist nach dem EU-US Data Privacy Framework zertifiziert (Art. 45 DSGVO). Weitere Informationen: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Datenschutzerklärung von GitHub</a>.</p>
 <p>Unsere Domain und unsere E-Mail-Postfächer werden von der IONOS SE, Elgendorfer Str. 57, 56410 Montabaur, betrieben. Mit IONOS besteht ein Vertrag zur Auftragsverarbeitung.</p>
 <h2>4. Kontaktaufnahme</h2>
 <p>Wenn Sie uns per Telefon, E-Mail oder WhatsApp kontaktieren, verarbeiten wir Ihre Angaben zur Bearbeitung Ihrer Anfrage und für mögliche Anschlussfragen (Art. 6 Abs. 1 lit. b und f DSGVO). Das Anfrageformular speichert keine Daten auf dieser Webseite, sondern öffnet eine vorausgefüllte Nachricht in WhatsApp oder Ihrem E-Mail-Programm.</p>
 <p><strong>WhatsApp:</strong> Wenn Sie uns über WhatsApp schreiben, werden Daten von WhatsApp Ireland Ltd. (Meta) verarbeitet; dabei ist eine Übermittlung in die USA möglich. Wenn Sie das nicht möchten, nutzen Sie bitte Telefon oder E-Mail.</p>
+{STATISTIK_ABSCHNITT if FIRMA["clarity_id"] else ""}
 <h2 id="bewerbung">5. Bewerbungen</h2>
 <p>Wenn Sie sich bei uns bewerben (per Telefon, E-Mail, WhatsApp oder Post), verarbeiten wir Ihre Angaben ausschließlich für das Bewerbungsverfahren (Art. 6 Abs. 1 lit. b DSGVO, § 26 BDSG). Ihre Daten geben wir nicht an Dritte weiter; technische Dienstleister wie unser E-Mail-Anbieter IONOS verarbeiten sie nur in unserem Auftrag. Kommt kein Arbeitsverhältnis zustande, löschen wir Ihre Unterlagen spätestens sechs Monate nach Abschluss des Verfahrens. Für Bewerbungen per WhatsApp gilt zusätzlich der Hinweis unter Punkt 4.</p>
 <h2>6. Speicherdauer</h2>
@@ -1006,6 +1024,8 @@ def main():
         shutil.copytree(ROOT / "static" / sub, OUT / sub)
     for f in ("style.css", "app.js"):
         shutil.copy(ROOT / "static" / f, OUT / f)
+    for f in (ROOT / "static").glob("google*.html"):  # Bestätigungsdatei Google Search Console
+        shutil.copy(f, OUT / f.name)
     (OUT / "img" / "favicon.svg").write_text(
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0d100e"/>'
         '<path d="M9 38L32 16l9 8v-7h7v13l7 8" fill="none" stroke="#7ccc13" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>'
