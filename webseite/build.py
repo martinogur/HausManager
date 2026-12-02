@@ -736,75 +736,155 @@ def ratgeberliste(arts):
 
 
 # ---------------------------------------------------------------- Karriere
-# Texte aus personal/karriere-webseite.md und personal/stellen/*.md.
-# Bewusst OHNE Stundenlohn und Wochenstunden (beim Inhaber noch [OFFEN]) – nachtragen, sobald festgelegt.
-# Nur Zusagen, die in den Anzeigen NICHT [OFFEN] sind. Arbeitskleidung, Werkzeug, bezahlte Einarbeitung/Probearbeit,
-# Teamgröße, feste Einsatzzeiten: erst eintragen, wenn der Inhaber sie bestätigt hat (Stand 02.12.2026: nicht bestätigt).
+# Texte aus den freigegebenen Anzeigen in personal/stellen/ (Inhaber 02.12.2026 „Stellen freigeben“), jeweils Langfassung:
+# aushilfe-minijob.md, hausmeister-teilzeit.md, allrounder-aushilfe-teilzeit-vollzeit.md, vertrieb-kundenbetreuung.md.
+# Nur Inhalte OHNE [OFFEN]. Lohn: gewerbliche Stellen 15–16 €/h je nach Erfahrung (firma/profil.md), Vertrieb Grundgehalt
+# plus Provision ohne Beträge. Winterdienst „werktags bis 7 Uhr“ laut Profil. NICHT eintragen, solange [OFFEN]:
+# Wochenstunden, Uhrzeiten, Arbeitskleidung/Werkzeug/Fahrzeug/Diensthandy, bezahlte Einarbeitung/Probearbeit, Zuschläge,
+# Befristung, Urlaubstage, Provisionshöhe.
 # Ist eine Stelle besetzt: aus STELLEN entfernen. Ist die Liste leer, erscheint der Hinweis auf Initiativbewerbungen.
+LOHN_GEWERBLICH = "15–16 € pro Stunde, je nach Erfahrung"
+WINTER_7_UHR = ("Im Winter beginnt die Arbeit früh morgens: Wir haben unseren Kunden zugesagt, dass die Wege werktags bis 7 Uhr "
+                "geräumt und gestreut sind. Bei Schnee oder Glätte sind Sie deshalb deutlich vor 7 Uhr unterwegs")
+WINTER_WETTER = ("Winterdienst richtet sich nach dem Wetter: Einsätze kommen oft kurzfristig und können auch am Wochenende "
+                 "oder an Feiertagen anfallen")
 STELLEN = [
     {
         "titel": "Aushilfe Treppenhausreinigung, Außenanlagen & Winterdienst (m/w/d)", "art": "Minijob", "anzahl": "2 Stellen",
+        "ort": "Gütersloh &amp; Umgebung", "lohn": "15–16 €/Std.", "icon": "reinigung",
         "kurz": "Im Winter Gehwege räumen und streuen, außerdem Treppenhäuser reinigen, Mülltonnen bereitstellen und Außenanlagen pflegen.",
         "aufgaben": ["Winterdienst (November bis März): Gehwege, Hauszugänge und Wege zu den Mülltonnen räumen und streuen, Einsatz kurz im Protokoll festhalten",
                      "Treppenhäuser, Flure und Gemeinschaftsräume reinigen (fegen, wischen, Geländer, Fenster im Treppenhaus)",
                      "Mülltonnen an Abfuhrtagen raus- und reinstellen, Müllplätze sauber halten",
                      "Außenanlagen pflegen: Laub, Kehren, einfache Gartenarbeiten",
-                     "Kurze Rückmeldung per Foto, wenn Ihnen in einem Objekt etwas auffällt"],
-        "zeiten": ["Im Winter beginnt die Arbeit früh morgens, wenn Schnee oder Glätte angesagt sind – die Wege müssen frei sein, bevor die Bewohner aus dem Haus gehen",
-                   "Winterdienst-Einsätze hängen vom Wetter ab: Sie werden kurzfristig angesetzt, auch am Wochenende und an Feiertagen",
-                   "Außerhalb von Schnee und Glätte: Einsätze nach Plan zu üblichen Tageszeiten"],
+                     "Kurze Rückmeldung per Foto, wenn Ihnen in einem Objekt etwas auffällt (Defekt, Schaden)"],
+        "zeiten": [WINTER_7_UHR, WINTER_WETTER,
+                   "Außerhalb von Schnee und Glätte: Einsätze nach Plan zu üblichen Tageszeiten",
+                   "Ihre Stunden planen wir im Rahmen der Minijob-Grenze"],
         "profil": ["Zuverlässigkeit und Pünktlichkeit – unsere Kunden verlassen sich darauf, dass die Wege frei und die Treppenhäuser sauber sind",
                    "Bereitschaft, im Winter früh morgens und bei jedem Wetter draußen zu arbeiten",
-                   "Sorgfältiges Arbeiten – Erfahrung in der Reinigung hilft, ist aber keine Voraussetzung",
-                   "Deutschkenntnisse für kurze Absprachen mit uns und mit Bewohnern",
+                   "Sorgfältiges Arbeiten – Erfahrung in der Reinigung ist hilfreich, aber keine Voraussetzung, wir arbeiten Sie ein",
+                   "Deutschkenntnisse, die für kurze Absprachen mit uns und mit Bewohnern ausreichen",
                    "Ein Smartphone für Einsatzplan und Zeiterfassung"],
-        "bieten": ["Minijob bis zur gesetzlichen Verdienstgrenze",
-                   "Einsätze über unseren Einsatzplan – im Winter zusätzlich wetterabhängig",
+        "bieten": ["Stundenlohn: " + LOHN_GEWERBLICH,
+                   "Minijob bis zur gesetzlichen Verdienstgrenze (2026: 603 € im Monat, ab 01.01.2027 steigt sie mit dem Mindestlohn)",
+                   "Einsätze planbar über unseren Einsatzplan – im Winter zusätzlich wetterabhängig",
                    "Einarbeitung: Die ersten Einsätze machen wir gemeinsam",
-                   "Schutzausrüstung für die Arbeit (z. B. Warnweste, Handschuhe) stellen wir, ebenso Reinigungsmittel und Streugut",
+                   "Schutzausrüstung für die Arbeit (z. B. Warnweste, Handschuhe) stellen wir, ebenso Reinigungsmittel, Streugut und Geräte",
                    "Bezahlter Urlaub und Lohnfortzahlung im Krankheitsfall – gesetzlich, auch im Minijob",
                    "Ein fester Ansprechpartner: der Inhaber persönlich"],
+        "frage": "wann Sie arbeiten können, ob Sie im Winter auch früh morgens können und ob Sie schon Erfahrung haben",
     },
     {
         "titel": "Hausmeister/Hausmeisterin (m/w/d)", "art": "Teilzeit", "anzahl": "1 Stelle",
-        "kurz": "Winterdienst, Kleinreparaturen, Objektkontrollen mit Fotoprotokoll und Gartenpflege.",
+        "ort": "Gütersloh &amp; Umgebung", "lohn": "15–16 €/Std.", "icon": "reparatur",
+        "kurz": "Winterdienst, Kleinreparaturen, Objektkontrollen mit Fotoprotokoll und Gartenpflege – Ansprechpartner/in vor Ort für Bewohner und Hausverwaltungen.",
         "aufgaben": ["Winterdienst von November bis März: Räumen und Streuen von Gehwegen und Zugängen mit Einsatzprotokoll, Kontrolle der Streugutvorräte",
                      "Kleinreparaturen: Türen und Schlösser einstellen, Leuchtmittel tauschen, kleine Defekte beheben",
                      "Regelmäßige Objektkontrollen mit Fotoprotokoll (per App)",
                      "Gartenpflege: Rasen mähen, Hecken schneiden, Laub entfernen",
                      "Mülltonnen-Service und Müllplätze sauber halten",
-                     "Mithilfe bei der Treppenhausreinigung, z. B. bei Urlaub oder Krankheit",
+                     "Mithilfe bei der Treppenhausreinigung, z. B. bei Urlaub oder Krankheit im Team",
                      "Ansprechpartner/in vor Ort für Bewohner und Hausverwaltungen bei kleinen Anliegen"],
-        "zeiten": ["Überwiegend werktags",
-                   "Im Winter beginnen die Einsätze früh morgens, sobald Schnee oder Glätte angesagt sind – kurzfristig nach Wetterlage, auch am Wochenende und an Feiertagen",
+        "zeiten": ["Überwiegend werktags", WINTER_7_UHR, WINTER_WETTER,
                    "Im Sommer verschiebt sich der Schwerpunkt auf Garten und Außenanlagen"],
         "profil": ["Handwerkliches Geschick und Erfahrung mit Werkzeug – eine handwerkliche Ausbildung ist willkommen, aber keine Bedingung",
                    "Selbstständige, zuverlässige Arbeitsweise und ein Blick für Ordnung",
-                   "Freundlicher Umgang mit Bewohnern und Kunden; Deutschkenntnisse für Absprachen und kurze Protokolle",
+                   "Freundlicher Umgang mit Bewohnern und Kunden; Deutschkenntnisse, mit denen Sie Absprachen treffen und kurze Protokolle schreiben können",
                    "Bereitschaft zu körperlicher Arbeit draußen und zu frühen Einsätzen im Winterdienst",
                    "Umgang mit dem Smartphone (Einsatzplanung, Fotoprotokolle)"],
-        "bieten": ["Schutzausrüstung für die Arbeit (z. B. Warnweste, Handschuhe, Gehörschutz für Gartengeräte) stellen wir",
+        "bieten": ["Stundenlohn: " + LOHN_GEWERBLICH,
+                   "Schutzausrüstung für die Arbeit (z. B. Warnweste, Handschuhe, Gehörschutz für Gartengeräte) stellen wir",
                    "Einarbeitung durch den Inhaber, kurze Wege, fester Ansprechpartner",
                    "Abwechslungsreiche Arbeit drinnen und draußen"],
+        "frage": "welche Erfahrung Sie mitbringen und ab wann Sie anfangen können",
+    },
+    {
+        "titel": "Allrounder (m/w/d) für Hausmeisterservice", "art": "Minijob, Teilzeit oder Vollzeit", "anzahl": "",
+        "ort": "Gütersloh &amp; Umgebung (ca. 25 km)", "lohn": "15–16 €/Std.", "icon": "garten",
+        "kurz": "Winterdienst, Treppenhaus, Garten, Mülltonnen und kleine Reparaturen – als Aushilfe im Minijob, in Teilzeit oder in Vollzeit. Die Stunden sprechen wir gemeinsam ab.",
+        "aufgaben": ["Winterdienst (November bis März): Gehwege, Hauszugänge und Wege zu den Mülltonnen räumen und streuen, den Einsatz kurz im Protokoll festhalten",
+                     "Treppenhausreinigung: Treppenhäuser, Flure und Gemeinschaftsbereiche reinigen",
+                     "Außenanlagen und Garten: Rasen mähen, Hecken schneiden, Laub entfernen, Wege kehren",
+                     "Mülltonnen-Service: Tonnen an Abfuhrtagen raus- und reinstellen, Müllplätze sauber halten",
+                     "Kleinreparaturen: z. B. Türen einstellen, Leuchtmittel tauschen, kleine Defekte beheben",
+                     "Gebäudekontrollen mit Fotoprotokoll: Bei den Einsätzen achten Sie darauf, ob etwas defekt ist, und melden es mit Foto über das Smartphone",
+                     "Welche Aufgaben Sie übernehmen, richtet sich nach dem Modell und Ihren Stärken – nicht jede Person muss alles können"],
+        "zeiten": [WINTER_7_UHR, WINTER_WETTER,
+                   "Ohne Schnee und Glätte und außerhalb der Wintersaison arbeiten Sie nach Einsatzplan zu üblichen Tageszeiten",
+                   "Wie viele Stunden Sie arbeiten, sprechen wir je nach Modell ab (Minijob, Teilzeit oder Vollzeit)"],
+        "profil": ["Zuverlässigkeit und Pünktlichkeit, denn unsere Kunden verlassen sich darauf, dass die Wege frei und die Treppenhäuser sauber sind",
+                   "Bereitschaft, draußen bei jedem Wetter körperlich zu arbeiten, im Winter auch früh morgens",
+                   "So viel Deutsch, dass Sie Absprachen mit uns und mit Kunden bzw. Bewohnern treffen können",
+                   "Handwerkliches Geschick ist von Vorteil, aber keine Voraussetzung – wir arbeiten Sie ein",
+                   "Führerschein Klasse B ist von Vorteil",
+                   "Sie sollten die Einsatzorte in Gütersloh und Umgebung auch früh morgens erreichen können",
+                   "Ein Smartphone für Einsatzplan, Zeiterfassung und Fotoprotokolle"],
+        "bieten": ["Stundenlohn: " + LOHN_GEWERBLICH,
+                   "Minijob, Teilzeit oder Vollzeit, Stunden nach Absprache",
+                   "Einarbeitung durch den Inhaber: Die ersten Einsätze machen wir gemeinsam",
+                   "Schutzausrüstung für die Arbeit (z. B. Warnweste, Handschuhe) stellen wir",
+                   "Bezahlter Urlaub und Lohnfortzahlung bei Krankheit nach den gesetzlichen Regeln, auch im Minijob",
+                   "Der Inhaber ist Ihr fester Ansprechpartner, ohne lange Dienstwege"],
+        "hinweis": "Im Minijob dürfen Sie 2026 höchstens 603 € im Monat verdienen. Bei 15 € pro Stunde sind das ungefähr 40 Stunden im Monat. Am 01.01.2027 steigt die Grenze mit dem Mindestlohn – Ihre Stunden planen wir dann entsprechend neu.",
+        "frage": "welches Modell Sie möchten (Minijob, Teilzeit oder Vollzeit), ab wann Sie anfangen können, ob Sie im Winter früh morgens arbeiten können und ob Sie schon Erfahrung haben",
+    },
+    {
+        "titel": "Mitarbeiter (m/w/d) Vertrieb & Kundenbetreuung", "art": "Minijob, Teilzeit oder Vollzeit", "anzahl": "1 Stelle",
+        "ort": "Vor Ort in Gütersloh", "lohn": "Grundgehalt + Provision", "icon": "phone",
+        "kurz": "Hausverwaltungen, Eigentümergemeinschaften, Vermieter und Gewerbe anrufen, Besichtigungen vereinbaren, Angebote erstellen, Verträge abschließen und Kundenanfragen beantworten.",
+        "aufgaben": ["Telefonisch nachfassen: Sie rufen Hausverwaltungen, Wohnungseigentümergemeinschaften, Vermieter und Gewerbebetriebe an, die wir angeschrieben haben, z. B. zu unserem Kennenlern-Angebot",
+                     "Termine vereinbaren: Sie stimmen Besichtigungstermine für Objekte ab und tragen sie in den Kalender ein",
+                     "Angebote erstellen und Verträge abschließen: Sie erstellen Angebote nach unserer Preisliste und schließen Verträge selbstständig ab. Bei offenen Angeboten fragen Sie nach, wie es weitergeht",
+                     "Kundenanfragen beantworten: per Telefon, WhatsApp und E-Mail, freundlich und zügig",
+                     "Kundendaten pflegen: Gesprächsergebnisse, Termine und Kontaktdaten in unserem Verwaltungsportal festhalten",
+                     "Je nach Interesse: unsere Beiträge in den sozialen Medien in Absprache mit dem Inhaber mit betreuen",
+                     "Sie arbeiten eng mit dem Inhaber zusammen. Preise nennen Sie nach unserer Preisliste; Abweichungen davon, zum Beispiel Rabatte, stimmen Sie mit dem Inhaber ab"],
+        "zeiten_titel": "Arbeitszeiten",
+        "zeiten": ["Minijob, Teilzeit oder Vollzeit: Wie viele Stunden Sie arbeiten, sprechen wir gemeinsam ab",
+                   "Hausverwaltungen und Gewerbekunden erreicht man vor allem werktags zu Bürozeiten. Ein Teil der Arbeitszeit sollte deshalb werktags tagsüber liegen"],
+        "profil": ["Gutes Deutsch in Wort und Schrift, denn Sie telefonieren und schreiben mit Kunden",
+                   "Freundliches und sicheres Auftreten am Telefon",
+                   "Organisationstalent: Sie behalten Termine, Rückrufe und offene Angebote im Blick",
+                   "Sicherer Umgang mit Smartphone und PC (E-Mail, WhatsApp, Kalender, Web-Anwendungen)",
+                   "Erfahrung im Vertrieb, in der Kundenbetreuung oder im Immobilienbereich ist von Vorteil, aber keine Voraussetzung"],
+        "bieten": ["Grundgehalt plus Provision für jeden gewonnenen Auftrag",
+                   "Fester Arbeitsort vor Ort in Gütersloh",
+                   "Minijob, Teilzeit oder Vollzeit, Stunden nach Absprache",
+                   "Einarbeitung durch den Inhaber",
+                   "Der Inhaber ist Ihr fester Ansprechpartner, ohne lange Dienstwege",
+                   "Bezahlter Urlaub und Lohnfortzahlung bei Krankheit nach den gesetzlichen Regeln, auch im Minijob"],
+        "hinweis": "Im Minijob dürfen Sie 2026 höchstens 603 € im Monat verdienen. Am 01.01.2027 steigt die Grenze mit dem Mindestlohn. Die Provision zählt dabei zum Verdienst dazu.",
+        "frage": "welches Modell Sie möchten (Minijob, Teilzeit oder Vollzeit), ab wann Sie anfangen können und welche Erfahrung Sie mitbringen",
     },
 ]
 
 
 def karriereseite():
+    from urllib.parse import quote
     wa_job = wa("Hallo Hausmeister Helden, ich interessiere mich für eine Stelle bei Ihnen.")
     def liste(xs):
         return '<ul class="checklist">' + "".join(f"<li>{e(x)}</li>" for x in xs) + "</ul>"
+    def pills(st):
+        xs = [st['art'], st.get('anzahl'), st['ort'], st['lohn']]
+        return " ".join(f'<span class="pill">{x}</span>' for x in xs if x)
     stellen = "".join(f"""<article class="card job">
-  <div class="icon">{icon('user')}</div>
+  <div class="icon">{icon(st.get('icon', 'user'))}</div>
   <h3>{e(st['titel'])}</h3>
-  <p class="job-meta"><span class="pill">{st['art']}</span> <span class="pill">{st['anzahl']}</span> <span class="pill">Gütersloh &amp; Umgebung</span></p>
+  <p class="job-meta">{pills(st)}</p>
   <p>{e(st['kurz'])}</p>
-  <div class="faq"><details><summary>Mehr erfahren</summary>
+  <div class="faq"><details><summary>Mehr erfahren: Aufgaben, Arbeitszeiten, Lohn</summary>
     <h4>Ihre Aufgaben</h4>{liste(st['aufgaben'])}
-    <h4>Arbeitszeiten – ehrlich gesagt</h4>{liste(st['zeiten'])}
-    <h4>Was Sie mitbringen sollten</h4>{liste(st['profil'])}
+    <h4>{st.get('zeiten_titel', 'Arbeitszeiten – ehrlich gesagt')}</h4>{liste(st['zeiten'])}
+    <h4>Was Sie mitbringen</h4>{liste(st['profil'])}
     <h4>Was wir bieten</h4>{liste(st['bieten'])}
-    <p>Stundenlohn und Wochenstunden besprechen wir offen im ersten Gespräch.</p>
+    {f"<h4>Hinweis zum Minijob</h4><p>{e(st['hinweis'])}</p>" if st.get('hinweis') else ""}
+    <h4>So bewerben Sie sich</h4>
+    <p>Ein Anschreiben brauchen Sie nicht. Eine kurze Nachricht reicht: Schreiben Sie uns, {e(st['frage'])}.</p>
+    <ul class="checklist"><li>WhatsApp: <a href="{wa('Hallo Hausmeister Helden, ich interessiere mich für die Stelle: ' + st['titel'] + ' (' + st['art'] + ').')}" target="_blank" rel="noopener">{FIRMA['tel']}</a></li>
+      <li>Telefon: <a href="tel:{FIRMA['tel_link']}">{FIRMA['tel']}</a> ({FIRMA['zeiten']})</li>
+      <li>E-Mail: <a href="mailto:{FIRMA['mail']}?subject={quote('Bewerbung: ' + st['titel'])}">{FIRMA['mail']}</a></li></ul>
+    <p>Unterlagen wie einen Lebenslauf senden Sie bitte per E-Mail und nicht per WhatsApp. Zeugnisse und Foto brauchen wir nicht. Hinweise zum Datenschutz: <a href="datenschutz.html#bewerbung">Datenschutzerklärung, Abschnitt Bewerbungen</a>.</p>
   </details></div>
   <div class="btn-row"><a class="btn btn-wa" href="{wa('Hallo Hausmeister Helden, ich interessiere mich für die Stelle: ' + st['titel'] + ' (' + st['art'] + ').')}" target="_blank" rel="noopener">{WA_SVG} Per WhatsApp melden</a></div>
 </article>""" for st in STELLEN) or '<p class="lead">Derzeit keine offenen Stellen – Initiativbewerbungen sind trotzdem willkommen.</p>'
@@ -816,7 +896,7 @@ def karriereseite():
 <section class="page-hero"><div class="container">
   <div class="crumbs"><a href="index.html">Start</a> / Jobs &amp; Karriere</div>
   <h1>Jobs in Gütersloh: Werden Sie ein Held</h1>
-  <p class="lead">Wir suchen zuverlässige Leute in Gütersloh und Umgebung, die mit anpacken. Ob Minijob oder Teilzeit: Bei uns sehen Sie am Ende des Tages, was Sie geschafft haben.</p>
+  <p class="lead">Wir suchen zuverlässige Leute in Gütersloh und Umgebung, die mit anpacken. Ob Minijob, Teilzeit oder Vollzeit, draußen im Objekt oder im Vertrieb am Telefon: Bei uns sehen Sie am Ende des Tages, was Sie geschafft haben.</p>
   {knoepfe}
 </div></section>
 
@@ -825,10 +905,10 @@ def karriereseite():
   <div class="grid grid-3">
     <article class="card"><div class="icon">{icon('user')}</div><h3>Kurzer Draht</h3><p>Inhaber {FIRMA['inhaber']} ist Ihr direkter Ansprechpartner – keine langen Dienstwege.</p></article>
     <article class="card"><div class="icon">{icon('shield')}</div><h3>Sicher arbeiten</h3><p>Schutzausrüstung wie Warnweste und Handschuhe stellen wir, ebenso Reinigungsmittel und Streugut.</p></article>
-    <article class="card"><div class="icon">{icon('clock')}</div><h3>Einsätze nach Plan – und nach Wetter</h3><p>Die regulären Einsätze stehen im Einsatzplan per App. Im Winterdienst geht es je nach Wetter kurzfristig los, auch am Wochenende.</p></article>
+    <article class="card"><div class="icon">{icon('clock')}</div><h3>Einsätze nach Plan – und nach Wetter</h3><p>Die regulären Einsätze stehen im Einsatzplan per App. Im Winterdienst geht es je nach Wetter kurzfristig los, auch am Wochenende und an Feiertagen.</p></article>
     <article class="card"><div class="icon">{icon('check')}</div><h3>Einarbeitung vor Ort</h3><p>Die ersten Einsätze machen wir gemeinsam – Quereinsteiger sind willkommen.</p></article>
-    <article class="card"><div class="icon">{icon('euro')}</div><h3>Offen über Geld reden</h3><p>Stundenlohn und Umfang besprechen wir klar und ehrlich im ersten Gespräch.</p></article>
-    <article class="card"><div class="icon">{icon('winter')}</div><h3>Ehrlich gesagt</h3><p>Im Winter heißt es bei Schnee und Glätte früh morgens raus – wetterabhängig, auch am Wochenende und an Feiertagen. Dafür ist die Arbeit abwechslungsreich und an der frischen Luft.</p></article>
+    <article class="card"><div class="icon">{icon('euro')}</div><h3>Klare Bezahlung</h3><p>Im Objekt 15–16 € pro Stunde, je nach Erfahrung. Im Vertrieb Grundgehalt plus Provision für jeden gewonnenen Auftrag. Die Stunden sprechen wir gemeinsam ab.</p></article>
+    <article class="card"><div class="icon">{icon('winter')}</div><h3>Ehrlich gesagt</h3><p>Im Winter heißt es bei Schnee und Glätte früh morgens raus: Werktags müssen die Wege bis 7 Uhr geräumt und gestreut sein, wetterabhängig wird auch am Wochenende und an Feiertagen gearbeitet. Dafür ist die Arbeit abwechslungsreich und an der frischen Luft.</p></article>
   </div>
 </div></section>
 
@@ -840,16 +920,16 @@ def karriereseite():
 <section class="section"><div class="container">
   <div class="section-head center"><span class="eyebrow">Bewerbung</span><h2>So einfach bewerben Sie sich</h2></div>
   <div class="steps steps-3">
-    <div class="step"><h3>Melden Sie sich</h3><p>Per WhatsApp, E-Mail oder Telefon. Ein Lebenslauf ist kein Muss.</p></div>
+    <div class="step"><h3>Melden Sie sich</h3><p>Per WhatsApp, Telefon oder E-Mail. Ein Anschreiben brauchen Sie nicht – eine kurze Nachricht reicht.</p></div>
     <div class="step"><h3>Kennenlernen</h3><p>Ein kurzes Gespräch, in dem wir Aufgaben, Arbeitszeiten und Lohn offen besprechen.</p></div>
     <div class="step"><h3>Start</h3><p>Wir klären Vertrag und Anmeldung und legen gemeinsam los.</p></div>
   </div>
-  <div class="note">{icon('phone')} WhatsApp und Telefon: {FIRMA['tel']} ({FIRMA['zeiten']}) · E-Mail: <a href="mailto:{FIRMA['mail']}?subject=Bewerbung">{FIRMA['mail']}</a></div>
+  <div class="note">{icon('phone')} WhatsApp und Telefon: {FIRMA['tel']} ({FIRMA['zeiten']}) · E-Mail: <a href="mailto:{FIRMA['mail']}?subject=Bewerbung">{FIRMA['mail']}</a> · Unterlagen wie einen Lebenslauf bitte per E-Mail, nicht per WhatsApp. Zeugnisse und Foto brauchen wir nicht.</div>
   <p style="margin-top:24px;color:var(--muted)">Wir freuen uns über alle Bewerbungen – unabhängig von Geschlecht, Alter, Herkunft, Religion, Behinderung oder sexueller Identität.</p>
-  <p style="color:var(--muted);font-size:.92rem">Datenschutz: Wenn Sie sich bei uns bewerben, verarbeiten wir Ihre Angaben nur für das Bewerbungsverfahren und löschen sie spätestens sechs Monate nach dessen Abschluss. Mehr dazu in unserer <a href="datenschutz.html#bewerbung">Datenschutzerklärung</a>.</p>
+  <p style="color:var(--muted);font-size:.92rem">Datenschutz: Wenn Sie sich bei uns bewerben, verarbeiten wir Ihre Angaben nur für das Bewerbungsverfahren und löschen sie spätestens sechs Monate nach dessen Abschluss. Bei Nachrichten per WhatsApp verarbeitet auch WhatsApp/Meta Daten. Wenn Sie das nicht möchten, melden Sie sich bitte per Telefon oder E-Mail. Mehr dazu in unserer <a href="datenschutz.html#bewerbung">Datenschutzerklärung</a>.</p>
 </div></section>"""
-    return page("karriere.html", "Jobs bei Hausmeister Helden in Gütersloh – Minijob & Teilzeit",
-                "Hausmeister Helden sucht Aushilfen (Minijob) und eine/n Hausmeister/in in Teilzeit in Gütersloh. Winterdienst, Treppenhaus, Außenanlagen – ehrliche Arbeitszeiten, kurzer Weg zum Chef.",
+    return page("karriere.html", "Jobs in Gütersloh: Hausmeister, Allrounder, Aushilfe & Vertrieb | Hausmeister Helden",
+                "4 Jobs in Gütersloh: Aushilfe, Hausmeister/in, Allrounder (15–16 €/Std. je nach Erfahrung) und Vertrieb (Grundgehalt + Provision). Minijob, Teilzeit oder Vollzeit.",
                 body)
 
 
