@@ -731,44 +731,54 @@ def ratgeberliste(arts):
 # ---------------------------------------------------------------- Karriere
 # Texte aus personal/karriere-webseite.md und personal/stellen/*.md.
 # Bewusst OHNE Stundenlohn und Wochenstunden (beim Inhaber noch [OFFEN]) – nachtragen, sobald festgelegt.
+# Nur Zusagen, die in den Anzeigen NICHT [OFFEN] sind. Arbeitskleidung, Werkzeug, bezahlte Einarbeitung/Probearbeit,
+# Teamgröße, feste Einsatzzeiten: erst eintragen, wenn der Inhaber sie bestätigt hat (Stand 02.12.2026: nicht bestätigt).
 # Ist eine Stelle besetzt: aus STELLEN entfernen. Ist die Liste leer, erscheint der Hinweis auf Initiativbewerbungen.
 STELLEN = [
     {
-        "titel": "Aushilfe Treppenhausreinigung & Außenanlagen (m/w/d)", "art": "Minijob", "anzahl": "2 Stellen",
-        "kurz": "Treppenhäuser reinigen, Mülltonnen bereitstellen, Außenanlagen pflegen, im Winter räumen und streuen.",
-        "aufgaben": ["Treppenhäuser, Flure und Gemeinschaftsräume reinigen (fegen, wischen, Geländer, Fenster im Treppenhaus)",
+        "titel": "Aushilfe Treppenhausreinigung, Außenanlagen & Winterdienst (m/w/d)", "art": "Minijob", "anzahl": "2 Stellen",
+        "kurz": "Im Winter Gehwege räumen und streuen, außerdem Treppenhäuser reinigen, Mülltonnen bereitstellen und Außenanlagen pflegen.",
+        "aufgaben": ["Winterdienst (November bis März): Gehwege, Hauszugänge und Wege zu den Mülltonnen räumen und streuen, Einsatz kurz im Protokoll festhalten",
+                     "Treppenhäuser, Flure und Gemeinschaftsräume reinigen (fegen, wischen, Geländer, Fenster im Treppenhaus)",
                      "Mülltonnen an Abfuhrtagen raus- und reinstellen, Müllplätze sauber halten",
                      "Außenanlagen pflegen: Laub, Kehren, einfache Gartenarbeiten",
-                     "In der Wintersaison (November bis März) Gehwege und Zugänge räumen und streuen – diese Einsätze finden früh morgens statt, je nach Wetter auch kurzfristig und am Wochenende",
                      "Kurze Rückmeldung per Foto, wenn Ihnen in einem Objekt etwas auffällt"],
-        "profil": ["Zuverlässigkeit und Pünktlichkeit", "Freude an praktischer Arbeit, auch draußen und bei jedem Wetter",
+        "zeiten": ["Im Winter beginnt die Arbeit früh morgens, wenn Schnee oder Glätte angesagt sind – die Wege müssen frei sein, bevor die Bewohner aus dem Haus gehen",
+                   "Winterdienst-Einsätze hängen vom Wetter ab: Sie werden kurzfristig angesetzt, auch am Wochenende und an Feiertagen",
+                   "Außerhalb von Schnee und Glätte: Einsätze nach Plan zu üblichen Tageszeiten"],
+        "profil": ["Zuverlässigkeit und Pünktlichkeit – unsere Kunden verlassen sich darauf, dass die Wege frei und die Treppenhäuser sauber sind",
+                   "Bereitschaft, im Winter früh morgens und bei jedem Wetter draußen zu arbeiten",
                    "Sorgfältiges Arbeiten – Erfahrung in der Reinigung hilft, ist aber keine Voraussetzung",
                    "Deutschkenntnisse für kurze Absprachen mit uns und mit Bewohnern",
                    "Ein Smartphone für Einsatzplan und Zeiterfassung"],
-        "bieten": ["Feste Einsatzzeiten nach Absprache, planbar über unseren Einsatzplan",
-                   "Bezahlte Einarbeitung und bezahltes Probearbeiten",
-                   "Arbeitskleidung, Reinigungsmittel und Geräte stellen wir",
-                   "Bezahlter Urlaub und Lohnfortzahlung im Krankheitsfall",
-                   "Ein kleines, persönliches Team mit festem Ansprechpartner"],
+        "bieten": ["Minijob bis zur gesetzlichen Verdienstgrenze",
+                   "Einsätze über unseren Einsatzplan – im Winter zusätzlich wetterabhängig",
+                   "Einarbeitung: Die ersten Einsätze machen wir gemeinsam",
+                   "Schutzausrüstung für die Arbeit (z. B. Warnweste, Handschuhe) stellen wir, ebenso Reinigungsmittel und Streugut",
+                   "Bezahlter Urlaub und Lohnfortzahlung im Krankheitsfall – gesetzlich, auch im Minijob",
+                   "Ein fester Ansprechpartner: der Inhaber persönlich"],
     },
     {
         "titel": "Hausmeister/Hausmeisterin (m/w/d)", "art": "Teilzeit", "anzahl": "1 Stelle",
-        "kurz": "Kleinreparaturen, Objektkontrollen mit Fotoprotokoll, Gartenpflege, Winterdienst.",
-        "aufgaben": ["Kleinreparaturen: Türen und Schlösser einstellen, Leuchtmittel tauschen, kleine Defekte beheben",
+        "kurz": "Winterdienst, Kleinreparaturen, Objektkontrollen mit Fotoprotokoll und Gartenpflege.",
+        "aufgaben": ["Winterdienst von November bis März: Räumen und Streuen von Gehwegen und Zugängen mit Einsatzprotokoll, Kontrolle der Streugutvorräte",
+                     "Kleinreparaturen: Türen und Schlösser einstellen, Leuchtmittel tauschen, kleine Defekte beheben",
                      "Regelmäßige Objektkontrollen mit Fotoprotokoll (per App)",
                      "Gartenpflege: Rasen mähen, Hecken schneiden, Laub entfernen",
                      "Mülltonnen-Service und Müllplätze sauber halten",
-                     "Mithilfe bei der Treppenhausreinigung, z. B. bei Urlaub oder Krankheit im Team",
-                     "Winterdienst von November bis März mit Einsatzprotokoll – Einsätze beginnen früh morgens, je nach Wetter auch kurzfristig und am Wochenende",
+                     "Mithilfe bei der Treppenhausreinigung, z. B. bei Urlaub oder Krankheit",
                      "Ansprechpartner/in vor Ort für Bewohner und Hausverwaltungen bei kleinen Anliegen"],
+        "zeiten": ["Überwiegend werktags",
+                   "Im Winter beginnen die Einsätze früh morgens, sobald Schnee oder Glätte angesagt sind – kurzfristig nach Wetterlage, auch am Wochenende und an Feiertagen",
+                   "Im Sommer verschiebt sich der Schwerpunkt auf Garten und Außenanlagen"],
         "profil": ["Handwerkliches Geschick und Erfahrung mit Werkzeug – eine handwerkliche Ausbildung ist willkommen, aber keine Bedingung",
                    "Selbstständige, zuverlässige Arbeitsweise und ein Blick für Ordnung",
                    "Freundlicher Umgang mit Bewohnern und Kunden; Deutschkenntnisse für Absprachen und kurze Protokolle",
                    "Bereitschaft zu körperlicher Arbeit draußen und zu frühen Einsätzen im Winterdienst",
                    "Umgang mit dem Smartphone (Einsatzplanung, Fotoprotokolle)"],
-        "bieten": ["Arbeitskleidung, Werkzeug und Material werden gestellt",
-                   "Bezahlte Einarbeitung, kurze Wege, fester Ansprechpartner",
-                   "Abwechslungsreiche Arbeit – kein Tag ist wie der andere"],
+        "bieten": ["Schutzausrüstung für die Arbeit (z. B. Warnweste, Handschuhe, Gehörschutz für Gartengeräte) stellen wir",
+                   "Einarbeitung durch den Inhaber, kurze Wege, fester Ansprechpartner",
+                   "Abwechslungsreiche Arbeit drinnen und draußen"],
     },
 ]
 
@@ -784,6 +794,7 @@ def karriereseite():
   <p>{e(st['kurz'])}</p>
   <div class="faq"><details><summary>Mehr erfahren</summary>
     <h4>Ihre Aufgaben</h4>{liste(st['aufgaben'])}
+    <h4>Arbeitszeiten – ehrlich gesagt</h4>{liste(st['zeiten'])}
     <h4>Was Sie mitbringen sollten</h4>{liste(st['profil'])}
     <h4>Was wir bieten</h4>{liste(st['bieten'])}
     <p>Stundenlohn und Wochenstunden besprechen wir offen im ersten Gespräch.</p>
@@ -806,11 +817,11 @@ def karriereseite():
   <div class="section-head"><span class="eyebrow">Warum Hausmeister Helden?</span><h2>Ehrliche Arbeit, kurzer Draht</h2></div>
   <div class="grid grid-3">
     <article class="card"><div class="icon">{icon('user')}</div><h3>Kurzer Draht</h3><p>Inhaber {FIRMA['inhaber']} ist Ihr direkter Ansprechpartner – keine langen Dienstwege.</p></article>
-    <article class="card"><div class="icon">{icon('shield')}</div><h3>Ausrüstung gestellt</h3><p>Arbeitskleidung, Werkzeug und Reinigungsmittel bekommen Sie von uns.</p></article>
-    <article class="card"><div class="icon">{icon('clock')}</div><h3>Planbare Einsätze</h3><p>Einsatzplan per App, Zeiten nach Absprache.</p></article>
-    <article class="card"><div class="icon">{icon('check')}</div><h3>Gute Einarbeitung</h3><p>Die ersten Einsätze machen wir gemeinsam – Quereinsteiger sind willkommen.</p></article>
+    <article class="card"><div class="icon">{icon('shield')}</div><h3>Sicher arbeiten</h3><p>Schutzausrüstung wie Warnweste und Handschuhe stellen wir, ebenso Reinigungsmittel und Streugut.</p></article>
+    <article class="card"><div class="icon">{icon('clock')}</div><h3>Einsätze nach Plan – und nach Wetter</h3><p>Die regulären Einsätze stehen im Einsatzplan per App. Im Winterdienst geht es je nach Wetter kurzfristig los, auch am Wochenende.</p></article>
+    <article class="card"><div class="icon">{icon('check')}</div><h3>Einarbeitung vor Ort</h3><p>Die ersten Einsätze machen wir gemeinsam – Quereinsteiger sind willkommen.</p></article>
     <article class="card"><div class="icon">{icon('euro')}</div><h3>Offen über Geld reden</h3><p>Stundenlohn und Umfang besprechen wir klar und ehrlich im ersten Gespräch.</p></article>
-    <article class="card"><div class="icon">{icon('winter')}</div><h3>Ehrlich gesagt</h3><p>Im Winter heißt es bei Schnee und Glätte früh aufstehen. Dafür ist die Arbeit abwechslungsreich und an der frischen Luft.</p></article>
+    <article class="card"><div class="icon">{icon('winter')}</div><h3>Ehrlich gesagt</h3><p>Im Winter heißt es bei Schnee und Glätte früh morgens raus – wetterabhängig, auch am Wochenende und an Feiertagen. Dafür ist die Arbeit abwechslungsreich und an der frischen Luft.</p></article>
   </div>
 </div></section>
 
@@ -823,7 +834,7 @@ def karriereseite():
   <div class="section-head center"><span class="eyebrow">Bewerbung</span><h2>So einfach bewerben Sie sich</h2></div>
   <div class="steps steps-3">
     <div class="step"><h3>Melden Sie sich</h3><p>Per WhatsApp, E-Mail oder Telefon. Ein Lebenslauf ist kein Muss.</p></div>
-    <div class="step"><h3>Kennenlernen</h3><p>Ein kurzes Gespräch, auf Wunsch mit bezahltem Probearbeiten.</p></div>
+    <div class="step"><h3>Kennenlernen</h3><p>Ein kurzes Gespräch, in dem wir Aufgaben, Arbeitszeiten und Lohn offen besprechen.</p></div>
     <div class="step"><h3>Start</h3><p>Wir klären Vertrag und Anmeldung und legen gemeinsam los.</p></div>
   </div>
   <div class="note">{icon('phone')} WhatsApp und Telefon: {FIRMA['tel']} ({FIRMA['zeiten']}) · E-Mail: <a href="mailto:{FIRMA['mail']}?subject=Bewerbung">{FIRMA['mail']}</a></div>
@@ -831,7 +842,7 @@ def karriereseite():
   <p style="color:var(--muted);font-size:.92rem">Datenschutz: Wenn Sie sich bei uns bewerben, verarbeiten wir Ihre Angaben nur für das Bewerbungsverfahren und löschen sie spätestens sechs Monate nach dessen Abschluss. Mehr dazu in unserer <a href="datenschutz.html#bewerbung">Datenschutzerklärung</a>.</p>
 </div></section>"""
     return page("karriere.html", "Jobs bei Hausmeister Helden in Gütersloh – Minijob & Teilzeit",
-                "Hausmeister Helden sucht Aushilfen (Minijob) und eine/n Hausmeister/in in Teilzeit in Gütersloh. Arbeitskleidung gestellt, bezahlte Einarbeitung, kurzer Weg zum Chef.",
+                "Hausmeister Helden sucht Aushilfen (Minijob) und eine/n Hausmeister/in in Teilzeit in Gütersloh. Winterdienst, Treppenhaus, Außenanlagen – ehrliche Arbeitszeiten, kurzer Weg zum Chef.",
                 body)
 
 
