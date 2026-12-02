@@ -1,3 +1,8 @@
+> **VERALTET (02.12.2026) – nicht mehr verwenden.** Ersetzt durch `marketing/instagram/werbung/2026-12-reichweite/kampagne.md`.
+> Fehler in diesem Entwurf: „Gebäudekontrolle mit Protokoll inklusive“ ist falsch – richtig ist „Sichtkontrolle bei jedem Einsatz inklusive“;
+> die Objektkontrolle mit Fotoprotokoll ist ein eigener Termin (27 € netto). Außerdem „keine Preise“ überholt (Preisliste seit 24.11. freigegeben).
+> Die Grafiken in `werbung/grafiken/anzeigen/` (v. a. B-ansprechpartner-*) enthalten den falschen Satz und dürfen nicht geschaltet werden.
+
 # Instagram-Werbekampagne (Meta-Anzeigen) – Hausmeister Helden
 
 > Entwurf vom 24.11.2026 (`instagram-manager`). **Nichts davon ist live.** Die Kampagne legt der Inhaber selbst im
