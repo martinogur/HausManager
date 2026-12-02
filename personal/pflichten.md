@@ -1,6 +1,6 @@
 # Arbeitgeberpflichten Minijob & Teilzeit – Checkliste
 
-> Stand 25.11.2026 · **Hinweisliste für Inhaber und Steuerberater – keine Rechtsberatung.**
+> Stand 25.11.2026, ergänzt 02.12.2026 (Übergangsbereich 2026, Quelle Minijob-Grenze) · **Hinweisliste für Inhaber und Steuerberater – keine Rechtsberatung.**
 > Jeder Punkt: **mit Steuerberater klären** (bei Vertragsfragen ggf. Fachanwalt/IHK/HWK).
 > Quellen stehen am Ende jedes Abschnitts. Werte ändern sich jährlich – vor Umsetzung prüfen.
 
@@ -35,7 +35,7 @@ Quellen: BG BAU Zuständigkeitsvereinbarung mit der VBG: https://www.bgbau.de/fi
 VBG Auslegungsrichtlinien: https://www.vbg.de/cms/_Resources/Persistent/f/f/9/3/ff9308de666428d689a31ba5296bab0c98553339/Auslegungsrichtlinien.pdf
 
 ## 2. Minijob (gewerblich) – Eckdaten 2026
-- [ ] Verdienstgrenze **603 €/Monat** im Jahresdurchschnitt (ab 01.01.2027: **633 €**)
+- [ ] Verdienstgrenze **603 €/Monat** bzw. 7.236 €/Jahr (Quelle: Deutsche Rentenversicherung 2026, https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/260223-minijob-midijob-verdienstgrenzen-steigen.html); ab 01.01.2027 voraussichtlich **633 €** (14,60 € × 130 ÷ 3, aufgerundet – vor Jahreswechsel bestätigen)
 - [ ] Mindestlohn beachten: 13,90 €/h (2027: 14,60 €/h) bzw. 15,00 €/h Gebäudereinigung → max. ca. 40 h/Monat bei 15 €
 - [ ] Anmeldung bei der **Minijob-Zentrale** (über Lohnabrechnung)
 - [ ] Abgaben Arbeitgeber an die Minijob-Zentrale: insgesamt **höchstens 31,17 %** – 13 % Krankenversicherung (pauschal),
@@ -92,7 +92,7 @@ Mindestlohnaufzeichnungsverordnung: https://www.gesetze-im-internet.de/miloaufzv
 
 ## 6. Teilzeit (sozialversicherungspflichtig)
 - [ ] Anmeldung bei der **Krankenkasse** des Beschäftigten; Lohnsteuer nach ELStAM (Steuer-ID)
-- [ ] Liegt der Lohn knapp über 603 €: **Übergangsbereich (Midijob)** – reduzierte Arbeitnehmerbeiträge, Obergrenze mit Steuerberater prüfen
+- [ ] Liegt der Lohn 2026 zwischen **603,01 € und 2.000 €**: **Übergangsbereich (Midijob)** – reduzierte Arbeitnehmerbeiträge (Quelle: Deutsche Rentenversicherung, s. Abschnitt 2; TK: https://www.tk.de/firmenkunden/service/fachthemen/versicherung-fachthema/mindestlohn-2026-minijobs-und-uebergangsbereich-2203074)
 - [ ] Teilzeit- und Befristungsgesetz: Befristung ohne Sachgrund max. 2 Jahre, nur bei Neueinstellung; Befristung **schriftlich vor Arbeitsbeginn**
 - [ ] Urlaub: gesetzlich mind. 4 Wochen (bei 5-Tage-Woche 20 Tage), anteilig bei weniger Arbeitstagen
 

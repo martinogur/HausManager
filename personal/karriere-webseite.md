@@ -4,6 +4,15 @@
 > (Ablauf CLAUDE.md, Regel 5). Die Stellen-Details kommen aus `personal/stellen/*.md`.
 > Bewerbungsformular folgt mit Portal Phase 4 – bis dahin nur Telefon, WhatsApp, E-Mail.
 > Alle `[OFFEN]`-Stellen müssen vor dem Livegang gefüllt oder entfernt werden.
+>
+> **Hinweis 02.12.2026 (personal-recruiter):** `karriere.html` ist live. Die Anzeigen wurden auf eine Winterfassung
+> umgestellt (Winterdienst zuerst, eigener Abschnitt „Arbeitszeiten – ehrlich gesagt“). Auf der Live-Seite stehen
+> Leistungen, die der Inhaber laut Unterlagen noch nicht ausdrücklich bestätigt hat: „Arbeitskleidung, Werkzeug und
+> Reinigungsmittel bekommen Sie von uns“, „Bezahlte Einarbeitung und bezahltes Probearbeiten“, „Ein kleines,
+> persönliches Team“, „Feste Einsatzzeiten nach Absprache“. Vorschlag für den `webseiten-bauer` nach Entscheidung
+> des Inhabers (Checkliste `personal/entscheidungen-vor-veroeffentlichung.md`, A8/A10): nur Bestätigtes stehen lassen,
+> „Feste Einsatzzeiten“ ersetzen durch „Einsätze nach Plan, im Winter wetterabhängig und früh morgens“. Änderung
+> nur über den üblichen Freigabe-Ablauf (CLAUDE.md Regel 5).
 
 ## Seitenvorschlag
 - URL: `/karriere` (Navigationspunkt „Jobs“ oder „Karriere“)
