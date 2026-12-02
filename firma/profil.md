@@ -54,6 +54,7 @@ Einzige Quelle: `portal/app/vertrieb/preisliste.json`. Herleitung: `akquise/ange
 - Freigabe 2026-11-25: Inhaber – Winterdienst als Bereitstellung + je Einsatz (Standard), Saisonpauschale bleibt Option; Hecke über 1,5 m nach Aufwand
 - Freigabe 2026-12-01: Inhaber – Anfahrt standardmäßig nicht berechnen, nur nach seiner Ansage
 - Freigabe 2026-12-02: Inhaber – Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag; nur Kontrolle ohne weiteren Auftrag 27 € netto pauschal (Betrag unverändert)
+- Freigabe 2026-12-02: Inhaber – zusätzliche Kontrollen (z. B. monatlich) bei laufendem Auftrag ebenfalls kostenlos; Probereinigung: 1 Treppenhaus je Auftraggeber
 - Arbeitsstunde (Kleinreparaturen, Sonderarbeiten): 53,50 €/h, je angefangene 15 Min. 13,50 €, mindestens 30 Min. (27,00 €)
 - Anfahrt: wird standardmäßig nicht berechnet – nur im Einzelfall nach Ansage des Inhabers (interne Sätze in preisliste.json)
 - Treppenhausreinigung: 12,00 € je Treppenhaus und Reinigung + 8,00 € je Etage; Aufzug 4,45 €; 14-täglich +15 % je Reinigung (Beispiel: 1 Treppenhaus, 3 Etagen, wöchentlich ≈ 156 €/Monat)
@@ -69,6 +70,8 @@ Einzige Quelle: `portal/app/vertrieb/preisliste.json`. Herleitung: `akquise/ange
 ## Stärken / Alleinstellung (was macht euch besser?)
 - Reaktion innerhalb 24 h, per Telefon und WhatsApp erreichbar
 - Inhaber persönlich als fester Ansprechpartner, kein Callcenter
+- Zusätzliche Kontrollen bei laufendem Auftrag (z. B. monatlich) ebenfalls kostenlos (Inhaber 02.12.2026)
+- Kennenlern-Angebot: 1 kostenlose Probereinigung (1 Treppenhaus) je Auftraggeber (Inhaber 02.12.2026)
 - Proaktiv: Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive – Mängel melden wir, bevor sie teuer werden
 - Winterdienst: geräumt und gestreut werktags bis 7 Uhr
 - Faire, transparente Preise, Preisrechner auf der Webseite, Erstbesichtigung gratis

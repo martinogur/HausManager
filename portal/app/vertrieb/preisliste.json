@@ -5,7 +5,8 @@
     "2026-11-24: Preisliste vom Inhaber freigegeben (akquise/angebote/preiskalkulation.md)",
     "2026-11-25: Inhaber – Winterdienst als Bereitstellung + je Einsatz (Standard), Saisonpauschale bleibt Option; Hecke über 1,5 m nach Aufwand",
     "2026-12-01: Inhaber – Anfahrt standardmäßig nicht berechnen, nur nach seiner Ansage",
-    "2026-12-02: Inhaber – Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag; nur Kontrolle ohne weiteren Auftrag 27 € netto pauschal (Betrag unverändert)"
+    "2026-12-02: Inhaber – Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag; nur Kontrolle ohne weiteren Auftrag 27 € netto pauschal (Betrag unverändert)",
+    "2026-12-02: Inhaber – zusätzliche Kontrollen (z. B. monatlich) bei laufendem Auftrag ebenfalls kostenlos; Probereinigung: 1 Treppenhaus je Auftraggeber"
   ],
   "anfahrt": {
     "standard_berechnen": false,
@@ -14,7 +15,7 @@
   "kontrolle": {
     "inklusive_bei_auftrag": true,
     "text": "Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen). Nur Kontrolle ohne weiteren Auftrag: Pauschalpreis (preise.kontrolle).",
-    "hinweis": "Entscheidung Inhaber 02.12.2026: Kommt irgendeine andere Leistung zum Auftrag, ist die Gebäudekontrolle inklusive (Portal: kalkulation.kontrolle() setzt sie dann auf 0 €). preise.kontrolle gilt nur, wenn ausschließlich die Kontrolle beauftragt wird. Ersetzt „Sichtkontrolle bei jedem Einsatz inklusive, Objektkontrolle mit Fotoprotokoll als eigener Termin“."
+    "hinweis": "Entscheidung Inhaber 02.12.2026: Kommt irgendeine andere Leistung zum Auftrag, ist die Gebäudekontrolle inklusive (Portal: kalkulation.kontrolle() setzt sie dann auf 0 €). preise.kontrolle gilt nur, wenn ausschließlich die Kontrolle beauftragt wird. Zusätzliche Kontrollen bei laufendem Auftrag (z. B. monatlich) sind ebenfalls kostenlos (Inhaber 02.12.2026). Ersetzt „Sichtkontrolle bei jedem Einsatz inklusive, Objektkontrolle mit Fotoprotokoll als eigener Termin“."
   },
   "preise": {
     "stunde": 5350,
