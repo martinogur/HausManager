@@ -44,7 +44,7 @@
 | 28 | L025 | B | Bauverein Oelde GmbH | 02522 2280 | Sebastian Brauner | Tag 7 | Sie vergeben die Bestandspflege an externe Betriebe, wir möchten als zusätzlicher Partner mit Protokoll und 24-h-Reaktion dazukommen. | | |
 | 29 | L035 | B | HEUTE GmbH, Schloß Holte-Stukenbrock | 05207 956050 | Dennis Fichtner (Geschäftsführer) | Tag 7 | An Ihren Pflege-Standorten müssen die Wege im Winter sicher sein, wir räumen mit Einsatzprotokoll als Nachweis für den Haftungsfall. | | |
 | 30 | L033 | B | EPKE & KOLLEGEN GmbH, Bielefeld-Senne | 0521 95036070 | Tim Oliver Epke (Geschäftsführer) | Tag 7 | Sie prüfen die Hausmeister- und Reinigungsverträge Ihrer Gemeinschaften, wir legen gern ein transparentes Vergleichsangebot daneben. | | |
-| 31 | L032 | B | Hausverwaltung Manss, Gütersloh | 05241 24870 | Burkhard Manss | Tag 7 | Wir sitzen beide in Gütersloh: Treppenhaus, Tonnen und Winterdienst für Ihre Mietwohnungen mit kurzer Anfahrt. | | |
+| 31 | L032 | B | Hausverwaltung Manss, Gütersloh | 05241 24870 | Burkhard Manss | Tag 7 | Wir sitzen beide in Gütersloh: Treppenhaus, Tonnen und Winterdienst für Ihre Mietwohnungen, aus der Nachbarschaft. | | |
 | 32 | L029 | B | Hausverwaltung Nahrmann GmbH, Oelde | 02522 831323 | Karina Nahrmann (Geschäftsführerin) | Tag 7 | Für Ihre Eigentümergemeinschaften in Oelde liefern wir Winterdienst mit Protokoll, das Sie in der Eigentümerversammlung vorlegen können. | | |
 | 33 | L030 | B | Kuhlmann Haus- und Immobilienverwaltung OWL, Halle (Westf.) | 0175 2226838 (Impressum), 05201 878885 (11880, evtl. veraltet) | Marlies Kuhlmann (Inhaberin) | Tag 7 | Von Inhaber zu Inhaberin: fester Ansprechpartner, Protokoll und 24-h-Reaktion für Ihre Objekte in Halle und Umgebung. | | |
 | 34 | L034 | B | Mario Kramer Immobilien GmbH, Bielefeld-Senne | 0521 959660 | Mario Kramer (Geschäftsführer), Durchwahl Verwaltung erfragen | Tag 7 | Über Verl und Schloß Holte sind wir schnell im Bielefelder Süden, mit festem Ansprechpartner für Ihre verwalteten Objekte. | | |
@@ -81,7 +81,7 @@ Hinweise zur Ergänzung: Bei Autohäusern und Hotels **keine Uhrzeit für die R�
 |---|---|---|---|---|---|---|---|---|---|
 | 52 | L052 | A | Lia Pflege GmbH, Gütersloh (rund 10 Häuser/WGs im Kreis + Bielefeld-Ummeln) | 05241 7038550 | Anna Funk (Geschäftsführung) | Tag 7 | Ein Ansprechpartner für Winterdienst, Gartenpflege und Kleinreparaturen an allen Ihren Häusern, gern zuerst mit einem Haus als Pilot. | | |
 | 53 | L053 | A | Haus und Hof – Haselhorst Immoservice, Bielefeld-Gellershagen | 0521 5237283 | Jens Haselhorst (Inhaber) | Tag 7 | Bei rund 150 Objekten sind wir Ihre Augen vor Ort: Sichtkontrolle bei jedem Einsatz, Fotoprotokoll als eigener Termin. Welche Objekte liegen im Bielefelder Süden oder Westen? | | |
-| 54 | L057 | B | AWO OWL – Seniorenzentren Rosenhöhe (Brackwede) + Frieda-Nadig-Haus (Sennestadt) | 0521 4476-0 (Rosenhöhe), 05205 16-0 (Frieda-Nadig-Haus) | Lilija Schwabauer (Einrichtungsleitung Rosenhöhe) | **sofort** (vor dem Brief) | Wer ist bei Ihnen für Winterdienst und Außenanlagen der beiden Häuser zuständig, das Haus selbst oder der Bezirksverband? | | |
+| 54 | L057 | B | AWO OWL – Seniorenzentren Rosenhöhe (Brackwede) + Frieda-Nadig-Haus (Sennestadt) | 0521 4476-0 (Rosenhöhe), 05205 16-0 (Frieda-Nadig-Haus) | Lilija Schwabauer (Einrichtungsleitung Rosenhöhe) | **sofort** (vor dem Brief) | Wer ist bei Ihnen für Winterdienst und Außenanlagen der beiden Häuser zuständig, das Haus selbst oder der Bezirksverband? Zusatzfrage (02.12.): Wer entscheidet das für die AWO-Kitas in Rheda-Wiedenbrück? | | |
 | 55 | L060 | B | ArteCare – Pflegezentrum Harsewinkler Höfe, Harsewinkel | 05247 40440 | Birgit Vogelsang (Einrichtungsleitung) | **sofort** (vor dem Brief) | Wer kümmert sich bei Ihnen um Winterdienst, Müllplatz und Grünflächen, Sie vor Ort oder die ArteCare-Zentrale? | | |
 | 56 | L054 | B | Agopark Verwaltungs- und Betriebsgesellschaft mbH, Bielefeld-Brackwede | 0521 2383650 | Harald Sniehotta (Geschäftsführer) | Tag 7 | Sie versprechen feste Ansprechpartner und kurze Wege, genau so arbeitet unser inhabergeführter Hausmeisterbetrieb. | | |
 | 57 | L055 | B | Jäkel Immobilien e.K., Bielefeld-Senne (+ Büro Halle) | 0521 93846974 | Lars Jäkel (Inhaber) | Tag 7 | Sie überwachen die Vertragspartner Ihrer WEG, wir liefern Einsatzprotokoll und Sichtkontrolle, damit das leicht geht. | | |
@@ -102,6 +102,15 @@ Hinweise zur Ergänzung: Bei Pflege- und Seniorenhäusern zuerst die **Zuständi
 | 65 | L065 | B | StadtBlick Hausverwaltung, Gütersloh | 05241 2338631 | Inhaber/in Böttger (Impressum nennt nur den Nachnamen, Namen und Anrede erfragen) | Tag 7 | Ein Ansprechpartner für Treppenhaus, Winterdienst mit Protokoll und Garten in all Ihren Gemeinschaften rund um Gütersloh, von Inhaber zu Inhaber. | | |
 
 Hinweise zur Ergänzung: Kein „sofort“-Anruf, erst nach Versand des Briefs (Wochenplan: neue Briefe erst nach den offenen Etappen, L063 darf vorgezogen werden). Bei L065 Rietberg nicht zusagen, solange das Einsatzgebiet offen ist. Bei L064 keine Übernahme „ab Tag 1“ zusagen, nur Besichtigung und Angebot. Keine Uhrzeit für die Räumung zusagen.
+
+## Ergänzung 02.12.2026 (L066–L067)
+
+| # | ID | Prio | Firma | Telefon | Ansprechpartner | Wann | Aufhänger (ein Satz) | Ergebnis | E-Mail-Einwilligung |
+|---|---|---|---|---|---|---|---|---|---|
+| 66 | L066 | A | Schenke Delikatessen GmbH & Co. KG (EDEKA Schenke), Gütersloh | 05241 95130 | Reiner Schenke (Brief z. Hd.), Zuständigkeit Außenanlagen/Haustechnik erfragen | Tag 7 | Für Ihren neuen Markt in Spexard übernehmen wir Winterdienst an Eingängen und Wegen mit Protokoll, Müllplatz, Grünflächen und Kleinreparaturen, gern zuerst an einem Markt als Pilot. Sind die Märkte Ihr Eigentum oder gemietet? | | |
+| 67 | L067 | B | Ev. Kirchenkreis Gütersloh – Trägergemeinschaft TfK (Kitaverbund) | 05241 23485-133 | Rena Sokolski (Geschäftsführung TfK) | Tag 7 | Winterdienst an Zugängen mit Einsatzprotokoll, Außengelände und Kleinreparaturen für ein bis zwei Gütersloher Kitas: Wer beauftragt das, die Trägergemeinschaft, die Kirchengemeinden oder das Kreiskirchenamt? | | |
+
+Hinweise zur Ergänzung: Kein „sofort“-Anruf, erst nach Versand des Briefs (L066 darf wegen der Wintersaison vorgezogen werden). **L066: keinen Winterdienst für große Supermarktparkplätze zusagen** (Kapazität und Technik ungeklärt) und keine Uhrzeit (z. B. „vor Ladenöffnung“) zusagen. Bei L067 keine Uhrzeit („ab 7 Uhr“) zusagen und nur die Gütersloher Kitas ansprechen.
 
 ## Heute möglich (ohne vorherigen Brief)
 Reihenfolge: L009 → L010 → L011 → L036 → L017 → L018 (L018 nur, wenn der Inhaber Kooperationen will).

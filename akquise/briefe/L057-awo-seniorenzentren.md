@@ -6,6 +6,7 @@
 | kanal | **Erst Anruf** (Zuständigkeit Außenanlagen/Winterdienst erfragen: Haus vor Ort oder Verband Detmolder Str.), dann Brief an die genannte Person |
 | variante | Seniorenzentren mit Parkgelände: Verkehrssicherung im Winter für Bewohner und Besucher, Gartenpflege, Kleinreparaturen |
 | grund (Leadliste) | Zwei große Seniorenzentren in Brackwede und Sennestadt mit Parkgelände, Teich bzw. See – viel Wege-, Rasen- und Laubfläche, die im Winter für Bewohner und Besucher sicher sein muss |
+| ergänzt 02.12.2026 | Satz zu den AWO-Kitas in Rheda-Wiedenbrück (gleicher Träger AWO Bezirksverband OWL laut Stellenanzeigen, Hinweis lead-finder 02.12.) – nur „nach Absprache“, keine Zusage für bestimmte Kitas. Im Anruf fragen, wer für die Kitas zuständig ist |
 | vor Versand prüfen | Empfänger nach dem Anruf anpassen (ggf. Verbandssitz Detmolder Str. 280, 33605 Bielefeld). Brackwede/Sennestadt im Einsatzgebiet? (Umkreis offen). Variante A = nach Telefonat, B = niemand erreicht (Standard im PDF) |
 
 ---
@@ -35,7 +36,7 @@ Im Winter kommt die Verkehrssicherung dazu: Bewohner mit Rollator, Angehörige, 
 - **Kleinreparaturen:** etwa Außenbeleuchtung, Türen oder Bänke. Die Sichtkontrolle bei jedem Einsatz ist inklusive.
 - **Ein fester Ansprechpartner für beide Häuser:** ich als Inhaber, Reaktion innerhalb von 24 Stunden.
 
-Wenn Sie bereits eigene Haustechnik oder einen Dienstleister haben, ist nach Absprache auch eine Unterstützung in Spitzenzeiten möglich, etwa beim Laub oder bei Schnee.
+Wenn Sie bereits eigene Haustechnik oder einen Dienstleister haben, ist nach Absprache auch eine Unterstützung in Spitzenzeiten möglich, etwa beim Laub oder bei Schnee. Gern unterstütze ich nach Absprache auch die AWO-Kitas in Rheda-Wiedenbrück, die bei uns in der Nähe liegen.
 
 **Mein Vorschlag:** Ich sehe mir die Außenanlagen eines Hauses kostenlos an und schicke Ihnen ein unverbindliches Angebot nach Aufwand.
 
