@@ -1646,3 +1646,37 @@ def _jacke(z, f, t):
 for _n, _fz in (("unterhemd", _unterhemd), ("hose", _hose), ("pulli", _pulli), ("socken", _socken), ("jacke", _jacke)):
     ZEICHNER[_n] = _fz
     ANIMIERT.add(_n)
+
+
+def _auto(z, f, t):
+    """Kleines rundes Auto, das auf der Straße wippt."""
+    farbe = (30, 136, 229, 255) if f is None else f
+    w = abs(math.sin(t * 6)) * 1.5
+    z.poly([(30, 46 - w), (36, 30 - w), (64, 30 - w), (72, 46 - w)], farbe)
+    z.rrect(12, 44 - w, 88, 66 - w, 8, farbe)
+    z.poly([(38, 44 - w), (41, 34 - w), (49, 34 - w), (49, 44 - w)], (200, 230, 255, 255))
+    z.poly([(53, 44 - w), (53, 34 - w), (61, 34 - w), (66, 44 - w)], (200, 230, 255, 255))
+    z.ell(85, 52 - w, 3, 2.5, (255, 235, 59, 255))
+    for x in (30, 70):
+        z.ell(x, 68, 9, 9, (55, 55, 55, 255))
+        z.ell(x, 68, 3.5, 3.5, (200, 200, 200, 255), outline=None)
+
+
+def _flugzeug(z, f, t):
+    """Kleines Propellerflugzeug in Seitenansicht, das durch die Luft schaukelt."""
+    farbe = (229, 57, 53, 255) if f is None else f
+    dy = math.sin(t * 2) * 4
+    z.poly([(64, 50 + dy), (76, 30 + dy), (82, 30 + dy), (80, 52 + dy)], farbe)          # Leitwerk
+    z.ell(48, 54 + dy, 32, 10, farbe)                                                  # Rumpf
+    z.poly([(40, 56 + dy), (58, 56 + dy), (50, 74 + dy), (42, 74 + dy)], (255, 193, 7, 255))  # Flügel
+    z.ell(30, 50 + dy, 6, 4.5, (200, 230, 255, 255))                                   # Cockpit
+    for x in (44, 54, 64):
+        z.ell(x, 51 + dy, 2.4, 2.4, (200, 230, 255, 255))
+    prop = abs(math.sin(t * 20)) * 10 + 2
+    z.ell(15, 54 + dy, 2, prop, (90, 90, 90, 255), outline=None)
+    z.ell(16, 54 + dy, 3, 3, (60, 60, 60, 255))
+
+
+for _n, _fz in (("auto", _auto), ("flugzeug", _flugzeug)):
+    ZEICHNER[_n] = _fz
+    ANIMIERT.add(_n)

@@ -89,7 +89,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Der Winter-Tanz** (Bella): frieren und zittern, Hände reiben, Schneeflocken fangen, Füße stampfen
 - [x] **Wir schmücken den Weihnachtsbaum** (Hopsi): hoch strecken, Kugeln aufhängen, Stern ganz oben, drehen
 - [x] **Der Schneemann schmilzt** (Bruno): groß und stolz stehen, dann langsam zusammensinken
-- [ ] **Die Schlittenfahrt** (Hopsi): hinsetzen, festhalten, in die Kurve lehnen, bremsen, den Berg hinaufstapfen
+- [x] **Die Schlittenfahrt** (Bruno, weil Bella und Hopsi am selben Tag schon singen): hinsetzen, festhalten, in die Kurve lehnen, bremsen, den Berg hinaufstapfen
 - [ ] **Brunos Bärentanz** (Bruno): stampfen, drehen, brummen, Tatzen hoch
 - [ ] **Hopsi hüpft** (Hopsi): auf zwei Beinen, auf einem Bein, Hasensprung, ganz hoch
 - [ ] **Klatsch mit Bella** (Bella): klatschen, stampfen, schnipsen, patschen auf die Knie
@@ -129,7 +129,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was braucht der Schneemann?** (Möhre, Mütze, Schal, Schnee)
 - [x] **Was leuchtet?** (Sonne, Mond, Kerze, Stern)
 - [x] **Was ist rot?** (Erdbeere, Feuerwehr, Herz, Stiefel; Farben)
-- [ ] **Wer brummt da?** (Bär, Biene, Flugzeug, Auto; Geräusch raten – Auto/Flugzeug zeichnen)
+- [x] **Wer brummt da?** (Bär, Biene, Flugzeug, Auto; Geräusch raten – Auto/Flugzeug zeichnen)
 - [ ] **Was brauchen wir zum Backen?** (Mehl, Ei, Schüssel, Ofen)
 - [ ] **Was ist warm, was ist kalt?** (Sonne, Schneemann, Ofen, Schneeflocke)
 - [ ] **Wie viele Äpfel?** (Zählen; Apfel zeichnen)
@@ -182,3 +182,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-12-02 – Was leuchtet? Rate mal mit Bruno Bär (Hinweis-Rätsel) – `shorts/19_was_leuchtet.json`
 - 2026-12-02 – Hopsi zieht sich an – Anziehlied mit Hopsi Hase (Lernlied-Agent) – `songs/23_hopsi_hase_anziehen.json`
 - 2026-12-02 – Was ist rot? Farben lernen mit Bella Biene – `shorts/20_was_ist_rot.json`
+- 2026-12-02 – Die Schlittenfahrt – Bewegungslied mit Bruno Bär (Mitmach-Agent) – `songs/24_bruno_baer_schlittenfahrt.json`
+- 2026-12-02 – Wer brummt da? Geräusche raten mit Hopsi Hase (Geräusch-Rätsel) – `shorts/21_wer_brummt_da.json`

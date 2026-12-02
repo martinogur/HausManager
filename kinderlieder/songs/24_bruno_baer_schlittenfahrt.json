@@ -1,0 +1,65 @@
+{
+  "titel": "Die Schlittenfahrt – Bewegungslied zum Mitmachen mit Bruno Bär",
+  "kurztitel": "Die Schlittenfahrt",
+  "figur": {"typ": "baer", "name": "Bruno"},
+  "melodie": "A",
+  "tempo": 116,
+  "tonart": "C",
+  "instrument": "glockenspiel",
+  "begleitung": "gitarre",
+  "akzent": "#d84315",
+  "winter": true,
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "schlitten", "zeilen": [
+      {"text": "Wusch, wusch, wusch, den Berg hinab,", "effekt": "wusch"},
+      "der Schlitten saust im schnellen Trab!",
+      "Halt dich fest und lach dabei,",
+      {"text": "Schlitten fahrn, juchhe, juchhei!", "effekt": "klingel"}
+    ]},
+    "hinsetzen": {"art": "strophe", "farbe": "#1e88e5", "wort": "HINSETZEN", "zeilen": [
+      {"text": "Setz dich auf den Schlitten hin,", "bild": "schlitten"},
+      {"text": "Beine rein – ich bin schon drin!", "bild": "stiefel", "effekt": "plopp"},
+      {"text": "Hände fest am Schlitten dran,", "bild": "haende"},
+      {"text": "eins, zwei, drei – und los geht's dann!", "zahlen": true, "zaehlobjekt": "schlitten"}
+    ]},
+    "kurve": {"art": "strophe", "farbe": "#43a047", "wort": "IN DIE KURVE", "zeilen": [
+      {"text": "Lehn dich links, die Kurve kommt,", "bild": "schlitten", "effekt": "wusch"},
+      {"text": "lehn dich rechts – das klappt ja prompt!", "bild": "schlitten", "effekt": "wusch"},
+      {"text": "Links und rechts und links herum,", "bild": "schneeflocke"},
+      {"text": "wackel, wackel, bumm, bumm, bumm!", "bild": "schlitten", "effekt": "boing"}
+    ]},
+    "bremsen": {"art": "strophe", "farbe": "#8e24aa", "wort": "BREMSEN", "zeilen": [
+      {"text": "Füße raus und bremsen jetzt,", "bild": "stiefel", "effekt": "schrubb"},
+      {"text": "stopp! – ganz sanft im Schnee gesetzt.", "bild": "schneeflocke"},
+      {"text": "Plumps, wir purzeln in den Schnee,", "bild": "schneemann", "effekt": "platsch"},
+      {"text": "Schnee im Fell – oh je, oh je!", "bild": "schneeflocke", "effekt": "glitzer"}
+    ]},
+    "stapfen": {"art": "strophe", "farbe": "#6d4c41", "wort": "HINAUFSTAPFEN", "zeilen": [
+      {"text": "Schlitten ziehn den Berg hinauf,", "bild": "schlitten"},
+      {"text": "stapf, stapf, stapf – wir geben nicht auf!", "bild": "stiefel", "effekt": "tick"},
+      {"text": "Oben angekommen, puh,", "bild": "schneemann"},
+      {"text": "nochmal fahrn – komm, mach mit, du!", "bild": "schlitten", "effekt": "tada"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Bruno Bär! Schau mal, mein Schlitten! Heute fahren wir Schlitten. Setz dich hin und mach mit!"},
+    "refrain",
+    {"sprich": "Zuerst setzen wir uns auf den Schlitten. Und gut festhalten!"},
+    "hinsetzen",
+    "refrain",
+    {"sprich": "Achtung, eine Kurve! Lehn dich nach links und nach rechts!"},
+    "kurve",
+    "refrain",
+    {"sprich": "Jetzt bremsen wir! Füße raus! Und dann … plumps!"},
+    "bremsen",
+    {"sprich": "Und jetzt ziehen wir den Schlitten wieder den Berg hinauf. Stapf mit!"},
+    "stapfen",
+    "refrain"
+  ],
+  "tschuess": "Hinsetzen, festhalten, Kurve fahren, bremsen und hinaufstapfen. Das war toll! Brumm, brumm, tschüss!",
+  "vorschau_bilder": ["schlitten", "stiefel", "schneeflocke"],
+  "beschreibung": "Bruno Bär fährt Schlitten – und alle machen mit: hinsetzen und festhalten, in die Kurve lehnen, mit den Füßen bremsen, in den Schnee purzeln und den Berg wieder hinaufstapfen. Ein fröhliches Winter-Bewegungslied für Kita und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Bewegungslied Kinder", "Winterlied Kinder", "Schlitten fahren Lied", "Mitmachlied Kinder", "Bewegungslieder Kita"],
+  "tags": ["Kinderlied", "Bewegungslied", "Mitmachlied", "Schlitten", "Winter", "Bär"]
+}
