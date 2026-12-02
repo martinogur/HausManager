@@ -14,7 +14,7 @@ Angebote, Rechnungen, Posts), braucht eine Freigabe durch den Geschäftsführer.
 | Portal-Fundament (Login, 2FA, Rollen, Audit, Datenmodell, Betrieb, Backups) | ✅ fertig, getestet |
 | Datenbank-Erweiterung „Betriebssystem“ (Akquise, Agenten, Freigaben, Ereignisse, Automatisierungen, Redaktionskalender) | ✅ fertig, 58 DB-Tests |
 | 13 KI-Agenten mit Laufzeit, Budget, Grenzen, Eskalation | ✅ fertig, regelbasiert lauffähig, KI nach API-Schlüssel |
-| 18 Automatisierungen (Ereignisse + Zeitpläne) | ✅ fertig |
+| 19 Automatisierungen (Ereignisse + Zeitpläne, inkl. Löschfristen) | ✅ fertig |
 | Steuerungsoberfläche (15 Bereiche + Freigaben, mobil) | ✅ fertig |
 | Integrationen IONOS, HubSpot, Lexware, Make | ✅ Code fertig und getestet, **Zugangsdaten fehlen** |
 | Produktivbetrieb (Hetzner-Server) | ⏳ wartet auf Freigabe der Kosten |

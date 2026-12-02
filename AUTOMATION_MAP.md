@@ -26,6 +26,7 @@ Jede Automatisierung ist **nachvollziehbar** (`automatisierungs_laeufe`, `agente
 
 | Zeitplan | Automatisierung | Agent / Aktion | Ergebnis |
 |---|---|---|---|
+| täglich 03:30 | `loeschfristen` | Bewerbungen nach Ablauf der 6-Monats-Frist vollständig löschen (inkl. Unterlagen, E-Mails, Spuren in Freigaben/Protokollen/Audit-Log); laufende Verfahren und Zusagen nur als Hinweis. Probelauf: `manage.py loeschfristen --trocken` | gelöscht / Hinweis in Freigaben |
 | alle 3 min | `email_abruf` | IONOS IMAP (letzte 7 Tage, ungelesen bleibt ungelesen) | neue E-Mails → Ereignis 1 |
 | alle 3 min | `email_versand` | IONOS SMTP, **nur freigegebene** Mails | gesendet / Fehlerstatus |
 | täglich 06:00 | `zahlungsstatus` | Lexware-Status übernehmen (max. 2 Anfragen/s) | bezahlt/offen/storniert |

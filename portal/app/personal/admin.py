@@ -89,6 +89,18 @@ class BewerbungAdmin(admin.ModelAdmin):
     readonly_fields = ("bewerbungsnummer", "eingegangen_am", "loeschen_ab", "geaendert_am", "ki_zusammenfassung")
     date_hierarchy = "eingegangen_am"
 
+    # Löschen im Admin = vollständige Löschung (DSGVO): Unterlagen, E-Mails und Spuren in Protokollen mit.
+    def delete_model(self, request, obj):
+        from .loeschung import bewerbung_loeschen
+
+        bewerbung_loeschen(obj.pk)
+
+    def delete_queryset(self, request, queryset):
+        from .loeschung import bewerbung_loeschen
+
+        for pk in list(queryset.values_list("pk", flat=True)):
+            bewerbung_loeschen(pk)
+
 
 @admin.register(Arbeitszeit)
 class ArbeitszeitAdmin(admin.ModelAdmin):

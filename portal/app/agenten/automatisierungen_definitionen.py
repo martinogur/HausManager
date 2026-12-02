@@ -164,3 +164,12 @@ def _zahlungsstatus(_, fenster):
     from integrationen import lexware
 
     return lexware.status_abgleichen()
+
+
+@automatisierung("loeschfristen", "Löschfristen → Bewerbungen löschen (DSGVO)",
+                 "Löscht Bewerbungen nach Ablauf der 6-Monats-Frist vollständig; laufende Verfahren/Zusagen nur als Hinweis.",
+                 "zeitplan:taeglich 03:30")
+def _loeschfristen(_, fenster):
+    from personal import loeschung
+
+    return loeschung.loeschfristen_anwenden()
