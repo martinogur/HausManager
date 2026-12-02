@@ -1,0 +1,66 @@
+{
+  "_hinweis": "Grafik-Spec zur Stellenanzeige personal/stellen/allrounder-aushilfe-teilzeit-vollzeit.md. Rendern: python3 marketing/instagram/grafik.py personal/stellen/allrounder.json -> personal/stellen/grafiken/allrounder/. ENTWURF – erst nach Freigabe durch den Inhaber posten.",
+  "posts": [
+    {
+      "id": "karussell-allrounder",
+      "format": "karussell",
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Job in Gütersloh & Umgebung",
+          "titel": "*Allrounder* gesucht (m/w/d)",
+          "text": "Für unseren Hausmeisterservice – als Aushilfe (Minijob), in Teilzeit oder Vollzeit.",
+          "schrift": 118
+        },
+        {
+          "art": "liste",
+          "titel": "Deine *Aufgaben*",
+          "punkte": [
+            "Winterdienst: räumen und streuen",
+            "Treppenhäuser reinigen",
+            "Garten und Außenanlagen pflegen",
+            "Mülltonnen raus und rein",
+            "Kleinreparaturen und Kontrollen mit Fotoprotokoll"
+          ]
+        },
+        {
+          "art": "punkt",
+          "titel": "*Ehrlich* gesagt",
+          "text": "Im Winter geht es bei Schnee und Glätte früh morgens los: Werktags müssen die Wege bis 7 Uhr frei sein. Je nach Wetter auch am Wochenende oder an Feiertagen."
+        },
+        {
+          "art": "liste",
+          "titel": "Das *bieten* wir",
+          "punkte": [
+            "15–16 € pro Stunde, je nach Erfahrung",
+            "Stunden nach Absprache – Minijob, Teilzeit oder Vollzeit",
+            "Einarbeitung durch den Inhaber",
+            "Schutzausrüstung stellen wir",
+            "Bezahlter Urlaub, Lohn auch bei Krankheit"
+          ]
+        },
+        {
+          "art": "titel",
+          "kicker": "Bewerben per WhatsApp",
+          "titel": "05241 *3389748*",
+          "schrift": 150,
+          "text": "Kein Anschreiben nötig – eine kurze Nachricht reicht. Unterlagen bitte per E‑Mail an info@haus-meister-helden.de"
+        }
+      ]
+    },
+    {
+      "id": "story-allrounder",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Job in Gütersloh",
+          "titel": "*Allrounder* gesucht (m/w/d)",
+          "text": "Minijob, Teilzeit oder Vollzeit · 15⁠–⁠16 € pro Stunde je nach Erfahrung · im Winter auch früh morgens. Meld dich per WhatsApp: 05241 3389748",
+          "schrift": 128
+        }
+      ]
+    }
+  ]
+}

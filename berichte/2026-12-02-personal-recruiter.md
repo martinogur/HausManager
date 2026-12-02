@@ -74,3 +74,45 @@ Nichts veröffentlicht, nichts verschickt, nichts committet, keine Personalentsc
 - Jobcenter Kreis Gütersloh, Arbeitgeberleistungen: https://kreis-guetersloh.de/themen/jobcenter/arbeitgeberinnen-arbeitgeber-arbeitsmarktdienstleister/foerdermoeglichkeiten/flyer-arbeitgeberleistungen.pdf
 - Betterteam zu meinestadt.de: https://www.betterteam.com/de/meinestadt-de
 - GebäudeArbbV (Fassungen): https://www.buzer.de/GebaeudeArbbV.htm
+
+---
+
+## Abschnitt Allrounder (Auftrag des Inhabers 02.12.2026, Nachtrag)
+
+Auftrag: „Stellenanzeige für Mitarbeiter – Aushilfe / Teilzeit / Vollzeit – Allrounder“.
+Nichts veröffentlicht, nichts committet, keine Personalentscheidung getroffen.
+
+### Was gemacht wurde
+- **Neue Anzeige** `personal/stellen/allrounder-aushilfe-teilzeit-vollzeit.md`: „Allrounder (m/w/d) für Hausmeisterservice – Aushilfe (Minijob),
+  Teilzeit oder Vollzeit“ in drei Varianten:
+  - (a) Langfassung für die BA-Jobbörse, Indeed und die Karriereseite (Sie-Form, wie die bisherigen Anzeigen)
+  - (b) Caption für Facebook und Instagram (du-Form, 543 Zeichen inkl. lokaler Hashtags)
+  - (c) Aushangtext mit Abreißstreifen
+- Es stehen nur bestätigte Angaben drin:
+  - 15–16 €/h je nach Erfahrung
+  - Winterdienst werktags bis 7 Uhr, deshalb früher Arbeitsbeginn; je nach Wetter auch am Wochenende oder an Feiertagen
+  - Einarbeitung durch den Inhaber, Schutzausrüstung, gesetzlicher Urlaub und Lohnfortzahlung
+  - Stunden „nach Absprache, je nach Modell“
+  - Führerschein nur „von Vorteil“
+  - Minijob-Hinweis: 603 €/Monat 2026, das sind bei 15 €/h ca. 40 Std./Monat; ab 2027 neue Grenze
+  - Bewerbung per WhatsApp, Telefon oder E-Mail ohne Anschreiben; Unterlagen nur per E-Mail; Datenschutzhinweis mit Link `datenschutz.html#bewerbung`
+- Keine erfundenen Benefits. Kleidung, Fahrzeug, Diensthandy, Zuschläge, Startdatum und Uhrzeit des Winterdienst-Beginns stehen bewusst nicht in der Anzeige.
+  AGG-Check in der Datei.
+- **Grafiken** (Spec `personal/stellen/allrounder.json`, gerendert mit `marketing/instagram/grafik.py`):
+  - Karussell 4:5 mit 5 Folien: `personal/stellen/grafiken/allrounder/karussell-allrounder/`
+  - Story 9:16: `personal/stellen/grafiken/allrounder/story-allrounder/folie-01.png`
+  - Übersicht: `personal/stellen/grafiken/allrounder/uebersicht.jpg`
+  - Lesbarkeit habe ich mir angesehen. Zwei unschöne Umbrüche („E-/Mail“, „15–/16 €“) sind behoben.
+- **Aushang** A4 mit 10 Abreißstreifen (Telefon/WhatsApp): `personal/stellen/aushang-allrounder.pdf`, Skript `personal/stellen/aushang_pdf.py`
+  (Playwright HTML→PDF wie `akquise/brief_pdf.py`). Heller Druck spart Tinte. Ein Überlauf-Check ist eingebaut, das Ergebnis habe ich auch selbst angesehen.
+
+### Was Freigabe braucht
+- Anzeige (a), (b), (c), Karussell, Story und Aushang. Aushänge nur mit Erlaubnis des jeweiligen Marktes; Facebook-Gruppen nur, wo Stellenangebote erlaubt sind.
+
+### Offene Entscheidungen (Allrounder)
+1. Winterdienst: Uhrzeit des Einsatzbeginns, Ankündigung, Zuschläge oder Freizeitausgleich für Wochenende und Feiertage, Pflicht für Aushilfen ja/nein
+2. Mobilität: Firmenfahrzeug? Führerschein nur „von Vorteil“? Wie kommen Leute ohne Auto früh morgens zu den Objekten?
+3. Rahmen je Modell: Anzahl Stellen, Start, Befristung/Probezeit, Urlaubstage, Arbeitskleidung über Schutzausrüstung hinaus
+4. Ersetzt die Allrounder-Anzeige die beiden bisherigen Anzeigen oder läuft sie parallel? Steuerberater: Gebäudereinigung ja/nein, also Lohnuntergrenze 2027 (Branchenmindestlohn ab 2027 nicht belegt) und Minijob-Grenze 2027 (voraussichtlich 633 €)
+
+Hinweis: WhatsApp als Bewerbungsweg steht im Auftrag. Damit ist Checklistenpunkt A12 aus meiner Sicht beantwortet (nur Kontakt, Unterlagen per E-Mail).
