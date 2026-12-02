@@ -63,7 +63,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Hopsi zieht sich an**: Unterhemd, Hose, Pulli, Socken, Schuhe, Jacke, Mütze, in der richtigen Reihenfolge
 - [ ] **Bruno hält Winterschlaf**: warum Bären im Winter schlafen, Höhle, Schnee draußen, im Frühling aufwachen (Januar)
 - [ ] **Hallo, neues Jahr!** (alle drei, um den 30. Dezember): Uhr, zählen von 5 bis 1, Wünsche fürs neue Jahr (ohne Feuerwerk)
-- [ ] **Bella räumt auf**: Aufräumlied, Spielzeug in die Kiste, Bücher ins Regal, Teddy aufs Bett
+- [x] **Bella räumt auf**: Aufräumlied, Spielzeug in die Kiste, Bücher ins Regal, Teddy aufs Bett
 - [ ] **Brunos Wetterlied**: Sonne, Regen, Wind, Schnee, Gewitter, und was man dann anzieht
 - [ ] **Hopsis Gefühle**: fröhlich, traurig, wütend, müde, erschrocken, und was dann hilft
 - [ ] **Das Ampel-Lied mit Bella**: Rot = stehen, Gelb = warten, Grün = gehen (Verkehrssicherheit)
@@ -130,7 +130,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was leuchtet?** (Sonne, Mond, Kerze, Stern)
 - [x] **Was ist rot?** (Erdbeere, Feuerwehr, Herz, Stiefel; Farben)
 - [x] **Wer brummt da?** (Bär, Biene, Flugzeug, Auto; Geräusch raten – Auto/Flugzeug zeichnen)
-- [ ] **Was brauchen wir zum Backen?** (Mehl, Ei, Schüssel, Ofen)
+- [x] **Was brauchen wir zum Backen?** (Mehl, Ei, Schüssel, Ofen)
 - [ ] **Was ist warm, was ist kalt?** (Sonne, Schneemann, Ofen, Schneeflocke)
 - [ ] **Wie viele Äpfel?** (Zählen; Apfel zeichnen)
 - [ ] **Was ist rund?** (Ball, Sonne, Kreis, Pizza)
@@ -184,3 +184,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-12-02 – Was ist rot? Farben lernen mit Bella Biene – `shorts/20_was_ist_rot.json`
 - 2026-12-02 – Die Schlittenfahrt – Bewegungslied mit Bruno Bär (Mitmach-Agent) – `songs/24_bruno_baer_schlittenfahrt.json`
 - 2026-12-02 – Wer brummt da? Geräusche raten mit Hopsi Hase (Geräusch-Rätsel) – `shorts/21_wer_brummt_da.json`
+- 2026-12-02 – Bella räumt auf – Aufräumlied mit Bella Biene (Zusatzlauf 11 Uhr) – `songs/25_bella_biene_aufraeumen.json`
+- 2026-12-02 – Was brauchen wir zum Backen? Rate mal mit Bruno Bär (Schattenbild) – `shorts/22_was_brauchen_wir_zum_backen.json`

@@ -1,0 +1,22 @@
+{
+  "titel": "Was brauchen wir zum Backen? Rate mal mit Bruno Bär 🐻 Ratespiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "WAS IST DAS?",
+  "akzent": "#bf6d2a",
+  "palette": 1,
+  "tempo": 112,
+  "tonart": "A",
+  "instrument": "xylophon",
+  "start": "Bruno will Plätzchen backen! Was braucht er dafür? Rate mal!",
+  "fragen": ["Und was brauchen wir noch?", "Was ist das hier?", "Und zum Schluss?"],
+  "dinge": [
+    {"bild": "mehl", "wort": "MEHL", "antwort": "Mehl! Ganz weiß und weich!", "farbe": "#8d6e63"},
+    {"bild": "ei", "wort": "EI", "antwort": "Ein Ei! Vorsicht, nicht fallen lassen!", "farbe": "#fbc02d"},
+    {"bild": "schuessel", "wort": "SCHÜSSEL", "antwort": "Die Schüssel! Zum Rühren, rühr, rühr!", "farbe": "#1e88e5"},
+    {"bild": "ofen", "wort": "OFEN", "antwort": "Der Ofen! Da werden die Plätzchen gebacken!", "farbe": "#e53935"}
+  ],
+  "ende": "Mmh, lecker! Backst du auch Plätzchen?",
+  "beschreibung": "Mehl, Ei, Schüssel oder Ofen? Rate mit Bruno Bär, was wir zum Plätzchenbacken brauchen! 3, 2, 1 – und los! Ein Advents-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Ratespiel Kinder", "Plätzchen backen Kinder", "Rate mal Kinder", "Kinder Quiz Advent"],
+  "tags": ["Ratespiel für Kinder", "Backen", "Advent", "Kinder Quiz", "Liederwiese"]
+}
