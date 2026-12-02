@@ -1,14 +1,20 @@
 {
   "_hinweis": "EINZIGE Quelle aller Preise (netto, Cent). Änderungen nur nach Freigabe des Inhabers, danach: python3 werkzeuge/preise.py --schreiben (Profil, Webseite) und --pruefen. Siehe .claude/agents/preis-waechter.md",
-  "stand": "2026-12-01",
+  "stand": "2026-12-02",
   "freigaben": [
     "2026-11-24: Preisliste vom Inhaber freigegeben (akquise/angebote/preiskalkulation.md)",
     "2026-11-25: Inhaber – Winterdienst als Bereitstellung + je Einsatz (Standard), Saisonpauschale bleibt Option; Hecke über 1,5 m nach Aufwand",
-    "2026-12-01: Inhaber – Anfahrt standardmäßig nicht berechnen, nur nach seiner Ansage"
+    "2026-12-01: Inhaber – Anfahrt standardmäßig nicht berechnen, nur nach seiner Ansage",
+    "2026-12-02: Inhaber – Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag; nur Kontrolle ohne weiteren Auftrag 27 € netto pauschal (Betrag unverändert)"
   ],
   "anfahrt": {
     "standard_berechnen": false,
     "hinweis": "Entscheidung Inhaber 01.12.2026: Anfahrt wird standardmäßig nicht berechnet und in Kundentexten nicht genannt. anfahrt_zone1/anfahrt_zone2 sind nur interne Sätze für den Einzelfall nach Ansage des Inhabers (Portal: kalkulation.einzelauftrag(anfahrt_berechnen=True))."
+  },
+  "kontrolle": {
+    "inklusive_bei_auftrag": true,
+    "text": "Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen). Nur Kontrolle ohne weiteren Auftrag: Pauschalpreis (preise.kontrolle).",
+    "hinweis": "Entscheidung Inhaber 02.12.2026: Kommt irgendeine andere Leistung zum Auftrag, ist die Gebäudekontrolle inklusive (Portal: kalkulation.kontrolle() setzt sie dann auf 0 €). preise.kontrolle gilt nur, wenn ausschließlich die Kontrolle beauftragt wird. Ersetzt „Sichtkontrolle bei jedem Einsatz inklusive, Objektkontrolle mit Fotoprotokoll als eigener Termin“."
   },
   "preise": {
     "stunde": 5350,
@@ -57,12 +63,17 @@
     "(14,50|36,50|17,26|43,44) ?€[^.\\n|]{0,15}Anfahrt",
     "Anfahrtszone",
     "Anfahrt nach Entfernung",
-    "günstige Anfahrt"
+    "günstige Anfahrt",
+    "Sichtkontrolle[^.\\n|]{0,40}(inklusive|inkl\\.|bei jedem|dabei|ohne Befund)",
+    "(bei jedem Einsatz|inklusive|mit einer)[^.\\n|]{0,40}Sichtkontrolle",
+    "[Kk]ontroll(e|termin)[^.\\n|]{0,40}(als |\\()?eigener Termin",
+    "[Kk]ontrolle[^.\\n|]{0,60}27(,00)? ?€ (je Begehung|je Kontrolltermin)"
   ],
   "veraltet_ausnahmen": [
     "portal/app/vertrieb/preisliste.json",
     "akquise/angebote/preiskalkulation.md",
     "akquise/angebote/preiskalkulation_erzeugen.py",
-    "akquise/angebote/preisrechner.md"
+    "akquise/angebote/preisrechner.md",
+    "akquise/einladungen/E001-fedder-zuenkler.md"
   ]
 }

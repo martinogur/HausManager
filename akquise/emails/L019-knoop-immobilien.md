@@ -21,7 +21,7 @@ vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informa
 
 Wie besprochen, kurz das Wichtigste für Ihre Objekte in [Ort]:
 - Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service, Kleinreparaturen
-- Gebäudekontrolle mit Protokoll bei jedem Einsatz, kostenlos, damit Sie auch aus der Ferne wissen, was vor Ort los ist
+- Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive, damit Sie auch aus der Ferne wissen, was vor Ort los ist
 - ein fester Ansprechpartner (ich), Reaktion innerhalb von 24 Stunden
 - Richtpreise und Preisrechner: www.haus-meister-helden.de
 

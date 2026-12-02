@@ -31,7 +31,7 @@ Genau so arbeitet Hausmeister Helden aus Gütersloh:
 - **Ein fester Ansprechpartner:** ich als Inhaber. Reaktion innerhalb von 24 Stunden per Telefon und WhatsApp.
 - **Winterdienst mit Einsatzprotokoll:** Bei Rückfragen oder Haftungsfragen haben Sie den Nachweis in der Hand.
 - **Aus einer Hand:** Treppenhausreinigung, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen.
-- **Gebäudekontrolle bei jedem Einsatz inklusive:** Auffälligkeiten melde ich Ihnen, bevor Mieter anrufen.
+- **Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive:** Auffälligkeiten melde ich Ihnen, bevor Mieter anrufen.
 
 **Mein Vorschlag:** Nennen Sie mir ein Objekt, bei dem Sie einen weiteren Partner brauchen oder vergleichen möchten. Ich sehe es mir kostenlos an und schicke Ihnen ein unverbindliches Angebot mit transparenten Preisen nach Aufwand.
 

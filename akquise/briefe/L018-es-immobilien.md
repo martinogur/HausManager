@@ -31,7 +31,7 @@ Jeder Hausmeisterservice kennt die Tage, an denen es eng wird: der erste Schnee 
 
 - **Winterdienst, Gartenarbeit, Treppenhausreinigung und Mülltonnen-Service** für einzelne Anlagen, wenn Ihr Team ausgelastet ist.
 - **Ein fester Ansprechpartner:** ich als Inhaber, per Telefon und WhatsApp. Reaktion innerhalb von 24 Stunden.
-- **Gebäudekontrolle mit Protokoll** bei jedem Einsatz, damit Sie wissen, was in Ihren Anlagen erledigt wurde.
+- **Gebäudekontrolle mit Fotoprotokoll** bei jedem Auftrag inklusive, damit Sie wissen, was in Ihren Anlagen erledigt wurde.
 
 **Mein Vorschlag:** Lassen Sie uns 20 Minuten persönlich sprechen. Wir klären, in welchen Fällen ich einspringen kann und wie wir das einfach abwickeln.
 

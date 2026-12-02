@@ -30,7 +30,7 @@ Hausmeister Helden sitzt ebenfalls in Gütersloh, die Wege nach Avenwedde sind k
 
 - **Winterdienst** für Wege, Zugänge und die Tiefgaragen-Zufahrt, mit Einsatzprotokoll als Nachweis.
 - **Treppenhausreinigung, Mülltonnen-Service und Pflege der neuen Außenanlagen** aus einer Hand.
-- **Gebäudekontrolle bei jedem Einsatz inklusive:** Mängel in der Gewährleistungszeit fallen früh auf und werden Ihnen gemeldet.
+- **Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive:** Mängel in der Gewährleistungszeit fallen früh auf und werden Ihnen gemeldet.
 - **Wir wachsen mit jedem Bauabschnitt mit**, mit mir als festem Ansprechpartner und Reaktion innerhalb von 24 Stunden.
 
 **Mein Vorschlag:** Lassen Sie uns früh sprechen, damit zur Übergabe alles steht. Ich komme gern auf die Baustelle oder in Ihr Büro, sehe mir die Außenanlagen kostenlos an und erstelle Ihnen ein unverbindliches Angebot je Bauabschnitt.

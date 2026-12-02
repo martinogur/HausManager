@@ -10,10 +10,10 @@
      "art": "anzeige",
      "kicker": "Winterdienst Gütersloh",
      "titel": "Bis *7 Uhr* geräumt?",
-     "text": "Für Vermieter und Hausverwaltungen: Wir räumen und streuen Gehwege und Zugänge.",
+     "text": "Für Vermieter und Hausverwaltungen: Wir räumen und streuen Gehwege und Zugänge – werktags bis 7 Uhr.",
      "punkte": [
       "Einsatzprotokoll bei jedem Einsatz",
-      "Sichtkontrolle bei jedem Einsatz inklusive",
+      "Gebäudekontrolle mit Fotoprotokoll inkl.",
       "Besichtigung kostenlos"
      ],
      "button": "Jetzt Nachricht senden"
@@ -29,10 +29,10 @@
      "art": "anzeige",
      "kicker": "Winterdienst Gütersloh",
      "titel": "Bis *7 Uhr* geräumt?",
-     "text": "Für Vermieter und Hausverwaltungen: Wir räumen und streuen Gehwege und Zugänge.",
+     "text": "Für Vermieter und Hausverwaltungen: Wir räumen und streuen Gehwege und Zugänge – werktags bis 7 Uhr.",
      "punkte": [
       "Einsatzprotokoll bei jedem Einsatz",
-      "Sichtkontrolle bei jedem Einsatz inklusive",
+      "Gebäudekontrolle mit Fotoprotokoll inkl.",
       "Besichtigung kostenlos"
      ],
      "button": "Jetzt Nachricht senden"
@@ -55,7 +55,7 @@
      "art": "liste",
      "titel": "Das übernehmen *wir*",
      "punkte": [
-      "Gehwege und Hauszugänge",
+      "Gehwege und Hauszugänge, werktags bis 7 Uhr",
       "Wege zu den Mülltonnen",
       "Einsatzprotokoll bei jedem Einsatz"
      ]
@@ -83,12 +83,12 @@
    "folien": [
     {
      "art": "anzeige",
-     "kicker": "Für Hausverwaltungen & WEG",
+     "kicker": "Für Hausverwaltungen, WEGs & private Vermieter",
      "titel": "Probereinigung *kostenlos*",
      "schrift": 102,
      "text": "Lerne uns an einem Treppenhaus aus deinem Bestand kennen.",
      "punkte": [
-      "1 Treppenhaus je Verwaltung",
+      "1 Treppenhaus je Auftraggeber",
       "Anfrage bis 31.01.2027",
       "Gütersloh + ca. 25 km"
      ],
@@ -103,12 +103,12 @@
    "folien": [
     {
      "art": "anzeige",
-     "kicker": "Für Hausverwaltungen & WEG",
+     "kicker": "Für Hausverwaltungen, WEGs & private Vermieter",
      "titel": "Probereinigung *kostenlos*",
      "schrift": 112,
      "text": "Lerne uns an einem Treppenhaus aus deinem Bestand kennen.",
      "punkte": [
-      "1 Treppenhaus je Verwaltung",
+      "1 Treppenhaus je Auftraggeber",
       "Anfrage bis 31.01.2027",
       "Gütersloh + ca. 25 km"
      ],
@@ -124,7 +124,7 @@
    "folien": [
     {
      "art": "titel",
-     "kicker": "Für Hausverwaltungen & WEG",
+     "kicker": "Für Hausverwaltungen, WEGs & private Vermieter",
      "titel": "Erst *testen*, dann entscheiden",
      "text": "Kostenlose Probereinigung eines Treppenhauses"
     },
@@ -142,7 +142,7 @@
      "art": "liste",
      "titel": "Die *Bedingungen*",
      "punkte": [
-      "1 Treppenhaus je Verwaltung",
+      "1 Treppenhaus je Auftraggeber",
       "Anfrage bis 31.01.2027",
       "Gütersloh + ca. 25 km"
      ]
@@ -228,7 +228,7 @@
     {
      "art": "cta",
      "titel": "Dein *Angebot*",
-     "text": "Besichtigung kostenlos. Sichtkontrolle bei jedem Einsatz inklusive."
+     "text": "Besichtigung kostenlos. Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive."
     }
    ]
   }

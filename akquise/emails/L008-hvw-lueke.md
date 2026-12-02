@@ -21,7 +21,7 @@ vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informa
 Wie besprochen, übernimmt Hausmeister Helden in Verl die Aufgaben, für die Sie externe Dienstleister einsetzen, und zwar aus einer Hand:
 - Reinigung, Grünschnitt und Kleinreparaturen, dazu Winterdienst und Mülltonnen-Service
 - ein fester Ansprechpartner (ich), Reaktion innerhalb von 24 Stunden
-- Gebäudekontrolle mit Protokoll bei jedem Einsatz, kostenlos
+- Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive
 - Richtpreise und Preisrechner: www.haus-meister-helden.de
 
 [Wenn Termin vereinbart:] Die Besichtigung am [Datum, Uhrzeit] am Objekt [Adresse] habe ich notiert.

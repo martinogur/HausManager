@@ -28,7 +28,7 @@ auf Ihrer Webseite können Mieter und Eigentümer Schäden online melden, und es
 
 Ich schreibe Ihnen von Inhaber zu Inhaberinnen. Hausmeister Helden kommt aus Gütersloh und ist in Rheda-Wiedenbrück im Einsatz:
 
-- **Gebäudekontrolle mit Protokoll:** bei jedem Einsatz kostenlos dabei. Viele Schäden kennen Sie dann, bevor sie überhaupt jemand online meldet. Das Protokoll können Sie direkt in Ihre Vorgänge übernehmen.
+- **Gebäudekontrolle mit Fotoprotokoll:** bei jedem Auftrag inklusive. Viele Schäden kennen Sie dann, bevor sie überhaupt jemand online meldet. Das Protokoll können Sie direkt in Ihre Vorgänge übernehmen.
 - **Reaktion innerhalb von 24 Stunden**, wenn eine Meldung kommt, per Telefon oder WhatsApp.
 - **Ein fester Ansprechpartner:** ich selbst, kein wechselndes Personal am Telefon.
 - **Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen** aus einer Hand.

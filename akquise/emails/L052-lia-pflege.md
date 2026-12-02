@@ -18,7 +18,7 @@ Sehr geehrte Frau Funk,
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
-Wie besprochen, das Wichtigste in Kürze: Für Ihre Häuser und Wohngemeinschaften übernehmen wir den Winterdienst für Zugänge, Wege und Parkplätze und dokumentieren jeden Einsatz im Protokoll, als Nachweis für die Verkehrssicherung. Dazu kommen Gartenpflege (Rasen, Hecken, Laub) und Kleinreparaturen nach Aufwand, die Sichtkontrolle bei jedem Einsatz ist inklusive. Ihr fester Ansprechpartner für alle Standorte bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden.
+Wie besprochen, das Wichtigste in Kürze: Für Ihre Häuser und Wohngemeinschaften übernehmen wir den Winterdienst für Zugänge, Wege und Parkplätze und dokumentieren jeden Einsatz im Protokoll, als Nachweis für die Verkehrssicherung. Dazu kommen Gartenpflege (Rasen, Hecken, Laub) und Kleinreparaturen nach Aufwand, die Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive. Ihr fester Ansprechpartner für alle Standorte bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden.
 
 Gern beginnen wir mit einem Haus Ihrer Wahl: Ich sehe es mir kostenlos an und schicke Ihnen danach ein unverbindliches Angebot nach Aufwand. Passt Ihnen [Termin 1] oder [Termin 2]?
 

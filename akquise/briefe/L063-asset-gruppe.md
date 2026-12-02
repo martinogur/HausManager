@@ -31,7 +31,7 @@ Hausmeister Helden sitzt in Gütersloh und übernimmt für Sie:
 
 - **Winterdienst mit Einsatzprotokoll:** Sie können jederzeit nachweisen, wann geräumt und gestreut wurde.
 - **Treppenhausreinigung und Mülltonnen-Service** einschließlich Müllplatz, nach festem Plan.
-- **Sichtkontrolle bei jedem Einsatz inklusive:** Auffälligkeiten melde ich Ihnen direkt.
+- **Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive:** Auffälligkeiten melde ich Ihnen direkt.
 - **Ein fester Ansprechpartner:** ich als Inhaber, Reaktion innerhalb von 24 Stunden per Telefon und WhatsApp.
 
 Abgerechnet wird nach Aufwand, nicht pro Wohneinheit. Beispiel Winterdienst: 125 € Bereitstellung je Objekt und Saison, dazu 25 € je Streueinsatz bis 25 m Gehweg (netto zzgl. 19 % MwSt.).

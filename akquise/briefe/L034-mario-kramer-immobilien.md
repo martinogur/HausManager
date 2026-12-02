@@ -31,7 +31,7 @@ Von Gütersloh aus sind wir über Verl und Schloß Holte-Stukenbrock schnell im 
 - **Ein fester Ansprechpartner:** ich als Inhaber, Reaktion innerhalb von 24 Stunden per Telefon und WhatsApp.
 - **Winterdienst mit Einsatzprotokoll:** Bei Rückfragen oder einem Unfall haben Sie den Nachweis.
 - **Aus einer Hand:** Treppenhausreinigung, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen.
-- **Gebäudekontrolle bei jedem Einsatz inklusive:** Ich melde Auffälligkeiten, bevor Mieter anrufen.
+- **Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive:** Ich melde Auffälligkeiten, bevor Mieter anrufen.
 
 **Mein Vorschlag:** Nennen Sie mir ein Objekt, bei dem es gerade hakt. Ich sehe es mir kostenlos an und schicke Ihnen ein unverbindliches Angebot mit transparenten Preisen nach Aufwand.
 

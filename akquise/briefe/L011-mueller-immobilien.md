@@ -30,7 +30,7 @@ Sehr geehrter Herr Müller,
 Genau das übernimmt Hausmeister Helden, ein Betrieb aus Gütersloh:
 
 - **Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen** aus einer Hand.
-- **Gebäudekontrolle mit Protokoll:** bei jedem Einsatz kostenlos dabei. Sie erfahren von Mängeln früh und schwarz auf weiß, bevor daraus ein größerer Schaden oder eine Mieterbeschwerde wird.
+- **Gebäudekontrolle mit Fotoprotokoll:** bei jedem Auftrag inklusive. Sie erfahren von Mängeln früh und schwarz auf weiß, bevor daraus ein größerer Schaden oder eine Mieterbeschwerde wird.
 - **Ein fester Ansprechpartner:** ich selbst, per Telefon und WhatsApp. Reaktion innerhalb von 24 Stunden.
 - **Offene Preise nach Aufwand:** zum Beispiel Treppenhaus mit 3 Etagen wöchentlich ab ca. 156 € netto im Monat, Mülltonnen-Service für ein typisches Mehrfamilienhaus meist 70–100 € netto im Monat. Nach der Besichtigung nenne ich Ihnen einen festen Monatspreis.
 

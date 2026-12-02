@@ -19,7 +19,7 @@ Sehr geehrte/r [Name aus dem Telefonat],
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
-Wie besprochen, das Wichtigste in Kürze: Für Ihren Markt in Spexard oder einen anderen Gütersloher Markt übernehmen wir den Winterdienst an Eingängen und Wegen mit Einsatzprotokoll, halten Müllplätze sauber und pflegen die Grünflächen. Kleinreparaturen wie Außenbeleuchtung oder Türen erledigen wir mit. Die Sichtkontrolle bei jedem Einsatz ist inklusive, auf Wunsch gibt es eine Objektkontrolle mit Fotoprotokoll als eigenen Termin. Ihr fester Ansprechpartner bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden. Abgerechnet wird nach Aufwand.
+Wie besprochen, das Wichtigste in Kürze: Für Ihren Markt in Spexard oder einen anderen Gütersloher Markt übernehmen wir den Winterdienst an Eingängen und Wegen mit Einsatzprotokoll, halten Müllplätze sauber und pflegen die Grünflächen. Kleinreparaturen wie Außenbeleuchtung oder Türen erledigen wir mit. Die Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive. Ihr fester Ansprechpartner bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden. Abgerechnet wird nach Aufwand.
 
 Mein Vorschlag: Ich sehe mir die Außenbereiche des Pilotmarkts kostenlos an und schicke Ihnen danach ein unverbindliches Angebot. Passt Ihnen [Termin 1] oder [Termin 2]?
 

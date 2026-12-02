@@ -18,7 +18,7 @@ Sehr geehrte Frau Schemmink, sehr geehrter Herr Schemmink,
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
-Wie besprochen, das Wichtigste in Kürze: Wir räumen und streuen Zufahrt, Wege und Parkflächen und dokumentieren jeden Einsatz im Protokoll. Vor Veranstaltungen unterstützen wir Ihr Team bei Rasen, Hecken und Laub. Kleinreparaturen erledigen wir nach Aufwand, eine Sichtkontrolle ist bei jedem Einsatz inklusive. Ihr fester Ansprechpartner bin ich als Inhaber.
+Wie besprochen, das Wichtigste in Kürze: Wir räumen und streuen Zufahrt, Wege und Parkflächen und dokumentieren jeden Einsatz im Protokoll. Vor Veranstaltungen unterstützen wir Ihr Team bei Rasen, Hecken und Laub. Kleinreparaturen erledigen wir nach Aufwand, eine Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive. Ihr fester Ansprechpartner bin ich als Inhaber.
 
 Ich sehe mir Ihre Außenanlagen gern kostenlos an und schicke Ihnen danach ein unverbindliches Angebot nach Aufwand. Passt Ihnen [Termin 1] oder [Termin 2]?
 

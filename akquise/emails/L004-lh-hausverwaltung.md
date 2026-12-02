@@ -21,7 +21,7 @@ vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informa
 Wie besprochen, kurz das Wichtigste:
 - Hausmeister Helden sitzt in Gütersloh, Reaktion innerhalb von 24 Stunden
 - ein fester Ansprechpartner (ich), per Telefon und WhatsApp
-- Gebäudekontrolle mit Protokoll bei jedem Einsatz, kostenlos
+- Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive
 - Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service, Kleinreparaturen
 - Richtpreise und Preisrechner: www.haus-meister-helden.de
 

@@ -30,7 +30,7 @@ Hausmeister Helden sitzt ebenfalls in Gütersloh. Bei uns bekommen Sie:
 
 - **Reaktion innerhalb von 24 Stunden:** Bei Ihren Objekten in der Stadt ist das gut einzuhalten.
 - **Ein fester Ansprechpartner:** ich selbst, erreichbar per Telefon und WhatsApp.
-- **Gebäudekontrolle mit Protokoll:** bei jedem Einsatz kostenlos dabei. Kleine Schäden werden gemeldet, bevor Mieter anrufen.
+- **Gebäudekontrolle mit Fotoprotokoll:** bei jedem Auftrag inklusive. Kleine Schäden werden gemeldet, bevor Mieter anrufen.
 - **Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen** aus einer Hand, auf Wunsch mit einer Rahmenvereinbarung für mehrere Objekte.
 
 **Mein Vorschlag:** Ich sehe mir ein Objekt Ihrer Wahl kostenlos an und schicke Ihnen danach ein unverbindliches Angebot. Wenn Sie zufrieden sind, sprechen wir über weitere Häuser.

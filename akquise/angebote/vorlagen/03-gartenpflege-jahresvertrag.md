@@ -59,7 +59,7 @@ Wohneinheit. [OFFEN: Kleinunternehmerregelung § 19 UStG mit Steuerberater klär
 | Oktober–November | Laub entfernen ({{2–4}} Einsätze), Beete winterfest |
 | Dezember–Februar | Kontrollgänge, Pflegeschnitt Gehölze bei Bedarf (Radikalschnitt nur Okt–Feb erlaubt) |
 
-Eine Sichtkontrolle (Licht, Türen, Müllplatz) mit Mängelmeldung ist bei jedem Einsatz inklusive.
+Eine Gebäudekontrolle mit Fotoprotokoll (Licht, Türen, Müllplatz) mit Mängelmeldung ist bei jedem Auftrag inklusive.
 
 ### 4. Vertragsbedingungen
 - **Angebot gültig bis:** {{Datum}} [OFFEN: Vorschlag 30 Tage]

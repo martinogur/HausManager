@@ -18,7 +18,7 @@ Sehr geehrter Herr Sniehotta,
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
-Wie besprochen, das Wichtigste in Kürze: Wie bei Agopark gibt es bei uns einen festen Ansprechpartner: mich als Inhaber, mit Reaktion innerhalb von 24 Stunden per Telefon und WhatsApp. Wir übernehmen Treppenhausreinigung, Winterdienst mit Einsatzprotokoll, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen aus einer Hand. Die Sichtkontrolle bei jedem Einsatz ist inklusive, abgerechnet wird nach Aufwand, nicht pro Wohneinheit.
+Wie besprochen, das Wichtigste in Kürze: Wie bei Agopark gibt es bei uns einen festen Ansprechpartner: mich als Inhaber, mit Reaktion innerhalb von 24 Stunden per Telefon und WhatsApp. Wir übernehmen Treppenhausreinigung, Winterdienst mit Einsatzprotokoll, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen aus einer Hand. Die Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive, abgerechnet wird nach Aufwand, nicht pro Wohneinheit.
 
 Nennen Sie mir gern ein Objekt, bei dem es gerade hakt: Ich sehe es mir kostenlos an und schicke Ihnen danach ein unverbindliches Angebot. Passt Ihnen [Termin 1] oder [Termin 2]?
 

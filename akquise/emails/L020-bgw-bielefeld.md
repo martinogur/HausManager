@@ -22,7 +22,7 @@ Wie besprochen, biete ich Hausmeister Helden als Nachunternehmer für Spitzenzei
 - Winterdienst und Grünpflege für einzelne Wohnanlagen in Brackwede und Sennestadt
 - als Ergänzung zu Ihren eigenen Hausmeistern, zum Beispiel bei Schnee, Laub, Urlaub oder Krankheit
 - ein fester Ansprechpartner (ich), Reaktion innerhalb von 24 Stunden
-- Gebäudekontrolle mit Protokoll bei jedem Einsatz
+- Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive
 
 [Falls nach Unterlagen für die Aufnahme als Nachunternehmer gefragt wurde:] Die gewünschten Nachweise reiche ich nach [OFFEN: Betriebshaftpflicht, Gewerbeanmeldung u. a.].
 

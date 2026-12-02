@@ -20,7 +20,7 @@ Sehr geehrte Frau Schwabauer,
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
-Wie besprochen, das Wichtigste in Kürze: Für die Rosenhöhe und das Frieda-Nadig-Haus räumen und streuen wir Zugänge, Wege und Parkplätze, damit Bewohner und Besucher sicher ins Haus kommen, und dokumentieren jeden Einsatz im Protokoll. Dazu kommen Gartenpflege und Außenanlagen (Rasen, Hecken, Beete, Laub) und Kleinreparaturen nach Aufwand, die Sichtkontrolle bei jedem Einsatz ist inklusive. Wenn Sie eigene Haustechnik haben, ist nach Absprache auch Unterstützung in Spitzenzeiten möglich. Ihr fester Ansprechpartner für beide Häuser bin ich als Inhaber.
+Wie besprochen, das Wichtigste in Kürze: Für die Rosenhöhe und das Frieda-Nadig-Haus räumen und streuen wir Zugänge, Wege und Parkplätze, damit Bewohner und Besucher sicher ins Haus kommen, und dokumentieren jeden Einsatz im Protokoll. Dazu kommen Gartenpflege und Außenanlagen (Rasen, Hecken, Beete, Laub) und Kleinreparaturen nach Aufwand, die Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive. Wenn Sie eigene Haustechnik haben, ist nach Absprache auch Unterstützung in Spitzenzeiten möglich. Ihr fester Ansprechpartner für beide Häuser bin ich als Inhaber.
 
 Gern sehe ich mir die Außenanlagen eines Hauses kostenlos an und schicke Ihnen danach ein unverbindliches Angebot nach Aufwand. Passt Ihnen [Termin 1] oder [Termin 2]?
 

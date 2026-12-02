@@ -29,7 +29,6 @@ SEITEN_NAMEN = {
 OFFENE_PUNKTE = [
     "Garten-Richtwert 0,30–0,40 € je m² und Monat weiter auf der Webseite nennen (jetzt als Richtwert gekennzeichnet) oder streichen?",
     "Kleinunternehmerregelung (§ 19 UStG): Alle Privatpreise rechnen mit 19 % MwSt. – bitte mit dem Steuerberater bestätigen",
-    "Gebäudekontrolle: Soll „Kontrolle mit Protokoll bei jeder Leistung kostenlos“ wieder versprochen werden? Bis zur Entscheidung steht überall „Sichtkontrolle bei jedem Einsatz inklusive“",
     "Jobseite: Stundenlohn und Wochenstunden festlegen, dann ergänzen wir sie (Bewerber reagieren besser auf eine Zahl)",
     "Datenschutz: neuer Abschnitt „Bewerbungen“ – bitte rechtlich prüfen lassen",
     "Impressum: ggf. USt-IdNr. ergänzen, Texte rechtlich prüfen lassen",

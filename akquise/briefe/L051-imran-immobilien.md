@@ -29,7 +29,7 @@ Sie kaufen gezielt Mehrfamilienhäuser an. Nach einer Übernahme bleibt oft weni
 Hausmeister Helden aus Gütersloh übernimmt das für Ihre Häuser in der Region:
 
 - **Aus einer Hand:** Treppenhausreinigung, Winterdienst mit Einsatzprotokoll, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen.
-- **Zustand im Blick:** Die Sichtkontrolle bei jedem Einsatz ist inklusive. Auf Wunsch gibt es nach der Übernahme eine Objektkontrolle mit Fotoprotokoll als eigenen Termin.
+- **Zustand im Blick:** Die Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive, auch direkt nach der Übernahme.
 - **Ein fester Ansprechpartner:** ich als Inhaber, Reaktion innerhalb von 24 Stunden per Telefon und WhatsApp.
 
 Abgerechnet wird nach Aufwand, nicht pro Wohneinheit. Beispiel Winterdienst: 125 € Bereitstellung je Objekt und Saison, dazu 25 € je Streueinsatz bis 25 m Gehweg (netto zzgl. 19 % MwSt.).

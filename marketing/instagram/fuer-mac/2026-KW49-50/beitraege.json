@@ -8,7 +8,7 @@
    "folien": [
     {
      "art": "titel",
-     "kicker": "Für Hausverwaltungen",
+     "kicker": "Für Hausverwaltungen, WEGs & private Vermieter",
      "titel": "Probereinigung *kostenlos*",
      "text": "Lerne uns kennen – an einem Treppenhaus aus deinem Bestand.",
      "schrift": 112
@@ -29,7 +29,7 @@
      "art": "punkt",
      "nr": "3",
      "titel": "Wir *reinigen* – kostenlos",
-     "text": "Treppenhaus und Flure wie bei einer regulären Reinigung. Sichtkontrolle inklusive."
+     "text": "Treppenhaus und Flure wie bei einer regulären Reinigung. Gebäudekontrolle mit Fotoprotokoll inklusive."
     },
     {
      "art": "punkt",
@@ -41,7 +41,7 @@
      "art": "liste",
      "titel": "Die *Bedingungen*",
      "punkte": [
-      "1 Treppenhaus je Verwaltung",
+      "1 Treppenhaus je Auftraggeber",
       "Anfrage bis 31.01.2027",
       "Gütersloh & Umgebung (ca. 25 km)",
       "Termin nach Absprache"
@@ -141,7 +141,7 @@
     {
      "art": "punkt",
      "titel": "Das ganze *Jahr*",
-     "text": "Treppenhaus, Mülltonnen, Sichtkontrolle bei jedem Einsatz. Kleinreparaturen nach Aufwand."
+     "text": "Treppenhaus, Mülltonnen, Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive. Kleinreparaturen nach Aufwand."
     },
     {
      "art": "cta",
@@ -272,7 +272,7 @@
     {
      "art": "cta",
      "titel": "Prüf *uns*",
-     "text": "Für Hausverwaltungen: Probereinigung eines Treppenhauses kostenlos – Anfrage bis 31.01.2027."
+     "text": "Für Verwaltungen, WEGs & private Vermieter: Probereinigung eines Treppenhauses kostenlos – Anfrage bis 31.01.2027."
     }
    ]
   },

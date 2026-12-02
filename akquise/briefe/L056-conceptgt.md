@@ -29,7 +29,7 @@ mit dem geplanten Wohnquartier grünEck entstehen in Gütersloh bis zu 79 geför
 
 Unsere Leistungen:
 
-- **Hausmeisterdienste:** Kleinreparaturen, Mülltonnen-Service und Sichtkontrolle bei jedem Einsatz.
+- **Hausmeisterdienste:** Kleinreparaturen und Mülltonnen-Service, Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive.
 - **Grünpflege:** Rasen, Hecken, Beete und Laub.
 - **Winterdienst mit Einsatzprotokoll** zur Dokumentation der Verkehrssicherung.
 - **Treppenhausreinigung** in Wohngebäuden.

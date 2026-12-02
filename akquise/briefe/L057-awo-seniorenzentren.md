@@ -33,7 +33,7 @@ Im Winter kommt die Verkehrssicherung dazu: Bewohner mit Rollator, Angehörige, 
 
 - **Winterdienst mit Einsatzprotokoll** für Zugänge, Wege und Parkplätze. Sie können jederzeit nachweisen, wann geräumt und gestreut wurde.
 - **Gartenpflege und Außenanlagen:** Rasen, Hecken, Beete und Laub, damit die Wege frei bleiben und der Park nutzbar bleibt.
-- **Kleinreparaturen:** etwa Außenbeleuchtung, Türen oder Bänke. Die Sichtkontrolle bei jedem Einsatz ist inklusive.
+- **Kleinreparaturen:** etwa Außenbeleuchtung, Türen oder Bänke. Die Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive.
 - **Ein fester Ansprechpartner für beide Häuser:** ich als Inhaber, Reaktion innerhalb von 24 Stunden.
 
 Wenn Sie bereits eigene Haustechnik oder einen Dienstleister haben, ist nach Absprache auch eine Unterstützung in Spitzenzeiten möglich, etwa beim Laub oder bei Schnee. Gern unterstütze ich nach Absprache auch die AWO-Kitas in Rheda-Wiedenbrück, die bei uns in der Nähe liegen.

@@ -9,9 +9,10 @@
 (Treppenhaus/Etage, laufender Meter Gehweg, m² Grünfläche, Abfuhrtermin), nicht pro Wohneinheit.
 Der Hausverwaltung wird daraus ein fester Monatspreis pro Objekt genannt.
 
-Für alle Leistungen gilt: **Die Sichtkontrolle ist bei jedem Einsatz inklusive.** Dazu gehören Sichtprüfung
-von Beleuchtung, Türen, Fluchtwegen und Müllplatz sowie die Mängelmeldung am selben Tag.
-Eine Objektkontrolle mit Fotoprotokoll als eigener Termin kostet 27 € netto.
+Für alle Leistungen gilt: **Die Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive** (z. B. Treppenhaus, Winterdienst,
+Garten, Mülltonnen, Reparaturen). Dazu gehören die Prüfung von Beleuchtung, Türen, Fluchtwegen und Müllplatz
+sowie die Mängelmeldung mit Foto am selben Tag. Nur Kontrolle ohne weiteren Auftrag: 27 € netto pauschal
+(32,13 € inkl. MwSt.).
 
 **Arbeitsstunde** (für alle Arbeiten nach Aufwand): 53,50 € netto/h, Abrechnung je angefangene
 15 Min. (13,50 €), mindestens 30 Min. (27 €).
@@ -112,8 +113,7 @@ Saisonvertrag. Dazu kommen:
 
 | Leistung | Intervall |
 |---|---|
-| Sichtkontrolle mit Mängelmeldung (inklusive) | bei jedem Einsatz |
-| Objektkontrolle mit Fotoprotokoll (27 € netto je Begehung, optional) | z. B. monatlich |
+| Gebäudekontrolle mit Fotoprotokoll und Mängelmeldung (inklusive) | bei jedem Einsatz |
 | Leuchtmittel im Gemeinschaftsbereich tauschen (Material nach Beleg) | bei Bedarf, im Einsatz enthalten bis {{10}} Min. [OFFEN] |
 | Mängelmeldung mit Foto an die Verwaltung | am selben Tag |
 | Fester Ansprechpartner, Rückmeldung innerhalb von 24 h | laufend |

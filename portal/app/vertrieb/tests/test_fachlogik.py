@@ -17,9 +17,9 @@ def _beispiel(th, et, wd, rasen, beet, hecke, termine, leerungen):
 @pytest.mark.parametrize(
     "objekt, erwartet_eur",
     [
-        (_beispiel(1, 3, 25, 150, 20, 15, 6, 9), 360),     # MFH 6 WE  (Preiskalkulation Abschnitt 4)
-        (_beispiel(1, 4, 45, 300, 40, 30, 7, 16), 471),    # Wohnanlage 12 WE
-        (_beispiel(2, 4, 90, 600, 80, 50, 8, 22), 799),    # Anlage 24 WE
+        (_beispiel(1, 3, 25, 150, 20, 15, 6, 9), 333),     # MFH 6 WE  (Preiskalkulation Abschnitt 4: 360 € − 27 € Kontrolle, seit 02.12.2026 inklusive)
+        (_beispiel(1, 4, 45, 300, 40, 30, 7, 16), 444),    # Wohnanlage 12 WE (471 € − 27 €)
+        (_beispiel(2, 4, 90, 600, 80, 50, 8, 22), 772),    # Anlage 24 WE (799 € − 27 €)
     ],
     ids=["6WE", "12WE", "24WE"],
 )
@@ -36,6 +36,18 @@ def test_einzelpositionen_exakt():
     assert k.muelltonnen(o).monat_netto_cent == 7034
     assert k.garten(o).monat_netto_cent == 6851
     assert k.winterdienst(o).monat_netto_cent == 3813  # 457,50 € / 12 kaufmännisch gerundet
+
+
+def test_gebaeudekontrolle_inklusive_bei_auftrag_sonst_pauschale():
+    # Entscheidung Inhaber 02.12.2026: inklusive bei jedem Auftrag, 27 € nur ohne weiteren Auftrag
+    mit_auftrag = k.kalkuliere(k.Objektdaten(treppenhaeuser=1, etagen=3, reinigung="woechentlich", kontrollen_monat=1))
+    kontrolle = [p for p in mit_auftrag.positionen if p.kostenart == "Hauswart"][0]
+    assert kontrolle.monat_netto_cent == 0 and "inklusive" in kontrolle.bezeichnung
+    assert mit_auftrag.monat_netto_cent == 15600
+    nur_winter = k.kalkuliere(k.Objektdaten(winterdienst_lfm=Decimal(25), kontrollen_monat=1))
+    assert [p.monat_netto_cent for p in nur_winter.positionen if p.kostenart == "Hauswart"] == [0]
+    nur_kontrolle = k.kalkuliere(k.Objektdaten(kontrollen_monat=1))
+    assert nur_kontrolle.monat_netto_cent == k.PREISE["kontrolle"] == 2700
 
 
 def test_vierzehntaegig_mit_zuschlag():

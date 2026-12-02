@@ -30,7 +30,7 @@ Eigentümer wollen wissen, wofür sie zahlen. Und Sie wollen nicht nachhaken mü
 
 - **Transparente Preise nach Aufwand** und ein klares Leistungsverzeichnis je Objekt.
 - **Winterdienst mit Einsatzprotokoll:** der Nachweis für Haftungsfragen und Eigentümerversammlung.
-- **Gebäudekontrolle bei jedem Einsatz inklusive:** Auffälligkeiten melde ich Ihnen direkt.
+- **Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive:** Auffälligkeiten melde ich Ihnen direkt.
 - **Ein fester Ansprechpartner:** ich als Inhaber, Reaktion innerhalb von 24 Stunden per Telefon und WhatsApp.
 
 **Mein Vorschlag:** Nennen Sie mir eine Gemeinschaft im Bielefelder Süden, deren Vertrag Sie als Nächstes prüfen. Ich sehe mir das Objekt kostenlos an und schicke Ihnen ein unverbindliches Angebot.

@@ -73,10 +73,10 @@ def _regeltext(thema: str, fmt: str) -> str:
         "Gartenpflege": "Rasen, Beete, Hecken: Wir halten Grünflächen gepflegt – fester Ansprechpartner, faire Festpreise.",
         "Heckenschnitt": "Form- und Pflegeschnitt für Hecken – sauber, mit Abtransport des Schnittguts.",
         "Laub": "Laub auf Wegen ist rutschig. Wir sorgen für sichere Zuwege rund um Ihr Objekt.",
-        "Objektbetreuung": "Objektkontrolle mit Fotoprotokoll: Licht, Türen, Müllplätze – wir sehen nach, bevor etwas passiert.",
+        "Objektbetreuung": "Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag: Licht, Türen, Müllplätze – wir sehen nach, bevor etwas passiert.",
         "Außenanlagen": "Parkplatz, Pflaster, Grünstreifen: Außenanlagen von Gewerbeobjekten gepflegt und sicher.",
     }
-    return (f"{texte[thema]} 📍 Gütersloh & 30 km Umkreis. Kostenlose Besichtigung: haus-meister-helden.de"
+    return (f"{texte[thema]} 📍 Gütersloh & ca. 25 km Umkreis. Kostenlose Besichtigung: haus-meister-helden.de"
             + (" – Was meinst du?" if fmt == "story" else ""))
 
 

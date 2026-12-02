@@ -20,7 +20,7 @@ Sehr geehrte Frau Vogelsang,
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
-Wie besprochen, das Wichtigste in Kürze: Wir räumen und streuen Zugänge, Wege und Parkplätze und dokumentieren jeden Einsatz im Protokoll. Wir stellen die Tonnen bereit und zurück, halten den Müllplatz sauber und pflegen Rasen, Hecken, Beete und Laub rund um Wohnungen und Terrassen. Kleinreparaturen erledigen wir nach Aufwand, die Sichtkontrolle bei jedem Einsatz ist inklusive. Ihr fester Ansprechpartner vor Ort bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden.
+Wie besprochen, das Wichtigste in Kürze: Wir räumen und streuen Zugänge, Wege und Parkplätze und dokumentieren jeden Einsatz im Protokoll. Wir stellen die Tonnen bereit und zurück, halten den Müllplatz sauber und pflegen Rasen, Hecken, Beete und Laub rund um Wohnungen und Terrassen. Kleinreparaturen erledigen wir nach Aufwand, die Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive. Ihr fester Ansprechpartner vor Ort bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden.
 
 Gern sehe ich mir die Anlage kostenlos an und schicke Ihnen danach ein unverbindliches Angebot nach Aufwand. Passt Ihnen [Termin 1] oder [Termin 2]?
 

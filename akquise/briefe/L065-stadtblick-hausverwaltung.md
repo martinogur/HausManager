@@ -30,7 +30,7 @@ Hausmeister Helden sitzt ebenfalls in Gütersloh und bietet Ihnen alles aus eine
 
 - **Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen** für Ihre Objekte in Gütersloh, Verl, Rheda-Wiedenbrück, Harsewinkel und Herzebrock-Clarholz.
 - **Winterdienst mit Einsatzprotokoll:** Sie können jederzeit nachweisen, wann geräumt und gestreut wurde, auch gegenüber den Eigentümern.
-- **Sichtkontrolle bei jedem Einsatz inklusive:** Auffälligkeiten melde ich Ihnen direkt.
+- **Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive:** Auffälligkeiten melde ich Ihnen direkt.
 - **Ein fester Ansprechpartner:** ich als Inhaber, Reaktion innerhalb von 24 Stunden per Telefon und WhatsApp.
 
 Abgerechnet wird nach Aufwand, nicht pro Wohneinheit. Beispiel Treppenhaus: 1 Treppenhaus mit 3 Etagen, wöchentliche Reinigung, rund 156 € im Monat (netto zzgl. 19 % MwSt.).

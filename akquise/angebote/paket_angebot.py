@@ -31,12 +31,12 @@ STANDARD_ANNAHME = {  # „MFH 6 WE“ aus akquise/angebote/preiskalkulation.md,
     "hecke_lfm": 15, "muell_termine_monat": 6, "muell_leerungen_monat": 9,
 }
 PAKETE = [
-    ("Paket 1 – Sauber", "Treppenhausreinigung wöchentlich, Mülltonnen-Service inkl. Müllplatz, Sichtkontrolle bei jedem Einsatz",
+    ("Paket 1 – Sauber", "Treppenhausreinigung wöchentlich, Mülltonnen-Service inkl. Müllplatz, Gebäudekontrolle mit Fotoprotokoll inklusive",
      dict(reinigung="woechentlich", muell=True)),
-    ("Paket 2 – Gepflegt", "wie Paket 1 + Gartenpflege (Rasen, Beete, Hecke, Laub) + monatliche Objektkontrolle mit Fotoprotokoll",
-     dict(reinigung="woechentlich", muell=True, garten=True, kontrolle=1)),
+    ("Paket 2 – Gepflegt", "wie Paket 1 + Gartenpflege (Rasen, Beete, Hecke, Laub)",
+     dict(reinigung="woechentlich", muell=True, garten=True)),
     ("Paket 3 – Rundum sorglos", "wie Paket 2 + Winterdienst November–März mit Einsatzprotokoll (Saisonpreis auf 12 Monate verteilt)",
-     dict(reinigung="woechentlich", muell=True, garten=True, kontrolle=1, winter=True)),
+     dict(reinigung="woechentlich", muell=True, garten=True, winter=True)),
 ]
 
 
@@ -91,7 +91,7 @@ def markdown(kunde: dict, objekt: dict, nr: str, pakete: list[dict], annahme: di
           "Einzelpreise (netto): Treppenhaus 12,00 € je Treppenhaus + 8,00 € je Etage und Reinigung (Aufzug 4,45 €) · "
           "Mülltonnen 6,50 € je Abfuhrtermin + 1,34 € je Leerung, Müllplatz 4,45 € je Woche · Gartenpflege nach Fläche "
           "(Rasen 0,14 €/m² je Mahd, Beete 0,45 €/m², Hecke bis 1,5 m Höhe 1,78 €/m je Schnitt, höher nach Aufwand) · "
-          "Objektkontrolle mit Fotoprotokoll 27,00 € (Sichtkontrolle bei jedem Einsatz inklusive) · "
+          "Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive (nur Kontrolle ohne weiteren Auftrag: 27,00 € netto pauschal, 32,13 € inkl. MwSt.) · "
           "Winterdienst: Standard 125,00 € Bereitstellung je Saison + 25,00 € je Streueinsatz / 53,00 € je Räumeinsatz (bis 25 m), "
           "in Paket 3 als Saisonpauschale 220,00 € + 9,50 € je lfd. Meter (alle Einsätze inkl.) · Kleinreparaturen 53,50 €/Std. (15-Minuten-Takt, mind. 30 Min.).", "",
           "Bedingungen: Laufzeit 12 Monate, danach Verlängerung um jeweils 12 Monate, Kündigung 3 Monate zum Laufzeitende. "
@@ -126,7 +126,7 @@ def seiten_html(kunde, objekt, nr, pakete, annahme, gueltig) -> list[str]:
 <p>{'vielen Dank für deine Anfrage. Gern betreuen wir dein Objekt – mit mir als festem Ansprechpartner und Antwort innerhalb von 24 Stunden.' if du else 'vielen Dank für Ihre Anfrage. Gern betreuen wir Ihr Objekt – mit festem Ansprechpartner und Antwort innerhalb von 24 Stunden.'}</p>
 <p>{'Da wir das Objekt noch nicht gemeinsam angesehen haben, bekommst du drei Pakete mit <strong>Richtpreisen</strong> zur Auswahl. Nach einer <strong>kostenlosen Besichtigung</strong> machen wir daraus einen verbindlichen Festpreis – nach Aufwand gerechnet, nicht pro Wohneinheit.' if du else 'Da wir das Objekt noch nicht angesehen haben, erhalten Sie drei Pakete mit <strong>Richtpreisen</strong> zur Auswahl. Nach einer <strong>kostenlosen Besichtigung</strong> machen wir daraus einen verbindlichen Festpreis.'}</p>
 <table class="tab"><thead><tr><th>Paket</th><th style="text-align:right">Monat netto</th><th style="text-align:right">Brutto</th></tr></thead><tbody>{zeilen}</tbody></table>
-<p class="klein">Richtpreise für ein {e(annahme['beschreibung'])}. Winterdienst-Saisonpauschale (Paket 3, alle Einsätze inkl.): {eur(winter_saison(annahme))} netto für November bis März. Sichtkontrolle (Licht, Türen, Müllplatz) bei jedem Einsatz inklusive.</p>
+<p class="klein">Richtpreise für ein {e(annahme['beschreibung'])}. Winterdienst-Saisonpauschale (Paket 3, alle Einsätze inkl.): {eur(winter_saison(annahme))} netto für November bis März. Gebäudekontrolle mit Fotoprotokoll (Licht, Türen, Müllplatz) bei jedem Auftrag inklusive.</p>
 <p>{'Sag mir einfach, welches Paket dich interessiert – oder ob du einzelne Leistungen kombinieren möchtest. Den Besichtigungstermin stimmen wir kurz telefonisch ab.' if du else 'Teilen Sie uns gern mit, welches Paket Sie interessiert. Den Besichtigungstermin stimmen wir kurz telefonisch ab.'}</p>
 <p class="gruss">Viele Grüße<br>Martin Ogur</p>
 """
@@ -137,7 +137,7 @@ def seiten_html(kunde, objekt, nr, pakete, annahme, gueltig) -> list[str]:
 <tr><td>Treppenhausreinigung (Treppen, Podeste, Flure feucht, Handläufe, Schalter, Haustür)</td><td>12,00 € je Treppenhaus + 8,00 € je Etage und Reinigung; Aufzug 4,45 €; 14-täglich +15 % je Reinigung</td></tr>
 <tr><td>Mülltonnen-Service (raus- und reinstellen nach Abfuhrkalender)</td><td>6,50 € je Abfuhrtermin + 1,34 € je Leerung; Müllplatz kehren 4,45 € je Woche</td></tr>
 <tr><td>Gartenpflege (Rasen mähen inkl. Kanten, Beete, Heckenschnitt, Laub, Grünschnitt-Entsorgung)</td><td>13,50 € je Gartengang; Rasen 0,14 €/m² je Mahd; Beete 0,45 €/m²; Hecke bis 1,5 m Höhe 1,78 €/m je Schnitt, höher nach Aufwand (53,50 €/Std. + 15 € Entsorgung); Laub 0,05 €/m²; Entsorgung 0,11 €/m² und Jahr</td></tr>
-<tr><td>Objektkontrolle mit Fotoprotokoll (eigener Termin)</td><td>27,00 € je Begehung</td></tr>
+<tr><td>Gebäudekontrolle mit Fotoprotokoll (Licht, Türen, Müllplatz, Mängelmeldung)</td><td>bei jedem Auftrag inklusive; nur Kontrolle ohne weiteren Auftrag 27,00 € netto pauschal (32,13 € inkl. MwSt.)</td></tr>
 <tr><td>Winterdienst November–März (Räumen, Streuen inkl. Streugut, Einsatzprotokoll)</td><td>Standard: 125,00 € Bereitstellung je Saison + 25,00 € je Streueinsatz, 53,00 € je Räumeinsatz (bis 25 m); Option Saisonpauschale (Paket 3): 220,00 € + 9,50 € je lfd. Meter</td></tr>
 <tr><td>Kleinreparaturen und Sonderarbeiten (getrennt abgerechnet)</td><td>53,50 € je Stunde, je angefangene 15 Min. 13,50 €, mind. 30 Min.; Material nach Beleg</td></tr>
 </tbody></table>

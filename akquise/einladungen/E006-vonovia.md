@@ -23,7 +23,7 @@ hinweis: Prio C. Vonovia macht das Wohnumfeld oft selbst, die Chancen für klein
 
 **Webseite:** www.haus-meister-helden.de
 
-**Leistungsspektrum:** Treppenhausreinigung, Winterdienst mit Einsatzprotokoll, Gartenarbeit/Grünpflege, Kleinreparaturen, Mülltonnen-Service, Gebäudekontrolle mit Protokoll
+**Leistungsspektrum:** Treppenhausreinigung, Winterdienst mit Einsatzprotokoll, Gartenarbeit/Grünpflege, Kleinreparaturen, Mülltonnen-Service, Gebäudekontrolle mit Fotoprotokoll inklusive
 
 **Regionen:** Kreis Gütersloh und Bielefeld-Süd (ca. 25 km um Gütersloh)
 
@@ -33,4 +33,4 @@ hinweis: Prio C. Vonovia macht das Wohnumfeld oft selbst, die Chancen für klein
 
 **Kurzüberblick (Freitext):**
 
-Hausmeister Helden aus Gütersloh ist ein inhabergeführter Hausmeister- und Objektservice. Wir übernehmen Treppenhausreinigung, Winterdienst, Grünpflege, Kleinreparaturen und den Mülltonnen-Service, bei jedem Einsatz mit einer Sichtkontrolle des Objekts. Inhaber Martin Ogur ist Ihr fester Ansprechpartner, antwortet innerhalb von 24 Stunden und ist Mo–Sa von 7 bis 20 Uhr erreichbar. Für Objekte in Gütersloh, Bielefeld-Süd und Umgebung stehen wir gern zur Verfügung.
+Hausmeister Helden aus Gütersloh ist ein inhabergeführter Hausmeister- und Objektservice. Wir übernehmen Treppenhausreinigung, Winterdienst, Grünpflege, Kleinreparaturen und den Mülltonnen-Service, bei jedem Auftrag mit Gebäudekontrolle mit Fotoprotokoll inklusive. Inhaber Martin Ogur ist Ihr fester Ansprechpartner, antwortet innerhalb von 24 Stunden und ist Mo–Sa von 7 bis 20 Uhr erreichbar. Für Objekte in Gütersloh, Bielefeld-Süd und Umgebung stehen wir gern zur Verfügung.

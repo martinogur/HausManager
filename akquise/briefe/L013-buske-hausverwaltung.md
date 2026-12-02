@@ -29,7 +29,7 @@ Hausmeister Helden ist ein inhabergeführter Betrieb aus Gütersloh. Bei uns gib
 
 - **Ein fester Ansprechpartner:** Martin Ogur, Inhaber, per Telefon und WhatsApp.
 - **Reaktion innerhalb von 24 Stunden.**
-- **Gebäudekontrolle mit Protokoll:** bei jedem Einsatz kostenlos dabei. Sie wissen, was am Haus los ist, bevor Mieter oder Eigentümer anrufen.
+- **Gebäudekontrolle mit Fotoprotokoll:** bei jedem Auftrag inklusive. Sie wissen, was am Haus los ist, bevor Mieter oder Eigentümer anrufen.
 - **Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen** aus einer Hand.
 
 **Mein Vorschlag:** Ich sehe mir eines Ihrer Objekte kostenlos an und schicke Ihnen danach ein unverbindliches Angebot. Entscheiden können Sie danach in aller Ruhe.

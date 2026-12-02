@@ -29,7 +29,7 @@ Ihre Verwaltung hat ihre Wurzeln in Halle (Westf.). Falls Sie dort oder im Biele
 Hausmeister Helden ist ein inhabergeführter Betrieb aus Gütersloh. Halle (Westf.) gehört zu unserem Einsatzgebiet.
 
 - **Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen** aus einer Hand.
-- **Gebäudekontrolle mit Protokoll:** bei jedem Einsatz kostenlos dabei. Gerade bei Objekten, die nicht direkt vor Ihrer Bürotür liegen, wissen Sie so, was vor Ort los ist.
+- **Gebäudekontrolle mit Fotoprotokoll:** bei jedem Auftrag inklusive. Gerade bei Objekten, die nicht direkt vor Ihrer Bürotür liegen, wissen Sie so, was vor Ort los ist.
 - **Ein fester Ansprechpartner:** ich selbst, per Telefon und WhatsApp. Reaktion innerhalb von 24 Stunden.
 
 **Mein Angebot:** Ich sehe mir ein Objekt Ihrer Wahl kostenlos an und schicke Ihnen ein unverbindliches Angebot.

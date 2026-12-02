@@ -42,9 +42,11 @@ Bei „Nein, keine Zeit“: „Wann passt es Ihnen besser?“ Termin notieren un
 
 **Unser Nutzen passend zur Antwort (nur, was im Profil steht):**
 - Unzuverlässigkeit: „Bei uns gibt es einen festen Ansprechpartner, mich selbst. Und wir reagieren innerhalb von 24 Stunden.“
-- Mieterbeschwerden: „Bei jedem Einsatz ist eine Sichtkontrolle inklusive. Auffälligkeiten melde ich Ihnen direkt.“
-- Fehlende Dokumentation: „Bei jedem Einsatz ist eine Sichtkontrolle inklusive, Auffälligkeiten melde ich Ihnen direkt. Wenn Sie es mit Fotos brauchen, etwa vor einer Eigentümerversammlung, mache ich eine Objektkontrolle mit Fotoprotokoll als eigenen Termin. Im Winterdienst steht jeder Einsatz im Einsatzprotokoll.“
-- Winterdienst: „Beim Winterdienst geht es um die Verkehrssicherungspflicht. Mit Einsatzprotokoll haben Sie jeden Einsatz schriftlich. Gern sehe ich mir Ihr Objekt kostenlos an.“
+- Mieterbeschwerden: „Bei jedem Auftrag ist eine Gebäudekontrolle mit Fotoprotokoll inklusive. Auffälligkeiten melde ich Ihnen direkt.“
+- Fehlende Dokumentation: „Bei jedem Auftrag ist eine Gebäudekontrolle mit Fotoprotokoll inklusive, ob Treppenhaus, Winterdienst, Garten, Mülltonnen oder Reparaturen. Das Protokoll können Sie direkt an Eigentümer oder Beirat weitergeben. Im Winterdienst steht außerdem jeder Einsatz im Einsatzprotokoll.“
+- Nur Kontrolle gewünscht (ohne weiteren Auftrag): „Dann kostet die Gebäudekontrolle mit Fotoprotokoll 27 € netto pauschal.“ (Privatkunden: 32,13 € inkl. MwSt.)
+- Winterdienst: „Beim Winterdienst geht es um die Verkehrssicherungspflicht. Wir räumen und streuen werktags bis 7 Uhr, und mit Einsatzprotokoll haben Sie jeden Einsatz schriftlich. Gern sehe ich mir Ihr Objekt kostenlos an.“
+- Kennenlernen: „Zum Kennenlernen reinigen wir ein Treppenhaus kostenlos zur Probe, wenn Sie bis 31.01.2027 anfragen.“ Gilt für Hausverwaltungen, WEGs (auch selbstverwaltete) und private Vermieter, die ihre Häuser selbst verwalten.
 - Preis: „Unsere Richtpreise stehen offen auf der Webseite, mit Preisrechner. Die Besichtigung ist kostenlos.“
 
 ---
@@ -119,7 +121,7 @@ Ein „Ja“ gilt für diesen Zusammenhang, nicht für Newsletter oder regelmä�
 **Pflege- und Seniorenhäuser (z. B. L035, L036, L052, L057–L062):**
 - Zuerst die Zuständigkeit klären: „Wer entscheidet bei Ihnen über Winterdienst und Außenanlagen, das Haus, der Träger oder eine eigene Service-Gesellschaft?“ Und: „Vergibt das der Betreiber oder der Eigentümer des Gebäudes?“
 - Nutzen: Verkehrssicherung im Winter für Bewohner, Angehörige, Besucher und Lieferanten, Gartenpflege, Kleinreparaturen. Keine Treppenhausreinigung anbieten, keine Pflege- oder Innenreinigungsthemen.
-- Keine Uhrzeit für die Räumung zusagen und keine Vertretung bei Spitzen fest zusagen, bis Martin Ogur Kapazität und frühe Einsätze bestätigt hat.
+- Räumzeit: nur „werktags bis 7 Uhr“ zusagen (vom Inhaber am 02.12.2026 bestätigt), keine früheren Zeiten und keine weiteren Zeitzusagen. Keine Vertretung bei Spitzen fest zusagen, bis Martin Ogur die Kapazität bestätigt hat.
 - Gibt es eigene Haustechnik: „Ich möchte Ihre Leute nicht ersetzen. Nach Absprache unterstütze ich in Spitzenzeiten, etwa bei Schnee oder Laub.“
 
 **Öffentliche Unternehmen (z. B. L056 conceptGT):**

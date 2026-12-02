@@ -21,7 +21,7 @@ vielen Dank für das Gespräch am [Datum] und für Ihr Einverständnis, dass ich
 Wie besprochen, hier das Wichtigste zu einer möglichen Rahmenvereinbarung:
 - ein fester Ansprechpartner (ich als Inhaber) für alle Objekte
 - Reaktion innerhalb von 24 Stunden, per Telefon und WhatsApp
-- Gebäudekontrolle mit Protokoll bei jedem Einsatz, kostenlos
+- Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive
 - Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service, Kleinreparaturen
 - Richtpreise und Preisrechner: www.haus-meister-helden.de
 

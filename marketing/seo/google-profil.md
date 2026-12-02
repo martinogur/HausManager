@@ -54,7 +54,7 @@ Nur Kategorien wählen, deren Leistung wirklich angeboten wird, also z. B. **nic
 Ohne Telefonnummer, Links und Preise, denn Google lehnt Beschreibungen mit URLs oft ab.
 
 ```
-Hausmeister Helden ist Ihr Hausmeisterservice in Gütersloh und Umgebung. Wir kümmern uns um Mehrfamilienhäuser, Wohnanlagen und Gewerbeobjekte – für Hausverwaltungen, WEGs, Vermieter und Firmen. Unsere Leistungen: Treppenhausreinigung, Winterdienst (Räumen und Streuen), Gartenpflege, Kleinreparaturen und Mülltonnen-Service. Eine Gebäudekontrolle mit Protokoll ist bei jeder Leistung kostenlos inklusive. Inhaber Martin Ogur ist Ihr fester Ansprechpartner – kein Callcenter. Wir melden uns innerhalb von 24 Stunden, per Telefon oder WhatsApp. Erstbesichtigung kostenlos, Angebot unverbindlich, faire und transparente Preise. Erreichbar Mo–Sa von 7 bis 20 Uhr.
+Hausmeister Helden ist Ihr Hausmeisterservice in Gütersloh und Umgebung. Wir kümmern uns um Mehrfamilienhäuser, Wohnanlagen und Gewerbeobjekte – für Hausverwaltungen, WEGs, Vermieter und Firmen. Unsere Leistungen: Treppenhausreinigung, Winterdienst (Räumen und Streuen), Gartenpflege, Kleinreparaturen und Mülltonnen-Service. Eine Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive. Inhaber Martin Ogur ist Ihr fester Ansprechpartner – kein Callcenter. Wir melden uns innerhalb von 24 Stunden, per Telefon oder WhatsApp. Erstbesichtigung kostenlos, Angebot unverbindlich, faire und transparente Preise. Erreichbar Mo–Sa von 7 bis 20 Uhr.
 ```
 
 Das Eingabefeld bei Google zeigt einen Zeichenzähler. Bitte vor dem Speichern prüfen, ob es unter 750 bleibt.
@@ -65,12 +65,12 @@ Preise nur eintragen, wenn geklärt ist, ob sie **netto oder brutto** sind. [OFF
 
 | Leistung | Beschreibung (Vorschlag) | Preis (laut Webseite, erst nach Klärung eintragen) |
 |---|---|---|
-| Treppenhausreinigung | Regelmäßige Reinigung von Treppenhäusern, Fluren und Gemeinschaftsräumen in Mehrfamilienhäusern und Wohnanlagen. Wöchentlich oder nach Plan, mit Gebäudekontrolle inklusive. | ab 12 € je Reinigung + 8 € je Etage (netto) |
+| Treppenhausreinigung | Regelmäßige Reinigung von Treppenhäusern, Fluren und Gemeinschaftsräumen in Mehrfamilienhäusern und Wohnanlagen. Wöchentlich oder nach Plan, Gebäudekontrolle mit Fotoprotokoll inklusive. | ab 12 € je Reinigung + 8 € je Etage (netto) |
 | Winterdienst | Schnee räumen und Glätte streuen auf Gehwegen, Zugängen und Parkflächen – zuverlässig in der Saison November bis März. Wir übernehmen die Räum- und Streupflicht für Ihr Objekt. Jeder Einsatz wird protokolliert. [OFFEN: Haftungsübernahme vertraglich?] | ab 220 € / Saison + 9,50 € je Meter (netto) |
 | Gartenpflege | Rasen mähen, Hecken schneiden, Laub entfernen, Beete und Außenanlagen pflegen. | nach Fläche, ca. 0,30–0,40 € je m² / Monat (netto) |
 | Kleinreparaturen | Türen einstellen, Leuchtmittel wechseln, kleine Defekte beheben – schnell und unkompliziert. | 53,50 € / Stunde (netto) |
 | Mülltonnen-Service | Tonnen zur Abfuhr bereitstellen und zurückstellen, Müllplätze sauber halten. | 6,50 € je Abfuhrtermin + 1,34 € je Leerung (netto) |
-| Gebäudekontrolle mit Protokoll | Regelmäßige Kontrollgänge mit schriftlichem Protokoll. Schäden werden gemeldet, bevor sie teuer werden. Kostenlos inklusive bei jeder Leistung. | kostenlos (inklusive) |
+| Gebäudekontrolle mit Fotoprotokoll | Bei jedem Auftrag inklusive (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen): Wir prüfen das Objekt und halten Auffälligkeiten mit Foto fest. Nur Kontrolle ohne weiteren Auftrag: Pauschalpreis. | bei Auftrag inklusive; nur Kontrolle 27 € netto pauschal (32,13 € inkl. MwSt.) |
 | Kostenlose Objektbesichtigung | Wir schauen uns Ihr Objekt vor Ort an und erstellen ein unverbindliches Angebot. | kostenlos |
 
 Unter „Attribute“, falls angeboten: „Termin vor Ort“, „Kostenlose Kostenvoranschläge“, „Online-Terminvereinbarung“ (nur wenn das Formular funktioniert).
@@ -108,13 +108,13 @@ Ja, sofern wir noch Kapazität haben. Rufen Sie uns an oder schreiben Sie per Wh
 Für Gütersloh mit allen Stadtteilen und die Umgebung im Kreis Gütersloh, z. B. Rheda-Wiedenbrück, Verl, Harsewinkel, Herzebrock-Clarholz, Steinhagen, Halle (Westf.) und Schloß Holte-Stukenbrock. Fragen Sie gern nach, wenn Ihr Ort nicht dabei ist.
 
 **3. Arbeiten Sie auch für Hausverwaltungen und WEGs mit mehreren Objekten?**
-Ja, Hausverwaltungen und Eigentümergemeinschaften sind unser Schwerpunkt. Sie haben mit Inhaber Martin Ogur einen festen Ansprechpartner. Bei jeder Leistung gibt es die Gebäudekontrolle mit Protokoll kostenlos dazu, damit Sie über den Zustand Ihrer Objekte immer im Bild sind.
+Ja, Hausverwaltungen und Eigentümergemeinschaften sind unser Schwerpunkt. Sie haben mit Inhaber Martin Ogur einen festen Ansprechpartner. Bei jedem Auftrag ist die Gebäudekontrolle mit Fotoprotokoll inklusive, damit Sie über den Zustand Ihrer Objekte immer im Bild sind.
 
 **4. Was kostet ein Hausmeisterservice bei Ihnen?**
 Das hängt vom Objekt ab. Richtwerte (netto zzgl. MwSt.): Treppenhausreinigung mit 3 Etagen wöchentlich ca. 156 € im Monat, Winterdienst ab 220 € je Saison plus 9,50 € je Meter Gehweg, Kleinreparaturen 53,50 € pro Stunde. Mit dem Preisrechner auf www.haus-meister-helden.de bekommen Sie eine erste Einschätzung, das genaue Angebot nach einer kostenlosen Besichtigung.
 
-**5. Was ist die kostenlose Gebäudekontrolle?**
-Bei jedem Einsatz achten wir auf Schäden und Auffälligkeiten, z. B. defekte Beleuchtung, Feuchtigkeit oder beschädigte Türen, und halten das in einem Protokoll fest. So erfahren Sie davon, bevor ein Mieter anruft oder ein größerer Schaden entsteht. Das kostet nichts extra.
+**5. Was ist die Gebäudekontrolle mit Fotoprotokoll?**
+Bei jedem Auftrag, ob Treppenhaus, Winterdienst, Garten, Mülltonnen oder Reparaturen, achten wir auf Schäden und Auffälligkeiten, z. B. defekte Beleuchtung, Feuchtigkeit oder beschädigte Türen, und halten das mit Fotos im Protokoll fest. So erfahren Sie davon, bevor ein Mieter anruft oder ein größerer Schaden entsteht. Das ist bei jedem Auftrag inklusive. Möchten Sie nur die Kontrolle ohne weiteren Auftrag, kostet sie 27 € netto pauschal (32,13 € inkl. MwSt.).
 
 **6. Wie schnell sind Sie erreichbar?**
 Montag bis Samstag von 7 bis 20 Uhr per Telefon und WhatsApp unter 05241 3389748 oder per E-Mail an info@haus-meister-helden.de. Auf Anfragen antworten wir innerhalb von 24 Stunden.
@@ -164,7 +164,7 @@ Typ: Neuigkeit · Button: **Angebot anfordern** / **Mehr erfahren** → Webseite
 > 3. Beleuchtung an Eingängen und Wegen kontrollieren – im Winter wird es früh dunkel
 > 4. Laub aus Abläufen und von Wegen entfernen
 > 5. Streugut bereitstellen
-> Bei unseren Kunden machen wir das automatisch: Die Gebäudekontrolle mit Protokoll ist bei jeder Leistung kostenlos inklusive.
+> Bei unseren Kunden machen wir das automatisch: Die Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive.
 > Hausmeister Helden – Ihr Haus. Unsere Pflicht. 05241 3389748
 
 ---
@@ -187,9 +187,9 @@ Typ: Neuigkeit · Button: **Anrufen** · Foto: ordentlicher Müllplatz
 - Ist das Profil noch nicht bestätigt, bitte nicht alles an einem Tag nachposten. Ab der Bestätigung mit Beitrag 1 beginnen und dann wie geplant 2 Beiträge pro Woche veröffentlichen (Mo/Do). Was zur Jahreszeit passt, kommt zuerst. Beitrag 6 (Laub) also nur bis etwa Mitte Dezember verwenden.
 
 **Für alle Beiträge gilt:** keine Preise (netto/brutto für Privatkunden ist noch offen, PAngV), kein „Wir übernehmen die Räum- und Streupflicht“
-(Haftung ist noch offen), kein „sofort startklar“ (Kapazität ist noch offen). Zur Kontrolle nur der neutrale Satz **„Sichtkontrolle bei jedem Einsatz“**,
-bis über das Gebäudekontrolle-Versprechen entschieden ist (siehe `berichte/2026-11-25-qualitaets-pruefer.md`).
-Bis zur Entscheidung bitte in **Beitrag 3** den letzten Satz vor dem Slogan genauso ersetzen: „Bei unseren Kunden achten wir darauf automatisch – mit einer Sichtkontrolle bei jedem Einsatz.“
+(Haftung ist noch offen), kein „sofort startklar“ (Kapazität ist noch offen). Zur Kontrolle gilt seit der Entscheidung des Inhabers vom 02.12.2026 einheitlich: **„Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag“**
+(nur Kontrolle ohne weiteren Auftrag: 27 € netto pauschal, 32,13 € inkl. MwSt.). Beitrag 3 ist entsprechend angepasst.
+Winterdienst: „werktags bis 7 Uhr geräumt und gestreut“ darf genannt werden (vom Inhaber bestätigt), andere Uhrzeiten nicht.
 
 ---
 
@@ -197,7 +197,7 @@ Bis zur Entscheidung bitte in **Beitrag 3** den letzten Satz vor dem Slogan gena
 Typ: Neuigkeit · Button: **Anrufen** · Foto: Hauseingang in der Dämmerung mit Beleuchtung, gestreuter Weg oder Streugutbehälter (keine Hausnummer und kein Kennzeichen erkennbar)
 
 > Der erste Advent ist vorbei, die Tage werden kurz und die Nächte frostig. Morgens um 7 Uhr ist es noch dunkel, und genau dann sind Gehwege und Hauseingänge am glattesten.
-> Hausmeister Helden kümmert sich um den Winterdienst für Mehrfamilienhäuser, Wohnanlagen und Gewerbeobjekte in Gütersloh und Umgebung: Schnee räumen, Glätte streuen, Zugänge und Parkflächen frei halten – in der Saison von November bis März. Jeder Einsatz wird protokolliert. Dazu kommt eine Sichtkontrolle bei jedem Einsatz: Fällt uns z. B. eine defekte Eingangsbeleuchtung auf, sagen wir Bescheid.
+> Hausmeister Helden kümmert sich um den Winterdienst für Mehrfamilienhäuser, Wohnanlagen und Gewerbeobjekte in Gütersloh und Umgebung: Schnee räumen, Glätte streuen, Zugänge und Parkflächen frei halten – in der Saison von November bis März. Werktags ist bis 7 Uhr geräumt und gestreut, und jeder Einsatz wird protokolliert. Dazu kommt die Gebäudekontrolle mit Fotoprotokoll, die bei jedem Auftrag inklusive ist: Fällt uns z. B. eine defekte Eingangsbeleuchtung auf, sagen wir Bescheid.
 > Für Hausverwaltungen, WEGs und Vermieter: ein fester Ansprechpartner, Rückmeldung innerhalb von 24 Stunden, Objektbesichtigung kostenlos.
 > Fragen Sie jetzt nach einem freien Termin: 05241 3389748 (Telefon und WhatsApp).
 

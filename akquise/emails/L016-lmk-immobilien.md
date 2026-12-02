@@ -20,7 +20,7 @@ vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informa
 
 Wie besprochen, übernimmt Hausmeister Helden Ihre Häuser nach einem festen Muster, auch bei künftigen Zukäufen:
 - Treppenhausreinigung, Winterdienst, Mülltonnen-Service, Gartenarbeit, Kleinreparaturen
-- Gebäudekontrolle mit Protokoll bei jedem Einsatz, kostenlos, für einen schnellen Überblick über den Zustand
+- Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive, für einen schnellen Überblick über den Zustand
 - ein fester Ansprechpartner (ich), Reaktion innerhalb von 24 Stunden
 - Richtpreise und Preisrechner: www.haus-meister-helden.de
 

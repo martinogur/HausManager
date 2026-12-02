@@ -29,7 +29,7 @@ Sie entwickeln Baugrundstücke für neue Wohnquartiere im Bielefelder Süden. We
 Hausmeister Helden ist ein inhabergeführter Hausmeisterbetrieb aus Gütersloh, und Sennestadt liegt in unserem Einsatzgebiet. Ich möchte mich deshalb früh bei Ihnen vorstellen:
 
 - **Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen** aus einer Hand.
-- **Gebäudekontrolle mit Protokoll:** bei jedem Einsatz kostenlos dabei. Gerade in neuen Anlagen fallen Mängel so früh auf.
+- **Gebäudekontrolle mit Fotoprotokoll:** bei jedem Auftrag inklusive. Gerade in neuen Anlagen fallen Mängel so früh auf.
 - **Ein fester Ansprechpartner:** ich selbst. Reaktion innerhalb von 24 Stunden.
 
 **Meine Bitte:** Wenn Bauträger, Käufer oder künftige Verwaltungen Sie nach einem Hausmeister in der Region fragen, nennen Sie gern unseren Namen. Für ein kurzes Kennenlernen von 15 Minuten komme ich gern bei Ihnen vorbei.

@@ -21,7 +21,7 @@ vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informa
 Wie besprochen, kurz das Wichtigste:
 - erreichbar Mo–Sa, 7–20 Uhr, per Telefon und WhatsApp, Reaktion innerhalb von 24 Stunden
 - Sie sprechen immer mit mir als Inhaber
-- Gebäudekontrolle mit Protokoll bei jedem Einsatz, kostenlos
+- Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive
 - Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service, Kleinreparaturen
 - Richtpreise und Preisrechner: www.haus-meister-helden.de
 

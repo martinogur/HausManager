@@ -10,9 +10,10 @@
 - Keine gekauften oder gefälschten Bewertungen, Follower oder Likes. Keine Belohnung für Bewertungen.
 - Kein automatisches Folgen, Liken oder Kommentieren. Das macht der Inhaber selbst von Hand in der App. Automatisch geplant werden dürfen nur **freigegebene eigene Beiträge** (Meta Business Suite).
 - Preise nur aus `preisliste.json`. Für Privatkunden **immer zuerst brutto inkl. 19 % MwSt.**, für Firmen zusätzlich netto. Fahrtkosten werden nie genannt.
-- Keine Kapazitätsversprechen („sofort startklar“, „noch Plätze frei“, „auch zwischen den Jahren“) und keine Uhrzeit-Zusagen für Räumeinsätze.
+- Keine Kapazitätsversprechen („sofort startklar“, „noch Plätze frei“, „auch zwischen den Jahren“). Einzige erlaubte Uhrzeit-Zusage für Räumeinsätze: **„werktags bis 7 Uhr geräumt und gestreut“** (vom Inhaber am 02.12.2026 bestätigt).
 - Keine Haftungszusage („Wir übernehmen Ihre Räumpflicht“). Stattdessen: „Wir räumen und streuen für Sie, jeder Einsatz mit Protokoll.“
-- Kontrolle nur als **„Sichtkontrolle bei jedem Einsatz inklusive“**, Objektkontrolle mit Fotoprotokoll als eigener Termin kostenpflichtig (so steht es in der Preisliste). Das Versprechen „Gebäudekontrolle mit Protokoll kostenlos“ bleibt gesperrt, bis Frage 1 aus dem Wochenplan entschieden ist.
+- Kontrolle einheitlich (Entscheidung Inhaber 02.12.2026): **„Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen). Nur Kontrolle ohne weiteren Auftrag: 27 € netto pauschal (32,13 € inkl. MwSt.).“**
+- Kennenlern-Angebot: kostenlose Probereinigung eines Treppenhauses, Anfrage bis 31.01.2027 – für Hausverwaltungen, WEGs (auch selbstverwaltete) und private Vermieter, die ihre Häuser selbst verwalten.
 - Bruttopreise gelten nur bei Regelbesteuerung. `[OFFEN: Kleinunternehmerregelung § 19 UStG? Dann entfällt die MwSt. und alle Bruttopreise hier ändern sich.]`
 
 ## Einheitliche Firmendaten (überall exakt so, siehe `marketing/seo/verzeichnisse.md`)
@@ -80,9 +81,9 @@ Ohne bestätigtes Profil erscheinen keine Beiträge und keine Bewertungen. Darum
 Nur Kategorien für Leistungen, die es wirklich gibt (also z. B. **nicht** „Entrümpelung“).
 
 ### 1.3 Beschreibung (ca. 640 von 750 Zeichen, ohne Links und Telefonnummer)
-Ersetzt bis zur Entscheidung über Frage 1 den Text in `marketing/seo/google-profil.md` Abschnitt 3 (dort steht noch „Gebäudekontrolle mit Protokoll kostenlos“).
+Alternative zum Text in `marketing/seo/google-profil.md` Abschnitt 3 (beide seit 02.12.2026 mit derselben Kontrolle-Formulierung).
 ```
-Hausmeister Helden ist Ihr Hausmeisterservice in Gütersloh und Umgebung. Wir betreuen Mehrfamilienhäuser, Wohnanlagen und Gewerbeobjekte – für Hausverwaltungen, WEGs, Vermieter, Firmen und Privatkunden. Unsere Leistungen: Treppenhausreinigung, Winterdienst (Räumen und Streuen mit Einsatzprotokoll), Gartenpflege, Kleinreparaturen und Mülltonnen-Service. Eine Sichtkontrolle ist bei jedem Einsatz inklusive. Inhaber Martin Ogur ist Ihr fester Ansprechpartner – kein Callcenter. Rückmeldung innerhalb von 24 Stunden per Telefon oder WhatsApp. Erstbesichtigung kostenlos, Angebot unverbindlich, transparente Preise mit Preisrechner auf unserer Webseite. Erreichbar Mo–Sa von 7 bis 20 Uhr.
+Hausmeister Helden ist Ihr Hausmeisterservice in Gütersloh und Umgebung. Wir betreuen Mehrfamilienhäuser, Wohnanlagen und Gewerbeobjekte – für Hausverwaltungen, WEGs, Vermieter, Firmen und Privatkunden. Unsere Leistungen: Treppenhausreinigung, Winterdienst (Räumen und Streuen mit Einsatzprotokoll), Gartenpflege, Kleinreparaturen und Mülltonnen-Service. Eine Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive. Inhaber Martin Ogur ist Ihr fester Ansprechpartner – kein Callcenter. Rückmeldung innerhalb von 24 Stunden per Telefon oder WhatsApp. Erstbesichtigung kostenlos, Angebot unverbindlich, transparente Preise mit Preisrechner auf unserer Webseite. Erreichbar Mo–Sa von 7 bis 20 Uhr.
 ```
 Vor dem Speichern den Zeichenzähler bei Google prüfen (max. 750).
 
@@ -98,7 +99,7 @@ Quelle aller Werte: `portal/app/vertrieb/preisliste.json`, Stand 2026-12-01. Bru
 | Gartenpflege | ab 16,07 € | Rasen, Hecken, Beete, Laub. 16,07 € je Einsatz + Rasen 0,17 €/m² je Mahd, Hecke bis 1,5 m 2,12 €/m (inkl. MwSt.). Firmen netto: 13,50 € + 0,14 €/m² bzw. 1,78 €/m. Höhere Hecken nach Aufwand. |
 | Kleinreparaturen | 63,67 € je Stunde | Türen einstellen, Leuchtmittel, kleine Defekte. 63,67 €/h, je angefangene 15 Min. 16,07 €, mindestens 32,13 € (inkl. MwSt.). Firmen netto: 53,50 €/h, 13,50 €, mind. 27 €. |
 | Mülltonnen-Service | ab 7,74 € | Tonnen bereitstellen und zurückstellen, Müllplatz sauber halten. 7,74 € je Abfuhrtermin + 1,59 € je Leerung, Müllplatz kehren 5,30 €/Woche (inkl. MwSt.). Firmen netto: 6,50 € + 1,34 €, 4,45 €/Woche. |
-| Objektkontrolle mit Fotoprotokoll | 32,13 € | Kontrollgang als eigener Termin mit Fotoprotokoll, z. B. bei Leerstand oder nach Sturm (inkl. MwSt.; Firmen netto 27 €). Eine Sichtkontrolle ist bei jedem regulären Einsatz inklusive. |
+| Gebäudekontrolle mit Fotoprotokoll | 32,13 € | Bei jedem Auftrag inklusive (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen). Nur Kontrolle ohne weiteren Auftrag, z. B. bei Leerstand: 32,13 € pauschal inkl. MwSt. (Firmen netto 27 €). |
 | Kostenlose Objektbesichtigung | kostenlos | Wir sehen uns Ihr Objekt vor Ort an und erstellen ein unverbindliches Angebot. |
 
 Vollständige Preisliste (alle Staffeln) für Rückfragen:
@@ -120,7 +121,7 @@ Vollständige Preisliste (alle Staffeln) für Rückfragen:
 | Arbeitsstunde / je angefangene 15 Min. / Mindestauftrag | 63,67 € / 16,07 € / 32,13 € | 53,50 € / 13,50 € / 27,00 € |
 | Mülltonnen je Abfuhrtermin + je Leerung | 7,74 € + 1,59 € | 6,50 € + 1,34 € |
 | Müllplatz kehren je Woche | 5,30 € | 4,45 € |
-| Objektkontrolle mit Fotoprotokoll | 32,13 € | 27,00 € |
+| Gebäudekontrolle mit Fotoprotokoll – nur Kontrolle ohne weiteren Auftrag (sonst inklusive) | 32,13 € | 27,00 € |
 
 **Wichtig:** Ändert sich die Preisliste, muss der `preis-waechter` diese Tabelle und die Einträge im Google-Profil mit anpassen. Preise im Profil trägt der Inhaber von Hand ein; das ist erlaubt, weil sie 1:1 aus der Preisliste stammen.
 
@@ -140,10 +141,10 @@ Typ: Neuigkeit · Button: **Anrufen** · Bild: Logo oder Titelbild `marketing/fa
 > • Gartenpflege
 > • Kleinreparaturen
 > • Mülltonnen-Service
-> Ihr fester Ansprechpartner ist Inhaber Martin Ogur – kein Callcenter. Bei jedem Einsatz ist eine Sichtkontrolle inklusive. Die Objektbesichtigung ist kostenlos, das Angebot unverbindlich.
+> Ihr fester Ansprechpartner ist Inhaber Martin Ogur – kein Callcenter. Bei jedem Auftrag ist eine Gebäudekontrolle mit Fotoprotokoll inklusive. Die Objektbesichtigung ist kostenlos, das Angebot unverbindlich.
 > Unsere Preise stehen offen auf der Webseite, mit Preisrechner. Rufen Sie an oder schreiben Sie per WhatsApp: 05241 3389748 (Mo–Sa 7–20 Uhr).
 
-*Ca. 690 Zeichen. Prüfung: kein Preis, keine Kapazitäts- oder Haftungszusage, Kontrolle neutral formuliert.*
+*Ca. 700 Zeichen. Prüfung: kein Preis, keine Kapazitäts- oder Haftungszusage, Kontrolle in der Fassung vom 02.12.2026.*
 
 ---
 
@@ -157,10 +158,10 @@ Typ: Neuigkeit · Button: **Anrufen** (nach Livegang der Webseite: **Mehr erfahr
 > • Räumen und Streuen bis 15 cm Schnee, bis 25 m: 63,07 €
 > Für Firmen und Hausverwaltungen netto: 125 € / 25 € / 53 € zzgl. MwSt.
 > Lieber alle Einsätze pauschal? Die Saisonpauschale gibt es als Option.
-> Jeder Einsatz wird protokolliert. Saison November bis März, Gütersloh und Umgebung.
+> Werktags ist bis 7 Uhr geräumt und gestreut, jeder Einsatz wird protokolliert. Saison November bis März, Gütersloh und Umgebung.
 > Für ein Angebot brauchen wir nur die Adresse und die Meter Gehweg: 05241 3389748 (Telefon und WhatsApp).
 
-*Ca. 680 Zeichen. Prüfung: Preise brutto zuerst, netto für Firmen, Stand Preisliste 2026-12-01 ✓, kein „sofort“, keine Uhrzeit, keine Haftungszusage.*
+*Ca. 680 Zeichen. Prüfung: Preise brutto zuerst, netto für Firmen, Stand Preisliste 2026-12-01 ✓, kein „sofort“, als Uhrzeit nur das bestätigte „werktags bis 7 Uhr“, keine Haftungszusage.*
 
 ---
 
@@ -171,23 +172,24 @@ Typ: Neuigkeit · Button: **Angebot anfordern** / **Anrufen** · Bild: echtes Fo
 > Bei uns rechnen wir nach Aufwand, nicht pro Wohnung. Beispiel für Privatkunden (inkl. 19 % MwSt.): 1 Treppenhaus mit 3 Etagen, wöchentliche Reinigung – ca. 185,64 € im Monat.
 > So setzt sich der Preis zusammen: 14,28 € je Treppenhaus und Reinigung plus 9,52 € je Etage. 14-täglich +15 % je Reinigung.
 > Für Firmen und Hausverwaltungen netto: 12 € + 8 € je Etage, im Beispiel ca. 156 € im Monat zzgl. MwSt.
-> Bei jedem Einsatz ist eine Sichtkontrolle inklusive: Fällt uns z. B. eine defekte Lampe auf, sagen wir Bescheid.
+> Bei jedem Auftrag ist eine Gebäudekontrolle mit Fotoprotokoll inklusive: Fällt uns z. B. eine defekte Lampe auf, sagen wir Bescheid.
+> Zum Kennenlernen: Hausverwaltungen, WEGs und private Vermieter, die selbst verwalten, bekommen bei Anfrage bis 31.01.2027 eine Probereinigung eines Treppenhauses kostenlos.
 > Kostenlose Besichtigung in Gütersloh und Umgebung: 05241 3389748.
 
 *Ca. 700 Zeichen. Prüfung: Beispiel 156 € netto aus `firma/profil.md` ✓, brutto 185,64 € ✓.*
 
 ---
 
-**Beitrag G4 – KW52 (Mo 21.12.) – „Über die Feiertage verreist? Objektkontrolle mit Fotoprotokoll“**
+**Beitrag G4 – KW52 (Mo 21.12.) – „Über die Feiertage verreist? Gebäudekontrolle mit Fotoprotokoll“**
 Typ: Neuigkeit · Button: **Anrufen** · Bild: Foto Klemmbrett/Kontrollgang am Hauseingang (ohne Hausnummer) oder Grafik
 
 > Leere Wohnung, Frost draußen, und niemand schaut nach? Über Weihnachten und den Jahreswechsel stehen viele Häuser und Wohnungen ein paar Tage leer.
-> Wir machen für Sie einen Kontrollgang als eigenen Termin: Heizung an, Fenster zu, keine Feuchtigkeit, Wasser an Außenhähnen abgestellt, Briefkasten nicht übervoll. Sie bekommen ein Fotoprotokoll.
-> Preis je Kontrollgang: 32,13 € inkl. 19 % MwSt. (Firmen netto 27 €).
+> Wir sehen für Sie nach: Heizung an, Fenster zu, keine Feuchtigkeit, Wasser an Außenhähnen abgestellt, Briefkasten nicht übervoll. Sie bekommen ein Fotoprotokoll.
+> Haben Sie bei uns schon einen Auftrag (z. B. Winterdienst, Treppenhaus oder Garten), ist die Gebäudekontrolle mit Fotoprotokoll inklusive. Nur Kontrolle ohne weiteren Auftrag: 32,13 € pauschal inkl. 19 % MwSt. (Firmen netto 27 €).
 > Den Termin stimmen wir vorher mit Ihnen ab. Rufen Sie an oder schreiben Sie per WhatsApp: 05241 3389748.
 > Hausmeister Helden – Ihr Haus. Unsere Pflicht.
 
-*Ca. 600 Zeichen. Prüfung: Preis „Objektkontrolle mit Fotoprotokoll“ aus der Preisliste ✓, keine Zusage für bestimmte Feiertage („Termin vorher abstimmen“), kein Notdienst-Versprechen.*
+*Ca. 650 Zeichen. Prüfung: Preis „Gebäudekontrolle, nur Kontrolle ohne weiteren Auftrag“ aus der Preisliste ✓, keine Zusage für bestimmte Feiertage („Termin vorher abstimmen“), kein Notdienst-Versprechen.*
 
 ---
 
@@ -196,7 +198,7 @@ Typ: Neuigkeit · Button: **Anrufen** · Bild: Foto Klemmbrett/Kontrollgang am H
 |---|---|---|
 | KW49 | (G1 statt eines vorhandenen Beitrags) | |
 | KW50 (Do 10.12.) | Beitrag 5 „Advent – und morgens glatt?“ | „Fragen Sie jetzt nach einem freien Termin“ ersetzen durch „Fragen Sie jetzt nach einem Angebot“ (keine Kapazitätsaussage) |
-| KW51 (Do 17.12.) | Beitrag 3 „Frostschutz-Check“ | letzten Satz durch die Sichtkontrolle-Fassung ersetzen (steht dort) |
+| KW51 (Do 17.12.) | Beitrag 3 „Frostschutz-Check“ | Kontrolle-Satz ist seit 02.12.2026 angepasst, so verwenden |
 | KW52 (Do 24.12. → besser Di 22.12.) | Beitrag 4 „Tonnen an den Feiertagen“ | den Satz „Auch zwischen den Jahren“ **streichen**, solange der Einsatz an den Feiertagen nicht bestätigt ist |
 
 Beitrag 6 (Laub) nur noch bis ca. 10.12. sinnvoll, danach weglassen.
@@ -289,7 +291,7 @@ Kandidaten aus der Interaktionsliste (`marketing/instagram/interaktion/2026-KW49
 | KW50 | Kaup Immobilien, Gütersloh (#21) | Makler | Objekte „verkaufsfertig“ machen (Garten, Treppenhaus, Kleinreparaturen); Empfehlung an Käufer und neue Vermieter |
 | KW50 | VON POLL IMMOBILIEN Gütersloh (#22) | Makler | wie oben |
 | KW51 | Freisen Garten- und Landschaftsbau, Gütersloh (#26) | GaLaBau | Große Projekte an sie, laufende Pflege und Winterdienst an uns |
-| KW51 | Malerbetrieb Eickholz, Gütersloh (#39) | Maler | Hinweise aus der Sichtkontrolle (mit Zustimmung des Auftraggebers), Reinigung nach Renovierung |
+| KW51 | Malerbetrieb Eickholz, Gütersloh (#39) | Maler | Hinweise aus der Gebäudekontrolle (mit Zustimmung des Auftraggebers), Reinigung nach Renovierung |
 | KW52 | Dachdeckermeister Philipp Nelle, Gütersloh (#33) | Dachdecker | Dachschäden aus Kontrollgängen an sie |
 | KW52 | Elektro Beckhoff, Verl (#40) | Elektro | Elektrik über Kleinreparaturen hinaus an sie |
 Reserve: Gartengestaltung Halbmeier (#27), ROEHSE & FISCHER (#28), Engel & Völkers (#23, erst Gütersloh-Bezug prüfen).
@@ -374,7 +376,7 @@ Fertig vorbereitet in `marketing/instagram/werbung/kampagne.md` (3 Varianten A W
 | Sparvariante | 5 €/Tag | 14 Tage | ca. 70 € |
 **Klickpreise mit Quelle:** LocaliQ/WordStream, Facebook Advertising Benchmarks 2026, Kategorie „Home & Home Improvement“: Traffic-Kampagnen 0,63 $ pro Klick, Lead-Kampagnen 2,18 $ pro Klick (Kosten je Lead 42,95 $). Land nicht angegeben, vermutlich vor allem USA. Für Gütersloh gibt es keine öffentlichen Werte. Hauptkennzahl im Test: **Kosten pro begonnener WhatsApp-Unterhaltung** und wie viele davon echte Anfragen sind.
 Voraussetzungen: Facebook-Seite, Instagram-Business-Konto verbunden, WhatsApp mit der Seite verknüpft, Zahlungsmittel, Angaben zu Begünstigtem/Zahler. Wenn WhatsApp auf dem Festnetz nicht klappt: Plan B (Webseiten-Klicks), Abschnitt 6 in `kampagne.md`.
-Hinweis aus der Kampagne: Die Anzeige B nennt „Gebäudekontrolle mit Protokoll inklusive“. **Vor dem Start auf „Sichtkontrolle bei jedem Einsatz inklusive“ ändern**, solange Frage 1 offen ist.
+Hinweis: Diese alte Kampagne ist als VERALTET markiert und durch `marketing/instagram/werbung/2026-12-reichweite/` ersetzt. Kontrolle dort einheitlich: „Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag“ (Entscheidung Inhaber 02.12.2026).
 
 ## C. Gesamtbudget, falls beides freigegeben wird
 | Posten | Empfehlung | Sparvariante |

@@ -18,7 +18,7 @@ Sehr geehrte/r [Name aus dem Telefonat],
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
-Wie besprochen, das Wichtigste in Kürze: Für Ihre Gemeinschaften und Mietobjekte in Gütersloh und Umgebung übernehmen wir Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen aus einer Hand. Jeder Winterdiensteinsatz steht im Einsatzprotokoll, das Sie auch den Eigentümern vorlegen können. Die Sichtkontrolle bei jedem Einsatz ist inklusive, Auffälligkeiten melde ich Ihnen direkt. Ihr fester Ansprechpartner bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden.
+Wie besprochen, das Wichtigste in Kürze: Für Ihre Gemeinschaften und Mietobjekte in Gütersloh und Umgebung übernehmen wir Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen aus einer Hand. Jeder Winterdiensteinsatz steht im Einsatzprotokoll, das Sie auch den Eigentümern vorlegen können. Die Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive, Auffälligkeiten melde ich Ihnen direkt. Ihr fester Ansprechpartner bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden.
 
 Nennen Sie mir gern eine Gemeinschaft, bei der es gerade hakt: Ich sehe mir das Objekt kostenlos an und schicke Ihnen danach ein unverbindliches Angebot nach Aufwand. Passt Ihnen [Termin 1] oder [Termin 2]?
 

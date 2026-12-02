@@ -21,7 +21,7 @@ vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informa
 Wie besprochen, kurz das Wichtigste:
 - inhabergeführt: ein fester Ansprechpartner (ich), keine Hotline
 - Reaktion innerhalb von 24 Stunden, per Telefon und WhatsApp
-- Gebäudekontrolle mit Protokoll bei jedem Einsatz, kostenlos
+- Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive
 - Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service, Kleinreparaturen
 
 [Wenn Termin vereinbart:] Die Besichtigung am [Datum, Uhrzeit] am Objekt [Adresse] habe ich notiert.

@@ -50,8 +50,8 @@ Glasreinigung (Treppenhausfenster, Haustür) {{quartalsweise}} für {{€}} nett
 - **Zahlungsziel:** {{14}} Tage netto [OFFEN] · **Abrechnung:** monatlich
 - **Feiertage:** Fällt ein Termin auf einen Feiertag, reinigen wir am nächsten Werktag.
 - **Wasser / Strom** stellt der Auftraggeber. Reinigungsmittel und Geräte bringen wir mit.
-- **Nachweis:** Reinigungsplan im Treppenhaus, abgezeichnet nach jedem Einsatz. Sichtkontrolle mit
-  Mängelmeldung ist inklusive.
+- **Nachweis:** Reinigungsplan im Treppenhaus, abgezeichnet nach jedem Einsatz. Gebäudekontrolle mit Fotoprotokoll und
+  Mängelmeldung sind bei jedem Auftrag inklusive.
 
 Mit freundlichen Grüßen
 Martin Ogur, Hausmeister Helden

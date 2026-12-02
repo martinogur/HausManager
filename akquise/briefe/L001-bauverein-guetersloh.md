@@ -30,7 +30,7 @@ Genau für diese Spitzen biete ich Ihnen Hausmeister Helden an. Wir sitzen hier 
 
 - **Winterdienst:** Gerade bei Glätte geht es um die Verkehrssicherungspflicht. Wir räumen und streuen zuverlässig, damit Ihre Mieter sicher aus dem Haus kommen.
 - **Grünpflege und Laub, Treppenhausreinigung, Mülltonnen-Service:** nach Bedarf für einzelne Anlagen.
-- **Gebäudekontrolle mit Protokoll:** bei jedem Einsatz kostenlos dabei. Sie erfahren von defekten Lampen oder klemmenden Türen, bevor die Mieter anrufen.
+- **Gebäudekontrolle mit Fotoprotokoll:** bei jedem Auftrag inklusive. Sie erfahren von defekten Lampen oder klemmenden Türen, bevor die Mieter anrufen.
 - **Ein fester Ansprechpartner:** ich selbst. Ich reagiere innerhalb von 24 Stunden.
 
 **Mein Vorschlag:** Wir starten mit einem Pilotobjekt Ihrer Wahl, zum Beispiel mit dem Winterdienst in dieser Saison. Vorher sehe ich mir die Anlage kostenlos an, und Sie bekommen ein unverbindliches Angebot. Danach entscheiden Sie anhand echter Erfahrungen, ob und wie es weitergeht.

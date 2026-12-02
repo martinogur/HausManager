@@ -19,7 +19,7 @@ Sehr geehrte Frau [Illiges / Langner],
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
 Wie besprochen, passt unser Hausmeisterdienst zu Ihren strukturierten Abläufen:
-- Gebäudekontrolle mit Protokoll bei jedem Einsatz, kostenlos, zur direkten Übernahme in Ihre Vorgänge
+- Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive, zur direkten Übernahme in Ihre Vorgänge
 - Reaktion innerhalb von 24 Stunden auf Meldungen
 - ein fester Ansprechpartner (ich)
 - Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service, Kleinreparaturen

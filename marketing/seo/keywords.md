@@ -90,7 +90,7 @@ Vorhanden: „Winterdienst: Pflichten für Vermieter“ (`inhalte/ratgeber/winte
 | 1 | Winterdienst in Gütersloh: Wann muss geräumt und gestreut werden? | Räumpflicht Gütersloh | Vermieter, Eigentümer, Verwaltungen | **sofort (Dez.)** – Satzung der Stadt Gütersloh prüfen und verlinken, keine Rechtsberatung |
 | 2 | Winterdienst und Hausmeisterkosten auf Mieter umlegen: Was ist erlaubt? | Hausmeisterkosten umlegen | Vermieter, Verwaltungen | Dez. – Bezug auf Betriebskostenverordnung (§ 2 BetrKV). **Vor Veröffentlichung fachlich prüfen** |
 | 3 | Streusalz, Splitt oder Sand: Was ist in Gütersloh erlaubt? | Streusalz erlaubt Gütersloh | Eigentümer | Jan. – Regeln der Stadt prüfen |
-| 4 | Gebäudekontrolle: Checkliste für Hausverwaltungen (mit Vorlage) | Checkliste Objektbegehung | Verwaltungen (B2B) | Jan. – passt zur Gratis-Leistung |
+| 4 | Gebäudekontrolle: Checkliste für Hausverwaltungen (mit Vorlage) | Checkliste Objektbegehung | Verwaltungen (B2B) | Jan. – passt zur Gebäudekontrolle (bei jedem Auftrag inklusive) |
 | 5 | Was kostet ein Hausmeisterservice? Preise und Beispiele für Gütersloh | Hausmeisterservice Kosten | alle | Jan. – erst wenn netto/brutto geklärt ist [OFFEN] |
 | 6 | Treppenhausreinigung: Mieterpflicht oder Dienstleister? | Treppenhausreinigung Pflicht Mieter | Vermieter, WEG | Feb. |
 | 7 | Hausmeister für die WEG beauftragen: So läuft es ab (Beschluss, Vertrag, Kontrolle) | Hausmeister WEG beauftragen | WEG-Beiräte, Verwalter | Feb. |
@@ -136,7 +136,7 @@ und Gehwege ohne Gehsteig. Beide Artikel verlinken aufeinander. So konkurrieren 
 - Keine Rechtsberatung, Hinweis „ohne Gewähr, Stand: Datum“, Satzung verlinken statt abschreiben.
 - Saison immer „November bis März“ (der vorhandene Ratgeber sagt noch „Oktober bis März“ und muss nach dem Bericht des Qualitätsprüfers korrigiert werden).
 - Keine Haftungszusage („Wir übernehmen die Räum- und Streupflicht“), solange die Betriebshaftpflicht offen ist. Stattdessen: „Wir räumen und streuen für Sie, jeder Einsatz mit Protokoll.“
-- Kontrolle nur als „Sichtkontrolle bei jedem Einsatz“ formulieren (Gebäudekontrolle-Versprechen noch nicht entschieden).
+- Kontrolle einheitlich als „Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag“ formulieren (Entscheidung Inhaber 02.12.2026; nur Kontrolle ohne weiteren Auftrag: 27 € netto pauschal, 32,13 € inkl. MwSt.).
 
 **Danach (Januar):** Artikel #3 „Streusalz, Splitt oder Sand: Was ist in Gütersloh erlaubt?“ (Keyword „Streusalz erlaubt Gütersloh“) baut auf derselben Satzung auf. Also alles in einem Arbeitsgang recherchieren.
 **Alternative, falls die Satzung nicht rechtzeitig vorliegt:** Artikel #8 vorziehen, „Leerstand im Winter: Frostschäden vermeiden“ (Keyword „Frostschutz Leerstand“). Der braucht keine Ortssatzung.

@@ -18,7 +18,7 @@ Sehr geehrte/r [Name aus dem Telefonat],
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
-Wie besprochen, das Wichtigste in Kürze: Für Ihr Wohn- und Geschäftshaus Kökerstraße 6–8 übernehmen wir Treppenhausreinigung, Mülltonnen-Service mit Müllplatz und Winterdienst, auf Wunsch auch Gartenarbeit und Kleinreparaturen. Jeder Winterdiensteinsatz steht im Einsatzprotokoll, damit Sie Ihre Verkehrssicherung jederzeit nachweisen können. Die Sichtkontrolle bei jedem Einsatz ist inklusive, Auffälligkeiten melde ich Ihnen direkt. Ihr fester Ansprechpartner bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden. Abgerechnet wird nach Aufwand, nicht pro Wohneinheit.
+Wie besprochen, das Wichtigste in Kürze: Für Ihr Wohn- und Geschäftshaus Kökerstraße 6–8 übernehmen wir Treppenhausreinigung, Mülltonnen-Service mit Müllplatz und Winterdienst, auf Wunsch auch Gartenarbeit und Kleinreparaturen. Jeder Winterdiensteinsatz steht im Einsatzprotokoll, damit Sie Ihre Verkehrssicherung jederzeit nachweisen können. Die Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive, Auffälligkeiten melde ich Ihnen direkt. Ihr fester Ansprechpartner bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden. Abgerechnet wird nach Aufwand, nicht pro Wohneinheit.
 
 Mein Vorschlag bleibt: die Kökerstraße 6–8 als Pilotobjekt. Ich sehe mir das Haus kostenlos an und schicke Ihnen danach ein unverbindliches Angebot. Passt Ihnen [Termin 1] oder [Termin 2]?
 

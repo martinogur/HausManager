@@ -30,7 +30,7 @@ Gütersloh, [Datum bei Versand]
 Hausmeister Helden ist ein inhabergeführter Hausmeisterbetrieb aus Gütersloh und auch in Rheda-Wiedenbrück im Einsatz. Für Verwaltungen heißt das vor allem: weniger Ärger und weniger Anrufe.
 
 - **Ein fester Ansprechpartner:** ich selbst, per Telefon und WhatsApp. Reaktion innerhalb von 24 Stunden.
-- **Gebäudekontrolle mit Protokoll:** bei jedem Einsatz kostenlos dabei. Wir melden Mängel, bevor Mieter anrufen.
+- **Gebäudekontrolle mit Fotoprotokoll:** bei jedem Auftrag inklusive. Wir melden Mängel, bevor Mieter anrufen.
 - **Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen** aus einer Hand.
 
 **Mein Angebot:** Ich sehe mir ein Objekt Ihrer Wahl kostenlos an und schicke Ihnen danach ein unverbindliches Angebot.

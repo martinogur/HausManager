@@ -34,7 +34,8 @@ def test_bestand_importieren_ist_idempotent():
     assert zweit == {"neu": 0, "vorhanden": erst["gesamt"], "gesamt": erst["gesamt"]}
     l001 = Lead.objects.get(externe_ref="L001")
     assert l001.zielgruppe == "wohnungsunternehmen" and l001.plz == "33330" and l001.strasse
-    assert l001.status == "kontakt_geplant" and l001.prioritaet in {"A", "B", "C"}
+    # L001 war in der Briefaktion vom 25.11.2026 (leads.csv: angeschrieben) -> kontaktiert
+    assert l001.status == "kontaktiert" and l001.prioritaet in {"A", "B", "C"}
     assert l001.score_begruendung["vorbewertung"] == "A"
     e001 = Lead.objects.get(externe_ref="E001")
     assert e001.zielgruppe == "partnernetz" and e001.einladung_beleg.startswith("https://")

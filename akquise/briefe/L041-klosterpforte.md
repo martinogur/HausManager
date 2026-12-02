@@ -31,7 +31,7 @@ Hausmeister Helden aus Gütersloh unterstützt Sie dabei:
 
 - **Winterdienst mit Einsatzprotokoll** für Zufahrt, Wege und Parkflächen. Sie können jederzeit nachweisen, wann geräumt und gestreut wurde.
 - **Grünpflege, auch als Spitze vor Veranstaltungen:** Rasen, Hecken und Laub, wenn es darauf ankommt, zusätzlich zu Ihrem eigenen Team.
-- **Kleinreparaturen:** etwa Außenbeleuchtung oder Türen. Die Sichtkontrolle bei jedem Einsatz ist inklusive.
+- **Kleinreparaturen:** etwa Außenbeleuchtung oder Türen. Die Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive.
 - **Ein fester Ansprechpartner:** ich als Inhaber, Reaktion innerhalb von 24 Stunden.
 
 **Mein Vorschlag:** Ich sehe mir Ihre Außenanlagen kostenlos an und schicke Ihnen ein unverbindliches Angebot, gern getrennt nach Winterdienst und Grünpflege.

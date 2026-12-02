@@ -18,7 +18,7 @@ Sehr geehrte Frau Schwetje,
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
-Wie besprochen, das Wichtigste in Kürze: Wir räumen und streuen Zugang, Wege und Parkplatz, damit Bewohner, Angehörige und Besucher sicher ins Haus kommen, und dokumentieren jeden Einsatz im Protokoll. Dazu kommen Gartenpflege (Rasen, Hecken, Beete, Laub) und Kleinreparaturen nach Aufwand, die Sichtkontrolle bei jedem Einsatz ist inklusive. Ihr fester Ansprechpartner bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden.
+Wie besprochen, das Wichtigste in Kürze: Wir räumen und streuen Zugang, Wege und Parkplatz, damit Bewohner, Angehörige und Besucher sicher ins Haus kommen, und dokumentieren jeden Einsatz im Protokoll. Dazu kommen Gartenpflege (Rasen, Hecken, Beete, Laub) und Kleinreparaturen nach Aufwand, die Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive. Ihr fester Ansprechpartner bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden.
 
 Gern sehe ich mir Ihre Außenanlagen kostenlos an und schicke Ihnen danach ein unverbindliches Angebot nach Aufwand. Passt Ihnen [Termin 1] oder [Termin 2]?
 

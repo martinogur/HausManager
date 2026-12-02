@@ -69,11 +69,11 @@ def _regeltext(lead: Lead, kanal: str, nachfassen: bool) -> str:
     if kanal == "telefon":
         return (f"Telefonleitfaden {lead.firma}: Vorstellen (Hausmeister Helden, Gütersloh) → Anlass "
                 f"{'Nachfrage zu unserem Schreiben' if nachfassen else 'regionaler Hausmeisterservice'} → Bedarf erfragen "
-                "(Treppenhaus, Winterdienst, Grünpflege, Objektkontrolle) → kostenlose Objektbesichtigung anbieten → "
+                "(Treppenhaus, Winterdienst, Grünpflege; Gebäudekontrolle mit Fotoprotokoll inklusive) → kostenlose Objektbesichtigung anbieten → "
                 "bei „kein Interesse“ höflich beenden und Widerspruch notieren.")
     return (f"{anrede}\n\nwir sind Hausmeister Helden aus Gütersloh und betreuen Wohn- und Gewerbeobjekte im Kreis "
-            "Gütersloh: Treppenhausreinigung, Winterdienst mit Einsatzprotokoll, Grünflächen- und Heckenpflege sowie "
-            "Objektkontrollen mit Fotoprotokoll – mit festem Ansprechpartner und Reaktion innerhalb von 24 Stunden.\n\n"
+            "Gütersloh: Treppenhausreinigung, Winterdienst mit Einsatzprotokoll, Grünflächen- und Heckenpflege – "
+            "Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive, mit festem Ansprechpartner und Reaktion innerhalb von 24 Stunden.\n\n"
             f"{'Gern greifen wir unser Schreiben von neulich auf: ' if nachfassen else ''}"
             "Eine Objektbesichtigung und ein unverbindliches Festpreisangebot sind kostenlos.\n\n"
             f"Mit freundlichen Grüßen\nMartin Ogur\n{FIRMA}\n\n"

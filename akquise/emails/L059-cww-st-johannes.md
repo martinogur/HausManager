@@ -18,7 +18,7 @@
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
-Wie besprochen, das Wichtigste in Kürze: Wir räumen und streuen Zugänge, Wege und Parkplätze zwischen Ihren Gebäuden, damit Bewohner, Gäste und Besucher sicher unterwegs sind, und dokumentieren jeden Einsatz im Protokoll. Dazu kommen Gartenpflege (Rasen, Hecken, Beete, Laub) und Kleinreparaturen nach Aufwand, die Sichtkontrolle bei jedem Einsatz ist inklusive. Nach Absprache unterstützen wir auch Ihre eigene Haustechnik in Spitzenzeiten. Ihr fester Ansprechpartner bin ich als Inhaber.
+Wie besprochen, das Wichtigste in Kürze: Wir räumen und streuen Zugänge, Wege und Parkplätze zwischen Ihren Gebäuden, damit Bewohner, Gäste und Besucher sicher unterwegs sind, und dokumentieren jeden Einsatz im Protokoll. Dazu kommen Gartenpflege (Rasen, Hecken, Beete, Laub) und Kleinreparaturen nach Aufwand, die Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive. Nach Absprache unterstützen wir auch Ihre eigene Haustechnik in Spitzenzeiten. Ihr fester Ansprechpartner bin ich als Inhaber.
 
 Gern sehe ich mir Ihre Außenanlagen kostenlos an und schicke Ihnen danach ein unverbindliches Angebot nach Aufwand. Passt Ihnen [Termin 1] oder [Termin 2]?
 

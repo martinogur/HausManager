@@ -30,7 +30,7 @@ Für diese Spitzen biete ich Ihnen Hausmeister Helden als **Nachunternehmer** an
 
 - **Winterdienst und Grünpflege** für einzelne Wohnanlagen, als Ergänzung zu Ihrem Team.
 - **Ein fester Ansprechpartner:** ich als Inhaber. Reaktion innerhalb von 24 Stunden, per Telefon und WhatsApp.
-- **Gebäudekontrolle mit Protokoll** bei jedem Einsatz, damit Ihre Hausmeister wissen, was erledigt wurde und was auffällt.
+- **Gebäudekontrolle mit Fotoprotokoll** bei jedem Auftrag inklusive, damit Ihre Hausmeister wissen, was erledigt wurde und was auffällt.
 
 **Mein Vorschlag:** Nennen Sie mir die zuständige Person. Ich stelle mich in einem kurzen Termin vor, und wir klären, ob wir in Ihre Liste von Nachunternehmern passen.
 

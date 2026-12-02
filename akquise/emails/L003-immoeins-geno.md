@@ -19,7 +19,7 @@ Sehr geehrte/r [Frau/Herr Name],
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
 Wie besprochen, unterstützt Hausmeister Helden Ihre WEG-Anlagen in Gütersloh und Umgebung:
-- Gebäudekontrolle mit Protokoll bei jedem Einsatz, kostenlos (auch als Unterlage für Beirat und Eigentümer)
+- Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive (auch als Unterlage für Beirat und Eigentümer)
 - Reaktion innerhalb von 24 Stunden, ein fester Ansprechpartner
 - Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service, Kleinreparaturen
 - Richtpreise und Preisrechner: www.haus-meister-helden.de

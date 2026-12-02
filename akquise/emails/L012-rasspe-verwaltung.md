@@ -20,7 +20,7 @@ vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informa
 
 Wie besprochen, würden wir Ihre Objekte in Steinhagen auf eine feste Tour legen:
 - Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service, Kleinreparaturen
-- Gebäudekontrolle mit Protokoll bei jedem Einsatz, kostenlos
+- Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive
 - ein fester Ansprechpartner (ich), Reaktion innerhalb von 24 Stunden
 - feste Monatspreise nach Aufwand, zum Beispiel Treppenhaus mit 3 Etagen wöchentlich ab ca. 156 € netto im Monat, Winterdienst ab 220 € je Saison + 9,50 € je Meter inklusive Einsatzprotokoll
 

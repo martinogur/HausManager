@@ -194,9 +194,10 @@ def test_angebot_angenommen_wird_auftrag(system, buero):
     a = laufzeit.sofort_ausfuehren(laufzeit.beauftragen(
         "angebot", "angebot_berechnen", {"objekt_id": str(o.id), "leistungen": {"reinigung": "woechentlich", "kontrollen_monat": 1}},
         ausgeloest_von="test"))
-    assert a.status == "erledigt" and a.ergebnis["netto_cent"] == 15600 + 2700
+    # Gebäudekontrolle ist bei jedem Auftrag inklusive (Inhaber 02.12.2026) – Position mit 0 €
+    assert a.status == "erledigt" and a.ergebnis["netto_cent"] == 15600
     angebot = Angebot.objects.get(objekt=o)
-    assert angebot.summe_netto_cent == 18300 and angebot.status == "entwurf" and angebot.freigegeben_am is None
+    assert angebot.summe_netto_cent == 15600 and angebot.status == "entwurf" and angebot.freigegeben_am is None
     freigaben.entscheiden(Freigabe.objects.get(art="angebot_versand"), buero, freigeben=True)
     angebot.refresh_from_db()
     assert angebot.freigegeben_von == buero
@@ -204,7 +205,7 @@ def test_angebot_angenommen_wird_auftrag(system, buero):
     angebot.save()
     alles_abarbeiten()
     auftrag = Auftrag.objects.get(angebot=angebot)
-    assert auftrag.verkaufspreis_netto_cent == 18300
+    assert auftrag.verkaufspreis_netto_cent == 15600
 
 
 def test_wiederkehrende_einsaetze(system):

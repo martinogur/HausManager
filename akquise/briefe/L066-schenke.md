@@ -4,7 +4,7 @@
 |---|---|
 | status | entwurf – wartet auf Freigabe durch Martin Ogur |
 | kanal | Brief (Post) an die Geschäftsführung (z. Hd. Reiner Schenke, erstgenannter Vertretungsberechtigter im Impressum), danach Tag 7 Anruf Zentrale 05241 95130 |
-| variante | Gütersloher Familienbetrieb an Gütersloher Familienbetrieb, Aufhänger neuer EDEKA in Spexard. Nur Eingänge/Wege, Müllplätze, Grünflächen, Kleinreparaturen, Objektkontrolle mit Fotoprotokoll |
+| variante | Gütersloher Familienbetrieb an Gütersloher Familienbetrieb, Aufhänger neuer EDEKA in Spexard. Nur Eingänge/Wege, Müllplätze, Grünflächen, Kleinreparaturen, Gebäudekontrolle mit Fotoprotokoll inklusive |
 | grund (Leadliste) | Gütersloher Kaufmannsfamilie mit rund 13 eigenen Märkten im Kreis (Supermärkte, Bio-Markt, trinkgut) und neuem EDEKA in Spexard (Verler Str. 280) – Eingänge und Müllplätze in wenigen Minuten Entfernung |
 | bewusst nicht im Brief | **Kein Winterdienst auf großen Parkplätzen** (Kapazität/Technik ungeklärt, Frage an Inhaber), **keine Uhrzeiten** (z. B. „vor Ladenöffnung“), keine Zahl zur Verkaufsfläche, keine Referenzen |
 | vor Versand prüfen | Ob Schenke Eigentümer oder Mieter der Märkte ist, ist nicht öffentlich – im Anruf klären. Bielefeld und Schloß Holte-Stukenbrock nicht ansprechen, Kern sind die Gütersloher Märkte |
@@ -33,7 +33,7 @@ Hausmeister Helden sitzt in Gütersloh, Ihre Märkte in der Stadt liegen bei uns
 - **Winterdienst an Eingängen und Wegen** mit Einsatzprotokoll, damit Sie nachweisen können, wann geräumt und gestreut wurde.
 - **Müllplätze sauber halten** und Tonnen bereitstellen, nach festem Plan.
 - **Grünflächen und Kleinreparaturen:** Rasen, Hecken, Beete, Laub, dazu etwa Außenbeleuchtung oder Türen.
-- **Objektkontrolle mit Fotoprotokoll** als eigener Termin (27 € netto zzgl. 19 % MwSt.). Die Sichtkontrolle bei jedem Einsatz ist inklusive, Auffälligkeiten melde ich Ihnen direkt.
+- **Gebäudekontrolle mit Fotoprotokoll** bei jedem Auftrag inklusive, Auffälligkeiten melde ich Ihnen direkt. Nur Kontrolle ohne weiteren Auftrag: 27 € netto pauschal.
 - **Ein fester Ansprechpartner:** ich als Inhaber, Reaktion innerhalb von 24 Stunden.
 
 **Mein Vorschlag:** Wir starten mit einem Markt als Pilot, zum Beispiel Spexard. Ich sehe mir die Außenbereiche kostenlos an und schicke Ihnen ein unverbindliches Angebot nach Aufwand.

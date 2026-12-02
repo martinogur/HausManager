@@ -23,7 +23,7 @@ Wie besprochen, biete ich Ihnen Hausmeister Helden als Ergänzung zu Ihrem eigen
 Kurz zusammengefasst:
 - Start mit einem Pilotobjekt Ihrer Wahl
 - kostenlose Besichtigung vorab, danach ein unverbindliches Angebot
-- Gebäudekontrolle mit Protokoll bei jedem Einsatz, kostenlos
+- Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive
 - ein fester Ansprechpartner (ich), Reaktion innerhalb von 24 Stunden
 
 [Wenn Termin vereinbart:] Den Besichtigungstermin am [Datum, Uhrzeit] an der Anlage [Adresse] habe ich notiert.

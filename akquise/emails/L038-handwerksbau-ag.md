@@ -18,7 +18,7 @@ Sehr geehrte/r [Anrede Name],
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
-Wie besprochen, das Wichtigste in Kürze: Wir sitzen in Gütersloh und übernehmen für Ihre Häuser hier Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen aus einer Hand. Beim Winterdienst erhalten Sie zu jedem Einsatz ein Protokoll. Eine Sichtkontrolle ist bei jedem Einsatz inklusive, eine Objektkontrolle mit Fotoprotokoll gibt es auf Wunsch als eigenen Termin. Ihr fester Ansprechpartner bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden.
+Wie besprochen, das Wichtigste in Kürze: Wir sitzen in Gütersloh und übernehmen für Ihre Häuser hier Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen aus einer Hand. Beim Winterdienst erhalten Sie zu jedem Einsatz ein Protokoll. Eine Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive. Ihr fester Ansprechpartner bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden.
 
 Ich sehe mir ein Pilotobjekt in Gütersloh oder Harsewinkel gern kostenlos an und schicke Ihnen danach ein unverbindliches Angebot nach Aufwand. Passt Ihnen [Termin 1] oder [Termin 2]? Gern registriere ich mich auch in Ihrem Handwerkerportal, wenn Sie mir den Zugang nennen.
 

@@ -22,7 +22,7 @@ hinweis: Gewerbezulassung und Versicherung werden laut Seite verlangt, daher ers
 **Webseite:** www.haus-meister-helden.de
 
 **Leistungen (ankreuzen):** Winterdienst, Grünpflege, Hausmeisterdienste
-(Details: Räumen und Streuen mit Einsatzprotokoll; Rasen, Hecken, Laub; Kleinreparaturen, Mülltonnen-Service, Treppenhausreinigung, Gebäudekontrolle mit Protokoll)
+(Details: Räumen und Streuen mit Einsatzprotokoll; Rasen, Hecken, Laub; Kleinreparaturen, Mülltonnen-Service, Treppenhausreinigung, Gebäudekontrolle mit Fotoprotokoll inklusive)
 
 **Einsatzgebiet:** ca. 25 km um Gütersloh (Gütersloh, Rheda-Wiedenbrück, Verl, Harsewinkel, Herzebrock-Clarholz, Steinhagen, Halle, Schloß Holte-Stukenbrock, Bielefeld-Süd)
 

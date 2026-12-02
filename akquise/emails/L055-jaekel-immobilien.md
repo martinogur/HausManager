@@ -18,7 +18,7 @@ Sehr geehrter Herr Jäkel,
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
-Wie besprochen, das Wichtigste in Kürze: Für Ihre Gemeinschaften in Gütersloh, Steinhagen und Werther übernehmen wir Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen. Jeder Winterdiensteinsatz steht im Einsatzprotokoll, die Sichtkontrolle bei jedem Einsatz ist inklusive. So können Sie uns als Vertragspartner der WEG einfach überwachen. Ihr fester Ansprechpartner bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden.
+Wie besprochen, das Wichtigste in Kürze: Für Ihre Gemeinschaften in Gütersloh, Steinhagen und Werther übernehmen wir Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen. Jeder Winterdiensteinsatz steht im Einsatzprotokoll, die Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive. So können Sie uns als Vertragspartner der WEG einfach überwachen. Ihr fester Ansprechpartner bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden.
 
 Nennen Sie mir gern eine Gemeinschaft, bei der es gerade hakt: Ich sehe mir das Objekt kostenlos an und schicke Ihnen danach ein unverbindliches Angebot nach Aufwand. Passt Ihnen [Termin 1] oder [Termin 2]?
 

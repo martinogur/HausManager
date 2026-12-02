@@ -23,7 +23,7 @@ hinweis: Das Formular wurde nicht geöffnet, die genauen Felder sind unbekannt. 
 
 **Webseite:** www.haus-meister-helden.de
 
-**Gewerke / Leistungen:** Winterdienst (mit Einsatzprotokoll), Grünpflege (Rasen, Hecken, Laub), Hausmeisterdienste (Kleinreparaturen, Mülltonnen-Service, Gebäudekontrolle mit Protokoll), Treppenhausreinigung
+**Gewerke / Leistungen:** Winterdienst (mit Einsatzprotokoll), Grünpflege (Rasen, Hecken, Laub), Hausmeisterdienste (Kleinreparaturen, Mülltonnen-Service, Gebäudekontrolle mit Fotoprotokoll inklusive), Treppenhausreinigung
 
 **Einsatzgebiet:** Kreis Gütersloh und Bielefeld-Süd, ca. 25 km um Gütersloh
 

@@ -30,12 +30,13 @@
 
 ## Leistungen (laut Webseite)
 - Treppenhausreinigung (Treppenhäuser, Flure, Gemeinschaftsbereiche)
-- Winterdienst (Räumen, Eis, Streuen; Saison Nov–März, mit Einsatzprotokoll)
+- Winterdienst (Räumen, Eis, Streuen; Saison Nov–März, mit Einsatzprotokoll) – Räumen/Streuen werktags bis 7 Uhr (Inhaber 02.12.2026 bestätigt, darf beworben werden)
 - Gartenarbeit (Rasen, Hecken, Laub)
 - Kleinreparaturen (Türen, Beleuchtung, kleine Defekte)
 - Mülltonnen-Service (Bereitstellen, Zurückstellen, Müllplätze sauber halten)
-- Gebäudekontrolle mit Protokoll – kostenlos inklusive bei jeder Leistung
+- Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen). Nur Kontrolle ohne weiteren Auftrag: 27 € netto pauschal (32,13 € inkl. MwSt.) (Inhaber 02.12.2026)
 - Kostenloser Ersttermin / Objektbesichtigung, Angebot unverbindlich
+- Kennenlern-Angebot: kostenlose Probereinigung eines Treppenhauses, Anfrage bis 31.01.2027 – gilt für Hausverwaltungen, WEGs (auch selbstverwaltete) und private Vermieter, die ihre Häuser selbst verwalten (Inhaber 02.12.2026)
 - Notdienst: [OFFEN]
 - Weitere (Entrümpelung, Zählerablesung …): [OFFEN]
 
@@ -47,11 +48,12 @@
 5. Privatkunden (Garten, Winterdienst, Entrümpelung)
 
 <!-- PREISE:START (automatisch aus preisliste.json – nicht von Hand ändern) -->
-## Preise (Stand 2026-12-01 – netto zzgl. 19 % MwSt.)
+## Preise (Stand 2026-12-02 – netto zzgl. 19 % MwSt.)
 Einzige Quelle: `portal/app/vertrieb/preisliste.json`. Herleitung: `akquise/angebote/preiskalkulation.md`. Abrechnung nach Aufwand, nicht pro Wohneinheit.
 - Freigabe 2026-11-24: Preisliste vom Inhaber freigegeben (akquise/angebote/preiskalkulation.md)
 - Freigabe 2026-11-25: Inhaber – Winterdienst als Bereitstellung + je Einsatz (Standard), Saisonpauschale bleibt Option; Hecke über 1,5 m nach Aufwand
 - Freigabe 2026-12-01: Inhaber – Anfahrt standardmäßig nicht berechnen, nur nach seiner Ansage
+- Freigabe 2026-12-02: Inhaber – Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag; nur Kontrolle ohne weiteren Auftrag 27 € netto pauschal (Betrag unverändert)
 - Arbeitsstunde (Kleinreparaturen, Sonderarbeiten): 53,50 €/h, je angefangene 15 Min. 13,50 €, mindestens 30 Min. (27,00 €)
 - Anfahrt: wird standardmäßig nicht berechnet – nur im Einzelfall nach Ansage des Inhabers (interne Sätze in preisliste.json)
 - Treppenhausreinigung: 12,00 € je Treppenhaus und Reinigung + 8,00 € je Etage; Aufzug 4,45 €; 14-täglich +15 % je Reinigung (Beispiel: 1 Treppenhaus, 3 Etagen, wöchentlich ≈ 156 €/Monat)
@@ -59,7 +61,7 @@ Einzige Quelle: `portal/app/vertrieb/preisliste.json`. Herleitung: `akquise/ange
 - Winterdienst (Option Saisonpauschale, alle Einsätze inkl.): 220,00 € je Objekt + 9,50 € je lfd. Meter; Einzeleinsatz ohne Vertrag 43,50 €
 - Gartenpflege: 13,50 € je Einsatz + Rasen 0,14 €/m²/Mahd, Beet 0,45 €/m², Hecke bis 1,5 m Höhe 1,78 €/m je Schnitt, höhere Hecken nach Aufwand (53,50 €/h + 15,00 € Entsorgung je Schnitt), Laub 0,05 €/m², Grünschnitt 0,11 €/m²/Jahr
 - Mülltonnen-Service: 6,50 € je Abfuhrtermin + 1,34 € je Leerung; Müllplatz kehren 4,45 €/Woche
-- Objektkontrolle mit Fotoprotokoll als eigener Termin: 27,00 €; Sichtkontrolle bei jedem Einsatz inklusive
+- Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen). Nur Kontrolle ohne weiteren Auftrag: 27 € netto pauschal (32,13 € inkl. MwSt.)
 <!-- PREISE:ENDE -->
 - Kein Treuerabatt mehr. Einführungsangebot „Startpaket“ (3 Monate ≈ 8 % günstiger bei 12 Monaten Laufzeit): [OFFEN – noch nicht freigegeben]
 - Kleinunternehmerregelung § 19 UStG: [OFFEN – mit Steuerberater klären]
@@ -67,7 +69,8 @@ Einzige Quelle: `portal/app/vertrieb/preisliste.json`. Herleitung: `akquise/ange
 ## Stärken / Alleinstellung (was macht euch besser?)
 - Reaktion innerhalb 24 h, per Telefon und WhatsApp erreichbar
 - Inhaber persönlich als fester Ansprechpartner, kein Callcenter
-- Proaktiv: regelmäßige Kontrollen inklusive
+- Proaktiv: Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive – Mängel melden wir, bevor sie teuer werden
+- Winterdienst: geräumt und gestreut werktags bis 7 Uhr
 - Faire, transparente Preise, Preisrechner auf der Webseite, Erstbesichtigung gratis
 
 ## Referenzen (nur echte!)

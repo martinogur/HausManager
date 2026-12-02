@@ -25,7 +25,7 @@
       <div class="feld"><label for="muell_termine_monat">Abfuhrtermine/Monat</label><input id="muell_termine_monat" name="muell_termine_monat" inputmode="numeric" value="{{ eingabe.muell_termine_monat }}"></div>
       <div class="feld"><label for="muell_leerungen_monat">Tonnen-Leerungen/Monat</label><input id="muell_leerungen_monat" name="muell_leerungen_monat" inputmode="numeric" value="{{ eingabe.muell_leerungen_monat }}"></div>
       <div class="feld"><label><input type="checkbox" name="muellplatz" {% if eingabe.muellplatz %}checked{% endif %}>Müllplatz wöchentlich kehren</label></div>
-      <div class="feld"><label for="kontrollen_monat">Objektkontrollen/Monat</label><input id="kontrollen_monat" name="kontrollen_monat" inputmode="numeric" value="{{ eingabe.kontrollen_monat }}"></div>
+      <div class="feld"><label for="kontrollen_monat" title="Bei weiteren Leistungen inklusive (0 €), 27 € netto nur ohne weiteren Auftrag">Gebäudekontrollen/Monat (bei Auftrag inkl.)</label><input id="kontrollen_monat" name="kontrollen_monat" inputmode="numeric" value="{{ eingabe.kontrollen_monat }}"></div>
       <div class="feld"><label for="ausfuehrung">Ausführung</label><select id="ausfuehrung" name="ausfuehrung">
         <option value="inhaber">Inhaber (49,35 €/h Selbstkosten)</option><option value="minijob" {% if eingabe.ausfuehrung == 'minijob' %}selected{% endif %}>Minijob (28,92 €/h)</option></select></div>
     </div>

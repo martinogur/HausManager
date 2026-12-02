@@ -108,11 +108,11 @@ def seiten(kunde, objekt, nr, r, gueltig):
 <p>{e(kunde.get('dank', 'vielen Dank für deine Anfrage.'))} Hier ist unser Angebot für {e(objekt['adresse'])} – berechnet nach dem tatsächlichen Aufwand, nicht pro Wohneinheit. Ich bin dein fester Ansprechpartner und melde mich innerhalb von 24 Stunden.</p>
 <table class="tab"><thead><tr><th>Leistung (monatlich)</th><th style="text-align:right">netto</th></tr></thead><tbody>{zeilen}</tbody></table>
 {('<table class="tab"><thead><tr><th>Wahlweise</th><th style="text-align:right">netto</th></tr></thead><tbody>' + opt + '</tbody></table>') if opt else ''}
-<p class="klein">Sichtkontrolle (Licht, Türen, Müllplatz) bei jedem Einsatz inklusive. Angaben nach Ansicht von außen; ändert sich bei der kurzen Besichtigung etwas (z. B. Etagenzahl), passen wir den Preis transparent nach denselben Einzelpreisen an.</p>
+<p class="klein">Gebäudekontrolle mit Fotoprotokoll (Licht, Türen, Müllplatz) bei jedem Auftrag inklusive. Angaben nach Ansicht von außen; ändert sich bei der kurzen Besichtigung etwas (z. B. Etagenzahl), passen wir den Preis transparent nach denselben Einzelpreisen an.</p>
 """
     s2 = f"""
 {winter_html}
-<p class="klein"><strong>Auf Wunsch zusätzlich:</strong> Mülltonnen-Service 6,50 € je Abfuhrtermin + 1,34 € je Leerung · Objektkontrolle mit Fotoprotokoll 27,00 € je Begehung · Kleinreparaturen 53,50 € je Stunde (15-Minuten-Takt, mind. 30 Min.), Material nach Beleg.</p>
+<p class="klein"><strong>Auf Wunsch zusätzlich:</strong> Mülltonnen-Service 6,50 € je Abfuhrtermin + 1,34 € je Leerung · Kleinreparaturen 53,50 € je Stunde (15-Minuten-Takt, mind. 30 Min.), Material nach Beleg.</p>
 <p class="klein"><strong>Bedingungen:</strong> Angebot gültig bis {e(gueltig)}. Laufzeit 12 Monate, danach Verlängerung um jeweils 12 Monate, Kündigung mit 3 Monaten Frist zum Laufzeitende in Textform. Abrechnung monatlich (Winterdienst-Einsätze mit der Monatsrechnung), zahlbar innerhalb von 14 Tagen. Auf Wunsch getrennte Rechnungen je Objekt und Kostenart für die Betriebskostenabrechnung. Kleinreparaturen ab 250 € netto nur nach vorheriger Freigabe. Alle Preise zzgl. 19 % USt. (Preisliste, Stand 25.11.2026).</p>
 <div class="kasten"><p><strong>Beauftragung</strong></p>
 <p class="klein">☐ Monatspauschale (Pos. oben) &nbsp; ☐ Winterdienst &nbsp; {''.join(f'☐ {e(t.split(" (")[0])} &nbsp; ' for t, _, _ in r['optionen'])}</p>

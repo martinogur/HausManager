@@ -30,7 +30,7 @@ Hausmeister Helden aus Gütersloh macht Ihnen die Vertragspflege leicht:
 
 - **Klares Leistungsverzeichnis je Objekt** und Preise nach Aufwand, ohne versteckte Posten.
 - **Winterdienst mit Einsatzprotokoll:** Sie können jederzeit belegen, wann geräumt und gestreut wurde.
-- **Gebäudekontrolle bei jedem Einsatz inklusive:** Auffälligkeiten melde ich Ihnen, bevor Beschwerden kommen.
+- **Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive:** Auffälligkeiten melde ich Ihnen, bevor Beschwerden kommen.
 - **Ein fester Ansprechpartner:** ich als Inhaber, Reaktion innerhalb von 24 Stunden.
 
 **Mein Vorschlag:** Wenn ein Hausmeistervertrag ausläuft oder bei einem Objekt etwas nicht rund läuft, sehe ich mir das Objekt kostenlos an. Danach erhalten Sie ein unverbindliches Angebot zum Vergleich.

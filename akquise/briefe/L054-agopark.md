@@ -31,7 +31,7 @@ Hausmeister Helden arbeitet nach demselben Grundsatz:
 - **Ein fester Ansprechpartner:** ich als Inhaber, kein Callcenter. Reaktion innerhalb von 24 Stunden per Telefon und WhatsApp.
 - **Aus einer Hand:** Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen.
 - **Winterdienst mit Einsatzprotokoll:** der Nachweis für Sie und die Eigentümer, falls es Rückfragen oder einen Unfall gibt.
-- **Sichtkontrolle bei jedem Einsatz inklusive:** Auffälligkeiten melde ich Ihnen direkt.
+- **Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive:** Auffälligkeiten melde ich Ihnen direkt.
 
 Abgerechnet wird nach Aufwand, nicht pro Wohneinheit, mit transparenten Preisen.
 

@@ -21,7 +21,7 @@ vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informa
 Wie besprochen, das Wichtigste zu einer Rahmenvereinbarung für mehrere Objekte:
 - ein fester Ansprechpartner (ich als Inhaber) für WEG-, Miet- und Gewerbeobjekte
 - Reaktion innerhalb von 24 Stunden
-- Gebäudekontrolle mit Protokoll bei jedem Einsatz, kostenlos
+- Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive
 - Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service, Kleinreparaturen
 - Richtpreise und Preisrechner: www.haus-meister-helden.de
 

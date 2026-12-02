@@ -1,9 +1,10 @@
 # Meta-Werbung „Reichweite Dezember 2026“ – Instagram + Facebook (3 Motive)
 
 > Entwurf vom 02.12.2026 (`instagram-manager`). **Nichts ist geschaltet.** Der Inhaber legt die Anzeigen selbst an und zahlt selbst.
-> Ersetzt den alten Entwurf `marketing/instagram/werbung/kampagne.md` + `anzeigen.json` vom 24.11. (**veraltet**: dort steht
-> fälschlich „Gebäudekontrolle mit Protokoll inklusive“; richtig ist „Sichtkontrolle bei jedem Einsatz inklusive“, die
-> Objektkontrolle mit Fotoprotokoll ist ein eigener Termin für 27 € netto).
+> Ersetzt den alten Entwurf `marketing/instagram/werbung/kampagne.md` + `anzeigen.json` vom 24.11. (**veraltet**).
+> Kontrolle einheitlich nach Entscheidung des Inhabers vom 02.12.2026: „Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag“
+> (nur Kontrolle ohne weiteren Auftrag: 27 € netto pauschal, 32,13 € inkl. MwSt.). Winterdienst „werktags bis 7 Uhr“ ist vom Inhaber bestätigt.
+> Motiv 2 (Kennenlern-Angebot) gilt laut Inhaber für Hausverwaltungen, WEGs (auch selbstverwaltete) und private Vermieter, die ihre Häuser selbst verwalten.
 > Preise aus `portal/app/vertrieb/preisliste.json` (Stand 01.12.2026), netto zzgl. 19 % MwSt. + brutto. Ansprache „du“ (wie auf Instagram).
 > Keine erfundenen Ergebnisse, keine Kundenstimmen, keine Kapazitätsversprechen. Meta kennzeichnet Anzeigen automatisch als „Gesponsert“.
 
@@ -26,28 +27,29 @@ keine Instagram-Trend-Sounds, die sind für Werbung meist nicht lizenziert.
 ## Motiv 1 – Winterdienst für Vermieter und Hausverwaltungen
 - **Zweck:** Reichweite in der Saison; Thema ist jetzt für alle Eigentümer aktuell.
 - **Primärtext (Vorschau ≤ 125 Zeichen, erste Zeile):**
-  `Schnee bis 7 Uhr weg? Wir räumen und streuen in Gütersloh & Umgebung – mit Einsatzprotokoll. Besichtigung kostenlos.` (116 Zeichen)
+  `Schnee bis 7 Uhr weg? Wir räumen und streuen werktags bis 7 Uhr in Gütersloh & Umgebung – mit Einsatzprotokoll.` (113 Zeichen)
 - **Primärtext (weiter, nach „Mehr“):**
   ```
-  In Gütersloh muss nachts gefallener Schnee werktags bis 7 Uhr geräumt sein (Straßenreinigungssatzung § 4). Wir übernehmen Gehwege, Zugänge und Wege zu den Mülltonnen – für Vermieter, Hausverwaltungen und Gewerbe.
-  Preise: Bereitstellung 125 € je Objekt und Saison, Streuen 25 €, Räumen + Streuen 53 € je Einsatz (bis 25 m), netto zzgl. 19 % MwSt. – brutto 148,75 € / 29,75 € / 63,07 €. Sichtkontrolle bei jedem Einsatz inklusive.
+  In Gütersloh muss nachts gefallener Schnee werktags bis 7 Uhr geräumt sein (Straßenreinigungssatzung § 4). Wir räumen und streuen Gehwege, Zugänge und Wege zu den Mülltonnen werktags bis 7 Uhr – für Vermieter, Hausverwaltungen und Gewerbe.
+  Preise: Bereitstellung 125 € je Objekt und Saison, Streuen 25 €, Räumen + Streuen 53 € je Einsatz (bis 25 m), netto zzgl. 19 % MwSt. – brutto 148,75 € / 29,75 € / 63,07 €. Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive.
   ```
 - **Überschrift:** `Winterdienst Gütersloh – mit Protokoll`
 - **Beschreibung (optional):** `Besichtigung kostenlos · Antwort in 24 h`
 - **CTA-Button:** „Nachricht senden“ (Instagram Direct/Messenger; WhatsApp, sobald verknüpft) – bei Ziel Reichweite alternativ „Mehr dazu“ → https://www.haus-meister-helden.de
 - **Kampagnenziel:** **Bekanntheit → Reichweite** (siehe Abschnitt „Ziel-Empfehlung“).
 
-## Motiv 2 – Kennenlern-Angebot Probereinigung (Hausverwaltungen/WEG)
+## Motiv 2 – Kennenlern-Angebot Probereinigung (Hausverwaltungen, WEGs & private Vermieter)
 - **Zweck:** Anfragen von Verwaltungen; verstärkt die Briefaktion vom 25.11.
 - **Primärtext (Vorschau):**
-  `Für Hausverwaltungen: Wir reinigen ein Treppenhaus aus deinem Bestand kostenlos zur Probe. Anfrage bis 31.01.2027.` (114 Zeichen)
+  `Für Verwaltungen, WEGs & private Vermieter: Wir reinigen ein Treppenhaus kostenlos zur Probe. Anfrage bis 31.01.2027.` (118 Zeichen)
 - **Primärtext (weiter):**
   ```
   So lernst du uns ohne Risiko kennen: Nachricht mit Objekt und Ort, Termin nach Absprache, kostenlose Probereinigung – danach entscheidest du.
-  Bedingungen: 1 Treppenhaus je Verwaltung, Anfrage bis 31.01.2027, Gütersloh und ca. 25 km Umkreis. Danach Abrechnung nach Aufwand: 12 € je Treppenhaus + 8 € je Etage und Reinigung, netto zzgl. 19 % MwSt.
+  Gilt für Hausverwaltungen, WEGs (auch selbstverwaltete) und private Vermieter, die ihre Häuser selbst verwalten.
+  Bedingungen: 1 Treppenhaus je Auftraggeber, Anfrage bis 31.01.2027, Gütersloh und ca. 25 km Umkreis. Danach Abrechnung nach Aufwand: 12 € je Treppenhaus + 8 € je Etage und Reinigung, netto zzgl. 19 % MwSt.
   ```
 - **Überschrift:** `Probereinigung kostenlos`
-- **Beschreibung:** `Für Hausverwaltungen · bis 31.01.2027`
+- **Beschreibung:** `Für Verwaltungen, WEGs & Vermieter · bis 31.01.2027`
 - **CTA-Button:** „Nachricht senden“
 - **Kampagnenziel:** **Interaktion → Nachrichten** (Instagram Direct + Messenger; WhatsApp, sobald verknüpft).
 
@@ -58,7 +60,7 @@ keine Instagram-Trend-Sounds, die sind für Werbung meist nicht lizenziert.
 - **Primärtext (weiter):**
   ```
   So rechnen wir: 12 € je Treppenhaus + 8 € je Etage und Reinigung, nach Aufwand statt pro Wohnung. Beispiel 1 Treppenhaus, 3 Etagen, wöchentlich: ≈ 185,64 € im Monat inkl. 19 % MwSt. (netto 36 € je Reinigung, ≈ 156 € im Monat).
-  Auch Winterdienst, Garten, Mülltonnen und Kleinreparaturen. Sichtkontrolle bei jedem Einsatz inklusive, Besichtigung kostenlos.
+  Auch Winterdienst, Garten, Mülltonnen und Kleinreparaturen. Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive, Besichtigung kostenlos.
   ```
 - **Überschrift:** `Treppenhausreinigung mit klarem Preis`
 - **Beschreibung:** `Besichtigung kostenlos · Antwort in 24 h`
@@ -66,7 +68,7 @@ keine Instagram-Trend-Sounds, die sind für Werbung meist nicht lizenziert.
 - **Kampagnenziel:** **Interaktion → Nachrichten**.
 
 **Optionale Sie-Fassung** (falls der Inhaber Facebook-Platzierungen in „Sie“ möchte; Grafiken bleiben gleich, da sie fast ohne Anrede auskommen –
-nur Motiv 2 „aus deinem Bestand“): Motiv 2 Vorschau `Für Hausverwaltungen: Wir reinigen ein Treppenhaus aus Ihrem Bestand kostenlos zur Probe. Anfrage bis 31.01.2027.`
+nur Motiv 2 „aus deinem Bestand“): Motiv 2 Vorschau `Für Verwaltungen, WEGs & private Vermieter: Wir reinigen ein Treppenhaus kostenlos zur Probe. Anfrage bis 31.01.2027.`
 
 ### Meta-Werberichtlinien – geprüft
 - Keine Ansprache persönlicher Eigenschaften („Bist du Vermieter?“ o. Ä.) – stattdessen „Für Vermieter und Hausverwaltungen“.
@@ -161,6 +163,6 @@ oben rechts **„Im Werbeanzeigenmanager öffnen“** bzw. direkt adsmanager.fac
 
 ## Offene Punkte
 - `[OFFEN: Meta-Kontobestätigung und Umbenennung der Facebook-Seite „Cledo“ → „Hausmeister Helden“ vor dem Start]`
-- `[OFFEN: Probereinigung auch für selbstverwaltete WEGs?]` – bis dahin „je Verwaltung“.
+- ~~Probereinigung auch für selbstverwaltete WEGs?~~ Geklärt (Inhaber 02.12.2026): gilt für Hausverwaltungen, WEGs (auch selbstverwaltete) und private Vermieter, die ihre Häuser selbst verwalten; Bedingung jetzt „1 Treppenhaus je Auftraggeber“.
 - `[OFFEN: Anzeigen in „du“ (Empfehlung, wie Instagram) oder für Facebook in „Sie“?]`
 - `[OFFEN: Budget freigeben – Vorschlag max. 133 € bzw. Sparvariante 70 €]`

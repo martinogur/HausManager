@@ -1,6 +1,6 @@
 # WhatsApp Business – automatische Nachrichten (Version 2, Winter 2026/27)
 
-> Stand 30.11.2026 (KW 49) · **Entwurf – erst nach Freigabe des Inhabers in der App eintragen.**
+> Stand 02.12.2026 (KW 49, Gebäudekontrolle, Winterdienst bis 7 Uhr und Kennenlern-Angebot nach Entscheidung des Inhabers) · **Entwurf – erst nach Freigabe des Inhabers in der App eintragen.**
 > Preise aus `portal/app/vertrieb/preisliste.json` (Stand 2026-11-25), für Privatkunden **brutto inkl. 19 % MwSt.**,
 > für Firmen/Verwaltungen zusätzlich netto. Bei Preisänderung diese Datei mit anpassen (Agent `preis-waechter`).
 > Annahme: Regelbesteuerung mit 19 % MwSt. – [OFFEN: Kleinunternehmerregelung § 19 UStG? Dann entfällt die MwSt. und alle Bruttopreise hier ändern sich.]
@@ -49,9 +49,11 @@ Erst eintragen, wenn der Inhaber festgelegt hat, ob und wann geschlossen ist und
 |---|---|
 | `/angebot` | Gern erstellen wir Ihnen ein kostenloses, unverbindliches Angebot. Bitte senden Sie mir: Adresse, gewünschte Leistung, ungefähre Größe (Treppenhäuser und Etagen, Meter Gehweg, m² Grünfläche) und Wunschtermin für den Start. Rückmeldung innerhalb von 24 Stunden. Wie lautet die Adresse des Objekts? |
 | `/preis` | Wir rechnen nach Aufwand, nicht pro Wohnung. Beispiele inkl. 19 % MwSt.: Winterdienst 148,75 € Bereitstellung je Saison + 29,75 € je Streueinsatz, Treppenhaus mit 3 Etagen wöchentlich ca. 185,64 € im Monat, Kleinreparaturen 63,67 € je Stunde. (Für Firmen netto: 125 € + 25 €, ca. 156 €/Monat, 53,50 €/h.) Für einen festen Preis: Welche Leistung brauchen Sie und an welcher Adresse? |
-| `/winter` | Winterdienst ❄️ (Saison Nov–März): Wir räumen und streuen inkl. Streugut und Einsatzprotokoll, Sichtkontrolle bei jedem Einsatz inklusive. Preise inkl. 19 % MwSt.: Bereitstellung 148,75 € je Objekt und Saison, dazu je Einsatz bis 25 m Gehweg: Streuen 29,75 €, Räumen + Streuen (bis 15 cm Schnee) 63,07 €. Die Einsätze zahlen Sie also nur, wenn wir wirklich raus müssen. Alternativ Saisonpauschale mit allen Einsätzen: 261,80 € + 11,31 € je Meter. (Firmen netto: 125 € + 25 € bzw. 53 € je Einsatz; Pauschale 220 € + 9,50 €/m.) Für welche Adresse und wie viele Meter Gehweg darf ich Ihnen ein Angebot machen? |
+| `/winter` | Winterdienst ❄️ (Saison Nov–März): Wir räumen und streuen werktags bis 7 Uhr, inkl. Streugut und Einsatzprotokoll, Gebäudekontrolle mit Fotoprotokoll inklusive. Preise inkl. 19 % MwSt.: Bereitstellung 148,75 € je Objekt und Saison, dazu je Einsatz bis 25 m Gehweg: Streuen 29,75 €, Räumen + Streuen (bis 15 cm Schnee) 63,07 €. Die Einsätze zahlen Sie also nur, wenn wir wirklich raus müssen. Alternativ Saisonpauschale mit allen Einsätzen: 261,80 € + 11,31 € je Meter. (Firmen netto: 125 € + 25 € bzw. 53 € je Einsatz; Pauschale 220 € + 9,50 €/m.) Für welche Adresse und wie viele Meter Gehweg darf ich Ihnen ein Angebot machen? |
 | `/garten` | Gartenpflege 🌿: Rasen, Hecken, Beete, Laub und Grünschnitt – einmalig oder regelmäßig. Im Winter planen wir gern schon den Rückschnitt und die Saison ab März. Den Preis berechnen wir nach Fläche. Schicken Sie mir ein paar Fotos und die Adresse? |
-| `/objekt` | Objektbetreuung 🏢: Inhaber Martin Ogur als fester Ansprechpartner, Treppenhaus, Winterdienst, Außenanlagen, Mülltonnen und Kleinreparaturen aus einer Hand. Sichtkontrolle bei jedem Einsatz inklusive, Objektkontrolle mit Fotoprotokoll als eigener Termin möglich. Wie viele Objekte betreuen Sie? Gern komme ich zu einer kostenlosen Besichtigung – welcher Termin passt Ihnen? |
+| `/objekt` | Objektbetreuung 🏢: Inhaber Martin Ogur als fester Ansprechpartner, Treppenhaus, Winterdienst, Außenanlagen, Mülltonnen und Kleinreparaturen aus einer Hand. Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive. Zum Kennenlernen reinigen wir ein Treppenhaus kostenlos zur Probe (Anfrage bis 31.01.2027, für Hausverwaltungen, WEGs und private Vermieter, die selbst verwalten). Wie viele Objekte betreuen Sie? Gern komme ich zu einer kostenlosen Besichtigung – welcher Termin passt Ihnen? |
+| `/kontrolle` | Gebäudekontrolle mit Fotoprotokoll 📋: Bei jedem Auftrag inklusive, z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen oder Reparaturen. Fällt uns etwas auf, melden wir es mit Foto. Nur Kontrolle ohne weiteren Auftrag: 32,13 € pauschal inkl. 19 % MwSt. (Firmen netto 27 €). Um welches Objekt geht es? |
+| `/probe` | Kennenlern-Angebot 🧽: Wir reinigen ein Treppenhaus kostenlos zur Probe – für Hausverwaltungen, WEGs (auch selbstverwaltete) und private Vermieter, die ihre Häuser selbst verwalten. Anfrage bis 31.01.2027. Um welche Adresse geht es und wie viele Etagen hat das Treppenhaus? |
 | `/termin` | Danke, dann halte ich fest: **[Datum] um [Uhrzeit]** in **[Adresse]**. Bei Änderungen einfach hier schreiben. Passt das so für Sie? 👍 |
 | `/erinnerung` | Kurze Erinnerung: Morgen, [Datum], kommen wir um ca. [Uhrzeit] zu Ihnen in [Adresse]. Passt das weiterhin? |
 | `/fertig` | Erledigt ✅ Anbei die Fotos der durchgeführten Arbeiten. Passt alles für Sie, oder sollen wir noch etwas nacharbeiten? |
@@ -66,14 +68,14 @@ Erst eintragen, wenn der Inhaber festgelegt hat, ob und wann geschlossen ist und
 
 | Titel | Beschreibung | Preis |
 |---|---|---|
-| Winterdienst (Nov–März) | Räumen und Streuen von Gehwegen und Zuwegen inkl. Streugut und Einsatzprotokoll. Sichtkontrolle bei jedem Einsatz inklusive. Bereitstellung je Saison + Abrechnung je Einsatz, Saisonpauschale als Option. | ab 148,75 € je Saison inkl. MwSt. + 29,75 € je Streueinsatz (bis 25 m) |
-| Treppenhausreinigung | Treppenhäuser, Flure und Gemeinschaftsbereiche, wöchentlich oder 14-täglich. Sichtkontrolle bei jedem Einsatz inklusive. | Preis auf Anfrage – kostenlose Besichtigung |
+| Winterdienst (Nov–März) | Räumen und Streuen von Gehwegen und Zuwegen inkl. Streugut und Einsatzprotokoll, werktags bis 7 Uhr. Gebäudekontrolle mit Fotoprotokoll inklusive. Bereitstellung je Saison + Abrechnung je Einsatz, Saisonpauschale als Option. | ab 148,75 € je Saison inkl. MwSt. + 29,75 € je Streueinsatz (bis 25 m) |
+| Treppenhausreinigung | Treppenhäuser, Flure und Gemeinschaftsbereiche, wöchentlich oder 14-täglich. Gebäudekontrolle mit Fotoprotokoll inklusive. Kennenlern-Angebot für Hausverwaltungen, WEGs und private Vermieter, die selbst verwalten: kostenlose Probereinigung eines Treppenhauses (Anfrage bis 31.01.2027). | Preis auf Anfrage – kostenlose Besichtigung |
 | Gartenpflege | Rasen mähen, Hecken schneiden, Beete, Laub und Grünschnitt – einmalig oder regelmäßig. | Preis auf Anfrage (nach Fläche) |
 | Kleinreparaturen | Türen, Beleuchtung und kleine Defekte im und am Haus. | 63,67 € je Stunde inkl. MwSt. |
 | Mülltonnen-Service | Tonnen bereitstellen und zurückstellen, Müllplätze sauber halten. | Preis auf Anfrage |
-| Objektkontrolle mit Fotoprotokoll | Kontrollgang als eigener Termin mit Fotoprotokoll, z. B. bei Leerstand oder nach Sturm. | 32,13 € inkl. MwSt. |
+| Gebäudekontrolle mit Fotoprotokoll | Bei jedem Auftrag inklusive (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen). Nur Kontrolle ohne weiteren Auftrag, z. B. bei Leerstand: Pauschalpreis. | 32,13 € inkl. MwSt. (netto 27 €), nur Kontrolle ohne weiteren Auftrag |
 
-Hinweis: Im Katalog kann man nur einen Preis-Wert eintragen. Bei Winterdienst, Kleinreparaturen und Objektkontrolle das Preisfeld leer lassen und den Preis wie oben in die Beschreibung schreiben.
+Hinweis: Im Katalog kann man nur einen Preis-Wert eintragen. Bei Winterdienst, Kleinreparaturen und Gebäudekontrolle das Preisfeld leer lassen und den Preis wie oben in die Beschreibung schreiben.
 
 ## 5. Labels
 🟡 Neue Anfrage · 🔵 Angebot gesendet · 🟣 Termin · 🟢 Kunde · 🏢 Verwaltung · 🔁 Nachfassen · ⭐ Bewertung offen

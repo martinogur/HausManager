@@ -29,7 +29,7 @@ Sie verwalten Eigentümergemeinschaften und Mietobjekte mitten in Oelde. Eigent�
 Hausmeister Helden aus Gütersloh hilft Ihnen dabei:
 
 - **Winterdienst mit Einsatzprotokoll:** Sie können belegen, wann geräumt und gestreut wurde.
-- **Gebäudekontrolle bei jedem Einsatz inklusive:** Ich melde Auffälligkeiten, bevor Eigentümer oder Mieter anrufen.
+- **Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive:** Ich melde Auffälligkeiten, bevor Eigentümer oder Mieter anrufen.
 - **Aus einer Hand:** Treppenhausreinigung, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen.
 - **Ein fester Ansprechpartner:** ich als Inhaber, Reaktion innerhalb von 24 Stunden per Telefon und WhatsApp.
 

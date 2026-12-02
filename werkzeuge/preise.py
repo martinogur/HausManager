@@ -59,7 +59,10 @@ def profil_abschnitt(pl: dict) -> str:
         f"Hecke bis {hoehe} m Höhe {eur(p['ga_hecke_lfm'])}/m je Schnitt, höhere Hecken nach Aufwand ({eur(p['stunde'])}/h + "
         f"{eur(pl['hecke']['entsorgung_cent'])} Entsorgung je Schnitt), Laub {eur(p['ga_laub_qm'])}/m², Grünschnitt {eur(p['ga_entsorgung_qm'])}/m²/Jahr",
         f"- Mülltonnen-Service: {eur(p['mu_termin'])} je Abfuhrtermin + {eur(p['mu_leerung'])} je Leerung; Müllplatz kehren {eur(p['mu_platz_woche'])}/Woche",
-        f"- Objektkontrolle mit Fotoprotokoll als eigener Termin: {eur(p['kontrolle'])}; Sichtkontrolle bei jedem Einsatz inklusive",
+        # Entscheidung Inhaber 02.12.2026: Kontrolle inklusive bei jedem Auftrag, Pauschale nur ohne weiteren Auftrag
+        f"- Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, "
+        f"Reparaturen). Nur Kontrolle ohne weiteren Auftrag: {eur(p['kontrolle'], 0 if p['kontrolle'] % 100 == 0 else 2)} netto pauschal "
+        f"({eur(round(p['kontrolle'] * 1.19))} inkl. MwSt.)",
         ENDE,
     ]
     return "\n".join(zeilen)

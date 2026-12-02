@@ -20,7 +20,7 @@ Sehr geehrte Frau Golücke,
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
 Wie besprochen, halten wir Ihnen bei Ihren Objekten in Gütersloh, Harsewinkel, Steinhagen und Rheda-Wiedenbrück den Rücken frei:
-- wir melden proaktiv: Gebäudekontrolle mit Protokoll bei jedem Einsatz, kostenlos
+- wir melden proaktiv: Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive
 - Reaktion innerhalb von 24 Stunden, per Telefon und WhatsApp
 - ein fester Ansprechpartner (ich)
 - Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service, Kleinreparaturen

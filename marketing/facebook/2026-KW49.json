@@ -37,7 +37,7 @@
         {"art": "punkt", "nr": "1", "titel": "*Fluchtweg* frei", "text": "Das Treppenhaus ist Rettungsweg. Deko, Kinderwagen, Schuhe: Was erlaubt ist, regelt die Hausordnung."},
         {"art": "punkt", "nr": "2", "titel": "Kein offenes *Feuer*", "text": "Echte Kerzen im Hausflur? Lieber LED – sicherer für alle."},
         {"art": "punkt", "nr": "3", "titel": "*Nässe* an der Tür", "text": "Schnee und Matsch machen Fliesen glatt. Eine Sauberlaufmatte und regelmäßiges Wischen helfen."},
-        {"art": "punkt", "nr": "4", "titel": "*Licht* prüfen", "text": "Es wird früh dunkel: Defekte Lampen schnell melden. Bei uns ist die Sichtkontrolle bei jedem Einsatz dabei."},
+        {"art": "punkt", "nr": "4", "titel": "*Licht* prüfen", "text": "Es wird früh dunkel: Defekte Lampen schnell melden. Bei uns ist die Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag dabei."},
         {"art": "punkt", "nr": "5", "titel": "*Fester* Rhythmus", "text": "Weihnachtsbesuch kommt? Eine feste Reinigung spart Diskussionen in der Hausgemeinschaft."},
         {"art": "liste", "titel": "Preis*beispiel*", "punkte": ["1 Treppenhaus, 3 Etagen, wöchentlich", "36 € je Reinigung (12 € + 3 × 8 €)", "≈ 156 € im Monat", "netto zzgl. 19 % MwSt.", "Privat brutto: 42,84 € · ca. 186 €/Monat"]},
         {"art": "cta", "titel": "Sauber durch den *Advent*", "text": "Treppenhausreinigung in Gütersloh & Umgebung – wöchentlich oder 14-täglich."}

@@ -26,7 +26,7 @@ Sehr geehrte Damen und Herren,
 
 Sie verwalten Miethäuser und Wohnungseigentumsanlagen im Raum Bielefeld. Hausmeister Helden kommt aus Gütersloh, und der Bielefelder Süden liegt in unserem Einsatzgebiet. Für Ihre Anlagen in Brackwede, Senne und Sennestadt biete ich Ihnen deshalb einen zuverlässigen Partner vor Ort an.
 
-- **Gebäudekontrolle mit Protokoll:** bei jedem Einsatz kostenlos dabei. Sie haben schriftlich, was vor Ort los ist, auch für Beirat und Eigentümerversammlung.
+- **Gebäudekontrolle mit Fotoprotokoll:** bei jedem Auftrag inklusive. Sie haben schriftlich, was vor Ort los ist, auch für Beirat und Eigentümerversammlung.
 - **Reaktion innerhalb von 24 Stunden**, per Telefon und WhatsApp.
 - **Ein fester Ansprechpartner:** ich als Inhaber, für alle Anlagen.
 - **Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen** aus einer Hand.

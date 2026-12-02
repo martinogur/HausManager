@@ -32,7 +32,7 @@ Bei Schnee, im Laub oder in der Urlaubszeit kommt vieles gleichzeitig. Ihre Bewo
 
 - **Winterdienst mit Einsatzprotokoll** für Zugänge, Wege und Parkplätze, als Vertretung oder für einzelne Flächen.
 - **Gartenpflege und Außenanlagen:** Rasen, Hecken und Laub, etwa in der Laubzeit.
-- **Kleinreparaturen** nach Aufwand. Die Sichtkontrolle bei jedem Einsatz ist inklusive.
+- **Kleinreparaturen** nach Aufwand. Die Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive.
 - **Ein fester Ansprechpartner:** ich als Inhaber, Reaktion innerhalb von 24 Stunden per Telefon und WhatsApp.
 
 **Mein Vorschlag:** Ich sehe mir die Außenanlagen von St. Josef kostenlos an und schicke Ihnen ein unverbindliches Angebot nach Aufwand, das Sie für den Fall der Fälle in der Schublade haben.

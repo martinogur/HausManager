@@ -28,7 +28,7 @@ auf Ihrer Webseite schreiben Sie, dass Sie die Pflegearbeiten an Ihren Objekten 
 
 Ich schreibe Ihnen von Inhaber zu Inhaber. Hausmeister Helden aus Gütersloh ist in Rheda-Wiedenbrück im Einsatz und macht Ihnen die Kontrolle leicht:
 
-- **Gebäudekontrolle mit Protokoll:** bei jedem Einsatz kostenlos dabei. Sie sehen schwarz auf weiß, was erledigt wurde und was am Objekt auffällt, ohne selbst hinfahren zu müssen.
+- **Gebäudekontrolle mit Fotoprotokoll:** bei jedem Auftrag inklusive. Sie sehen schwarz auf weiß, was erledigt wurde und was am Objekt auffällt, ohne selbst hinfahren zu müssen.
 - **Ein fester Ansprechpartner:** ich selbst. Ein Anruf oder eine WhatsApp genügt, Reaktion innerhalb von 24 Stunden.
 - **Alles aus einer Hand:** Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen für Häuser, Eigentumswohnungen und Gewerbeobjekte.
 - **Klare Preise:** Richtpreise und Preisrechner auf unserer Webseite.

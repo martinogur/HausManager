@@ -21,7 +21,7 @@ hinweis: Amendt verlangt laut Seite 24/7-Erreichbarkeit in der Saison, Haftpflic
 
 **Webseite:** www.haus-meister-helden.de
 
-**Leistungen:** Winterdienst (Räumen, Eis, Streuen) mit Einsatzprotokoll; Sichtkontrolle des Objekts bei jedem Einsatz inklusive
+**Leistungen:** Winterdienst (Räumen, Eis, Streuen) mit Einsatzprotokoll; Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive
 
 **Einsatzgebiet:** ca. 25 km um Gütersloh: Gütersloh, Rheda-Wiedenbrück, Verl, Harsewinkel, Herzebrock-Clarholz, Steinhagen, Halle, Schloß Holte-Stukenbrock, Bielefeld-Süd (Brackwede, Senne, Sennestadt)
 

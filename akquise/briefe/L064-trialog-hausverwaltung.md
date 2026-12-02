@@ -28,9 +28,9 @@ auf Ihrer Webseite schreiben Sie, dass ein Verwalterwechsel zum Jahresende mögl
 
 Hausmeister Helden aus Gütersloh unterstützt Sie dabei:
 
-- **Objektkontrolle mit Fotoprotokoll als eigener Termin:** 27 € je Kontrolle (netto zzgl. 19 % MwSt.). So halten Sie den Zustand bei der Übernahme schriftlich fest.
+- **Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive:** So halten Sie den Zustand bei der Übernahme schriftlich fest. Nur Kontrolle ohne weiteren Auftrag: 27 € netto pauschal.
 - **Aus einer Hand:** Winterdienst mit Einsatzprotokoll, Treppenhausreinigung, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen.
-- **Sichtkontrolle bei jedem Einsatz inklusive:** Auffälligkeiten melde ich Ihnen direkt. Das passt zu Ihrem Anspruch, Anliegen dokumentiert zu bearbeiten.
+- **Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive:** Auffälligkeiten melde ich Ihnen direkt. Das passt zu Ihrem Anspruch, Anliegen dokumentiert zu bearbeiten.
 - **Ein fester Ansprechpartner:** ich als Inhaber, Reaktion innerhalb von 24 Stunden per Telefon und WhatsApp.
 
 Abgerechnet wird nach Aufwand, nicht pro Wohneinheit.
@@ -50,7 +50,7 @@ P.S. Rufen Sie mich direkt an oder schreiben Sie per WhatsApp: 05241 3389748 (Mo
 
 ## LinkedIn-Nachricht (max. 300 Zeichen)
 
-> Guten Tag, ich bin Inhaber von Hausmeister Helden aus Gütersloh. Wenn Sie zum Jahreswechsel Objekte übernehmen, biete ich Hausmeisterdienst und Objektkontrolle mit Fotoprotokoll aus einer Hand. Darf ich mich kurz vorstellen? Martin Ogur
+> Guten Tag, ich bin Inhaber von Hausmeister Helden aus Gütersloh. Wenn Sie zum Jahreswechsel Objekte übernehmen, biete ich Hausmeisterdienst aus einer Hand, Gebäudekontrolle mit Fotoprotokoll inklusive. Darf ich mich kurz vorstellen? Martin Ogur
 
 Nur nach Freigabe und nur an ein geschäftliches Profil der Hausverwaltung bzw. eines Geschäftsführers (Anrede mit Namen ergänzen).
 

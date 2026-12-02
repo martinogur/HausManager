@@ -31,7 +31,7 @@ Hausmeister Helden sitzt in Gütersloh. Für Ihre Häuser hier bedeutet das:
 - **Ein fester Ansprechpartner vor Ort:** ich als Inhaber, Reaktion innerhalb von 24 Stunden per Telefon und WhatsApp.
 - **Winterdienst mit Einsatzprotokoll:** Sie können jederzeit nachweisen, wann geräumt und gestreut wurde.
 - **Aus einer Hand:** Treppenhausreinigung, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen.
-- **Sichtkontrolle bei jedem Einsatz inklusive:** Auffälligkeiten melde ich Ihnen direkt. Auf Wunsch gibt es eine Objektkontrolle mit Fotoprotokoll als eigenen Termin.
+- **Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive:** Auffälligkeiten melde ich Ihnen direkt.
 
 **Mein Vorschlag:** Nennen Sie mir ein Pilotobjekt in Gütersloh oder Harsewinkel. Ich sehe es mir kostenlos an und schicke Ihnen ein unverbindliches Angebot mit transparenten Preisen nach Aufwand. Gern registriere ich mich danach auch in Ihrem Handwerkerportal.
 

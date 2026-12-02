@@ -18,7 +18,7 @@ Sehr geehrte Frau Bettinger,
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
-Wie besprochen, das Wichtigste in Kürze: Wir räumen und streuen Gehweg, Zufahrt und Parkplatz an der Bleichstraße und dokumentieren jeden Einsatz im Protokoll, damit Sie im Haftungsfall einen Nachweis haben. Kleinreparaturen wie Türen oder Beleuchtung erledigen wir nach Aufwand, eine Sichtkontrolle ist bei jedem Einsatz inklusive. Ihr fester Ansprechpartner bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden.
+Wie besprochen, das Wichtigste in Kürze: Wir räumen und streuen Gehweg, Zufahrt und Parkplatz an der Bleichstraße und dokumentieren jeden Einsatz im Protokoll, damit Sie im Haftungsfall einen Nachweis haben. Kleinreparaturen wie Türen oder Beleuchtung erledigen wir nach Aufwand, eine Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive. Ihr fester Ansprechpartner bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden.
 
 Ich sehe mir Ihr Haus gern kostenlos an und schicke Ihnen danach ein unverbindliches Angebot nach Aufwand. Passt Ihnen [Termin 1] oder [Termin 2]?
 

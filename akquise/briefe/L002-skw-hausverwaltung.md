@@ -30,7 +30,7 @@ Hausmeister Helden aus Gütersloh bietet Ihnen dafür eine **Rahmenvereinbarung 
 
 - **Ein fester Ansprechpartner:** ich, Martin Ogur, als Inhaber. Kein Callcenter.
 - **Reaktion innerhalb von 24 Stunden**, per Telefon und WhatsApp.
-- **Gebäudekontrolle mit Protokoll:** bei jedem Einsatz kostenlos dabei. Ideal für Eigentümerversammlung und Rückfragen.
+- **Gebäudekontrolle mit Fotoprotokoll:** bei jedem Auftrag inklusive. Ideal für Eigentümerversammlung und Rückfragen.
 - **Alles aus einer Hand:** Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service, Kleinreparaturen.
 - **Transparente Preise nach Aufwand:** fester Monatspreis pro Objekt, aufgeteilt nach Betriebskostenarten. Beispiel: Treppenhaus mit 3 Etagen wöchentlich ab ca. 156 € netto im Monat, Winterdienst ab 220 € je Saison plus 9,50 € je Meter.
 

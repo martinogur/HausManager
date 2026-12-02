@@ -28,7 +28,7 @@ Sie verwalten von Gütersloh aus WEG-Anlagen von 10 bis 500 Einheiten. In Anlage
 
 Hausmeister Helden aus Gütersloh nimmt Ihnen das ab:
 
-- **Gebäudekontrolle mit Protokoll:** bei jedem Einsatz kostenlos dabei. Sie wissen, was vor Ort los ist, und können es gegenüber Beirat und Eigentümern belegen.
+- **Gebäudekontrolle mit Fotoprotokoll:** bei jedem Auftrag inklusive. Sie wissen, was vor Ort los ist, und können es gegenüber Beirat und Eigentümern belegen.
 - **Reaktion innerhalb von 24 Stunden**, erreichbar per Telefon und WhatsApp.
 - **Ein fester Ansprechpartner:** ich als Inhaber, für alle Ihre Anlagen.
 - **Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen** aus einer Hand, auf Wunsch in einer Rahmenvereinbarung für mehrere Anlagen.

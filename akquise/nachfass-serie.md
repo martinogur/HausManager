@@ -24,7 +24,7 @@ Leitfaden: `akquise/telefonleitfaden.md`. Aufhänger pro Lead: `akquise/anruflis
 
 **Rückseite:**
 > Sehr geehrte/r [Anrede Name],
-> die Gartensaison beginnt bald. Gartenarbeit (Rasen, Hecken, Laub) rechnen wir nach Fläche ab, zum Beispiel Laub 0,05 € je m² zzgl. 13,50 € je Einsatz (netto zzgl. 19 % MwSt.). Eine Sichtkontrolle des Hauses ist bei jedem Einsatz inklusive.
+> die Gartensaison beginnt bald. Gartenarbeit (Rasen, Hecken, Laub) rechnen wir nach Fläche ab, zum Beispiel Laub 0,05 € je m² zzgl. 13,50 € je Einsatz (netto zzgl. 19 % MwSt.). Eine Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive.
 > Rufen Sie an oder schreiben Sie per WhatsApp, ich komme zur kostenlosen Besichtigung.
 > Hausmeister Helden, Inhaber Martin Ogur · Auf der Benkert 68, 33330 Gütersloh · Telefon und WhatsApp 05241 3389748 · www.haus-meister-helden.de
 
@@ -47,7 +47,7 @@ Leitfaden: `akquise/telefonleitfaden.md`. Aufhänger pro Lead: `akquise/anruflis
 > - **[Winter:]** Winterdienst mit Einsatzprotokoll: 125 € Bereitstellung je Objekt und Saison + 25 € je Streueinsatz (bis 25 m); auf Wunsch Saisonpauschale ab 220 € je Objekt + 9,50 € je Meter, alle Einsätze inklusive
 > - **[Frühjahr:]** Gartenpflege nach Fläche, zum Beispiel Laub 0,05 € je m² zzgl. 13,50 € je Einsatz; Mülltonnen-Service für ein typisches Mehrfamilienhaus meist 70–100 € im Monat
 > - Treppenhausreinigung: zum Beispiel 3 Etagen wöchentlich ab ca. 156 € im Monat
-> - bei jedem Einsatz inklusive: Sichtkontrolle, Auffälligkeiten melde ich Ihnen direkt
+> - bei jedem Auftrag inklusive: Gebäudekontrolle mit Fotoprotokoll, Auffälligkeiten melde ich Ihnen direkt
 >
 > Alle Preise netto zzgl. 19 % MwSt. Nach der Besichtigung erhalten Sie einen festen Monatspreis für Ihr Objekt.
 >

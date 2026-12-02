@@ -121,7 +121,7 @@ LEISTUNGEN = [
         "intro": "Ein sauberes Treppenhaus ist die Visitenkarte jedes Mehrfamilienhauses. Wir reinigen Treppen, Flure, Handläufe, Eingangsbereiche und Kellergänge nach festem Plan – damit Mieter zufrieden sind und Sie keine Beschwerden mehr bearbeiten müssen.",
         "umfang": ["Treppenstufen und Podeste kehren und feucht wischen", "Handläufe, Geländer, Lichtschalter und Türgriffe reinigen",
                    "Eingangsbereich, Briefkastenanlage und Haustür säubern", "Kellerflure und Gemeinschaftsräume nach Absprache",
-                   "Spinnweben entfernen, Fensterbänke abwischen", "Sichtkontrolle bei jedem Einsatz – inklusive"],
+                   "Spinnweben entfernen, Fensterbänke abwischen", "Gebäudekontrolle mit Fotoprotokoll – inklusive"],
         "fuer": "Hausverwaltungen, WEG-Verwaltungen, Vermieter und Eigentümergemeinschaften in Gütersloh und Umgebung.",
         "faq": [("Wie oft wird gereinigt?", "Wöchentlich, 14-täglich oder monatlich – ganz nach Bedarf. Den günstigsten Preis je Reinigung haben Sie bei wöchentlicher Reinigung."),
                 ("Bringen Sie Reinigungsmittel mit?", "Ja, Material und Reinigungsmittel bringen wir mit."),
@@ -129,7 +129,7 @@ LEISTUNGEN = [
     },
     {
         "slug": "winterdienst-guetersloh", "icon": "winter", "name": "Winterdienst",
-        "kurz": "Schneeräumung, Eisentfernung und Streudienst für sichere Zugänge. Saison von November bis März.",
+        "kurz": "Schneeräumung, Eisentfernung und Streudienst für sichere Zugänge – werktags bis 7 Uhr geräumt und gestreut. Saison von November bis März.",
         "preis": f"ab {eur(WD['bereitstellung'], 0)}", "einheit": f"netto / Saison + ab {eur(WD['streu_bis_25m'], 0)} je Einsatz",
         "preisdetail": (f"Bereitstellung {eur(WD['bereitstellung'])} je Objekt und Saison (Geräte, Streumittel, Wetterkontrolle, Einsatzprotokoll). "
                         f"Danach zahlen Sie nur tatsächliche Einsätze: Streuen bei Glätte und Schnee bis 3 cm {eur(WD['streu_bis_25m'])}, "
@@ -145,7 +145,7 @@ LEISTUNGEN = [
         "titel": "Winterdienst in Gütersloh",
         "intro": "Als Eigentümer oder Verwalter tragen Sie die Verkehrssicherungspflicht – rutscht jemand vor Ihrem Haus aus, kann das teuer werden. Wir übernehmen das Räumen und Streuen zuverlässig und dokumentieren jeden Einsatz, damit Sie im Ernstfall einen Nachweis haben.",
         "umfang": ["Räumen von Gehwegen, Hauszugängen, Treppen und Mülltonnenplätzen", "Streuen mit abstumpfenden bzw. zulässigen Streumitteln",
-                   "Einsatz zu den in Gütersloh geltenden Räumzeiten", "Kontrollfahrten bei Glätte- und Schneewarnung",
+                   "Werktags bis 7 Uhr geräumt und gestreut – passend zu den Räumzeiten in Gütersloh", "Kontrollfahrten bei Glätte- und Schneewarnung",
                    "Einsatzdokumentation mit Datum und Uhrzeit", "Saisonvertrag von November bis März"],
         "fuer": "Hausverwaltungen, Vermieter, Gewerbeobjekte, Praxen und Privathäuser in Gütersloh und Umgebung.",
         "faq": [("Ab wann muss geräumt werden?", "Die genauen Zeiten regelt die Straßenreinigungssatzung der jeweiligen Stadt. Wir richten unsere Einsätze danach aus – sprechen Sie uns an."),
@@ -202,18 +202,23 @@ LEISTUNGEN = [
         "faq": [("Kennen Sie die Abfuhrtermine?", "Ja, wir richten uns nach dem Abfuhrkalender Ihrer Stadt.")],
     },
     {
-        "slug": None, "icon": "kontrolle", "name": "Objektkontrolle", "feature": True,
-        "kurz": "Sichtkontrolle bei jedem Einsatz inklusive – fällt uns etwas auf, melden wir es Ihnen. Ausführliche Objektkontrolle mit Fotoprotokoll als eigener Termin.",
-        "preis": eur(P["kontrolle"], 0), "einheit": "netto je Kontrolltermin mit Fotoprotokoll",
+        # Entscheidung Inhaber 02.12.2026: inklusive bei jedem Auftrag, Pauschale nur ohne weiteren Auftrag
+        "slug": None, "icon": "kontrolle", "name": "Gebäudekontrolle", "feature": True,
+        "kurz": "Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen) – fällt uns etwas auf, melden wir es Ihnen.",
+        "preis": eur(P["kontrolle"], 0), "einheit": "netto pauschal, nur Kontrolle ohne weiteren Auftrag",
         "brutto": f"privat {brutto(P['kontrolle'])} inkl. 19 % MwSt.",
     },
 ]
+
+# Entscheidung Inhaber 02.12.2026: Kennenlern-Angebot gilt für Verwaltungen, WEGs (auch selbstverwaltete) und private Vermieter
+PROBEREINIGUNG = ("Kostenlose Probereinigung eines Treppenhauses für Hausverwaltungen, WEGs (auch selbstverwaltete) und private Vermieter, "
+                  "die ihre Häuser selbst verwalten – Anfrage bis 31.01.2027.")
 
 FAQ = [
     ("Was kostet ein Hausmeisterservice in Gütersloh?", "Das hängt von Größe und Leistungen ab. Ein Treppenhaus mit 3 Etagen wöchentlich zu reinigen kostet z. B. ca. " + eur(TH_BEISPIEL, 0) + " netto im Monat, Winterdienst ab " + eur(WD['bereitstellung'], 0) + " netto Bereitstellung pro Saison plus ab " + eur(WD['streu_bis_25m'], 0) + " je Einsatz. Wir rechnen nach tatsächlichem Aufwand, nicht pauschal pro Wohnung. Mit unserem Preisrechner sehen Sie sofort einen Richtwert – das konkrete Angebot erhalten Sie nach einer kostenlosen Besichtigung."),
     ("Wie schnell bekomme ich ein Angebot?", "Sie erhalten innerhalb von 24 Stunden eine Rückmeldung. Nach der kostenlosen Objektbesichtigung erstellen wir Ihnen zügig ein schriftliches Angebot."),
     ("In welchen Orten sind Sie im Einsatz?", "In Gütersloh und Umgebung – unter anderem in " + ", ".join(ORTE[1:6]) + ". Fragen Sie gern auch für andere Orte im Kreis Gütersloh an."),
-    ("Arbeiten Sie auch für Hausverwaltungen mit mehreren Objekten?", "Ja, genau darauf sind wir ausgerichtet: ein fester Ansprechpartner für alle Objekte, eine Sichtkontrolle bei jedem Einsatz und beim Winterdienst ein Einsatzprotokoll, das Sie direkt an Eigentümer weitergeben können. Ausführliche Objektkontrollen mit Fotoprotokoll buchen Sie als eigenen Termin."),
+    ("Arbeiten Sie auch für Hausverwaltungen mit mehreren Objekten?", "Ja, genau darauf sind wir ausgerichtet: ein fester Ansprechpartner für alle Objekte, eine Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive und beim Winterdienst ein Einsatzprotokoll, das Sie direkt an Eigentümer weitergeben können."),
     ("Wie erreiche ich Sie am schnellsten?", f"Per Telefon oder WhatsApp unter {FIRMA['tel']} – {FIRMA['zeiten']}. Sie können uns auch über das Anfrageformular schreiben."),
     ("Gibt es eine Mindestlaufzeit?", "Die Laufzeit vereinbaren wir individuell im Angebot. Für einmalige Einsätze wie Gartenarbeit oder Reparaturen gibt es keine Laufzeit."),
 ]
@@ -375,7 +380,7 @@ def leistung_cards(link_prefix=""):
     out = []
     for l in leistungen_saison():
         cls = "card feature reveal" if l.get("feature") else "card reveal"
-        more = f'<a class="more" href="{link_prefix}{l["slug"]}.html" aria-label="Mehr zu {e(l["name"])}">Mehr erfahren →</a>' if l["slug"] else '<span class="pill">Sichtkontrolle inklusive</span>'
+        more = f'<a class="more" href="{link_prefix}{l["slug"]}.html" aria-label="Mehr zu {e(l["name"])}">Mehr erfahren →</a>' if l["slug"] else '<span class="pill">Bei jedem Auftrag inklusive</span>'
         out.append(f"""<article class="{cls}">
   <div class="icon">{icon(l['icon'])}</div>
   <h3>{l['name']}</h3>
@@ -421,7 +426,7 @@ def startseite(artikel):
         <li><span class="chk">{icon('check')}</span><span>Treppenhaus gereinigt<small>EG bis 3. OG, Handläufe, Eingang</small></span></li>
         <li><span class="chk">{icon('check')}</span><span>Gehweg geräumt &amp; gestreut<small>Winterdienst · 06:45 Uhr</small></span></li>
         <li><span class="chk">{icon('check')}</span><span>Leuchtmittel im Keller getauscht<small>Kleinreparatur · Foto im Anhang</small></span></li>
-        <li><span class="chk">{icon('check')}</span><span>Sichtkontrolle ohne Befund<small>Inklusive bei jedem Einsatz</small></span></li>
+        <li><span class="chk">{icon('check')}</span><span>Gebäudekontrolle ohne Befund<small>Fotoprotokoll · inklusive bei jedem Auftrag</small></span></li>
       </ul>
     </div>
     <div class="chat">Super, danke! Wie immer zuverlässig 👍<small>Beispiel · 07:52</small></div>
@@ -443,8 +448,9 @@ def startseite(artikel):
     <ul class="checklist">
       <li><b>Ein fester Ansprechpartner</b>Inhaber {FIRMA['inhaber']} persönlich – kein Callcenter, keine Warteschleife.</li>
       <li><b>Winterdienst mit Einsatzprotokoll</b>Jeder Räum- und Streueinsatz dokumentiert – direkt weiterleitbar an Eigentümer und Beirat.</li>
-      <li><b>Probleme früh erkennen</b>Sichtkontrolle bei jedem Einsatz inklusive, Schäden melden wir mit Foto.</li>
+      <li><b>Probleme früh erkennen</b>Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive, Schäden melden wir mit Foto.</li>
       <li><b>Erreichbar per WhatsApp</b>Kurze Wege, schnelle Antworten – {FIRMA['zeiten']}.</li>
+      <li><b>Kennenlern-Angebot</b>{PROBEREINIGUNG}</li>
     </ul>
     <a class="btn btn-primary" href="hausverwaltungen.html">Leistungen für Verwaltungen {icon('arrow')}</a>
   </div>
@@ -454,7 +460,7 @@ def startseite(artikel):
       <tr><td>Rückmeldung</td><td>Tage</td><td>Innerhalb 24 h</td></tr>
       <tr><td>Ansprechpartner</td><td>Wechselnd</td><td>Immer derselbe</td></tr>
       <tr><td>Winterdienst-Nachweis</td><td>Keiner</td><td>Einsatzprotokoll</td></tr>
-      <tr><td>Sichtkontrolle</td><td>Selten vereinbart</td><td>Bei jedem Einsatz</td></tr>
+      <tr><td>Gebäudekontrolle mit Fotoprotokoll</td><td>Selten vereinbart</td><td>Bei jedem Auftrag inklusive</td></tr>
       <tr><td>Besichtigung</td><td>Kostenpflichtig</td><td>Kostenlos</td></tr>
     </tbody></table>
   </div>
@@ -489,7 +495,7 @@ def startseite(artikel):
         <div class="field" data-for="garten"><label for="r-qm">Grünfläche (m²)</label><input type="number" id="r-qm" min="0" max="10000" value="200" inputmode="numeric"></div>
         <div class="field" data-for="muell"><label for="r-ab">Abfuhrtermine pro Monat</label><input type="number" id="r-ab" min="1" max="20" value="6" inputmode="numeric"></div>
       </div>
-      <p style="color:var(--muted);font-size:.9rem;margin:0">Sichtkontrolle bei jedem Einsatz inklusive. Kleinreparaturen {eur(P['stunde'])}/Std. netto ({brutto(P['stunde'])} inkl. MwSt.) nach Aufwand. Gartenpflege als Richtwert, das genaue Angebot gibt es nach der Besichtigung.</p>
+      <p style="color:var(--muted);font-size:.9rem;margin:0">Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive. Kleinreparaturen {eur(P['stunde'])}/Std. netto ({brutto(P['stunde'])} inkl. MwSt.) nach Aufwand. Gartenpflege als Richtwert, das genaue Angebot gibt es nach der Besichtigung.</p>
     </div>
     <div class="calc-out" aria-live="polite">
       <span class="eyebrow" style="color:#7ccc13">Richtwert pro Monat (netto)</span>
@@ -519,7 +525,7 @@ def startseite(artikel):
   <div class="values">
     <div class="reveal"><b>Blitzschnell</b><p>Per Telefon und WhatsApp erreichbar – Rückmeldung innerhalb von 24 Stunden.</p></div>
     <div class="reveal"><b>Persönlich</b><p>Kein Callcenter. Sie sprechen immer direkt mit dem Inhaber.</p></div>
-    <div class="reveal"><b>Proaktiv</b><p>Sichtkontrolle bei jedem Einsatz – wir melden Probleme, bevor sie teuer werden.</p></div>
+    <div class="reveal"><b>Proaktiv</b><p>Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag – wir melden Probleme, bevor sie teuer werden.</p></div>
     <div class="reveal"><b>Transparent</b><p>Klare Preise, schriftliches Angebot, keine versteckten Kosten.</p></div>
   </div>
 </div></section>
@@ -592,7 +598,7 @@ def leistungsseite(l):
     <p><strong>{l['preis']} {l['einheit']}</strong></p>
     <p>{e(l.get('preisdetail', ''))}</p>
     <p><strong>Für Privatkunden (inkl. 19 % MwSt.):</strong> {e(l.get('brutto_detail', ''))}</p>
-    <p>Preise netto zzgl. 19 % MwSt., für Privatkunden inkl. MwSt. wie oben angegeben. Das genaue Festpreis-Angebot erstellen wir nach einer kostenlosen Besichtigung. Eine Sichtkontrolle ist bei jedem Einsatz inklusive.</p>
+    <p>Preise netto zzgl. 19 % MwSt., für Privatkunden inkl. MwSt. wie oben angegeben. Das genaue Festpreis-Angebot erstellen wir nach einer kostenlosen Besichtigung. Eine Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive.</p>
     <h2>Häufige Fragen</h2>
     {faq_html(l['faq'])}
     <h2>Weitere Leistungen</h2>
@@ -603,7 +609,7 @@ def leistungsseite(l):
     <h3>{l['name']}</h3>
     <p><b style="color:#fff;font-size:1.4rem">{l['preis']}</b> {l['einheit']}<br><small>{l.get('brutto', '')}</small></p>
     <ul class="checklist" style="margin:16px 0 24px">
-      <li>Rückmeldung innerhalb von 24 Stunden</li><li>Besichtigung kostenlos</li><li>Sichtkontrolle bei jedem Einsatz</li></ul>
+      <li>Rückmeldung innerhalb von 24 Stunden</li><li>Besichtigung kostenlos</li><li>Gebäudekontrolle mit Fotoprotokoll inklusive</li></ul>
     <a class="btn btn-primary" style="width:100%" href="tel:{FIRMA['tel_link']}">{icon('phone')} {FIRMA['tel']}</a>
   </aside>
 </div></section>"""
@@ -623,10 +629,11 @@ def verwaltungsseite():
   <div class="btn-row"><a class="btn btn-primary" href="index.html#kontakt">Objektbesichtigung vereinbaren {icon('arrow')}</a></div>
 </div></section>
 <section class="section"><div class="container">
+  <div class="note" style="margin:0 0 32px">{icon('reinigung')} <span><b>Kennenlern-Angebot:</b> {PROBEREINIGUNG}</span></div>
   <div class="section-head"><span class="eyebrow">Ihr Vorteil</span><h2>Was Verwaltungen an uns schätzen</h2></div>
   <div class="grid grid-3">
     <article class="card reveal"><div class="icon">{icon('user')}</div><h3>Ein Ansprechpartner</h3><p>Inhaber {FIRMA['inhaber']} ist direkt für Sie da – für alle Objekte, ohne Weiterleitung.</p></article>
-    <article class="card reveal"><div class="icon">{icon('kontrolle')}</div><h3>Objektkontrolle mit Fotoprotokoll</h3><p>Sichtkontrolle bei jedem Einsatz inklusive. Ausführliche Kontrolle mit Fotoprotokoll als eigener Termin für {eur(P['kontrolle'])} netto – ideal für Eigentümer und Beirat.</p></article>
+    <article class="card reveal"><div class="icon">{icon('kontrolle')}</div><h3>Gebäudekontrolle mit Fotoprotokoll</h3><p>Inklusive bei jedem Auftrag (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen) – ideal für Eigentümer und Beirat. Nur Kontrolle ohne weiteren Auftrag: {eur(P['kontrolle'], 0)} netto pauschal.</p></article>
     <article class="card reveal"><div class="icon">{icon('bolt')}</div><h3>Schnelle Reaktion</h3><p>Rückmeldung innerhalb von 24 Stunden, erreichbar {FIRMA['zeiten']}.</p></article>
     <article class="card reveal"><div class="icon">{icon('shield')}</div><h3>Winterdienst mit Nachweis</h3><p>Jeder Einsatz dokumentiert – für Ihre Verkehrssicherungspflicht.</p></article>
     <article class="card reveal"><div class="icon">{icon('euro')}</div><h3>Planbare Kosten</h3><p>Fester Monatspreis nach Aufwand, getrennt nach Betriebskostenarten – direkt umlegbar.</p></article>
@@ -642,7 +649,7 @@ def verwaltungsseite():
   {faq_html(FAQ[:4])}
 </div></section>"""
     return page("hausverwaltungen.html", "Hausmeisterservice für Hausverwaltungen in Gütersloh | Hausmeister Helden",
-                "Hausmeisterservice für Hausverwaltungen und WEGs in Gütersloh: ein Ansprechpartner, Sichtkontrolle bei jedem Einsatz, Winterdienst mit Einsatzprotokoll, Rückmeldung in 24 Stunden.",
+                "Hausmeisterservice für Hausverwaltungen und WEGs in Gütersloh: ein Ansprechpartner, Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive, Winterdienst mit Einsatzprotokoll, Rückmeldung in 24 Stunden.",
                 body, [schema_business(), schema_faq(FAQ[:4])])
 
 

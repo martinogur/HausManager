@@ -57,7 +57,7 @@ Ereignisse (DB-Trigger: neue Mail, Anfrage, Lead, Statuswechsel …) ──▶ (
 | Paket | Inhalt | Nachweis |
 |---|---|---|
 | Datenbank 0003 | 11 Tabellen, 3 Sichten, Trigger für Ereignisse, Statusregeln, UWG-Regeln, Schleifenschutz | `portal/db/tests/test_betriebssystem.sql` |
-| Fachlogik | Angebotskalkulation (trifft die Beispielobjekte 360/471/799 € exakt), Lead-Scoring A/B/C, Einsatzgebiet 30 km, zulässige Kontaktwege, Controlling | `vertrieb/tests`, `berichte/tests` |
+| Fachlogik | Angebotskalkulation (Beispielobjekte 360/471/799 € aus der Preiskalkulation, seit 02.12.2026 ohne Kontrolle-Pauschale: 333/444/772 €), Lead-Scoring A/B/C, Einsatzgebiet 30 km, zulässige Kontaktwege, Controlling | `vertrieb/tests`, `berichte/tests` |
 | Agenten | 13 Agenten, 19 Aufgaben, Laufzeit mit Warteschlange, Budget, Schritt- und Zeitgrenzen, Backoff, Eskalation; Claude-Client mit Kostenprotokoll | `agenten/tests` (31 Tests) |
 | Automatisierungen | 18 Abläufe aus der Automatisierungskarte | `AUTOMATION_MAP.md` |
 | Oberfläche | Navigation mit 15 Bereichen, Freigaben, Agenten, Automatisierungen, Akquise, Angebotsrechner, Aufträge, Controlling, Marketing, mobile Einsatzansicht | `cockpit/tests` (27 Tests) |

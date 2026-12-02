@@ -33,7 +33,7 @@ Damit alle sicher ankommen und die Anlage gepflegt bleibt, unterstützt Sie Haus
 - **Winterdienst mit Einsatzprotokoll** für Zugänge, Wege und Parkplätze. Sie können jederzeit nachweisen, wann geräumt und gestreut wurde.
 - **Mülltonnen-Service und Müllplatz:** Tonnen bereitstellen und zurückstellen, Müllplatz sauber halten.
 - **Gartenpflege:** Rasen, Hecken, Beete und Laub rund um Wohnungen und Terrassen.
-- **Kleinreparaturen:** etwa Außenbeleuchtung oder Türen. Die Sichtkontrolle bei jedem Einsatz ist inklusive.
+- **Kleinreparaturen:** etwa Außenbeleuchtung oder Türen. Die Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive.
 - **Ein fester Ansprechpartner vor Ort:** ich als Inhaber, Reaktion innerhalb von 24 Stunden per Telefon und WhatsApp.
 
 **Mein Vorschlag:** Ich sehe mir die Anlage kostenlos an und schicke Ihnen ein unverbindliches Angebot nach Aufwand.

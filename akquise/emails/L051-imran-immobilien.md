@@ -18,7 +18,7 @@ Sehr geehrter Herr Imran,
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
-Wie besprochen, das Wichtigste in Kürze: Für Ihre Häuser in der Region übernehmen wir nach dem Ankauf Treppenhausreinigung, Winterdienst mit Einsatzprotokoll, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen aus einer Hand. Eine Sichtkontrolle ist bei jedem Einsatz inklusive, eine Objektkontrolle mit Fotoprotokoll gibt es auf Wunsch als eigenen Termin. Abgerechnet wird nach Aufwand, nicht pro Wohneinheit.
+Wie besprochen, das Wichtigste in Kürze: Für Ihre Häuser in der Region übernehmen wir nach dem Ankauf Treppenhausreinigung, Winterdienst mit Einsatzprotokoll, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen aus einer Hand. Eine Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive. Abgerechnet wird nach Aufwand, nicht pro Wohneinheit.
 
 Ich sehe mir eines Ihrer Häuser gern kostenlos an und schicke Ihnen danach ein unverbindliches Angebot nach Aufwand. Passt Ihnen [Termin 1] oder [Termin 2]?
 

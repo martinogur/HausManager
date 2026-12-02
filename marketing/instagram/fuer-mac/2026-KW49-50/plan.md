@@ -21,7 +21,7 @@
 
 | Tag | Uhrzeit | Format | Thema | Ordner |
 |---|---|---|---|---|
-| Fr 04.12. | 12:00 | Karussell (7) | Kennenlern-Angebot: Probereinigung kostenlos (Verwaltungen) | `grafiken/beitraege/01-probereinigung-verwaltungen/` |
+| Fr 04.12. | 12:00 | Karussell (7) | Kennenlern-Angebot: Probereinigung kostenlos (Verwaltungen, WEGs & private Vermieter) | `grafiken/beitraege/01-probereinigung-verwaltungen/` |
 | Sa 05.12. | 12:00 | Text-Reel (5 Folien, 17,5 s) | Wusstest du? Räumpflicht Gütersloh – 3 Fakten aus der Satzung | `grafiken/beitraege/02-wusstest-du-raeumzeiten-reel/reel.mp4` |
 | So 06.12. | 12:00 | Karussell (7) | Saison-Kalender: Dein Haus durchs Jahr | `grafiken/beitraege/03-hausmeister-jahreskalender/` |
 | Mo 07.12. | 12:00 | Karussell (6) | 3 Mythen zu Nebenkosten | `grafiken/beitraege/04-nebenkosten-mythen/` |
@@ -53,7 +53,7 @@ Antworten laufen per DM (kein Sticker nötig). Wer will, legt in der App einen U
 | Mo 07.12. | 12:15 | `07-4-feed-hinweis` | Neu im Feed: 3 Mythen zu Nebenkosten |
 | Mo 07.12. | 16:15 | `07-3-tipp-ausweisen` | Tipp: Arbeitskosten ausweisen, Rechnungen trennen |
 | Mo 07.12. | 19:15 | `07-5-dm-abrechnung` | Antworte per DM: Was nervt dich an der Abrechnung? |
-| Di 08.12. | 08:15 | `08-1-probereinigung` | Für Hausverwaltungen: Probereinigung kostenlos |
+| Di 08.12. | 08:15 | `08-1-probereinigung` | Für Hausverwaltungen, WEGs & private Vermieter: Probereinigung kostenlos |
 | Di 08.12. | 11:15 | `08-2-so-gehts` | So geht's in 4 Schritten |
 | Di 08.12. | 12:15 | `08-4-reel-hinweis` | Neu im Feed: Reel „3 Fehler bei der Vergabe“ |
 | Di 08.12. | 16:15 | `08-3-gebiet` | Gütersloh + 25 km (Orte) |
@@ -73,20 +73,20 @@ Alt-Text Storys: Instagram bietet bei Storys kein Alt-Text-Feld; der Text steht 
 ### 1 · Fr 04.12., 12:00 · Karussell „Probereinigung kostenlos“
 **Ziel:** Hausverwaltungen/WEG-Verwaltungen zum Kennenlernen bewegen (begleitet die Briefaktion vom 25.11.).
 ```
-Für Hausverwaltungen in Gütersloh & Umgebung: Lern uns kennen – mit einer kostenlosen Probereinigung 🧹
+Für Hausverwaltungen, WEGs und private Vermieter in Gütersloh & Umgebung: Lern uns kennen – mit einer kostenlosen Probereinigung 🧹
 
 So geht's:
 1️⃣ Du schreibst uns: Objekt, Ort, Anzahl der Etagen
 2️⃣ Wir stimmen Termin und Zugang mit dir ab
-3️⃣ Wir reinigen ein Treppenhaus – kostenlos, Sichtkontrolle inklusive
+3️⃣ Wir reinigen ein Treppenhaus – kostenlos, Gebäudekontrolle mit Fotoprotokoll inklusive
 4️⃣ Du entscheidest. Passt es, bekommst du ein Angebot nach Aufwand.
 
-Bedingungen: 1 Treppenhaus je Verwaltung, Anfrage bis 31.01.2027, Gütersloh und ca. 25 km Umkreis (z. B. Rheda-Wiedenbrück, Verl, Harsewinkel, Steinhagen). Termin nach Absprache.
+Bedingungen: 1 Treppenhaus je Auftraggeber (Hausverwaltung, WEG – auch selbstverwaltet – oder privater Vermieter, der selbst verwaltet), Anfrage bis 31.01.2027, Gütersloh und ca. 25 km Umkreis (z. B. Rheda-Wiedenbrück, Verl, Harsewinkel, Steinhagen). Termin nach Absprache.
 
 📲 Schreib „Probe“ per WhatsApp an 05241 3389748 (Link in der Bio). Antwort innerhalb von 24 Stunden.
 ```
 **Hashtags:** `#gütersloh #kreisgütersloh #hausverwaltung #wegverwaltung #treppenhausreinigung #hausmeisterservice #hausmeistergütersloh #rhedawiedenbrück #verl #immobilienverwaltung`
-**Alt-Text:** Karussell in Dunkelgrün mit grüner Schrift. Folie 1: „Für Hausverwaltungen – Probereinigung kostenlos“. Folien 2–5: Ablauf in vier Schritten (schreiben, Termin abstimmen, kostenlose Reinigung, du entscheidest). Folie 6: Bedingungen – 1 Treppenhaus je Verwaltung, Anfrage bis 31.01.2027, Gütersloh und Umgebung ca. 25 km, Termin nach Absprache. Folie 7: „Jetzt Probe anfragen“, WhatsApp 05241 3389748.
+**Alt-Text:** Karussell in Dunkelgrün mit grüner Schrift. Folie 1: „Für Hausverwaltungen, WEGs & private Vermieter – Probereinigung kostenlos“. Folien 2–5: Ablauf in vier Schritten (schreiben, Termin abstimmen, kostenlose Reinigung, du entscheidest). Folie 6: Bedingungen – 1 Treppenhaus je Verwaltung, Anfrage bis 31.01.2027, Gütersloh und Umgebung ca. 25 km, Termin nach Absprache. Folie 7: „Jetzt Probe anfragen“, WhatsApp 05241 3389748.
 
 ### 2 · Sa 05.12., 12:00 · Text-Reel „Wusstest du? Räumpflicht in Gütersloh“
 **Ziel:** Reichweite/Teilen bei Eigentümern in Gütersloh, Kompetenz mit Quelle.
@@ -117,7 +117,7 @@ Dein Haus durchs Jahr – der Hausmeister-Kalender zum Speichern 📌
 ☀️ Sommer: Rasen mähen, Hecken in Form schneiden, Unkraut auf Wegen entfernen
 🍂 Herbst: Laub von Gehweg und Zugängen, starker Heckenrückschnitt erst ab 1. Oktober, Winterdienst ab November
 
-Das ganze Jahr: Treppenhaus, Mülltonnen, Sichtkontrolle bei jedem Einsatz inklusive. Kleinreparaturen nach Aufwand.
+Das ganze Jahr: Treppenhaus, Mülltonnen, Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive. Kleinreparaturen nach Aufwand.
 
 Einen schönen 2. Advent aus Gütersloh! Wenn du das nicht alles selbst machen willst: 📲 WhatsApp 05241 3389748. Besichtigung kostenlos.
 
@@ -158,7 +158,7 @@ Allgemeine Infos, kein Rechts- oder Steuerrat. Quellen: gesetze-im-internet.de (
 3️⃣ Kein Nachweis – gerade im Winterdienst zählt das Protokoll: Datum, Uhrzeit, Maßnahme.
 
 So machen wir es in Gütersloh & Umgebung: Leistungen getrennt, nach Aufwand, Winterdienst mit Einsatzprotokoll.
-Für Hausverwaltungen: Probereinigung eines Treppenhauses kostenlos (Anfrage bis 31.01.2027).
+Für Hausverwaltungen, WEGs & private Vermieter: Probereinigung eines Treppenhauses kostenlos (Anfrage bis 31.01.2027).
 📲 WhatsApp 05241 3389748
 ```
 **Hashtags:** `#gütersloh #kreisgütersloh #hausverwaltung #wegverwaltung #hausmeisterservice #facilitymanagement #winterdienst #immobilienverwaltung #hausmeistergütersloh`
@@ -174,7 +174,7 @@ Nachher prüfen: Stufen und Podeste gewischt, Handlauf abgewischt, Fensterbänke
 Oft vergessen: Briefkastenanlage, Lichtschalter und Klingeltableau, Kellertreppe, Eingangstür innen und außen.
 
 Speicher dir die Liste und prüf damit jede Reinigung – auch unsere.
-Für Hausverwaltungen in Gütersloh & Umgebung: Probereinigung eines Treppenhauses kostenlos, Anfrage bis 31.01.2027.
+Für Hausverwaltungen, WEGs & private Vermieter in Gütersloh & Umgebung: Probereinigung eines Treppenhauses kostenlos, Anfrage bis 31.01.2027.
 📲 WhatsApp 05241 3389748
 ```
 **Hashtags:** `#gütersloh #kreisgütersloh #treppenhausreinigung #treppenhaus #checkliste #hausverwaltung #vermieter #sauberkeit #hausmeisterservice #hausmeistergütersloh`
@@ -263,4 +263,4 @@ Und jetzt du: Welche Frage hast du? Schreib sie uns per DM – wir beantworten s
 - **Doppelung KW49-Repo-Plan:** `marketing/instagram/2026-KW49.md` sah für Sa 05.12. ein Reel „Verstärkung“ (ohne Lohn) vor. Wenn es noch nicht gepostet ist, stattdessen Beitrag 9 (12.12., mit 15–16 €/h) nutzen.
 - **Andere Städte im Umkreis** haben eigene Satzungen. Die Satzungs-Fakten gelten nur für die Stadt Gütersloh – so steht es auch in den Captions.
 - Story-Fakten zu Salz/Streugut (06.12.) sind Gütersloh-spezifisch mit Quelle und ergänzen den Mac-Feedbeitrag „Streugut“. Falls der Mac-Beitrag am selben Tag läuft, die Storys auf einen anderen Tag schieben.
-- Kennenlern-Angebot: `[OFFEN: Gilt die Probereinigung auch für WEGs ohne Verwaltung bzw. selbstverwaltete WEGs?]` Bis zur Klärung steht überall „je Verwaltung“.
+- Kennenlern-Angebot: geklärt (Inhaber 02.12.2026) – gilt für Hausverwaltungen, WEGs (auch selbstverwaltete) und private Vermieter, die ihre Häuser selbst verwalten. Bedingung jetzt „1 Treppenhaus je Auftraggeber“; Grafiken 01, 03, 06 und Story 08-1 sind neu gerendert.

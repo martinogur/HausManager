@@ -48,7 +48,7 @@ Unsere Leistungen:
 ✔ Gartenpflege – Rasen, Hecken, Laub
 ✔ Kleinreparaturen – Türen, Beleuchtung, kleine Defekte
 ✔ Mülltonnen-Service – Bereitstellen, Zurückstellen, Müllplatz sauber halten
-✔ Gebäudekontrolle mit Protokoll – bei jeder Leistung kostenlos inklusive
+✔ Gebäudekontrolle mit Fotoprotokoll – bei jedem Auftrag inklusive
 
 So einfach geht's: Sie melden sich, wir antworten innerhalb von 24 Stunden, schauen uns Ihr Objekt kostenlos an und Sie bekommen ein unverbindliches Angebot. Inhaber Martin Ogur ist Ihr fester Ansprechpartner – kein Callcenter.
 

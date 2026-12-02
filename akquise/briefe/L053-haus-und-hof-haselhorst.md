@@ -28,8 +28,8 @@ mit rund 150 Objekten und einem kleinen Team können Sie nicht an jedem Haus sel
 
 Hausmeister Helden aus Gütersloh setzt genau dort an:
 
-- **Sichtkontrolle bei jedem Einsatz inklusive:** Auffälligkeiten melde ich Ihnen direkt.
-- **Objektkontrolle mit Fotoprotokoll als eigener Termin:** 27 € je Kontrolle (netto zzgl. 19 % MwSt.), etwa vor einer Eigentümerversammlung.
+- **Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive:** Auffälligkeiten melde ich Ihnen direkt.
+- **Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive,** etwa als Unterlage für die Eigentümerversammlung. Nur Kontrolle ohne weiteren Auftrag: 27 € netto pauschal.
 - **Aus einer Hand:** Treppenhausreinigung, Winterdienst mit Einsatzprotokoll, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen.
 - **Ein fester Ansprechpartner:** ich als Inhaber, Reaktion innerhalb von 24 Stunden per Telefon und WhatsApp.
 

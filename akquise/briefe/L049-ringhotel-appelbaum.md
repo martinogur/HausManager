@@ -31,7 +31,7 @@ Von Inhaber zu Inhaber biete ich Ihnen:
 - **Winterdienst mit Einsatzprotokoll** für Eingang, Gehweg, Zufahrt und Parkplatz. Sie können jederzeit nachweisen, wann geräumt und gestreut wurde.
 - **Kleinreparaturen:** Türen, Beleuchtung, kleine Defekte, abgerechnet nach Aufwand.
 - **Außenanlagen und Mülltonnen:** Grünpflege, Laub, Tonnen bereitstellen und den Müllplatz sauber halten.
-- **Ein fester Ansprechpartner:** ich als Inhaber, Reaktion innerhalb von 24 Stunden per Telefon und WhatsApp. Die Sichtkontrolle bei jedem Einsatz ist inklusive.
+- **Ein fester Ansprechpartner:** ich als Inhaber, Reaktion innerhalb von 24 Stunden per Telefon und WhatsApp. Die Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive.
 
 **Mein Vorschlag:** Ich komme zu einer kostenlosen Besichtigung vorbei und schicke Ihnen danach ein unverbindliches Angebot nach Aufwand.
 

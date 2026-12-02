@@ -23,7 +23,7 @@ Wie besprochen, biete ich Ihnen eine Zusammenarbeit als Vertretung an, wenn Ihr 
 - Winterdienst, Gartenarbeit, Treppenhausreinigung, Mülltonnen-Service für einzelne Anlagen
 - in Spitzenzeiten (Schnee, Laub) sowie bei Urlaub und Krankheit
 - ein fester Ansprechpartner (ich), Reaktion innerhalb von 24 Stunden
-- Gebäudekontrolle mit Protokoll bei jedem Einsatz
+- Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive
 
 [Wenn Termin vereinbart:] Unser Gespräch am [Datum, Uhrzeit] habe ich notiert.
 [Wenn noch kein Termin:] Passt Ihnen [Termin 1] oder [Termin 2] für ein Gespräch von 20 Minuten?

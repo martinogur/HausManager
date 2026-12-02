@@ -21,7 +21,7 @@ hinweis: Prio C. Hier zuerst Fragen klären (Objekte in OWL? Vergütung „erfol
 
 **Webseite:** www.haus-meister-helden.de
 
-**Leistungen:** Hausmeisterdienste, Kleinreparaturen, Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service, Gebäudekontrolle mit Protokoll
+**Leistungen:** Hausmeisterdienste, Kleinreparaturen, Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service, Gebäudekontrolle mit Fotoprotokoll inklusive
 
 **Einsatzgebiet:** ca. 25 km um Gütersloh (Kreis Gütersloh, Bielefeld-Süd)
 

@@ -172,6 +172,10 @@ def bestand_importieren(ordner: Path) -> dict:
         pruefen_und_bewerten(lead, speichern=False)
         if z["status"] == "entwurf_fertig" and lead.status == Leadstatus.QUALIFIZIERT:
             lead.status = Leadstatus.KONTAKT_GEPLANT   # Anschreiben liegt als Entwurf vor, noch nicht versendet
+        elif z["status"] == "angeschrieben" and lead.status in (Leadstatus.NEU, Leadstatus.QUALIFIZIERT):
+            lead.status = Leadstatus.KONTAKTIERT       # Brief wurde versendet (z. B. Briefaktion 25.11.2026)
+        elif z["status"] == "angebot_versendet" and lead.status in (Leadstatus.NEU, Leadstatus.QUALIFIZIERT):
+            lead.status = Leadstatus.ANGEBOT
         lead.save()
         neu += 1
     return {"neu": neu, "vorhanden": vorhanden, "gesamt": len(zeilen)}

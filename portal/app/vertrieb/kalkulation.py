@@ -161,10 +161,20 @@ def muelltonnen(o: Objektdaten) -> Position | None:
     )
 
 
-def kontrolle(o: Objektdaten) -> Position | None:
+def kontrolle(o: Objektdaten, inklusive: bool = False) -> Position | None:
+    """Gebäudekontrolle mit Fotoprotokoll (Entscheidung Inhaber 02.12.2026).
+
+    Inklusive (0 €), sobald irgendeine andere Leistung zum Auftrag gehört; der Pauschalpreis
+    ``preise.kontrolle`` gilt nur, wenn ausschließlich die Kontrolle beauftragt wird. Die Arbeitszeit
+    zählt in beiden Fällen zu den Selbstkosten.
+    """
     if not o.kontrollen_monat:
         return None
-    return Position(f"Objektkontrolle mit Fotoprotokoll: {o.kontrollen_monat}× im Monat", "Hauswart",
+    if inklusive:
+        return Position(f"Gebäudekontrolle mit Fotoprotokoll: {o.kontrollen_monat}× im Monat – inklusive", "Hauswart",
+                        0, ZEIT["kontrolle"] * o.kontrollen_monat,
+                        hinweis="Bei jedem Auftrag inklusive; Pauschale nur, wenn ausschließlich die Kontrolle beauftragt wird.")
+    return Position(f"Gebäudekontrolle mit Fotoprotokoll (nur Kontrolle, Pauschale): {o.kontrollen_monat}× im Monat", "Hauswart",
                     o.kontrollen_monat * PREISE["kontrolle"], ZEIT["kontrolle"] * o.kontrollen_monat)
 
 
@@ -172,7 +182,9 @@ def kalkuliere(o: Objektdaten, ausfuehrung: str = "inhaber", ziel_marge_prozent:
     """Monatspreis netto/brutto, Arbeitszeit, Selbstkosten und Marge eines Objekts."""
     if ausfuehrung not in SELBSTKOSTEN_STUNDE_CENT:
         raise ValueError("ausfuehrung: 'inhaber' oder 'minijob'")
-    positionen = [p for p in (treppenhaus(o), muelltonnen(o), garten(o), kontrolle(o), winterdienst(o)) if p]
+    weitere = [p for p in (treppenhaus(o), muelltonnen(o), garten(o)) if p]
+    wd = winterdienst(o)
+    positionen = [p for p in (*weitere, kontrolle(o, inklusive=bool(weitere or wd)), wd) if p]
     netto = sum(p.monat_netto_cent for p in positionen)
     minuten = sum((p.minuten_monat for p in positionen), Decimal(0))
     material = sum((p.material_monat_cent for p in positionen), Decimal(0))

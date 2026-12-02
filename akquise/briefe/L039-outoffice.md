@@ -31,7 +31,7 @@ Hausmeister Helden aus Gütersloh nimmt Ihnen das ab:
 - **Ein fester Ansprechpartner:** ich als Inhaber, Reaktion innerhalb von 24 Stunden per Telefon und WhatsApp.
 - **Aus einer Hand:** Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen.
 - **Winterdienst mit Einsatzprotokoll:** der Nachweis, falls es Rückfragen oder einen Unfall gibt.
-- **Sichtkontrolle bei jedem Einsatz inklusive:** Ich melde Auffälligkeiten, bevor Mieter oder Eigentümer anrufen.
+- **Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive:** Ich melde Auffälligkeiten, bevor Mieter oder Eigentümer anrufen.
 
 Abgerechnet wird nach Aufwand, nicht pro Wohneinheit. Beispiel Winterdienst: 125 € Bereitstellung je Objekt und Saison, dazu 25 € je Streueinsatz bis 25 m Gehweg (netto zzgl. 19 % MwSt.).
 

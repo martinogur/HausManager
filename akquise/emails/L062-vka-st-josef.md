@@ -20,7 +20,7 @@
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
-Wie besprochen, das Wichtigste in Kürze: Wir möchten Ihren eigenen Hausdienst nicht ersetzen, sondern nach Absprache ergänzen, wenn es eng wird: Winterdienst mit Einsatzprotokoll für Zugänge, Wege und Parkplätze, als Vertretung oder für einzelne Flächen, dazu Gartenpflege in der Laubzeit und Kleinreparaturen nach Aufwand. Die Sichtkontrolle bei jedem Einsatz ist inklusive. Ihr fester Ansprechpartner bin ich als Inhaber.
+Wie besprochen, das Wichtigste in Kürze: Wir möchten Ihren eigenen Hausdienst nicht ersetzen, sondern nach Absprache ergänzen, wenn es eng wird: Winterdienst mit Einsatzprotokoll für Zugänge, Wege und Parkplätze, als Vertretung oder für einzelne Flächen, dazu Gartenpflege in der Laubzeit und Kleinreparaturen nach Aufwand. Die Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive. Ihr fester Ansprechpartner bin ich als Inhaber.
 
 Gern sehe ich mir die Außenanlagen von St. Josef kostenlos an und schicke Ihnen ein unverbindliches Angebot nach Aufwand, das Sie für den Fall der Fälle in der Schublade haben. Passt Ihnen [Termin 1] oder [Termin 2]?
 

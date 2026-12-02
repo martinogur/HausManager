@@ -20,7 +20,7 @@ Sehr geehrte/r [Frau/Herr Name],
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
 Wie besprochen, unterstützt Hausmeister Helden Ihre Anlagen in Brackwede, Senne und Sennestadt:
-- Gebäudekontrolle mit Protokoll bei jedem Einsatz, kostenlos (auch für Beirat und Eigentümerversammlung)
+- Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive (auch für Beirat und Eigentümerversammlung)
 - Reaktion innerhalb von 24 Stunden, ein fester Ansprechpartner
 - Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service, Kleinreparaturen
 - Richtpreise und Preisrechner: www.haus-meister-helden.de

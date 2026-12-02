@@ -18,7 +18,7 @@ Sehr geehrte/r [Name aus dem Telefonat],
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
-Wie besprochen, das Wichtigste in Kürze: Für Objekte, die Sie übernehmen oder neu in Betrieb nehmen, übernehmen wir Winterdienst mit Einsatzprotokoll, Treppenhausreinigung, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen. Den Zustand bei der Übernahme halten wir auf Wunsch mit einer Objektkontrolle mit Fotoprotokoll fest (eigener Termin, 27 € netto zzgl. 19 % MwSt.). Die Sichtkontrolle bei jedem Einsatz ist inklusive, Auffälligkeiten melde ich Ihnen direkt. Ihr fester Ansprechpartner bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden.
+Wie besprochen, das Wichtigste in Kürze: Für Objekte, die Sie übernehmen oder neu in Betrieb nehmen, übernehmen wir Winterdienst mit Einsatzprotokoll, Treppenhausreinigung, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen. Den Zustand halten wir mit der Gebäudekontrolle mit Fotoprotokoll fest, die bei jedem Auftrag inklusive ist; Auffälligkeiten melde ich Ihnen direkt. Ihr fester Ansprechpartner bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden.
 
 Nennen Sie mir gern das Objekt, um das es geht: Ich sehe es mir kostenlos an und schicke Ihnen danach ein unverbindliches Angebot nach Aufwand. Passt Ihnen [Termin 1] oder [Termin 2]?
 

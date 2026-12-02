@@ -20,7 +20,7 @@ Sehr geehrter Herr Pförtner,
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Unterlagen per E-Mail schicken darf.
 
-Wie besprochen, das Wichtigste in Kürze: Hausmeister Helden ist ein Einzelunternehmen mit Sitz in Gütersloh. Wir bieten Hausmeisterdienste (Kleinreparaturen, Mülltonnen-Service, Sichtkontrolle bei jedem Einsatz), Grünpflege (Rasen, Hecken, Beete, Laub), Winterdienst mit Einsatzprotokoll und Treppenhausreinigung. Ansprechpartner bin ich als Inhaber, erreichbar Mo–Sa von 7 bis 20 Uhr.
+Wie besprochen, das Wichtigste in Kürze: Hausmeister Helden ist ein Einzelunternehmen mit Sitz in Gütersloh. Wir bieten Hausmeisterdienste (Kleinreparaturen, Mülltonnen-Service, Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive), Grünpflege (Rasen, Hecken, Beete, Laub), Winterdienst mit Einsatzprotokoll und Treppenhausreinigung. Ansprechpartner bin ich als Inhaber, erreichbar Mo–Sa von 7 bis 20 Uhr.
 
 Ich bitte Sie, uns bei künftigen Anfragen und Vergaben für Hausmeister-, Grünpflege- und Winterdienstleistungen zu berücksichtigen. Teilen Sie mir gern mit, welche Unterlagen Sie für die Aufnahme in die Bieterliste benötigen. Auf Wunsch sehe ich mir eine Ihrer Liegenschaften kostenlos an.
 

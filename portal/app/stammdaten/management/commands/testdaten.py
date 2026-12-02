@@ -81,7 +81,7 @@ LEISTUNGEN = [
     ("MT-TERMIN", "Mülltonnen-Service je Abfuhrtermin", "je Abfuhrtermin", 650, "Müllbeseitigung"),
     ("MT-LEERUNG", "Mülltonnen-Service je Leerung", "je Leerung", 134, "Müllbeseitigung"),
     ("MT-MUELLPLATZ", "Müllplatz kehren", "je Woche", 445, "Müllbeseitigung"),
-    ("OK-KONTROLLE", "Objektkontrolle mit Fotoprotokoll (eigener Termin)", "je Termin", 2700, "Hauswart"),
+    ("OK-KONTROLLE", "Gebäudekontrolle mit Fotoprotokoll – nur Kontrolle ohne weiteren Auftrag (sonst inklusive)", "pauschal", 2700, "Hauswart"),
 ]
 
 KUNDEN = [

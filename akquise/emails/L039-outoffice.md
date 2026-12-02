@@ -18,7 +18,7 @@ Sehr geehrte Frau Dammann,
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
-Wie besprochen, das Wichtigste in Kürze: Wir übernehmen Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen aus einer Hand. Beim Winterdienst erhalten Sie zu jedem Einsatz ein Protokoll, und eine Sichtkontrolle ist bei jedem Einsatz inklusive. Abgerechnet wird nach Aufwand, nicht pro Wohneinheit. Ihr fester Ansprechpartner bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden.
+Wie besprochen, das Wichtigste in Kürze: Wir übernehmen Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen aus einer Hand. Beim Winterdienst erhalten Sie zu jedem Einsatz ein Protokoll, und eine Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive. Abgerechnet wird nach Aufwand, nicht pro Wohneinheit. Ihr fester Ansprechpartner bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden.
 
 Ich sehe mir ein Objekt Ihrer Wahl gern kostenlos an und schicke Ihnen danach ein unverbindliches Angebot nach Aufwand. Passt Ihnen [Termin 1] oder [Termin 2]?
 

@@ -21,7 +21,7 @@ vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informa
 Wie besprochen, kurz zu Hausmeister Helden:
 - inhabergeführter Hausmeisterbetrieb aus Gütersloh, Sennestadt liegt in unserem Einsatzgebiet
 - Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service, Kleinreparaturen
-- Gebäudekontrolle mit Protokoll bei jedem Einsatz, kostenlos
+- Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive
 - ein fester Ansprechpartner (ich), Reaktion innerhalb von 24 Stunden
 
 Wenn Bauträger, Käufer oder Verwaltungen der neuen Quartiere nach einem Hausmeister fragen, nennen Sie gern unseren Namen und unsere Webseite www.haus-meister-helden.de.

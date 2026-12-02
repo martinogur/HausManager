@@ -19,7 +19,7 @@ Sehr geehrter Herr Wackermann,
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
 Wie besprochen: Sie koordinieren und kontrollieren, wir führen aus.
-- Gebäudekontrolle mit Protokoll bei jedem Einsatz, kostenlos. Sie sehen, was erledigt wurde, ohne selbst hinzufahren
+- Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive. Sie sehen, was erledigt wurde, ohne selbst hinzufahren
 - ein fester Ansprechpartner (ich), Reaktion innerhalb von 24 Stunden
 - Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service, Kleinreparaturen
 - Richtpreise und Preisrechner: www.haus-meister-helden.de

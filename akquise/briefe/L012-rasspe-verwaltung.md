@@ -29,7 +29,7 @@ Sie verwalten Immobilien in Steinhagen und Umgebung. Für Sie als Verwaltung ist
 Hausmeister Helden aus Gütersloh ist auch in Steinhagen im Einsatz. Mein Vorschlag: Wir legen Ihre Objekte dort auf eine **feste Tour**. Das spart Wege und macht feste Termine verlässlich, und Ihre Mieter wissen, wann wir kommen.
 
 - **Treppenhausreinigung, Winterdienst, Gartenarbeit, Mülltonnen-Service und Kleinreparaturen** aus einer Hand.
-- **Gebäudekontrolle mit Protokoll:** bei jedem Einsatz kostenlos dabei. Wir melden Mängel, bevor Mieter anrufen.
+- **Gebäudekontrolle mit Fotoprotokoll:** bei jedem Auftrag inklusive. Wir melden Mängel, bevor Mieter anrufen.
 - **Ein fester Ansprechpartner:** ich als Inhaber. Reaktion innerhalb von 24 Stunden, per Telefon und WhatsApp.
 - **Feste Preise nach Aufwand:** zum Beispiel Treppenhaus mit 3 Etagen wöchentlich ab ca. 156 € netto im Monat, Winterdienst ab 220 € je Saison + 9,50 € je Meter, inklusive Einsatzprotokoll.
 
