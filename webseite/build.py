@@ -67,7 +67,7 @@ FIRMA = {
     "zeiten": "Mo–Sa, 7:00–20:00 Uhr",
     "slogan": "Ihr Haus. Unsere Pflicht.",
     # Microsoft Clarity (Besucherstatistik). Lädt nur nach Einwilligung im Banner. Leer = aus, kein Banner.
-    "clarity_id": "",
+    "clarity_id": "zn0j31ario",
     # Google-Bewertungslink (aus dem Google-Unternehmensprofil: „Bewertungen erhalten“ → Link kopieren).
     # Solange leer, zeigt /bewertung.html eine Danke-Seite mit Kontaktmöglichkeit statt der Weiterleitung.
     "google_bewertung": "",
