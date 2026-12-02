@@ -380,7 +380,7 @@ def leistung_cards(link_prefix=""):
     out = []
     for l in leistungen_saison():
         cls = "card feature reveal" if l.get("feature") else "card reveal"
-        more = f'<a class="more" href="{link_prefix}{l["slug"]}.html" aria-label="Mehr zu {e(l["name"])}">Mehr erfahren →</a>' if l["slug"] else '<span class="pill">Bei jedem Auftrag inklusive</span>'
+        more = f'<a class="more" href="{link_prefix}{l["slug"]}.html" aria-label="Mehr zu {e(l["name"])}">Mehr erfahren →</a>' if l["slug"] else '<span class="pill">Mit Fotoprotokoll</span>'
         out.append(f"""<article class="{cls}">
   <div class="icon">{icon(l['icon'])}</div>
   <h3>{l['name']}</h3>
