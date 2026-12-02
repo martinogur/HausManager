@@ -30,7 +30,7 @@ als Geschäftsführung der Trägergemeinschaft steuern Sie die Bewirtschaftung v
 
 Hausmeister Helden sitzt in Gütersloh und kann Sie dabei entlasten:
 
-- **Winterdienst an Zugängen und Wegen** mit Einsatzprotokoll. So können Sie Ihre Verkehrssicherung jederzeit nachweisen.
+- **Winterdienst an Zugängen und Wegen** mit Einsatzprotokoll. So können Sie jederzeit nachweisen, wann geräumt und gestreut wurde.
 - **Außenanlagen:** Rasen, Hecken, Beete und Laub, damit Wege frei bleiben.
 - **Kleinreparaturen:** etwa Türen, Beleuchtung oder kleine Defekte.
 - **Sichtkontrolle bei jedem Einsatz inklusive:** Auffälligkeiten melde ich Ihnen direkt.

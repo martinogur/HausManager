@@ -19,7 +19,7 @@ Sehr geehrte/r [Name aus dem Telefonat],
 
 vielen Dank für das Gespräch am [Datum] und dafür, dass ich Ihnen die Informationen per E-Mail schicken darf.
 
-Wie besprochen, das Wichtigste in Kürze: Für ein bis zwei Ihrer Gütersloher Kitas übernehmen wir den Winterdienst an Zugängen und Wegen mit Einsatzprotokoll, damit Sie Ihre Verkehrssicherung nachweisen können. Dazu kommen die Pflege der Außenanlagen mit Rasen, Hecken und Laub sowie Kleinreparaturen. Die Sichtkontrolle bei jedem Einsatz ist inklusive, Auffälligkeiten melde ich Ihnen direkt. Ihr fester Ansprechpartner bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden.
+Wie besprochen, das Wichtigste in Kürze: Für ein bis zwei Ihrer Gütersloher Kitas übernehmen wir den Winterdienst an Zugängen und Wegen mit Einsatzprotokoll, damit Sie nachweisen können, wann geräumt und gestreut wurde. Dazu kommen die Pflege der Außenanlagen mit Rasen, Hecken und Laub sowie Kleinreparaturen. Die Sichtkontrolle bei jedem Einsatz ist inklusive, Auffälligkeiten melde ich Ihnen direkt. Ihr fester Ansprechpartner bin ich als Inhaber, mit Reaktion innerhalb von 24 Stunden.
 
 Mein Vorschlag: Ich sehe mir die Außenanlagen kostenlos an und schicke Ihnen danach ein unverbindliches Angebot nach Aufwand. Passt Ihnen [Termin 1] oder [Termin 2]?
 

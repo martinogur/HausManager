@@ -32,7 +32,7 @@ Sehr geehrte Frau Schwabauer,
 Im Winter kommt die Verkehrssicherung dazu: Bewohner mit Rollator, Angehörige, Besucher und Lieferanten müssen sicher ins Haus kommen. Hausmeister Helden aus Gütersloh unterstützt Sie dabei:
 
 - **Winterdienst mit Einsatzprotokoll** für Zugänge, Wege und Parkplätze. Sie können jederzeit nachweisen, wann geräumt und gestreut wurde.
-- **Gartenpflege und Außenanlagen:** Rasen, Hecken, Beete und Laub, damit Wege frei und der Park nutzbar bleibt.
+- **Gartenpflege und Außenanlagen:** Rasen, Hecken, Beete und Laub, damit die Wege frei bleiben und der Park nutzbar bleibt.
 - **Kleinreparaturen:** etwa Außenbeleuchtung, Türen oder Bänke. Die Sichtkontrolle bei jedem Einsatz ist inklusive.
 - **Ein fester Ansprechpartner für beide Häuser:** ich als Inhaber, Reaktion innerhalb von 24 Stunden.
 

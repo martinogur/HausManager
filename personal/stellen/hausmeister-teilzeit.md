@@ -17,7 +17,7 @@
 
 Hausmeister Helden betreut Wohnhäuser, Wohnanlagen und Gewerbeobjekte in Gütersloh und Umgebung.
 Wir sind ein kleiner Betrieb: Inhaber Martin Ogur ist für Kunden und Mitarbeiter fester Ansprechpartner.
-Unsere Kunden schätzen, dass wir schnell reagieren und Dinge sehen, bevor sie zum Problem werden.
+Unser Anspruch: schnell reagieren und Dinge sehen, bevor sie zum Problem werden.
 Dafür suchen wir Verstärkung: eine Hausmeisterin oder einen Hausmeister in Teilzeit.
 
 ### Ihre Aufgaben
