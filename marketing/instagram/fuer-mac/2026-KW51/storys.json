@@ -1,0 +1,297 @@
+{
+ "zeitraum": "Zusatz-Storys Mo 14.12. - So 20.12.2026, je 3 (zusaetzlich zu den 10 Mac-Storys)",
+ "hinweis": "Entwurf instagram-manager 03.12.2026. 1080x1920 mit Story-Rand; Antworten per DM, Sticker optional (platz_unten).",
+ "posts": [
+  {
+   "id": "14-1-umfrage-aushang",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Umfrage",
+     "titel": "Hängt bei euch ein *Feiertags*-Aushang?",
+     "text": "Antworte per DM: A Ja · B Nein · C Was ist das?",
+     "schrift": 112,
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "14-2-feed-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "Der *Aushang* für die Feiertage",
+     "text": "5 Punkte für Vermieter und Verwaltungen. Zum Speichern."
+    }
+   ]
+  },
+  {
+   "id": "14-3-tipp-notfallnummern",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Tipp",
+     "titel": "Notfall-Nummern *sichtbar*",
+     "text": "Heizung, Wasser, Hausverwaltung: gut lesbar im Eingang aushängen. Vor allem über die Feiertage."
+    }
+   ]
+  },
+  {
+   "id": "15-1-quiz-heizung",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Quiz",
+     "titel": "Verreist: Heizung *ganz aus*?",
+     "text": "Antworte per DM: A Ja, spart Geld · B Nein, nie ganz aus",
+     "schrift": 120,
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "15-2-reel-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "Wohnung *leer* über die Feiertage?",
+     "text": "4 Dinge, damit nach Silvester nichts eingefroren ist."
+    }
+   ]
+  },
+  {
+   "id": "15-3-aufloesung-nie-aus",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Auflösung",
+     "titel": "B: *nie ganz* aus",
+     "text": "Mindestens Frostschutz-Stellung. Eingefrorene Leitungen kosten mehr als ein paar Tage Heizung."
+    }
+   ]
+  },
+  {
+   "id": "16-1-abfuhr-verschiebt-sich",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Wusstest du?",
+     "titel": "Abfuhr *verschiebt* sich",
+     "text": "Rund um Feiertage ändern sich Abfuhrtage oft. Schau in den Abfallkalender deiner Stadt."
+    }
+   ]
+  },
+  {
+   "id": "16-2-feed-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "Tonnen raus, Tonnen *rein*",
+     "text": "Unser Mülltonnen-Service – mit Preisbeispiel.",
+     "schrift": 140
+    }
+   ]
+  },
+  {
+   "id": "16-3-dm-tonnen",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Antworte per DM",
+     "titel": "Wie viele *Tonnen* stehen bei euch?",
+     "text": "Schick uns die Zahl – wir rechnen dir den Service aus.",
+     "schrift": 112,
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "17-1-probe-erinnerung",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Noch bis 31.01.2027",
+     "titel": "Probereinigung *kostenlos*",
+     "text": "1 Treppenhaus je Auftraggeber – für Hausverwaltungen, WEGs und private Vermieter.",
+     "schrift": 104
+    }
+   ]
+  },
+  {
+   "id": "17-2-reel-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "Probereinigung: *4 Fragen*",
+     "text": "Wer, wie viel, bis wann – und muss ich danach buchen?",
+     "schrift": 104
+    }
+   ]
+  },
+  {
+   "id": "17-3-kontakt-probe",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "So einfach",
+     "titel": "Schreib *„Probe“*",
+     "text": "Per WhatsApp an 05241 3389748 oder per DM.",
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "18-1-quiz-boeller",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Quiz",
+     "titel": "Wohin mit *Böller*-Resten?",
+     "text": "Antworte per DM: A Gelber Sack · B Restmüll",
+     "schrift": 120,
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "18-2-feed-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "Silvester *vorbereiten*",
+     "text": "5 Tipps rund ums Haus – von der Mülltonne bis zum Gehweg."
+    }
+   ]
+  },
+  {
+   "id": "18-3-aufloesung-restmuell",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Auflösung",
+     "titel": "B: *Restmüll*",
+     "text": "Abgebrannt und abgekühlt in die Restmülltonne. Blindgänger vorher mit Wasser übergießen."
+    }
+   ]
+  },
+  {
+   "id": "19-1-allrounder",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Wir suchen",
+     "titel": "*Allrounder* (m/w/d)",
+     "text": "Winterdienst, Treppenhaus, Garten. 15–16 € pro Stunde, je nach Erfahrung.",
+     "schrift": 130
+    }
+   ]
+  },
+  {
+   "id": "19-2-vertrieb",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Wir suchen",
+     "titel": "*Vertrieb* & Kunden (m/w/d)",
+     "text": "Telefonieren, Besichtigungen vereinbaren. Grundgehalt plus Provision, vor Ort in Gütersloh.",
+     "schrift": 120
+    }
+   ]
+  },
+  {
+   "id": "19-3-reel-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "*Zwei* Wege ins Team",
+     "text": "Kennst du jemanden? Teil das Reel. Schreib „Job“ per DM."
+    }
+   ]
+  },
+  {
+   "id": "20-1-frist-abrechnung",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Frist-Check",
+     "titel": "Abrechnung 2025 bis *31.12.*",
+     "text": "Bei Abrechnung nach Kalenderjahr muss die Betriebskostenabrechnung bis dahin beim Mieter sein (§ 556 Abs. 3 BGB).",
+     "schrift": 120
+    }
+   ]
+  },
+  {
+   "id": "20-2-feed-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "Jahresend-Check: *Papierkram*",
+     "text": "5 Punkte für Vermieter vor dem 31. Dezember.",
+     "schrift": 120
+    }
+   ]
+  },
+  {
+   "id": "20-3-advent-dm",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Schönen 4. Advent",
+     "titel": "Was steht noch auf *deiner* Liste?",
+     "text": "Antworte per DM – wir sammeln die Tipps für eine Story.",
+     "schrift": 112,
+     "platz_unten": 380
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,319 @@
+{
+ "zeitraum": "Zweiter Feed-Beitrag pro Tag, Mo 14.12. - So 20.12.2026 (KW51), Vorschlag 12:00 Uhr (Mac-Beitrag bleibt 18:00 bzw. Sa/So 10:00)",
+ "hinweis": "Entwurf instagram-manager 03.12.2026. Nur Grafiken, keine Fotos, keine Kundenstimmen, keine erfundenen Zahlen. Genau 1 Beitrag mit Preisen (16.12. Muelltonnen-Service) aus portal/app/vertrieb/preisliste.json, netto zzgl. 19 % MwSt. Kein Kontrollpreis, keine Anfahrtskosten.",
+ "posts": [
+  {
+   "id": "01-feiertags-aushang",
+   "format": "karussell",
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Für Vermieter & Verwaltungen",
+     "titel": "Der *Aushang* für die Feiertage",
+     "text": "5 Punkte, die vor Weihnachten ins Treppenhaus gehören."
+    },
+    {
+     "art": "punkt",
+     "nr": "1",
+     "titel": "*Notfall*-Nummern",
+     "text": "Wen rufen Mieter bei Heizungsausfall oder Wasserschaden an, wenn das Büro zu ist?"
+    },
+    {
+     "art": "punkt",
+     "nr": "2",
+     "titel": "*Müll*-Termine",
+     "text": "Rund um Feiertage verschieben sich Abfuhrtermine oft. Abfallkalender der Stadt prüfen und aushängen."
+    },
+    {
+     "art": "punkt",
+     "nr": "3",
+     "titel": "Wer *räumt*?",
+     "text": "Schnee und Glätte machen keine Feiertagspause. Klar regeln, wer räumt und streut."
+    },
+    {
+     "art": "punkt",
+     "nr": "4",
+     "titel": "Fluchtweg *frei*",
+     "text": "Kartons, Geschenkpakete und Schuhe gehören in die Wohnung, nicht auf Treppe und Flur."
+    },
+    {
+     "art": "punkt",
+     "nr": "5",
+     "titel": "Freundlich an die *Ruhe* erinnern",
+     "text": "Die Ruhezeiten aus eurer Hausordnung kurz wiederholen. Freundlich formuliert wirkt es am besten."
+    },
+    {
+     "art": "cta",
+     "titel": "Feiertage *entspannt*?",
+     "text": "Treppenhaus, Winterdienst, Mülltonnen – wir übernehmen das."
+    }
+   ]
+  },
+  {
+   "id": "02-leerstand-feiertage-reel",
+   "format": "reel",
+   "story_rand": true,
+   "sekunden_pro_folie": 3.5,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Über die Feiertage",
+     "titel": "Wohnung *leer*?",
+     "text": "4 Dinge, damit nach Silvester nichts eingefroren ist.",
+     "schrift": 140
+    },
+    {
+     "art": "punkt",
+     "nr": "1",
+     "titel": "Heizung *nie ganz* aus",
+     "text": "Mindestens Frostschutz, besser etwas mehr. Innentüren offen lassen."
+    },
+    {
+     "art": "punkt",
+     "nr": "2",
+     "titel": "Wasser *absperren*",
+     "text": "Bei längerem Leerstand Leitungen absperren und entleeren lassen – Fachbetrieb fragen."
+    },
+    {
+     "art": "punkt",
+     "nr": "3",
+     "titel": "Jemand *schaut* nach",
+     "text": "Regelmäßig: Heizung läuft? Feuchte Stellen? Briefkasten voll?"
+    },
+    {
+     "art": "punkt",
+     "nr": "4",
+     "titel": "*Versicherung* lesen",
+     "text": "Viele Policen stellen bei Leerstand Pflichten. Was gilt in deinem Vertrag?"
+    },
+    {
+     "art": "cta",
+     "titel": "Wir *schauen* nach",
+     "text": "Bei laufendem Auftrag sind zusätzliche Kontrollen kostenlos – mit Fotoprotokoll."
+    }
+   ]
+  },
+  {
+   "id": "03-muelltonnen-service-preis",
+   "format": "karussell",
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Feiertage & Abfuhr",
+     "titel": "Tonnen raus, Tonnen rein – *wer* macht's?",
+     "text": "Unser Mülltonnen-Service – und was er kostet.",
+     "schrift": 104
+    },
+    {
+     "art": "punkt",
+     "titel": "Termine *verschieben* sich",
+     "text": "Rund um Weihnachten und Neujahr ändern sich Abfuhrtage oft. Wir richten uns nach dem Abfallkalender."
+    },
+    {
+     "art": "liste",
+     "titel": "Das *machen* wir",
+     "punkte": [
+      "Tonnen rechtzeitig an die Straße",
+      "Nach der Leerung zurückstellen",
+      "Müllplatz auf Wunsch sauber halten",
+      "Gebäudekontrolle mit Fotoprotokoll inklusive"
+     ]
+    },
+    {
+     "art": "punkt",
+     "titel": "*6,50 €* je Abfuhrtermin",
+     "text": "Plus 1,34 € je geleerte Tonne. Müllplatz kehren: 4,45 € pro Woche. Preise netto."
+    },
+    {
+     "art": "punkt",
+     "titel": "Beispiel: *3 Tonnen*",
+     "text": "An einem Abfuhrtermin: 6,50 € + 3 × 1,34 € = 10,52 € netto (12,52 € inkl. MwSt.)."
+    },
+    {
+     "art": "cta",
+     "titel": "Wie viele *Tonnen* hast du?",
+     "text": "Schreib uns Anzahl und Abfuhrrhythmus – du bekommst ein Angebot."
+    }
+   ]
+  },
+  {
+   "id": "04-probereinigung-fragen-reel",
+   "format": "reel",
+   "story_rand": true,
+   "sekunden_pro_folie": 3.5,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Probereinigung kostenlos",
+     "titel": "*4 Fragen*, 4 Antworten",
+     "text": "Für Hausverwaltungen, WEGs & private Vermieter"
+    },
+    {
+     "art": "punkt",
+     "titel": "Wer kann *mitmachen*?",
+     "text": "Hausverwaltungen, WEGs – auch selbstverwaltet – und private Vermieter, die selbst verwalten."
+    },
+    {
+     "art": "punkt",
+     "titel": "Wie *viel*?",
+     "text": "Ein Treppenhaus je Auftraggeber. Gebäudekontrolle mit Fotoprotokoll inklusive."
+    },
+    {
+     "art": "punkt",
+     "titel": "Bis *wann*?",
+     "text": "Anfrage bis 31.01.2027. Den Termin stimmen wir mit dir ab."
+    },
+    {
+     "art": "punkt",
+     "titel": "Muss ich dann *buchen*?",
+     "text": "Nein. Du entscheidest. Passt es, bekommst du ein Angebot nach Aufwand."
+    },
+    {
+     "art": "cta",
+     "titel": "Schreib *„Probe“*",
+     "text": "Gütersloh & ca. 25 km Umkreis. Antwort innerhalb von 24 Stunden."
+    }
+   ]
+  },
+  {
+   "id": "05-silvester-vorbereiten",
+   "format": "karussell",
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Silvester ums Haus",
+     "titel": "Jetzt schon *vorbereiten*",
+     "text": "5 Tipps, damit am 1. Januar nur gekehrt werden muss."
+    },
+    {
+     "art": "punkt",
+     "nr": "1",
+     "titel": "Tonnen *weg* von der Hauswand",
+     "text": "Am besten in Box oder Garage. Volle Tonnen können durch Raketen Feuer fangen."
+    },
+    {
+     "art": "punkt",
+     "nr": "2",
+     "titel": "Balkon *leer* räumen",
+     "text": "Brennbares reinholen, Fenster und Dachluken in der Nacht schließen."
+    },
+    {
+     "art": "punkt",
+     "nr": "3",
+     "titel": "Blindgänger *liegen* lassen",
+     "text": "Nicht erneut anzünden. Mit Wasser übergießen und erst dann entsorgen."
+    },
+    {
+     "art": "punkt",
+     "nr": "4",
+     "titel": "Reste in den *Restmüll*",
+     "text": "Abgebrannte und abgekühlte Böller- und Raketenreste gehören in die Restmülltonne."
+    },
+    {
+     "art": "punkt",
+     "nr": "5",
+     "titel": "Wer *kehrt* den Gehweg?",
+     "text": "In Gütersloh sind die Eigentümer für den Gehweg vor dem Grundstück zuständig. Vorher regeln."
+    },
+    {
+     "art": "cta",
+     "titel": "Neujahr *ausschlafen*?",
+     "text": "Frag uns nach Gehweg- und Müllplatz-Reinigung."
+    }
+   ]
+  },
+  {
+   "id": "06-zwei-wege-ins-team-reel",
+   "format": "reel",
+   "story_rand": true,
+   "sekunden_pro_folie": 3.5,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Jobs in Gütersloh",
+     "titel": "*Zwei* Wege ins Team",
+     "text": "Minijob, Teilzeit oder Vollzeit (m/w/d)",
+     "schrift": 140
+    },
+    {
+     "art": "liste",
+     "titel": "*Allrounder*",
+     "punkte": [
+      "Winterdienst",
+      "Treppenhäuser reinigen",
+      "Garten, Mülltonnen, kleine Reparaturen",
+      "15–16 € pro Stunde, je nach Erfahrung"
+     ]
+    },
+    {
+     "art": "liste",
+     "titel": "*Vertrieb* & Kunden",
+     "punkte": [
+      "Hausverwaltungen anrufen",
+      "Besichtigungen vereinbaren",
+      "Angebote nach Preisliste",
+      "Grundgehalt plus Provision"
+     ]
+    },
+    {
+     "art": "punkt",
+     "titel": "Ehrlich *gesagt*",
+     "text": "Im Winter geht es bei Schnee früh los. Dafür: Einarbeitung direkt durch den Inhaber."
+    },
+    {
+     "art": "cta",
+     "titel": "Kein *Anschreiben* nötig",
+     "text": "Schreib „Job“ per WhatsApp oder DM."
+    }
+   ]
+  },
+  {
+   "id": "07-jahresend-check-vermieter",
+   "format": "karussell",
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Für Vermieter",
+     "titel": "Jahresend-Check: *Papierkram*",
+     "text": "5 Punkte vor dem 31. Dezember.",
+     "schrift": 112
+    },
+    {
+     "art": "punkt",
+     "nr": "1",
+     "titel": "Abrechnung 2025 *raus*?",
+     "text": "Bei Abrechnung nach Kalenderjahr muss sie bis 31.12.2026 beim Mieter sein (§ 556 Abs. 3 BGB)."
+    },
+    {
+     "art": "punkt",
+     "nr": "2",
+     "titel": "Belege 2026 *sortieren*",
+     "text": "Nach Kostenart: Reinigung, Winterdienst, Garten, Müll. Das spart später Zeit."
+    },
+    {
+     "art": "punkt",
+     "nr": "3",
+     "titel": "Protokolle *ablegen*",
+     "text": "Winterdienst- und Kontrollprotokolle aufbewahren. Im Streitfall zählt der Nachweis."
+    },
+    {
+     "art": "punkt",
+     "nr": "4",
+     "titel": "Verträge *prüfen*",
+     "text": "Laufzeiten und Kündigungsfristen deiner Dienstleister notieren."
+    },
+    {
+     "art": "punkt",
+     "nr": "5",
+     "titel": "2027 *planen*",
+     "text": "Wartungen, Rauchmelder-Check, Dachrinne, Gartensaison: Termine jetzt eintragen."
+    },
+    {
+     "art": "cta",
+     "titel": "Klare *Rechnungen* 2027?",
+     "text": "Bei uns getrennt nach Leistung, mit Protokoll."
+    }
+   ]
+  }
+ ]
+}
