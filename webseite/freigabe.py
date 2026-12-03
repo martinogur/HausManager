@@ -54,7 +54,7 @@ def status_der_seiten(seiten):
             st[s] = "neu"
         else:
             neu = (PUBLIC / s).read_text(encoding="utf-8")
-            st[s] = "unverändert" if alt == neu else "geändert"
+            st[s] = "unverändert" if alt == neu.strip() else "geändert"  # git() schneidet Zeilenenden ab
     return st, True
 
 

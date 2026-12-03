@@ -66,6 +66,8 @@ FIRMA = {
     "url": "https://www.haus-meister-helden.de",
     "zeiten": "Mo–Sa, 7:00–20:00 Uhr",
     "slogan": "Ihr Haus. Unsere Pflicht.",
+    # Microsoft Clarity (Besucherstatistik). Lädt nur nach Einwilligung im Banner. Leer = aus, kein Banner.
+    "clarity_id": "zn0j31ario",
     # Google-Bewertungslink (aus dem Google-Unternehmensprofil: „Bewertungen erhalten“ → Link kopieren).
     # Solange leer, zeigt /bewertung.html eine Danke-Seite mit Kontaktmöglichkeit statt der Weiterleitung.
     "google_bewertung": "",
@@ -301,6 +303,7 @@ def page(slug, title, desc, body, schema=(), nav_home=False):
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v={ASSET_V}">
+{f'<meta name="hh-clarity" content="{e(FIRMA["clarity_id"])}">' if FIRMA["clarity_id"] else ""}
 {schemas}
 </head>
 <body>
@@ -356,7 +359,7 @@ def footer():
     <li>{FIRMA['zeiten']}</li></ul></div>
 </div>
 <div class="legal"><span>© {HEUTE.year} {FIRMA['name']} · Inhaber {FIRMA['inhaber']}</span>
-<span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="ratgeber.html">Ratgeber</a> · <a href="karriere.html">Jobs</a></span></div>
+<span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a>{' · <a href="#" data-statistik>Statistik-Einstellungen</a>' if FIRMA["clarity_id"] else ""} · <a href="ratgeber.html">Ratgeber</a> · <a href="karriere.html">Jobs</a></span></div>
 </div></footer>"""
 
 
@@ -566,6 +569,13 @@ def startseite(artikel):
       <button class="btn btn-wa" type="submit" value="wa">{WA_SVG} Per WhatsApp senden</button>
       <button class="btn btn-dark" type="submit" value="mail">{icon('mail')} Per E-Mail senden</button>
     </div>
+    <div class="anfrage-hilfe" id="anfrage-hilfe" hidden role="status">
+      <b>Hat sich kein E-Mail-Programm geöffnet?</b> Kein Problem – so erreicht uns Ihre Anfrage trotzdem:
+      <div class="btn-row"><a class="btn btn-wa" id="hilfe-wa" href="{wa()}" target="_blank" rel="noopener">{WA_SVG} Per WhatsApp senden</a>
+      <a class="btn btn-dark" href="tel:{FIRMA['tel_link']}">{icon('phone')} {FIRMA['tel']}</a>
+      <button class="btn btn-ghost" type="button" id="hilfe-kopieren">Text kopieren</button></div>
+      <span>Kopierten Text einfach in eine E-Mail an <a href="mailto:{FIRMA['mail']}">{FIRMA['mail']}</a> einfügen.</span>
+    </div>
     <small>Ihre Angaben werden nicht auf dieser Webseite gespeichert, sondern öffnen eine fertige Nachricht in WhatsApp oder Ihrem E-Mail-Programm. Mehr in der <a href="datenschutz.html">Datenschutzerklärung</a>.</small>
   </form>
 </div></section>
@@ -738,80 +748,80 @@ def ratgeberliste(arts):
 # ---------------------------------------------------------------- Karriere
 # Texte aus den freigegebenen Anzeigen in personal/stellen/ (Inhaber 02.12.2026 „Stellen freigeben“), jeweils Langfassung:
 # aushilfe-minijob.md, hausmeister-teilzeit.md, allrounder-aushilfe-teilzeit-vollzeit.md, vertrieb-kundenbetreuung.md.
-# Nur Inhalte OHNE [OFFEN]. Lohn: gewerbliche Stellen 15–16 €/h je nach Erfahrung (firma/profil.md), Vertrieb Grundgehalt
+# Entscheidung Inhaber 03.12.2026: gewerbliche Stellen 15–20 €/h je nach Erfahrung; Aushilfe nur Treppenhausreinigung (kein Winterdienst);
+# Hausmeister und Allrounder Gleitzeit/flexibel, nur im Winter Bereitschaft für den Winterdienst.
+# Nur Inhalte OHNE [OFFEN]. Vertrieb Grundgehalt
 # plus Provision ohne Beträge. Winterdienst „werktags bis 7 Uhr“ laut Profil. NICHT eintragen, solange [OFFEN]:
 # Wochenstunden, Uhrzeiten, Arbeitskleidung/Werkzeug/Fahrzeug/Diensthandy, bezahlte Einarbeitung/Probearbeit, Zuschläge,
 # Befristung, Urlaubstage, Provisionshöhe.
 # Ist eine Stelle besetzt: aus STELLEN entfernen. Ist die Liste leer, erscheint der Hinweis auf Initiativbewerbungen.
-LOHN_GEWERBLICH = "15–16 € pro Stunde, je nach Erfahrung"
-WINTER_7_UHR = ("Im Winter beginnt die Arbeit früh morgens: Wir haben unseren Kunden zugesagt, dass die Wege werktags bis 7 Uhr "
-                "geräumt und gestreut sind. Bei Schnee oder Glätte sind Sie deshalb deutlich vor 7 Uhr unterwegs")
+LOHN_GEWERBLICH = "15–20 € pro Stunde, je nach Erfahrung"
+GLEITZEIT = "Gleitzeit: Ihre Arbeitszeiten sind flexibel – wann Sie Ihre Einsätze erledigen, stimmen wir gemeinsam ab"
+WINTER_BEREITSCHAFT = ("Nur im Winter: Bereitschaft für den Winterdienst. Wir haben unseren Kunden zugesagt, dass die Wege werktags "
+                       "bis 7 Uhr geräumt und gestreut sind – bei Schnee oder Glätte sind Sie deshalb früh morgens unterwegs")
 WINTER_WETTER = ("Winterdienst richtet sich nach dem Wetter: Einsätze kommen oft kurzfristig und können auch am Wochenende "
                  "oder an Feiertagen anfallen")
 STELLEN = [
     {
-        "titel": "Aushilfe Treppenhausreinigung, Außenanlagen & Winterdienst (m/w/d)", "art": "Minijob", "anzahl": "2 Stellen",
-        "ort": "Gütersloh &amp; Umgebung", "lohn": "15–16 €/Std.", "icon": "reinigung",
-        "kurz": "Im Winter Gehwege räumen und streuen, außerdem Treppenhäuser reinigen, Mülltonnen bereitstellen und Außenanlagen pflegen.",
-        "aufgaben": ["Winterdienst (November bis März): Gehwege, Hauszugänge und Wege zu den Mülltonnen räumen und streuen, Einsatz kurz im Protokoll festhalten",
-                     "Treppenhäuser, Flure und Gemeinschaftsräume reinigen (fegen, wischen, Geländer, Fenster im Treppenhaus)",
-                     "Mülltonnen an Abfuhrtagen raus- und reinstellen, Müllplätze sauber halten",
-                     "Außenanlagen pflegen: Laub, Kehren, einfache Gartenarbeiten",
+        "titel": "Aushilfe Treppenhausreinigung (m/w/d)", "art": "Minijob", "anzahl": "2 Stellen",
+        "ort": "Gütersloh &amp; Umgebung", "lohn": "15–20 €/Std.", "icon": "reinigung",
+        "kurz": "Treppenhäuser, Flure und Gemeinschaftsräume in Mehrfamilienhäusern reinigen – im Minijob mit flexiblen Arbeitszeiten. Kein Winterdienst.",
+        "aufgaben": ["Treppenhäuser, Flure und Gemeinschaftsräume reinigen (fegen, wischen, Geländer, Fenster im Treppenhaus)",
+                     "Eingangsbereiche, Haustüren und Briefkastenanlagen sauber halten",
                      "Kurze Rückmeldung per Foto, wenn Ihnen in einem Objekt etwas auffällt (Defekt, Schaden)"],
-        "zeiten": [WINTER_7_UHR, WINTER_WETTER,
-                   "Außerhalb von Schnee und Glätte: Einsätze nach Plan zu üblichen Tageszeiten",
+        "zeiten": [GLEITZEIT,
+                   "Kein Winterdienst: Bei dieser Stelle räumen und streuen Sie nicht",
                    "Ihre Stunden planen wir im Rahmen der Minijob-Grenze"],
-        "profil": ["Zuverlässigkeit und Pünktlichkeit – unsere Kunden verlassen sich darauf, dass die Wege frei und die Treppenhäuser sauber sind",
-                   "Bereitschaft, im Winter früh morgens und bei jedem Wetter draußen zu arbeiten",
+        "profil": ["Zuverlässigkeit und Pünktlichkeit – unsere Kunden verlassen sich darauf, dass die Treppenhäuser sauber sind",
                    "Sorgfältiges Arbeiten – Erfahrung in der Reinigung ist hilfreich, aber keine Voraussetzung, wir arbeiten Sie ein",
                    "Deutschkenntnisse, die für kurze Absprachen mit uns und mit Bewohnern ausreichen",
                    "Ein Smartphone für Einsatzplan und Zeiterfassung"],
         "bieten": ["Stundenlohn: " + LOHN_GEWERBLICH,
                    "Minijob bis zur gesetzlichen Verdienstgrenze (2026: 603 € im Monat, ab 01.01.2027 steigt sie mit dem Mindestlohn)",
-                   "Einsätze planbar über unseren Einsatzplan – im Winter zusätzlich wetterabhängig",
+                   "Gleitzeit und flexible Arbeitszeiten, Einsätze planbar über unseren Einsatzplan",
                    "Einarbeitung: Die ersten Einsätze machen wir gemeinsam",
-                   "Schutzausrüstung für die Arbeit (z. B. Warnweste, Handschuhe) stellen wir, ebenso Reinigungsmittel, Streugut und Geräte",
+                   "Schutzausrüstung für die Arbeit (z. B. Handschuhe) stellen wir, ebenso Reinigungsmittel und Geräte",
                    "Bezahlter Urlaub und Lohnfortzahlung im Krankheitsfall – gesetzlich, auch im Minijob",
                    "Ein fester Ansprechpartner: der Inhaber persönlich"],
-        "frage": "wann Sie arbeiten können, ob Sie im Winter auch früh morgens können und ob Sie schon Erfahrung haben",
+        "frage": "wann Sie arbeiten können und ob Sie schon Erfahrung in der Reinigung haben",
     },
     {
         "titel": "Hausmeister/Hausmeisterin (m/w/d)", "art": "Teilzeit", "anzahl": "1 Stelle",
-        "ort": "Gütersloh &amp; Umgebung", "lohn": "15–16 €/Std.", "icon": "reparatur",
+        "ort": "Gütersloh &amp; Umgebung", "lohn": "15–20 €/Std.", "icon": "reparatur",
         "kurz": "Winterdienst, Kleinreparaturen, Objektkontrollen mit Fotoprotokoll und Gartenpflege – Ansprechpartner/in vor Ort für Bewohner und Hausverwaltungen.",
-        "aufgaben": ["Winterdienst von November bis März: Räumen und Streuen von Gehwegen und Zugängen mit Einsatzprotokoll, Kontrolle der Streugutvorräte",
+        "aufgaben": ["Nur im Winter (November bis März): Räumen und Streuen von Gehwegen und Zugängen mit Einsatzprotokoll, Kontrolle der Streugutvorräte",
                      "Kleinreparaturen: Türen und Schlösser einstellen, Leuchtmittel tauschen, kleine Defekte beheben",
                      "Regelmäßige Objektkontrollen mit Fotoprotokoll (per App)",
                      "Gartenpflege: Rasen mähen, Hecken schneiden, Laub entfernen",
                      "Mülltonnen-Service und Müllplätze sauber halten",
                      "Mithilfe bei der Treppenhausreinigung, z. B. bei Urlaub oder Krankheit im Team",
                      "Ansprechpartner/in vor Ort für Bewohner und Hausverwaltungen bei kleinen Anliegen"],
-        "zeiten": ["Überwiegend werktags", WINTER_7_UHR, WINTER_WETTER,
+        "zeiten": [GLEITZEIT, WINTER_BEREITSCHAFT, WINTER_WETTER,
                    "Im Sommer verschiebt sich der Schwerpunkt auf Garten und Außenanlagen"],
         "profil": ["Handwerkliches Geschick und Erfahrung mit Werkzeug – eine handwerkliche Ausbildung ist willkommen, aber keine Bedingung",
                    "Selbstständige, zuverlässige Arbeitsweise und ein Blick für Ordnung",
                    "Freundlicher Umgang mit Bewohnern und Kunden; Deutschkenntnisse, mit denen Sie Absprachen treffen und kurze Protokolle schreiben können",
-                   "Bereitschaft zu körperlicher Arbeit draußen und zu frühen Einsätzen im Winterdienst",
+                   "Bereitschaft zu körperlicher Arbeit draußen und im Winter zu frühen Einsätzen im Winterdienst",
                    "Umgang mit dem Smartphone (Einsatzplanung, Fotoprotokolle)"],
         "bieten": ["Stundenlohn: " + LOHN_GEWERBLICH,
                    "Schutzausrüstung für die Arbeit (z. B. Warnweste, Handschuhe, Gehörschutz für Gartengeräte) stellen wir",
+                   "Gleitzeit und flexible Arbeitszeiten",
                    "Einarbeitung durch den Inhaber, kurze Wege, fester Ansprechpartner",
                    "Abwechslungsreiche Arbeit drinnen und draußen"],
         "frage": "welche Erfahrung Sie mitbringen und ab wann Sie anfangen können",
     },
     {
         "titel": "Allrounder (m/w/d) für Hausmeisterservice", "art": "Minijob, Teilzeit oder Vollzeit", "anzahl": "",
-        "ort": "Gütersloh &amp; Umgebung (ca. 25 km)", "lohn": "15–16 €/Std.", "icon": "garten",
-        "kurz": "Winterdienst, Treppenhaus, Garten, Mülltonnen und kleine Reparaturen – als Aushilfe im Minijob, in Teilzeit oder in Vollzeit. Die Stunden sprechen wir gemeinsam ab.",
-        "aufgaben": ["Winterdienst (November bis März): Gehwege, Hauszugänge und Wege zu den Mülltonnen räumen und streuen, den Einsatz kurz im Protokoll festhalten",
+        "ort": "Gütersloh &amp; Umgebung (ca. 25 km)", "lohn": "15–20 €/Std.", "icon": "garten",
+        "kurz": "Treppenhaus, Garten, Mülltonnen, kleine Reparaturen und kleine Ausbesserungsarbeiten, im Winter Winterdienst – im Minijob, in Teilzeit oder in Vollzeit, mit flexiblen Arbeitszeiten.",
+        "aufgaben": ["Nur im Winter (November bis März): Gehwege, Hauszugänge und Wege zu den Mülltonnen räumen und streuen, den Einsatz kurz im Protokoll festhalten",
                      "Treppenhausreinigung: Treppenhäuser, Flure und Gemeinschaftsbereiche reinigen",
                      "Außenanlagen und Garten: Rasen mähen, Hecken schneiden, Laub entfernen, Wege kehren",
                      "Mülltonnen-Service: Tonnen an Abfuhrtagen raus- und reinstellen, Müllplätze sauber halten",
-                     "Kleinreparaturen: z. B. Türen einstellen, Leuchtmittel tauschen, kleine Defekte beheben",
+                     "Kleine Reparaturen und kleine Ausbesserungsarbeiten: z. B. Türen einstellen, Leuchtmittel tauschen, kleine Defekte beheben",
                      "Gebäudekontrollen mit Fotoprotokoll: Bei den Einsätzen achten Sie darauf, ob etwas defekt ist, und melden es mit Foto über das Smartphone",
                      "Welche Aufgaben Sie übernehmen, richtet sich nach dem Modell und Ihren Stärken – nicht jede Person muss alles können"],
-        "zeiten": [WINTER_7_UHR, WINTER_WETTER,
-                   "Ohne Schnee und Glätte und außerhalb der Wintersaison arbeiten Sie nach Einsatzplan zu üblichen Tageszeiten",
+        "zeiten": [GLEITZEIT, WINTER_BEREITSCHAFT, WINTER_WETTER,
                    "Wie viele Stunden Sie arbeiten, sprechen wir je nach Modell ab (Minijob, Teilzeit oder Vollzeit)"],
         "profil": ["Zuverlässigkeit und Pünktlichkeit, denn unsere Kunden verlassen sich darauf, dass die Wege frei und die Treppenhäuser sauber sind",
                    "Bereitschaft, draußen bei jedem Wetter körperlich zu arbeiten, im Winter auch früh morgens",
@@ -821,7 +831,7 @@ STELLEN = [
                    "Sie sollten die Einsatzorte in Gütersloh und Umgebung auch früh morgens erreichen können",
                    "Ein Smartphone für Einsatzplan, Zeiterfassung und Fotoprotokolle"],
         "bieten": ["Stundenlohn: " + LOHN_GEWERBLICH,
-                   "Minijob, Teilzeit oder Vollzeit, Stunden nach Absprache",
+                   "Minijob, Teilzeit oder Vollzeit, Stunden nach Absprache, Gleitzeit und flexible Arbeitszeiten",
                    "Einarbeitung durch den Inhaber: Die ersten Einsätze machen wir gemeinsam",
                    "Schutzausrüstung für die Arbeit (z. B. Warnweste, Handschuhe) stellen wir",
                    "Bezahlter Urlaub und Lohnfortzahlung bei Krankheit nach den gesetzlichen Regeln, auch im Minijob",
@@ -904,11 +914,11 @@ def karriereseite():
   <div class="section-head"><span class="eyebrow">Warum Hausmeister Helden?</span><h2>Ehrliche Arbeit, kurzer Draht</h2></div>
   <div class="grid grid-3">
     <article class="card"><div class="icon">{icon('user')}</div><h3>Kurzer Draht</h3><p>Inhaber {FIRMA['inhaber']} ist Ihr direkter Ansprechpartner – keine langen Dienstwege.</p></article>
-    <article class="card"><div class="icon">{icon('shield')}</div><h3>Sicher arbeiten</h3><p>Schutzausrüstung wie Warnweste und Handschuhe stellen wir, ebenso Reinigungsmittel und Streugut.</p></article>
-    <article class="card"><div class="icon">{icon('clock')}</div><h3>Einsätze nach Plan – und nach Wetter</h3><p>Die regulären Einsätze stehen im Einsatzplan per App. Im Winterdienst geht es je nach Wetter kurzfristig los, auch am Wochenende und an Feiertagen.</p></article>
+    <article class="card"><div class="icon">{icon('shield')}</div><h3>Sicher arbeiten</h3><p>Schutzausrüstung wie Warnweste und Handschuhe stellen wir, ebenso Reinigungsmittel und – im Winterdienst – Streugut.</p></article>
+    <article class="card"><div class="icon">{icon('clock')}</div><h3>Gleitzeit und flexible Arbeitszeiten</h3><p>Die regulären Einsätze stehen im Einsatzplan per App, wann Sie sie erledigen, stimmen wir flexibel ab. Nur im Winterdienst geht es je nach Wetter kurzfristig los.</p></article>
     <article class="card"><div class="icon">{icon('check')}</div><h3>Einarbeitung vor Ort</h3><p>Die ersten Einsätze machen wir gemeinsam – Quereinsteiger sind willkommen.</p></article>
-    <article class="card"><div class="icon">{icon('euro')}</div><h3>Klare Bezahlung</h3><p>Im Objekt 15–16 € pro Stunde, je nach Erfahrung. Im Vertrieb Grundgehalt plus Provision für jeden gewonnenen Auftrag. Die Stunden sprechen wir gemeinsam ab.</p></article>
-    <article class="card"><div class="icon">{icon('winter')}</div><h3>Ehrlich gesagt</h3><p>Im Winter heißt es bei Schnee und Glätte früh morgens raus: Werktags müssen die Wege bis 7 Uhr geräumt und gestreut sein, wetterabhängig wird auch am Wochenende und an Feiertagen gearbeitet. Dafür ist die Arbeit abwechslungsreich und an der frischen Luft.</p></article>
+    <article class="card"><div class="icon">{icon('euro')}</div><h3>Klare Bezahlung</h3><p>Im Objekt 15–20 € pro Stunde, je nach Erfahrung. Im Vertrieb Grundgehalt plus Provision für jeden gewonnenen Auftrag. Die Stunden sprechen wir gemeinsam ab.</p></article>
+    <article class="card"><div class="icon">{icon('winter')}</div><h3>Ehrlich gesagt</h3><p>Als Hausmeister/in oder Allrounder heißt es im Winter bei Schnee und Glätte früh morgens raus: Werktags müssen die Wege bis 7 Uhr geräumt und gestreut sein, wetterabhängig wird auch am Wochenende und an Feiertagen gearbeitet. Die Aushilfe in der Treppenhausreinigung hat keinen Winterdienst. Dafür ist die Arbeit abwechslungsreich und an der frischen Luft.</p></article>
   </div>
 </div></section>
 
@@ -929,7 +939,7 @@ def karriereseite():
   <p style="color:var(--muted);font-size:.92rem">Datenschutz: Wenn Sie sich bei uns bewerben, verarbeiten wir Ihre Angaben nur für das Bewerbungsverfahren und löschen sie spätestens sechs Monate nach dessen Abschluss. Bei Nachrichten per WhatsApp verarbeitet auch WhatsApp/Meta Daten. Wenn Sie das nicht möchten, melden Sie sich bitte per Telefon oder E-Mail. Mehr dazu in unserer <a href="datenschutz.html#bewerbung">Datenschutzerklärung</a>.</p>
 </div></section>"""
     return page("karriere.html", "Jobs in Gütersloh: Hausmeister, Allrounder, Aushilfe & Vertrieb | Hausmeister Helden",
-                "4 Jobs in Gütersloh: Aushilfe, Hausmeister/in, Allrounder (15–16 €/Std. je nach Erfahrung) und Vertrieb (Grundgehalt + Provision). Minijob, Teilzeit oder Vollzeit.",
+                "4 Jobs in Gütersloh: Aushilfe Treppenhausreinigung, Hausmeister/in, Allrounder (15–20 €/Std. je nach Erfahrung, Gleitzeit) und Vertrieb (Grundgehalt + Provision). Minijob, Teilzeit oder Vollzeit.",
                 body)
 
 
@@ -948,19 +958,27 @@ def impressum():
     return page("impressum.html", "Impressum | Hausmeister Helden", "Impressum von Hausmeister Helden, Gütersloh.", body)
 
 
+STATISTIK_VORAB = """<p>Diese Webseite setzt ohne Ihre Einwilligung <strong>keine Cookies</strong> und lädt <strong>keine Analyse- oder Werbetools</strong>. Schriften und Bilder werden zusammen mit der Webseite ausgeliefert. Nur wenn Sie im Hinweisfenster „Statistik erlauben“ wählen, wird die Besucherstatistik Microsoft Clarity geladen (siehe <a href="#statistik">Abschnitt 4a</a>). Ihre Auswahl speichern wir dafür im lokalen Speicher Ihres Browsers.</p>"""
+
+STATISTIK_ABSCHNITT = """<h2 id="statistik">4a. Besucherstatistik mit Microsoft Clarity (nur mit Einwilligung)</h2>
+<p>Wenn Sie einwilligen, nutzen wir Microsoft Clarity, einen Dienst der Microsoft Ireland Operations Limited, One Microsoft Place, South County Business Park, Leopardstown, Dublin 18, Irland. Clarity zeigt uns, wie unsere Webseite genutzt wird – z. B. welche Seiten aufgerufen werden, wie weit gescrollt wird, wohin geklickt wird und an welcher Stelle Besucher abbrechen. Dazu werden Nutzungsdaten (u. a. IP-Adresse, Gerät, Browser, Klicks, Mausbewegungen, Scrolltiefe, aufgerufene Seiten, Herkunftsseite) erfasst und Cookies gesetzt; Sitzungen können als Ablauf wiedergegeben werden. Eingaben in Formularfelder werden von Clarity standardmäßig ausgeblendet. Wir nutzen die Daten nur, um die Webseite zu verbessern.</p>
+<p>Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Ohne Einwilligung wird Clarity nicht geladen. Sie können die Einwilligung jederzeit mit Wirkung für die Zukunft über den Link „Statistik-Einstellungen“ unten auf jeder Seite widerrufen. Eine Übermittlung in die USA ist möglich; Microsoft ist nach dem EU-US Data Privacy Framework zertifiziert (Art. 45 DSGVO). Weitere Informationen: <a href="https://privacy.microsoft.com/de-de/privacystatement" rel="noopener">Datenschutzerklärung von Microsoft</a>.</p>"""
+
+
 def datenschutz():
     body = f"""<section class="page-hero"><div class="container"><h1>Datenschutzerklärung</h1></div></section>
 <section class="section"><div class="container prose">
 <h2>1. Verantwortlicher</h2>
 <p>{FIRMA['name']}, Inhaber {FIRMA['inhaber']}, {FIRMA['strasse']}, {FIRMA['plz']} {FIRMA['ort']}, Telefon {FIRMA['tel']}, E-Mail <a href="mailto:{FIRMA['mail']}">{FIRMA['mail']}</a>.</p>
 <h2>2. Das Wichtigste vorab</h2>
-<p>Diese Webseite setzt <strong>keine Cookies</strong>, verwendet <strong>keine Analyse- oder Werbetools</strong> und lädt <strong>keine Inhalte von Drittanbietern</strong> (Schriften und Bilder werden zusammen mit der Webseite ausgeliefert).</p>
+{STATISTIK_VORAB if FIRMA["clarity_id"] else '<p>Diese Webseite setzt <strong>keine Cookies</strong>, verwendet <strong>keine Analyse- oder Werbetools</strong> und lädt <strong>keine Inhalte von Drittanbietern</strong> (Schriften und Bilder werden zusammen mit der Webseite ausgeliefert).</p>'}
 <h2>3. Hosting und Server-Logfiles</h2>
 <p>Die Webseite wird über GitHub Pages bereitgestellt, einen Dienst der GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Niederlande (ein Unternehmen der GitHub, Inc., USA). Beim Aufruf verarbeitet GitHub technisch notwendige Daten (z. B. IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser), um die Seite sicher und stabil auszuliefern (Art. 6 Abs. 1 lit. f DSGVO). Dabei ist eine Übermittlung in die USA möglich; GitHub, Inc. ist nach dem EU-US Data Privacy Framework zertifiziert (Art. 45 DSGVO). Weitere Informationen: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Datenschutzerklärung von GitHub</a>.</p>
 <p>Unsere Domain und unsere E-Mail-Postfächer werden von der IONOS SE, Elgendorfer Str. 57, 56410 Montabaur, betrieben. Mit IONOS besteht ein Vertrag zur Auftragsverarbeitung.</p>
 <h2>4. Kontaktaufnahme</h2>
 <p>Wenn Sie uns per Telefon, E-Mail oder WhatsApp kontaktieren, verarbeiten wir Ihre Angaben zur Bearbeitung Ihrer Anfrage und für mögliche Anschlussfragen (Art. 6 Abs. 1 lit. b und f DSGVO). Das Anfrageformular speichert keine Daten auf dieser Webseite, sondern öffnet eine vorausgefüllte Nachricht in WhatsApp oder Ihrem E-Mail-Programm.</p>
 <p><strong>WhatsApp:</strong> Wenn Sie uns über WhatsApp schreiben, werden Daten von WhatsApp Ireland Ltd. (Meta) verarbeitet; dabei ist eine Übermittlung in die USA möglich. Wenn Sie das nicht möchten, nutzen Sie bitte Telefon oder E-Mail.</p>
+{STATISTIK_ABSCHNITT if FIRMA["clarity_id"] else ""}
 <h2 id="bewerbung">5. Bewerbungen</h2>
 <p>Wenn Sie sich bei uns bewerben (per Telefon, E-Mail, WhatsApp oder Post), verarbeiten wir Ihre Angaben ausschließlich für das Bewerbungsverfahren (Art. 6 Abs. 1 lit. b DSGVO, § 26 BDSG). Ihre Daten geben wir nicht an Dritte weiter; technische Dienstleister wie unser E-Mail-Anbieter IONOS verarbeiten sie nur in unserem Auftrag. Kommt kein Arbeitsverhältnis zustande, löschen wir Ihre Unterlagen spätestens sechs Monate nach Abschluss des Verfahrens. Für Bewerbungen per WhatsApp gilt zusätzlich der Hinweis unter Punkt 4.</p>
 <h2>6. Speicherdauer</h2>
@@ -1006,6 +1024,8 @@ def main():
         shutil.copytree(ROOT / "static" / sub, OUT / sub)
     for f in ("style.css", "app.js"):
         shutil.copy(ROOT / "static" / f, OUT / f)
+    for f in (ROOT / "static").glob("google*.html"):  # Bestätigungsdatei Google Search Console
+        shutil.copy(f, OUT / f.name)
     (OUT / "img" / "favicon.svg").write_text(
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0d100e"/>'
         '<path d="M9 38L32 16l9 8v-7h7v13l7 8" fill="none" stroke="#7ccc13" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>'

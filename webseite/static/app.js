@@ -1,4 +1,4 @@
-// Hausmeister Helden – kleine Helfer, ohne Tracking, ohne externe Skripte.
+// Hausmeister Helden – kleine Helfer. Besucherstatistik (Microsoft Clarity) lädt nur nach Einwilligung.
 (function () {
   var WA = "4952413389748";
   var MAIL = "info@haus-meister-helden.de";
@@ -76,8 +76,62 @@
       e.preventDefault();
       if (!f.reportValidity()) return;
       var via = e.submitter && e.submitter.value === "mail" ? "mail" : "wa";
+      ev(via === "mail" ? "formular_email" : "formular_whatsapp");
+      if (via === "mail") {
+        var h = document.getElementById("anfrage-hilfe"), hw = document.getElementById("hilfe-wa");
+        if (hw) hw.href = "https://wa.me/" + WA + "?text=" + encodeURIComponent(text());
+        if (h) setTimeout(function () { h.hidden = false; }, 1200);
+      }
       if (via === "mail") location.href = "mailto:" + MAIL + "?subject=" + encodeURIComponent("Anfrage Hausmeisterservice") + "&body=" + encodeURIComponent(text());
       else window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(text()), "_blank", "noopener");
     });
+    var hk = document.getElementById("hilfe-kopieren");
+    if (hk) hk.addEventListener("click", function () {
+      var t = text();
+      (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () { hk.textContent = "Kopiert ✓"; ev("formular_text_kopiert"); },
+        function () { window.prompt("Text markieren und kopieren:", t); });
+    });
+    var begonnen = false;
+    f.addEventListener("focusin", function () { if (!begonnen) { begonnen = true; ev("formular_begonnen"); } });
   }
+  if (calc) { var rb = false; calc.addEventListener("input", function () { if (!rb) { rb = true; ev("rechner_benutzt"); } }); }
+
+  // Klicks auf Kontaktwege zählen (nur wenn Statistik erlaubt)
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a"); if (!a) return;
+    var h = a.getAttribute("href") || "";
+    if (a.id === "rechner-cta") ev("rechner_anfrage_whatsapp");
+    else if (h.indexOf("tel:") === 0) ev("klick_anruf");
+    else if (h.indexOf("wa.me") > -1) ev("klick_whatsapp");
+    else if (h.indexOf("mailto:") === 0) ev("klick_email");
+  });
+
+  // Einwilligung für die Besucherstatistik (Microsoft Clarity)
+  var CID = (document.querySelector("meta[name=hh-clarity]") || {}).content || "", KEY = "hh-statistik";
+  function wahl(v) { try { if (v) localStorage.setItem(KEY, v); return localStorage.getItem(KEY); } catch (x) { return null; } }
+  function laden() {
+    if (!CID || window.clarity) return;
+    (function (c, l, a, r, i, t, y) { c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+      t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i; y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+    })(window, document, "clarity", "script", CID);
+    window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "granted" });
+  }
+  function banner() {
+    if (document.getElementById("statistik-banner")) return;
+    var b = document.createElement("div"); b.id = "statistik-banner"; b.className = "consent"; b.setAttribute("role", "dialog"); b.setAttribute("aria-label", "Besucherstatistik");
+    b.innerHTML = '<p><b>Dürfen wir zählen?</b> Mit Ihrer Erlaubnis nutzen wir Microsoft Clarity (setzt Cookies), um zu sehen, wie unsere Seite genutzt wird und was wir besser machen können. Ohne Erlaubnis läuft keine Statistik. <a href="datenschutz.html#statistik">Mehr erfahren</a></p>' +
+      '<div class="btn-row"><button type="button" class="btn btn-ghost" data-v="nein">Ablehnen</button><button type="button" class="btn btn-ghost" data-v="ja">Statistik erlauben</button></div>';
+    b.addEventListener("click", function (e) {
+      var v = e.target.getAttribute && e.target.getAttribute("data-v"); if (!v) return;
+      var vorher = wahl(); wahl(v); b.remove();
+      if (v === "ja") laden();
+      else if (vorher === "ja") { if (window.clarity) window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "denied" }); location.reload(); }
+    });
+    document.body.appendChild(b);
+  }
+  if (CID) {
+    if (wahl() === "ja") laden(); else if (!wahl()) banner();
+    document.querySelectorAll("[data-statistik]").forEach(function (l) { l.addEventListener("click", function (e) { e.preventDefault(); banner(); }); });
+  }
+  function ev(name) { if (window.clarity && wahl() === "ja") try { window.clarity("event", name); } catch (x) {} }
 })();

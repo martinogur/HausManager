@@ -1,10 +1,8 @@
-Änderungen in dieser Version (gegenüber der Live-Seite):
+Änderungen in dieser Version (gegenüber der Live-Seite) – nur die Karriereseite:
 
-- Karriereseite zeigt jetzt die vier freigegebenen Stellen als aufklappbare Karten: Aushilfe Treppenhausreinigung, Außenanlagen & Winterdienst (Minijob, 2 Stellen), Hausmeister/Hausmeisterin (Teilzeit, 1 Stelle), Allrounder für Hausmeisterservice (Minijob, Teilzeit oder Vollzeit) und Mitarbeiter Vertrieb & Kundenbetreuung (Minijob, Teilzeit oder Vollzeit, 1 Stelle) – alle (m/w/d)
-- Lohn steht jetzt drin: bei Aushilfe, Hausmeister und Allrounder „15–16 € pro Stunde, je nach Erfahrung“; im Vertrieb „Grundgehalt plus Provision für jeden gewonnenen Auftrag“ (ohne Beträge), Arbeit vor Ort in Gütersloh. Der Satz „Stundenlohn besprechen wir im ersten Gespräch“ ist entfernt
-- Arbeitszeiten ehrlich: Bei den drei Stellen im Objekt steht, dass die Wege werktags bis 7 Uhr geräumt und gestreut sein müssen (also Arbeit deutlich vor 7 Uhr) und dass Winterdienst wetterabhängig auch am Wochenende und an Feiertagen anfällt. Beim Vertrieb: Stunden nach Absprache, ein Teil werktags tagsüber
-- Bei Allrounder und Vertrieb ein kurzer Hinweis zur Minijob-Grenze (2026: 603 € im Monat, steigt am 01.01.2027)
-- Jede Karte endet mit „So bewerben Sie sich“: WhatsApp, Telefon oder E-Mail, kein Anschreiben nötig, Unterlagen nur per E-Mail, Link zum Datenschutz für Bewerber. Neu ist der Hinweis, dass bei WhatsApp auch WhatsApp/Meta Daten verarbeitet
-- Nicht auf der Seite (weil bei Ihnen noch offen): Wochenstunden, genaue Uhrzeiten, Arbeitskleidung/Werkzeug/Fahrzeug/Diensthandy, bezahlte Einarbeitung, Zuschläge, Provisionshöhe
-- Google-Beschreibung und Seitentitel der Karriereseite nennen jetzt alle vier Jobs und die Bezahlung
-- Gebäudekontrolle ohne Preis: Auf Startseite und Seite für Hausverwaltungen steht jetzt „Gebäudekontrolle mit Fotoprotokoll – bei jedem Auftrag inklusive. Nur Kontrolle ohne weiteren Auftrag: Preis auf Anfrage.“ Die bisherigen Beträge (27 € netto / 32,13 € inkl. MwSt.) sind überall auf der Webseite entfernt. Alle anderen Preise bleiben gleich
+- Lohn bei Aushilfe, Hausmeister/in und Allrounder jetzt „15–20 € pro Stunde, je nach Erfahrung“ (Vertrieb unverändert: Grundgehalt plus Provision).
+- Die Aushilfe heißt jetzt „Aushilfe Treppenhausreinigung (m/w/d) – Minijob“: nur Reinigung von Treppenhäusern, Fluren und Gemeinschaftsräumen, Gleitzeit/flexible Arbeitszeiten und ausdrücklich kein Winterdienst.
+- Hausmeister/in (Teilzeit) und Allrounder mit Gleitzeit/flexiblen Arbeitszeiten; Bereitschaft für den Winterdienst nur im Winter (werktags bis 7 Uhr geräumt, wetterabhängig auch Wochenende/Feiertage).
+- Allrounder: neu „kleine Reparaturen und kleine Ausbesserungsarbeiten“.
+- Google-Beschreibung der Karriereseite angepasst (15–20 €/Std., Gleitzeit, Aushilfe Treppenhausreinigung).
+- Preise bleiben wie auf der Live-Seite: netto für Gewerbe, darunter der Preis für Privatkunden inkl. 19 % MwSt. – auch im Preisrechner.
