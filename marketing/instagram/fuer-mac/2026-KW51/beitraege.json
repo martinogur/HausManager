@@ -239,10 +239,10 @@
      "art": "liste",
      "titel": "*Allrounder*",
      "punkte": [
-      "Winterdienst",
-      "Treppenhäuser reinigen",
-      "Garten, Mülltonnen, kleine Reparaturen",
-      "15–16 € pro Stunde, je nach Erfahrung"
+      "Winterdienst (Bereitschaft nur im Winter)",
+      "Treppenhäuser reinigen, Garten, Mülltonnen",
+      "Kleine Reparaturen und Ausbesserungen",
+      "15–20 € pro Stunde, je nach Erfahrung"
      ]
     },
     {
@@ -258,7 +258,7 @@
     {
      "art": "punkt",
      "titel": "Ehrlich *gesagt*",
-     "text": "Im Winter geht es bei Schnee früh los. Dafür: Einarbeitung direkt durch den Inhaber."
+     "text": "Gleitzeit, flexibel. Allrounder haben nur im Winter Bereitschaft – bei Schnee geht es früh los. Dafür: Einarbeitung direkt durch den Inhaber."
     },
     {
      "art": "cta",

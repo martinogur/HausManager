@@ -11,7 +11,7 @@
 
 ## Ablauf
 1. **Begrüßung & Vorstellung (5 Min.)** – Wer ist Hausmeister Helden, welche Objekte, wie sieht ein typischer Tag aus.
-2. **Ehrliche Stellenbeschreibung (5 Min.)** – inkl. Winterdienst früh morgens, Wetter, körperliche Arbeit, Wochenendeinsätze im Winter.
+2. **Ehrliche Stellenbeschreibung (5 Min.)** – Gleitzeit/flexibel; bei Hausmeister/in und Allrounder Winterdienst-Bereitschaft im Winter (früh morgens, wetterabhängig auch Wochenende/Feiertage); körperliche Arbeit. Aushilfe Treppenhausreinigung: kein Winterdienst (Inhaber 03.12.2026).
 3. **Kernfragen (15 Min.)** – siehe unten.
 4. **Fragen der Bewerberin/des Bewerbers (5 Min.)**
 5. **Nächste Schritte** – bis wann eine Rückmeldung kommt; ggf. Probearbeiten vereinbaren.
@@ -26,7 +26,7 @@
 
 **Verfügbarkeit (sachlich, nicht privat)**
 6. An welchen Tagen und zu welchen Zeiten können Sie arbeiten?
-7. Im Winterdienst geht es bei Schnee/Glätte früh morgens los, auch kurzfristig. Können Sie das einrichten?
+7. (Nur Hausmeister/in und Allrounder) Im Winter gibt es Bereitschaft für den Winterdienst: Bei Schnee/Glätte geht es früh morgens los, auch kurzfristig. Können Sie das einrichten? – Bei der Aushilfe Treppenhausreinigung **nicht** fragen.
 8. Wie viele Stunden pro Woche/Monat stellen Sie sich vor? (Minijob: Gibt es weitere Beschäftigungen? – wichtig für die Anmeldung)
 9. Wie kommen Sie zu den Objekten in Gütersloh und Umgebung? (Nur fragen, ob es klappt – nicht nach Auto/Führerschein, wenn der für die Stelle nicht verlangt wird.)
 10. Ab wann könnten Sie anfangen?

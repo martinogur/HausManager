@@ -1,9 +1,9 @@
-# Stellenanzeige: Aushilfe Treppenhausreinigung & Außenanlagen (m/w/d) – Minijob
+# Stellenanzeige: Aushilfe Treppenhausreinigung (m/w/d) – Minijob
 
 > **Status: vom Inhaber freigegeben am 02.12.2026 („Stellen freigeben“).** Veröffentlichen auf Karriereseite (nach Webseiten-Freigabe), BA-Jobbörse, Indeed (kostenlos), Aushang, Instagram/Facebook. Freigabe Inhaber 02.12.2026
 
 > **Status:** Entwurf, wird erst nach Freigabe durch den Inhaber veröffentlicht.
-> **Gesucht:** 2 Personen · **Ort:** Gütersloh & Umgebung · **Stand:** 02.12.2026 (Winterfassung)
+> **Gesucht:** 2 Personen · **Ort:** Gütersloh & Umgebung · **Stand:** 03.12.2026
 > Zu entscheiden sind alle Stellen mit `[OFFEN]`. Vor Veröffentlichung: Checkliste
 > `personal/entscheidungen-vor-veroeffentlichung.md` abarbeiten.
 >
@@ -11,61 +11,57 @@
 > Leistungen, die der Inhaber noch nicht bestätigt hat (Arbeitskleidung, bezahltes Probearbeiten,
 > Diensthandy), als `[OFFEN]` markiert statt als Zusage; „Feste Einsatzzeiten“ ersetzt (passt nicht zu
 > kurzfristigen Winterdienst-Einsätzen); Minijob-Grenze mit Quelle; Hinweis Lohn ab 01.01.2027.
+>
+> **Änderungen 03.12.2026 (Inhaber-Entscheidung):** Stundenlohn 15–20 € je nach Erfahrung (statt 15–16 €);
+> Arbeitszeiten Gleitzeit/flexibel; Schwerpunkt Treppenhausreinigung. **Winterdienst wird bei dieser Stelle nicht
+> verlangt** – aus Titel, Aufgaben, Arbeitszeiten und Anforderungen entfernt. Die Änderungen vom 02.12. zum
+> Winterdienst sind damit überholt.
 
 ---
 
 ## Anzeigentext (für Jobbörse, Indeed, Kleinanzeigen, Karriereseite)
 
-**Aushilfe Treppenhausreinigung, Außenanlagen & Winterdienst (m/w/d) – Minijob in Gütersloh**
+**Aushilfe Treppenhausreinigung (m/w/d) – Minijob in Gütersloh**
 
-Hausmeister Helden kümmert sich in Gütersloh und Umgebung um Wohnhäuser und Gewerbeobjekte:
-Wir räumen und streuen im Winter Gehwege und Zugänge, reinigen Treppenhäuser, halten Außenanlagen
-in Ordnung und stellen Mülltonnen bereit. Für diese Arbeiten suchen wir **zwei Aushilfen im Minijob**.
+Hausmeister Helden kümmert sich in Gütersloh und Umgebung um Wohnhäuser und Gewerbeobjekte.
+Für die **Reinigung von Treppenhäusern** und kleinere Arbeiten rund ums Haus suchen wir **zwei Aushilfen im Minijob**.
 Sie arbeiten direkt mit dem Inhaber Martin Ogur zusammen, ohne lange Dienstwege.
 
 ### Ihre Aufgaben
-- **Winterdienst (November bis März):** Gehwege, Hauszugänge und Wege zu den Mülltonnen räumen und streuen,
-  Einsatz kurz im Protokoll festhalten
-- Treppenhäuser, Flure und Gemeinschaftsräume reinigen (fegen, wischen, Geländer, Fenster im Treppenhaus)
+- **Treppenhausreinigung (Schwerpunkt):** Treppenhäuser, Flure und Gemeinschaftsräume reinigen
+  (fegen, wischen, Geländer, Fenster im Treppenhaus)
 - Mülltonnen an Abfuhrtagen raus- und reinstellen, Müllplätze sauber halten
-- Außenanlagen pflegen: Laub, Kehren, einfache Gartenarbeiten
+- Bei Bedarf Außenanlagen in Ordnung halten: Laub, Kehren, einfache Gartenarbeiten
 - Kurze Rückmeldung per Foto, wenn Ihnen in einem Objekt etwas auffällt (Defekt, Schaden)
 
 ### Arbeitszeiten – ehrlich gesagt
-- **Im Winter beginnt die Arbeit früh morgens**, wenn Schnee oder Glätte angesagt sind –
-  die Wege müssen frei sein, bevor die Bewohner aus dem Haus gehen.
-  [OFFEN: Uhrzeit nennen, z. B. „Einsätze ab ca. 5:00/5:30 Uhr“ – richtet sich nach den Räumzeiten der Satzung bzw. den Kundenverträgen]
-- Winterdienst-Einsätze hängen vom Wetter ab: Sie werden **kurzfristig** angesetzt, auch **am Wochenende und an Feiertagen**.
-  [OFFEN: Wie werden Einsätze angekündigt (z. B. am Vorabend per WhatsApp/Craftnote)? Ist Winterdienst für diese Stelle
-  Pflicht oder freiwillig? Gibt es Zuschläge für Sonntag/Feiertag – ja/nein?]
-- Außerhalb von Schnee und Glätte: Einsätze nach Plan zu üblichen Tageszeiten
-  [OFFEN: z. B. „werktags zwischen 7 und 16 Uhr, Tage nach Absprache“]
+- **Gleitzeit, flexibel:** Wann Sie Ihre Einsätze erledigen, sprechen wir gemeinsam ab – passend zu Ihrem Alltag
+  und zu den Reinigungsplänen unserer Objekte.
+- Winterdienst gehört bei dieser Stelle **nicht** dazu – Sie müssen im Winter nicht früh morgens räumen.
 - Ca. **[OFFEN: Stunden pro Woche bzw. Monat]** – im Rahmen der Minijob-Grenze
 
 ### Was Sie mitbringen sollten
-- Zuverlässigkeit und Pünktlichkeit – unsere Kunden verlassen sich darauf, dass die Wege frei und die Treppenhäuser sauber sind
-- Bereitschaft, im Winter früh morgens und bei jedem Wetter draußen zu arbeiten
+- Zuverlässigkeit – unsere Kunden verlassen sich darauf, dass die Treppenhäuser sauber sind
 - Sorgfältiges Arbeiten; Erfahrung in der Reinigung ist hilfreich, aber keine Voraussetzung – wir arbeiten Sie ein
 - Deutschkenntnisse, die für kurze Absprachen mit uns und mit Bewohnern ausreichen
 - Ein Smartphone für Einsatzplan und Zeiterfassung [OFFEN: Diensthandy für Personen ohne eigenes Smartphone – ja/nein?]
 - [OFFEN: Führerschein. Vorschlag: **nicht verlangen**, wenn die Objekte mit Fahrrad/ÖPNV erreichbar sind oder der
-  Inhaber die Aushilfen mitnimmt. Achtung Winter: Früh um 5 Uhr fährt in Gütersloh kaum ein Bus – wie kommen die
-  Aushilfen zu den Objekten? Ggf. ehrlich schreiben: „Sie wohnen in der Nähe unserer Objekte oder können sie früh
-  morgens selbst erreichen (Fahrrad, Auto o. Ä.).“]
+  Inhaber die Aushilfen mitnimmt. Ggf. ehrlich schreiben: „Sie können unsere Objekte in Gütersloh selbst erreichen
+  (Fahrrad, Bus, Auto o. Ä.).“]
 
 ### Was wir bieten
 - Minijob bis zur gesetzlichen Verdienstgrenze (2026: 603 € im Monat; ab 01.01.2027 steigt sie mit dem Mindestlohn)
-- **Stundenlohn: 15–16 € pro Stunde, je nach Erfahrung** (Inhaber 02.12.2026: individuell, Einstieg max. 15–16 €/h; liegt über Mindestlohn 2026/2027 und Branchenmindestlohn Gebäudereinigung 2026)
-- Einsätze planbar über unseren Einsatzplan – im Winter zusätzlich wetterabhängig
+- **Stundenlohn: 15–20 € pro Stunde, je nach Erfahrung** (Inhaber 03.12.2026; liegt über Mindestlohn 2026/2027 und erreicht mindestens den Branchenmindestlohn Gebäudereinigung 2026)
+- Gleitzeit: flexible Einsatzzeiten nach Absprache, planbar über unseren Einsatzplan
 - Einarbeitung: Die ersten Einsätze machen wir gemeinsam [OFFEN: Inhaber bestätigen – „bezahlte Einarbeitung“ und „bezahltes Probearbeiten“ nur schreiben, wenn so entschieden]
-- Schutzausrüstung für die Arbeit (z. B. Warnweste, Handschuhe) stellen wir; Reinigungsmittel, Streugut und Geräte ebenfalls
-  [OFFEN: Inhaber bestätigen – darüber hinaus Arbeitskleidung (Jacke, Hose, Winterschuhe)? Nur nennen, was wirklich gestellt wird]
+- Schutzausrüstung für die Arbeit (z. B. Handschuhe) stellen wir; Reinigungsmittel und Geräte ebenfalls
+  [OFFEN: Inhaber bestätigen – darüber hinaus Arbeitskleidung? Nur nennen, was wirklich gestellt wird]
 - Bezahlter Urlaub und Lohnfortzahlung im Krankheitsfall – gesetzlich, auch im Minijob
 - Ein fester Ansprechpartner: der Inhaber persönlich
 
 ### So bewerben Sie sich
 Ganz unkompliziert – ein Lebenslauf ist nicht nötig. Rufen Sie an oder schreiben Sie uns kurz,
-wann Sie arbeiten können, ob Sie im Winter auch früh morgens können und ob Sie schon Erfahrung haben:
+wann Sie arbeiten können und ob Sie schon Erfahrung haben:
 - Telefon: 05241 3389748 (Mo–Sa, 7–20 Uhr)
 - WhatsApp: https://wa.me/4952413389748 (bitte keine Zeugnisse oder Ausweise per WhatsApp schicken)
 - E-Mail: info@haus-meister-helden.de
@@ -81,9 +77,9 @@ Hinweise zum Datenschutz für Bewerber: https://www.haus-meister-helden.de/daten
 
 ## Kurzfassung (für Aushang, Facebook-Gruppen, Kleinanzeigen-Titel)
 
-> **Minijob in Gütersloh: Aushilfe (m/w/d) für Winterdienst, Treppenhausreinigung & Außenanlagen**
-> Ca. [OFFEN] Std./Woche · [OFFEN] €/Std.
-> Ehrlich gesagt: Im Winter geht es bei Schnee und Glätte früh morgens los, auch am Wochenende.
+> **Minijob in Gütersloh: Aushilfe Treppenhausreinigung (m/w/d)**
+> 15–20 € pro Stunde, je nach Erfahrung · Gleitzeit, flexible Zeiten nach Absprache · ca. [OFFEN] Std./Woche
+> Kein Winterdienst bei dieser Stelle.
 > Kein Lebenslauf nötig – einfach anrufen oder per WhatsApp melden: 05241 3389748
 > Hausmeister Helden · Martin Ogur · www.haus-meister-helden.de/karriere.html
 
@@ -108,16 +104,17 @@ Treppenhausreinigung, Müllplätze und Winterdienst voraussichtlich einen große
 gut möglich, dass der Betrieb darunter fällt** (mit Steuerberater klären). Auch Minijobber sind erfasst.
 
 **Rechenhilfe (keine Empfehlung zur Lohnhöhe – die legt der Inhaber fest):**
-- bei 13,90 €/h: höchstens ca. 43 h/Monat (603 ÷ 13,90)
-- bei 15,00 €/h: höchstens ca. 40 h/Monat (603 ÷ 15,00)
-- ab 01.01.2027 neu rechnen (633 € bzw. neuer Stundenlohn). Ein Stundenlohn unter 14,60 €/h ist ab 2027 unzulässig.
-- **Winter beachten:** Viele Einsätze in einem Schneemonat können die Monatsgrenze sprengen. Ausgleich über das
-  Jahr ist möglich (Jahresgrenze 7.236 €), gelegentliches unvorhersehbares Überschreiten ist begrenzt erlaubt –
-  Stundenplanung mit Steuerberater abstimmen.
+Lohnspanne laut Inhaber (03.12.2026): 15–20 €/h je nach Erfahrung.
+- bei 15,00 €/h: höchstens ca. 40 h/Monat (603 ÷ 15,00 = 40,2)
+- bei 20,00 €/h: höchstens ca. 30 h/Monat (603 ÷ 20,00 = 30,15)
+- ab 01.01.2027 neu rechnen (voraussichtlich 633 €: bei 15 €/h ca. 42 h, bei 20 €/h ca. 31 h). Ein Stundenlohn unter 14,60 €/h ist ab 2027 unzulässig.
+- Gleitzeit beachten: Die Stunden schwanken je Monat. Ausgleich über das Jahr ist möglich (Jahresgrenze 7.236 €),
+  gelegentliches unvorhersehbares Überschreiten ist begrenzt erlaubt – Stundenplanung mit Steuerberater abstimmen.
 
-**Arbeitszeitrecht im Winterdienst (intern, für die Planung):** 11 Stunden Ruhezeit zwischen zwei Arbeitstagen
-(ArbZG) – wer abends spät arbeitet, darf nicht um 5 Uhr wieder räumen. Beschäftigte unter 18 Jahren dürfen
-nicht vor 6 Uhr arbeiten (JArbSchG). Das ist **keine Altersvorgabe für die Anzeige**, sondern eine Planungsregel.
+**Gleitzeit und Arbeitszeitrecht (intern, für die Planung):** Auch bei Gleitzeit gilt die Aufzeichnungspflicht
+für Minijobber (Beginn, Ende, Dauer, § 17 MiLoG) und 11 Stunden Ruhezeit (ArbZG). Rahmen der Gleitzeit
+(z. B. „werktags zwischen 7 und 19 Uhr, Treppenhausreinigung nicht während der Nachtruhe“) im Arbeitsvertrag festhalten
+[OFFEN: Gleitzeit-Rahmen festlegen]. Winterdienst wird bei dieser Stelle nicht verlangt (Inhaber 03.12.2026).
 Details: `personal/pflichten.md`, Abschnitt 5.
 
 Quellen:
@@ -130,11 +127,11 @@ Quellen:
 - lohn-info.de, Mindestlöhne Gebäudereinigung (Laufzeit bis 31.12.2026): https://www.lohn-info.de/mindestlohn_gebaeudereinigung.html
 - GebäudeArbbV, alle Fassungen: https://www.buzer.de/GebaeudeArbbV.htm
 
-## AGG-Check dieser Anzeige (02.12.2026)
+## AGG-Check dieser Anzeige (02.12.2026, aktualisiert 03.12.2026)
 - [x] „(m/w/d)“ im Titel, neutrale Ansprache
 - [x] Keine Altersangaben („junges Team“, „Berufseinsteiger“, „max. 40 Jahre“ vermieden); JArbSchG-Regel nur intern
 - [x] Keine Anforderungen an Herkunft, Muttersprache, Aussehen, Familienstand, Foto
 - [x] Deutschkenntnisse nur im für die Arbeit nötigen Umfang
-- [x] Körperliche Arbeit und frühe Winterzeiten ehrlich beschrieben, ohne „körperlich topfit“ o. Ä.
+- [x] Arbeitszeiten ehrlich beschrieben (Gleitzeit, kein Winterdienst), ohne „körperlich topfit“ o. Ä.
 - [x] Führerschein nicht pauschal gefordert
 - [x] Keine unbestätigten Leistungen als Zusage (alles Unbestätigte ist `[OFFEN]`)

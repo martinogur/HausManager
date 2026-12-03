@@ -29,7 +29,7 @@
 | Mi 09.12. | 12:00 | Karussell (6) | Treppenhaus: Vorher/Nachher-Checkliste (ohne Fotos) | `grafiken/beitraege/06-treppenhaus-checkliste/` |
 | Do 10.12. | 12:00 | Karussell (6) | Hinter den Kulissen: So entsteht der Treppenhaus-Preis | `grafiken/beitraege/07-treppenhaus-preis/` |
 | Fr 11.12. | 12:00 | Karussell (7) | Wusstest du? Gehwegreinigung laut Gütersloher Satzung | `grafiken/beitraege/08-gehweg-reinigung-satzung/` |
-| Sa 12.12. | 12:00 | Text-Reel (5 Folien, 15 s) | Jobs: Verstärkung gesucht, 15–16 €/h | `grafiken/beitraege/09-jobs-verstaerkung-reel/reel.mp4` |
+| Sa 12.12. | 12:00 | Text-Reel (5 Folien, 15 s) | Jobs: Verstärkung gesucht, 15–20 €/h (aktualisiert 03.12.) | `grafiken/beitraege/09-jobs-verstaerkung-reel/reel.mp4` |
 | So 13.12. | 12:00 | Text-Reel (6 Folien, 18 s) | 4 Fragen an deinen Hausmeister (FAQ) | `grafiken/beitraege/10-fragen-aus-der-praxis-reel/reel.mp4` |
 
 ## Plan Zusatz-Storys (je 5, zusätzlich zu den 10 Mac-Storys)
@@ -61,7 +61,7 @@ Antworten laufen per DM (kein Sticker nötig). Wer will, legt in der App einen U
 | Mi 09.12. | 08:15 | `09-1-protokoll` | Hinter den Kulissen: Was im Winterdienst-Protokoll steht |
 | Mi 09.12. | 11:15 | `09-2-rechnung` | Hinter den Kulissen: Rechnung klar getrennt |
 | Mi 09.12. | 12:15 | `09-3-feed-hinweis` | Neu im Feed: Treppenhaus Vorher/Nachher-Checkliste |
-| Mi 09.12. | 16:15 | `09-4-jobs` | Jobs: 15–16 € pro Stunde, Minijob oder Teilzeit |
+| Mi 09.12. | 16:15 | `09-4-jobs` | Jobs: 15–20 € pro Stunde, Minijob oder Teilzeit, Gleitzeit (aktualisiert 03.12.) |
 | Mi 09.12. | 19:15 | `09-5-dm-rhythmus` | Antworte per DM: Treppenhaus wie oft? |
 
 Alt-Text Storys: Instagram bietet bei Storys kein Alt-Text-Feld; der Text steht vollständig auf der Grafik.
@@ -231,15 +231,16 @@ Minijob oder Teilzeit bei Hausmeister Helden:
 🧹 Treppenhäuser reinigen
 🧹 Mülltonnen und Außenanlagen
 
-💶 15–16 € pro Stunde, je nach Erfahrung
+💶 15–20 € pro Stunde, je nach Erfahrung
+🕒 Gleitzeit – du teilst dir die Zeit flexibel ein
 🤝 Du arbeitest direkt mit dem Inhaber zusammen
 
-Ehrlich gesagt: Winterdienst heißt früh raus, bei jedem Wetter – auch mal am Wochenende.
+Ehrlich gesagt: Bei Stellen mit Winterdienst heißt es im Winter Bereitschaft – früh raus, je nach Wetter auch mal am Wochenende.
 
 Interesse? Schreib „Job“ per WhatsApp an 05241 3389748 oder per DM. Kennst du jemanden in Gütersloh, Verl oder Rheda-Wiedenbrück? Teil das Reel!
 ```
 **Hashtags:** `#jobsgütersloh #gütersloh #kreisgütersloh #minijob #minijobgütersloh #teilzeitjob #hausmeister #winterdienst #reinigungsjob #verl #rhedawiedenbrück`
-**Alt-Text:** Text-Reel: „Jobs in Gütersloh – Wir suchen Verstärkung, Minijob oder Teilzeit (m/w/d)“. Aufgaben: Winterdienst, Treppenhäuser reinigen, Mülltonnen und Außenanlagen. „15–16 € pro Stunde, je nach Erfahrung“. „Ehrlich gesagt: früh raus, bei jedem Wetter, auch mal am Wochenende“. Schluss: „Interesse? Schreib Job per WhatsApp oder DM“, 05241 3389748.
+**Alt-Text:** Text-Reel: „Jobs in Gütersloh – Wir suchen Verstärkung, Minijob oder Teilzeit (m/w/d)“. Aufgaben: Winterdienst, Treppenhäuser reinigen, Mülltonnen und Außenanlagen. „15–20 € pro Stunde, je nach Erfahrung“. „Ehrlich gesagt: Gleitzeit, flexibel. Bei Stellen mit Winterdienst heißt es im Winter: Bereitschaft, früh raus – je nach Wetter auch am Wochenende“. Schluss: „Interesse? Schreib Job per WhatsApp oder DM“, 05241 3389748.
 
 ### 10 · So 13.12., 12:00 · Text-Reel „4 Fragen an deinen Hausmeister“
 **Ziel:** Hemmschwelle senken; Community-Frage per DM.
@@ -260,7 +261,8 @@ Und jetzt du: Welche Frage hast du? Schreib sie uns per DM – wir beantworten s
 ---
 
 ## Hinweise für den Mac / Inhaber
-- **Doppelung KW49-Repo-Plan:** `marketing/instagram/2026-KW49.md` sah für Sa 05.12. ein Reel „Verstärkung“ (ohne Lohn) vor. Wenn es noch nicht gepostet ist, stattdessen Beitrag 9 (12.12., mit 15–16 €/h) nutzen.
+- **Doppelung KW49-Repo-Plan:** `marketing/instagram/2026-KW49.md` sah für Sa 05.12. ein Reel „Verstärkung“ (ohne Lohn) vor. Wenn es noch nicht gepostet ist, stattdessen Beitrag 9 (12.12., mit 15–20 €/h) nutzen.
+- **Aktualisiert 03.12.2026 (Inhaber-Entscheidung Stellen):** Beitrag 9 und Story `09-4-jobs` neu gerendert – 15–20 €/h statt 15–16 €/h, Gleitzeit, Winterdienst-Bereitschaft nur bei Stellen mit Winterdienst. `uebersicht.jpg` an diesen Stellen ersetzt. Bereits eingeplante alte Dateien bitte austauschen.
 - **Andere Städte im Umkreis** haben eigene Satzungen. Die Satzungs-Fakten gelten nur für die Stadt Gütersloh – so steht es auch in den Captions.
 - Story-Fakten zu Salz/Streugut (06.12.) sind Gütersloh-spezifisch mit Quelle und ergänzen den Mac-Feedbeitrag „Streugut“. Falls der Mac-Beitrag am selben Tag läuft, die Storys auf einen anderen Tag schieben.
 - Kennenlern-Angebot: geklärt (Inhaber 02.12.2026) – gilt für Hausverwaltungen, WEGs (auch selbstverwaltete) und private Vermieter, die ihre Häuser selbst verwalten. Bedingung jetzt „1 Treppenhaus je Auftraggeber“; Grafiken 01, 03, 06 und Story 08-1 sind neu gerendert.

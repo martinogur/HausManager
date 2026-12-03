@@ -4,11 +4,15 @@
 
 > **Status:** Entwurf vom 02.12.2026 (Auftrag des Inhabers). Wird erst veröffentlicht, wenn der Inhaber ihn freigibt.
 > **Ort:** Gütersloh & Umgebung (Einsatzgebiet ca. 25 km um Gütersloh)
-> **Grundlage:** `firma/profil.md` (Lohn 15–16 €/h, Winterdienst werktags bis 7 Uhr, Einsatzgebiet), Stand der
+> **Grundlage:** `firma/profil.md` (Lohn 15–20 €/h, Winterdienst werktags bis 7 Uhr, Einsatzgebiet), Stand der
 > Anzeigen `aushilfe-minijob.md` / `hausmeister-teilzeit.md`, Checkliste `personal/entscheidungen-vor-veroeffentlichung.md`.
 >
 > **Grundsatz:** In den Anzeigentexten stehen nur bestätigte Angaben. Alles Unentschiedene ist so formuliert, dass es
 > nichts verspricht („nach Absprache“, „von Vorteil“). Die offenen Entscheidungen stehen gesammelt am Ende der Datei.
+>
+> **Änderungen 03.12.2026 (Inhaber-Entscheidung):** Stundenlohn 15–20 € je nach Erfahrung (statt 15–16 €);
+> Arbeitszeiten Gleitzeit/flexibel, Bereitschaft nur im Winterdienst; Aufgaben um „kleine Reparaturen und kleine
+> Ausbesserungsarbeiten“ ergänzt. Grafiken, Aushang und Instagram-Dateien neu erzeugt.
 >
 > **Dazu gehören:**
 > - Grafiken (Instagram/Facebook): `personal/stellen/grafiken/allrounder/` (Karussell 4:5 mit 5 Folien, Story 9:16, `uebersicht.jpg`)
@@ -21,7 +25,7 @@
 
 **Titel:** Allrounder (m/w/d) für Hausmeisterservice – Aushilfe (Minijob), Teilzeit oder Vollzeit
 **Arbeitsort:** 33330 Gütersloh, Einsätze in Gütersloh und Umgebung (ca. 25 km)
-**Arbeitszeitmodelle:** Minijob, Teilzeit, Vollzeit – Stunden nach Absprache, je nach Modell
+**Arbeitszeitmodelle:** Minijob, Teilzeit, Vollzeit – Stunden nach Absprache, Gleitzeit (flexibel)
 
 Hausmeister Helden ist ein Hausmeisterservice aus Gütersloh. Wir kümmern uns um Wohnhäuser,
 Wohnanlagen und Gewerbeobjekte in Gütersloh und Umgebung: Wir räumen im Winter Schnee und streuen,
@@ -37,23 +41,23 @@ Wie viele Stunden Sie arbeiten, sprechen wir gemeinsam ab.
 - **Treppenhausreinigung:** Treppenhäuser, Flure und Gemeinschaftsbereiche reinigen
 - **Außenanlagen und Garten:** Rasen mähen, Hecken schneiden, Laub entfernen, Wege kehren
 - **Mülltonnen-Service:** Tonnen an Abfuhrtagen raus- und reinstellen, Müllplätze sauber halten
-- **Kleinreparaturen:** z. B. Türen einstellen, Leuchtmittel tauschen, kleine Defekte beheben
+- **Kleine Reparaturen und kleine Ausbesserungsarbeiten:** z. B. Türen einstellen, Leuchtmittel tauschen,
+  kleine Defekte beheben, kleine Schäden ausbessern
 - **Gebäudekontrollen mit Fotoprotokoll:** Bei den Einsätzen achten Sie darauf, ob etwas defekt ist, und
   melden es mit Foto über das Smartphone
 
 Welche Aufgaben Sie übernehmen, richtet sich nach dem Modell und Ihren Stärken. Nicht jede Person muss alles können.
 
 ### Arbeitszeiten: ehrlich gesagt
-- **Im Winter beginnt die Arbeit früh morgens.** Wir haben unseren Kunden zugesagt, dass die Wege werktags
-  bis 7 Uhr geräumt und gestreut sind. Bei Schnee oder Glätte sind Sie deshalb deutlich vor 7 Uhr unterwegs.
-- Winterdienst richtet sich nach dem Wetter. Einsätze kommen oft **kurzfristig** und können
-  **auch am Wochenende oder an Feiertagen** anfallen.
-- Ohne Schnee und Glätte und außerhalb der Wintersaison arbeiten Sie nach Einsatzplan zu üblichen Tageszeiten.
-- Wie viele Stunden Sie arbeiten, sprechen wir je nach Modell ab (Minijob, Teilzeit oder Vollzeit).
+- **Gleitzeit, flexibel:** Wann Sie Ihre Einsätze erledigen, sprechen wir gemeinsam ab. Wie viele Stunden Sie
+  arbeiten, richtet sich nach dem Modell (Minijob, Teilzeit oder Vollzeit).
+- **Nur im Winter gibt es Bereitschaft für den Winterdienst.** Wir haben unseren Kunden zugesagt, dass die Wege
+  werktags bis 7 Uhr geräumt und gestreut sind. Bei Schnee oder Glätte sind Sie deshalb früh morgens unterwegs.
+  Je nach Wetter kann das auch am Wochenende oder an Feiertagen sein.
 
 ### Was Sie mitbringen
 - Zuverlässigkeit und Pünktlichkeit, denn unsere Kunden verlassen sich darauf, dass die Wege frei und die Treppenhäuser sauber sind
-- Bereitschaft, draußen bei jedem Wetter körperlich zu arbeiten, im Winter auch früh morgens
+- Bereitschaft, draußen körperlich zu arbeiten, im Winter bei Winterdienst-Bereitschaft auch früh morgens
 - So viel Deutsch, dass Sie Absprachen mit uns und mit Kunden bzw. Bewohnern treffen können
 - Handwerkliches Geschick ist von Vorteil, aber keine Voraussetzung. Wir arbeiten Sie ein.
 - Führerschein Klasse B ist von Vorteil
@@ -61,7 +65,8 @@ Welche Aufgaben Sie übernehmen, richtet sich nach dem Modell und Ihren Stärken
 - Ein Smartphone für Einsatzplan, Zeiterfassung und Fotoprotokolle
 
 ### Was wir bieten
-- **Stundenlohn 15–16 € pro Stunde, je nach Erfahrung**
+- **Stundenlohn 15–20 € pro Stunde, je nach Erfahrung**
+- Gleitzeit: flexible Arbeitszeiten, Bereitschaft nur im Winterdienst
 - Minijob, Teilzeit oder Vollzeit, Stunden nach Absprache
 - Einarbeitung durch den Inhaber: Die ersten Einsätze machen wir gemeinsam
 - Schutzausrüstung für die Arbeit (z. B. Warnweste, Handschuhe) stellen wir
@@ -70,7 +75,7 @@ Welche Aufgaben Sie übernehmen, richtet sich nach dem Modell und Ihren Stärken
 
 ### Hinweis zum Minijob
 Im Minijob dürfen Sie 2026 höchstens **603 € im Monat** verdienen. Bei 15 € pro Stunde sind das ungefähr
-**40 Stunden im Monat**. Am 01.01.2027 steigt die Grenze mit dem Mindestlohn. Ihre Stunden planen wir dann
+**40 Stunden im Monat**, bei 20 € pro Stunde ungefähr **30 Stunden im Monat**. Am 01.01.2027 steigt die Grenze mit dem Mindestlohn. Ihre Stunden planen wir dann
 entsprechend neu.
 
 ### So bewerben Sie sich
@@ -95,12 +100,12 @@ Hausmeister Helden · Martin Ogur · Auf der Benkert 68 · 33330 Gütersloh · w
 
 ---
 
-## (b) Kurzfassung – Facebook-/Instagram-Caption (du-Form, 543 Zeichen inkl. Hashtags)
+## (b) Kurzfassung – Facebook-/Instagram-Caption (du-Form, 615 Zeichen inkl. Hashtags)
 
 > Wir suchen Allrounder (m/w/d) in Gütersloh & Umgebung – als Aushilfe (Minijob), in Teilzeit oder Vollzeit.
-> Deine Aufgaben: Winterdienst, Treppenhäuser reinigen, Garten & Außenanlagen, Mülltonnen, kleine Reparaturen.
-> Ehrlich gesagt: Im Winter geht's bei Schnee früh morgens los, je nach Wetter auch am Wochenende.
-> 15–16 €/Std. je nach Erfahrung, Einarbeitung durch den Inhaber.
+> Deine Aufgaben: Winterdienst, Treppenhäuser reinigen, Garten & Außenanlagen, Mülltonnen, kleine Reparaturen und Ausbesserungen.
+> Gleitzeit, flexible Zeiten. Ehrlich gesagt: Im Winter Bereitschaft für den Winterdienst – bei Schnee früh morgens, je nach Wetter auch am Wochenende.
+> 15–20 €/Std. je nach Erfahrung, Einarbeitung durch den Inhaber.
 > Kein Anschreiben nötig – schreib uns kurz per WhatsApp: 05241 3389748
 > #Gütersloh #JobsGütersloh #KreisGütersloh #MinijobGütersloh #RhedaWiedenbrück #Verl #Hausmeister
 
@@ -118,11 +123,11 @@ Auf der Facebook-Seite kann dieselbe Caption verwendet werden. Für Instagram gi
 > - Winterdienst: räumen & streuen
 > - Treppenhäuser reinigen
 > - Garten & Außenanlagen, Mülltonnen
-> - Kleinreparaturen, Kontrollen mit Fotoprotokoll
+> - Kleine Reparaturen & Ausbesserungen, Kontrollen mit Fotoprotokoll
 >
-> **15–16 € pro Stunde**, je nach Erfahrung · Stunden nach Absprache · Einarbeitung durch den Inhaber
-> Ehrlich gesagt: Im Winter geht es bei Schnee und Glätte früh morgens los (Wege werktags bis 7 Uhr frei),
-> je nach Wetter auch am Wochenende.
+> **15–20 € pro Stunde**, je nach Erfahrung · Gleitzeit, Stunden nach Absprache · Einarbeitung durch den Inhaber
+> Ehrlich gesagt: Nur im Winter Bereitschaft für den Winterdienst – die Wege müssen werktags bis 7 Uhr frei sein,
+> je nach Wetter auch am Wochenende oder an Feiertagen.
 >
 > **Kein Anschreiben nötig – einfach anrufen oder per WhatsApp melden: 05241 3389748**
 > Hausmeister Helden · Martin Ogur · info@haus-meister-helden.de · www.haus-meister-helden.de
@@ -135,15 +140,20 @@ Auf der Facebook-Seite kann dieselbe Caption verwendet werden. Für Instagram gi
 
 ## Interne Notizen (nicht Teil der Anzeige)
 
-**Lohn:** 15–16 €/h ist vom Inhaber bestätigt (Profil, 02.12.2026). Der Lohn liegt über dem gesetzlichen Mindestlohn
+**Lohn:** 15–20 €/h je nach Erfahrung ist vom Inhaber bestätigt (03.12.2026, vorher 15–16 €/h). Der Lohn liegt über dem gesetzlichen Mindestlohn
 (13,90 €/h 2026, 14,60 €/h ab 01.01.2027) und erreicht mindestens den Branchenmindestlohn Gebäudereinigung 2026 (15,00 €/h, Lohngruppe 1).
 Der Branchenmindestlohn läuft am 31.12.2026 aus. Eine Nachfolgeregelung für 2027 war am 02.12.2026 nicht belegt (Quellen in
 `aushilfe-minijob.md`). **Wenn der Betrieb unter die Gebäudereinigung fällt und der Branchenmindestlohn 2027 über 15 € steigt,
 muss die Untergrenze in der Anzeige angepasst werden.** Das bitte mit dem Steuerberater klären.
 
-**Minijob 2027:** Die Grenze liegt voraussichtlich bei 633 €/Monat (14,60 € × 130 ÷ 3, aufgerundet). Bei 15 €/h sind das ca. 42 h/Monat.
+**Rechenhilfe Minijob 2026 (603 €):** bei 15 €/h ≈ 40 h/Monat (603 ÷ 15 = 40,2), bei 20 €/h ≈ 30 h/Monat (603 ÷ 20 = 30,15).
+
+**Minijob 2027:** Die Grenze liegt voraussichtlich bei 633 €/Monat (14,60 € × 130 ÷ 3, aufgerundet). Bei 15 €/h sind das ca. 42 h/Monat, bei 20 €/h ca. 31 h/Monat.
 Der Wert ist vor Veröffentlichung im Januar zu bestätigen. Die Anzeige nennt deshalb nur den Wert für 2026 und weist darauf hin, dass sich die Grenze ändert.
-Im Winter beachten: In schneereichen Monaten kann die Monatsgrenze überschritten werden. Die Stunden mit dem Steuerberater planen.
+Im Winter beachten: In schneereichen Monaten kann die Monatsgrenze überschritten werden (Winterdienst-Bereitschaft). Die Stunden mit dem Steuerberater planen.
+
+**Gleitzeit:** Rahmen der Gleitzeit (z. B. Kernzeiten, Zeitfenster) im Arbeitsvertrag festhalten [OFFEN: Rahmen festlegen].
+Arbeitszeitaufzeichnung bleibt Pflicht (§ 17 MiLoG bei Minijob). Bereitschaft im Winterdienst: Vergütung bzw. Ausgleich klären (siehe offene Entscheidung 1).
 
 **Vollzeit:** Bei Vollzeit gelten die Grenzen des Arbeitszeitgesetzes: höchstens 10 h am Tag und 11 h Ruhezeit.
 Wer abends lange arbeitet, darf nicht am nächsten Morgen um 5 Uhr räumen. Für den Arbeitsvertrag gilt das Nachweisgesetz;
@@ -152,27 +162,27 @@ Beschäftigte unter 18 Jahren dürfen nicht vor 6 Uhr arbeiten (JArbSchG). Das i
 **keine Altersvorgabe in der Anzeige**.
 
 **Was bewusst nicht in der Anzeige steht, weil es nicht bestätigt ist:** Arbeitskleidung über die Schutzausrüstung hinaus,
-Firmenfahrzeug, Diensthandy, „bezahltes Probearbeiten“, Zuschläge, Startdatum, Befristung/Probezeit, Urlaubstage über das
-gesetzliche Minimum hinaus, Teamgröße, feste Wochenstunden, genaue Uhrzeit des Winterdienst-Beginns.
+Firmenfahrzeug, Diensthandy, „bezahltes Probearbeiten“, Zuschläge, Vergütung der Winterdienst-Bereitschaft, Startdatum,
+Befristung/Probezeit, Urlaubstage über das gesetzliche Minimum hinaus, Teamgröße, feste Wochenstunden, genaue Uhrzeit des Winterdienst-Beginns.
 
 **Bewerbung per WhatsApp:** Der Auftrag nennt WhatsApp ausdrücklich als Bewerbungsweg. Damit gilt A12 der Checkliste
 („Bewerbungen per WhatsApp annehmen?“) als beantwortet: ja, für die Kontaktaufnahme; Unterlagen per E-Mail.
 Die Datenschutzerklärung (Punkt 4 und 5, live) deckt WhatsApp-Bewerbungen ab. Eine rechtliche Prüfung steht noch aus.
 Bewerberdaten werden 6 Monate nach Absage gelöscht. Es gibt keine KI-Bewertung und keine Ranglisten.
 
-## AGG-Check (02.12.2026)
+## AGG-Check (02.12.2026, aktualisiert 03.12.2026)
 - [x] „(m/w/d)“ im Titel; im Text „Allrounder (m/w/d)“ und „Mitarbeitende“ verwendet; Ansprache neutral
 - [x] Keine Altersangaben, kein „junges Team“, keine Mindest-Berufsjahre
 - [x] Keine Anforderungen an Herkunft, Muttersprache, Aussehen, Geschlecht, Familienstand; kein Foto verlangt
 - [x] Deutschkenntnisse nur im Umfang, der für Absprachen mit Kunden nötig ist
-- [x] Körperliche Arbeit und frühe Winterzeiten ehrlich beschrieben, ohne Formulierungen wie „körperlich topfit“
+- [x] Gleitzeit und Winterdienst-Bereitschaft (nur im Winter, frühe Zeiten) ehrlich beschrieben, ohne Formulierungen wie „körperlich topfit“
 - [x] Führerschein nur „von Vorteil“, nicht gefordert; die Erreichbarkeit der Einsatzorte ist sachlich begründet
 - [x] Handwerkliches Geschick „von Vorteil, keine Voraussetzung“
 - [x] Keine unbestätigten Leistungen und keine Zusage zu Wochenstunden
 
 ## Offene Entscheidungen des Inhabers (vor Veröffentlichung)
-1. **Winterdienst-Details:** Ab welcher Uhrzeit beginnen die Einsätze? Wie werden sie angekündigt? Gibt es Zuschläge oder
-   Freizeitausgleich für Wochenende und Feiertage? Ist Winterdienst für Aushilfen Pflicht? (Checkliste A4)
+1. **Winterdienst-Details:** Ab welcher Uhrzeit beginnen die Einsätze? Wie werden sie angekündigt? Wie wird die Bereitschaft vergütet?
+   Gibt es Zuschläge oder Freizeitausgleich für Wochenende und Feiertage? (Checkliste A4; Bereitschaft gilt laut Inhaber 03.12. für Allrounder und Hausmeister, nicht für die Aushilfe Treppenhausreinigung)
 2. **Mobilität:** Gibt es ein Firmenfahrzeug? Ist der Führerschein wirklich nur „von Vorteil“? Wie kommen Leute ohne Auto früh morgens zu den Objekten? (A9)
 3. **Rahmen je Modell:** Wie viele Stellen pro Modell? Ab wann? Befristung oder Probezeit? Urlaubstage? Gibt es Arbeitskleidung über die Schutzausrüstung hinaus? (A2, A5–A8)
 4. **Freigabe der Kanäle und Formate:** Jobbörse der BA, Indeed, Aushang, Instagram/Facebook. Sollen die bisherigen zwei Anzeigen (Aushilfe, Teilzeit) weiterlaufen

@@ -50,7 +50,7 @@ Instagram bietet bei Storys kein Alt-Text-Feld. Der Text steht vollständig auf 
 | Fr 18.12. | 08:15 | `18-1-quiz-boeller` | Quiz per DM: Böller-Reste – Gelber Sack oder Restmüll? |
 | Fr 18.12. | 12:15 | `18-2-feed-hinweis` | Neu im Feed: Silvester vorbereiten |
 | Fr 18.12. | 19:15 | `18-3-aufloesung-restmuell` | Auflösung: B – Restmüll, Blindgänger vorher wässern |
-| Sa 19.12. | 08:15 | `19-1-allrounder` | Wir suchen Allrounder, 15–16 €/h |
+| Sa 19.12. | 08:15 | `19-1-allrounder` | Wir suchen Allrounder, 15–20 €/h, Gleitzeit (aktualisiert 03.12.) |
 | Sa 19.12. | 12:15 | `19-3-reel-hinweis` | Neu im Feed: Zwei Wege ins Team |
 | Sa 19.12. | 19:15 | `19-2-vertrieb` | Wir suchen Vertrieb & Kunden: Grundgehalt plus Provision |
 | So 20.12. | 08:15 | `20-1-frist-abrechnung` | Frist-Check: Betriebskostenabrechnung 2025 bis 31.12. (§ 556 Abs. 3 BGB) |
@@ -158,17 +158,17 @@ Quelle Gehweg: Straßenreinigungs- und Gebührensatzung der Stadt Gütersloh (gu
 ```
 Jobs in Gütersloh: zwei Wege ins Team von Hausmeister Helden (m/w/d) 💪
 
-🧹 Allrounder – Winterdienst, Treppenhäuser, Garten, Mülltonnen, kleine Reparaturen. 15–16 € pro Stunde, je nach Erfahrung.
+🧹 Allrounder – Winterdienst, Treppenhäuser, Garten, Mülltonnen, kleine Reparaturen und Ausbesserungen. 15–20 € pro Stunde, je nach Erfahrung.
 📞 Vertrieb & Kundenbetreuung – Hausverwaltungen und Vermieter anrufen, Besichtigungen vereinbaren, Angebote nach unserer Preisliste. Grundgehalt plus Provision für jeden gewonnenen Auftrag, vor Ort in Gütersloh.
 
 Als Aushilfe (Minijob), in Teilzeit oder Vollzeit. Einarbeitung direkt durch den Inhaber.
-Ehrlich gesagt: Im Winter geht es bei Schnee früh los, je nach Wetter auch am Wochenende.
+Gleitzeit, flexible Zeiten. Ehrlich gesagt: Als Allrounder hast du nur im Winter Bereitschaft – bei Schnee geht es früh los, je nach Wetter auch am Wochenende.
 
 Kein Anschreiben nötig – schreib „Job“ per WhatsApp an 05241 3389748 oder per DM.
 Kennst du jemanden in Gütersloh, Verl oder Rheda-Wiedenbrück? Teil das Reel!
 ```
 **Hashtags:** `#jobsgütersloh #gütersloh #kreisgütersloh #minijobgütersloh #teilzeitjob #vertrieb #kundenservice #hausmeister #verl #rhedawiedenbrück`
-**Alt-Text:** Text-Reel „Jobs in Gütersloh – Zwei Wege ins Team, Minijob, Teilzeit oder Vollzeit (m/w/d)“. Allrounder: Winterdienst, Treppenhäuser reinigen, Garten, Mülltonnen, kleine Reparaturen, 15–16 € pro Stunde je nach Erfahrung. Vertrieb & Kunden: Hausverwaltungen anrufen, Besichtigungen vereinbaren, Angebote nach Preisliste, Grundgehalt plus Provision. „Ehrlich gesagt: Im Winter geht es bei Schnee früh los. Dafür Einarbeitung durch den Inhaber.“ Schluss: „Kein Anschreiben nötig“, WhatsApp 05241 3389748.
+**Alt-Text:** Text-Reel „Jobs in Gütersloh – Zwei Wege ins Team, Minijob, Teilzeit oder Vollzeit (m/w/d)“. Allrounder: Winterdienst (Bereitschaft nur im Winter), Treppenhäuser reinigen, Garten, Mülltonnen, kleine Reparaturen und Ausbesserungen, 15–20 € pro Stunde je nach Erfahrung. Vertrieb & Kunden: Hausverwaltungen anrufen, Besichtigungen vereinbaren, Angebote nach Preisliste, Grundgehalt plus Provision. „Ehrlich gesagt: Gleitzeit, flexibel. Allrounder haben nur im Winter Bereitschaft – bei Schnee geht es früh los. Dafür Einarbeitung direkt durch den Inhaber.“ Schluss: „Kein Anschreiben nötig“, WhatsApp 05241 3389748.
 
 ### 7 · So 20.12., 12:00 · Karussell „Jahresend-Check: Papierkram“
 **Ziel:** Private Vermieter sollen speichern. Die Abrechnungsfrist ist ein klarer Aufhänger, das Argument sind getrennte Rechnungen und Protokolle.
@@ -192,6 +192,7 @@ Allgemeine Infos, kein Rechts- oder Steuerrat. Quelle: § 556 BGB, gesetze-im-in
 ---
 
 ## Hinweise für den Mac / Inhaber
+- **Aktualisiert 03.12.2026 (Inhaber-Entscheidung Stellen):** Reel 6 „Zwei Wege ins Team“ (Folien 2 und 4, reel.mp4) und Story `19-1-allrounder` neu gerendert – 15–20 €/h statt 15–16 €/h, Gleitzeit, Winterdienst-Bereitschaft nur im Winter, kleine Reparaturen und Ausbesserungen. `uebersicht.jpg` an diesen Stellen ersetzt. Bereits eingeplante alte Dateien bitte austauschen.
 - **Abstimmung mit dem Mac-Plan:** Ab 17.12. stehen im Mac-Plan nur Stichworte. Damit sich nichts doppelt, sollten die Stichworte so ausgearbeitet werden:
   „Silvester-Reste“ erst am **01./02.01.** als kurzer Nachher-Hinweis zum Kehren, ohne die Tipps vom 18.12. zu wiederholen.
   „Jahreswechsel-Check“ für das **Gebäude** (Rundgang: Dach, Keller, Heizung). Der Papierkram ist hier am 20.12. schon abgedeckt.

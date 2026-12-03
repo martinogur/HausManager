@@ -1,5 +1,9 @@
 # Stellen-Beiträge für den Mac (freigegeben vom Inhaber 02.12.2026)
 
+> **Aktualisiert 03.12.2026 (Inhaber-Entscheidung):** Allrounder-Grafiken und -Caption neu – 15–20 €/h je nach Erfahrung,
+> Gleitzeit/flexibel, Bereitschaft nur im Winterdienst, Aufgaben um kleine Reparaturen und Ausbesserungen ergänzt.
+> Bereits eingeplante alte Allrounder-Dateien (15–16 €) bitte durch diese ersetzen. Vertrieb unverändert.
+
 Bitte einplanen (nur Instagram, kein Boost):
 
 | Tag | Uhrzeit | Format | Dateien |
@@ -12,9 +16,9 @@ Bitte einplanen (nur Instagram, kein Boost):
 ## Caption Allrounder
 
 > Wir suchen Allrounder (m/w/d) in Gütersloh & Umgebung – als Aushilfe (Minijob), in Teilzeit oder Vollzeit.
-> Deine Aufgaben: Winterdienst, Treppenhäuser reinigen, Garten & Außenanlagen, Mülltonnen, kleine Reparaturen.
-> Ehrlich gesagt: Im Winter geht's bei Schnee früh morgens los, je nach Wetter auch am Wochenende.
-> 15–16 €/Std. je nach Erfahrung, Einarbeitung durch den Inhaber.
+> Deine Aufgaben: Winterdienst, Treppenhäuser reinigen, Garten & Außenanlagen, Mülltonnen, kleine Reparaturen und Ausbesserungen.
+> Gleitzeit, flexible Zeiten. Ehrlich gesagt: Im Winter Bereitschaft für den Winterdienst – bei Schnee früh morgens, je nach Wetter auch am Wochenende.
+> 15–20 €/Std. je nach Erfahrung, Einarbeitung durch den Inhaber.
 > Kein Anschreiben nötig – schreib uns kurz per WhatsApp: 05241 3389748
 > #Gütersloh #JobsGütersloh #KreisGütersloh #MinijobGütersloh #RhedaWiedenbrück #Verl #Hausmeister
 

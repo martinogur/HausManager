@@ -176,12 +176,12 @@ Damit ist der Ratgeber **„Räumpflicht Gütersloh“** (Paket oben vom 28.11.)
 | Keyword | Prio | Zielseite / Umsetzung | Hinweis |
 |---|---|---|---|
 | Hausmeister Job Gütersloh / Hausmeister Stelle Gütersloh | P1 | `karriere.html` (live), `<title>` und H1 prüfen | Wettbewerb um Bewerber: z. B. ANIMO Services sucht Hausmeister in Gütersloh (https://www.stepstone.de/cmp/de/animo-services-gmbh-5058801/jobs, Websuche 03.12.) |
-| Minijob Gütersloh / Minijob Winterdienst Gütersloh / Aushilfe Winterdienst Gütersloh | P1 | `karriere.html`, Abschnitt Minijob | Stundenlohn 15–16 €/h (Inhaber 02.12.). Nur nennen, was in den freigegebenen Stellen steht |
+| Minijob Gütersloh / Minijob Winterdienst Gütersloh / Aushilfe Winterdienst Gütersloh | P1 | `karriere.html`, Abschnitt Minijob | Stundenlohn 15–20 €/h (Inhaber 02.12.). Nur nennen, was in den freigegebenen Stellen steht |
 | Reinigungskraft Treppenhaus Gütersloh / Minijob Reinigung Gütersloh | P2 | `karriere.html` | |
 | Hausmeister Teilzeit Gütersloh / Hausmeisterhelfer Gütersloh | P2 | `karriere.html` | |
 | Nebenjob Verl / Minijob Rheda-Wiedenbrück | P3 | `karriere.html`, ein Satz „Einsatzorte“ | nur Orte aus dem Einsatzgebiet |
 
-**Technik Jobs:** Für jede **freigegebene** Stelle auf `karriere.html` ein `JobPosting`-Schema (title, description, datePosted, validThrough, employmentType, hiringOrganization, jobLocation Gütersloh, baseSalary 15–16 €/h). So erscheint die Stelle in der Google-Jobsuche. Nur für Stellen, die wirklich offen sind, und nach Ablauf entfernen (Google-Regel).
+**Technik Jobs:** Für jede **freigegebene** Stelle auf `karriere.html` ein `JobPosting`-Schema (title, description, datePosted, validThrough, employmentType, hiringOrganization, jobLocation Gütersloh, baseSalary 15–20 €/h). So erscheint die Stelle in der Google-Jobsuche. Nur für Stellen, die wirklich offen sind, und nach Ablauf entfernen (Google-Regel).
 Die kostenlose **Jobbörse der Bundesagentur für Arbeit** wird ebenfalls von Google-Jobs gelesen (Kanal laut `personal/kanaele.md`).
 **Google Ads:** Die Job-Keywords bleiben bei Kundenanzeigen **ausgeschlossen** (job, jobs, minijob, stelle … stehen schon auf der Liste im Online-Werbeplan). Jobsuchende sollen nicht über die Kundenanzeigen kommen.
 

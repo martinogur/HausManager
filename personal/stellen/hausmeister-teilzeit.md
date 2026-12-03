@@ -3,13 +3,17 @@
 > **Status: vom Inhaber freigegeben am 02.12.2026 („Stellen freigeben“).** Veröffentlichen auf Karriereseite (nach Webseiten-Freigabe), BA-Jobbörse, Indeed (kostenlos), Aushang, Instagram/Facebook. Freigabe Inhaber 02.12.2026
 
 > **Status:** Entwurf, wird erst nach Freigabe durch den Inhaber veröffentlicht.
-> **Gesucht:** 1 Person · **Ort:** Gütersloh & Umgebung (Kreis Gütersloh) · **Stand:** 02.12.2026 (Winterfassung)
+> **Gesucht:** 1 Person · **Ort:** Gütersloh & Umgebung (Kreis Gütersloh) · **Stand:** 03.12.2026 (Winterfassung)
 > Zu entscheiden sind alle Stellen mit `[OFFEN]`. Vor Veröffentlichung: Checkliste
 > `personal/entscheidungen-vor-veroeffentlichung.md` abarbeiten.
 >
 > **Änderungen 02.12.2026:** Winterdienst als erste Aufgabe mit eigenem Abschnitt „Arbeitszeiten“;
 > unbestätigte Leistungen (Arbeitskleidung, Werkzeug, bezahlte Einarbeitung, „kein Tag wie der andere“ bleibt als
 > Beschreibung) als `[OFFEN]` markiert; Übergangsbereich 2026 (bis 2.000 €) mit Quelle ergänzt.
+>
+> **Änderungen 03.12.2026 (Inhaber-Entscheidung):** Stundenlohn 15–20 € je nach Erfahrung (statt 15–16 €);
+> Arbeitszeiten Gleitzeit/flexibel; Bereitschaft nur im Winterdienst (werktags bis 7 Uhr geräumt, wetterabhängig
+> auch Wochenende/Feiertage).
 
 ---
 
@@ -33,11 +37,13 @@ Dafür suchen wir Verstärkung: eine Hausmeisterin oder einen Hausmeister in Tei
 - Ansprechpartner/in vor Ort für Bewohner und Hausverwaltungen bei kleinen Anliegen
 
 ### Arbeitszeiten – ehrlich gesagt
-- Ca. **[OFFEN: Stunden pro Woche, z. B. 20–25]**, überwiegend werktags zwischen [OFFEN] und [OFFEN] Uhr
-- **Im Winter beginnen die Einsätze früh morgens**, sobald Schnee oder Glätte angesagt sind – auch am Wochenende
-  und an Feiertagen, kurzfristig nach Wetterlage.
-  [OFFEN: Uhrzeit nennen (z. B. „ab ca. 5:00 Uhr“); Rufbereitschaft ja/nein; wie werden frühe Einsätze und
-  Wochenend-/Feiertagseinsätze vergütet bzw. mit Freizeit ausgeglichen?]
+- **Gleitzeit, flexibel:** Ihre Einsätze teilen Sie sich nach Absprache selbst ein, passend zum Einsatzplan.
+  Ca. **[OFFEN: Stunden pro Woche, z. B. 20–25]**
+- **Im Winter (November bis März) gibt es Bereitschaft für den Winterdienst – nur dann:** Wir haben unseren Kunden
+  zugesagt, dass die Wege werktags bis 7 Uhr geräumt und gestreut sind. Bei Schnee oder Glätte sind Sie deshalb
+  früh morgens unterwegs. Je nach Wetter kann das auch am Wochenende oder an Feiertagen sein.
+  [OFFEN: Wie werden Bereitschaft und Wochenend-/Feiertagseinsätze vergütet bzw. mit Freizeit ausgeglichen?
+  Wie werden Einsätze angekündigt?]
 - Im Sommer verschiebt sich der Schwerpunkt auf Garten und Außenanlagen.
 
 ### Was Sie mitbringen sollten
@@ -53,7 +59,8 @@ Dafür suchen wir Verstärkung: eine Hausmeisterin oder einen Hausmeister in Tei
 - Umgang mit dem Smartphone (Einsatzplanung mit Craftnote, Fotoprotokolle)
 
 ### Was wir bieten
-- **Stundenlohn: 15–16 € pro Stunde, je nach Erfahrung** (Inhaber 02.12.2026: individuell, Einstieg max. 15–16 €/h; liegt über Mindestlohn 2026/2027 und Branchenmindestlohn Gebäudereinigung 2026)
+- **Stundenlohn: 15–20 € pro Stunde, je nach Erfahrung** (Inhaber 03.12.2026; liegt über Mindestlohn 2026/2027 und erreicht mindestens den Branchenmindestlohn Gebäudereinigung 2026)
+- Gleitzeit: flexible Arbeitszeiten nach Absprache, Bereitschaft nur im Winterdienst
 - [OFFEN: befristet/unbefristet? Probezeit z. B. 6 Monate?]
 - [OFFEN: Urlaubstage – gesetzliches Minimum bei 5-Tage-Woche: 20 Tage]
 - Schutzausrüstung (z. B. Warnweste, Handschuhe, Gehörschutz für Gartengeräte) stellen wir
@@ -81,8 +88,9 @@ Hinweise zum Datenschutz für Bewerber: https://www.haus-meister-helden.de/daten
 ## Kurzfassung (Aushang, Facebook-Gruppen)
 
 > **Hausmeister/Hausmeisterin (m/w/d) in Teilzeit gesucht – Gütersloh**
-> Winterdienst, Kleinreparaturen, Objektkontrollen, Garten · ca. [OFFEN] Std./Woche · [OFFEN] €/Std.
-> Ehrlich gesagt: Im Winter geht es bei Schnee und Glätte früh morgens los, auch am Wochenende.
+> Winterdienst, Kleinreparaturen, Objektkontrollen, Garten · ca. [OFFEN] Std./Woche · 15–20 €/Std. je nach Erfahrung
+> Gleitzeit, flexible Zeiten. Ehrlich gesagt: Im Winter Bereitschaft für den Winterdienst – Wege werktags bis 7 Uhr frei,
+> je nach Wetter auch am Wochenende oder an Feiertagen.
 > Einfach anrufen oder per WhatsApp melden: 05241 3389748 · Hausmeister Helden, Martin Ogur
 
 ---
@@ -105,13 +113,14 @@ Hinweise zum Datenschutz für Bewerber: https://www.haus-meister-helden.de/daten
   (Deutsche Rentenversicherung: https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/260223-minijob-midijob-verdienstgrenzen-steigen.html ;
   TK: https://www.tk.de/firmenkunden/service/fachthemen/versicherung-fachthema/mindestlohn-2026-minijobs-und-uebergangsbereich-2203074).
   Untergrenze 2027 steigt mit der Minijob-Grenze – Lohnabrechnung über den Steuerberater.
-- Beispiel zur Einordnung (keine Empfehlung): 20 h/Woche × 4,33 × 14,60 € ≈ 1.264 €/Monat → Übergangsbereich.
+- Beispiel zur Einordnung (Lohnspanne Inhaber 03.12.2026: 15–20 €/h): 20 h/Woche × 4,33 × 15 € ≈ 1.299 €/Monat,
+  × 20 € ≈ 1.732 €/Monat → beides im Übergangsbereich (bis 2.000 €). Bei 25 h/Woche und 20 €/h ≈ 2.165 €/Monat → darüber.
 
-## AGG-Check (02.12.2026)
+## AGG-Check (02.12.2026, aktualisiert 03.12.2026)
 - [x] „Hausmeister/Hausmeisterin (m/w/d)“ – geschlechtsneutral
 - [x] Keine Altersgrenzen, kein „junges Team“, keine Mindest-Berufsjahre
 - [x] Kein Foto, keine Angaben zu Familienstand/Herkunft verlangt
 - [x] Deutschkenntnisse begründet (Absprachen, Protokolle)
 - [x] Führerschein nur mit sachlichem Grund (`[OFFEN]`)
 - [x] Ausbildung „willkommen, aber keine Bedingung“ – öffnet die Stelle auch für Quereinsteiger
-- [x] Frühe Winterdienst-Zeiten ehrlich genannt; keine unbestätigten Leistungen als Zusage
+- [x] Gleitzeit und Winterdienst-Bereitschaft (werktags bis 7 Uhr, wetterabhängig Wochenende/Feiertage) ehrlich genannt; keine unbestätigten Leistungen als Zusage

@@ -30,11 +30,11 @@ VARIANTEN = {
         "unter": "für unseren Hausmeisterservice in Gütersloh &amp; Umgebung",
         "modelle": "Aushilfe (Minijob) · Teilzeit · Vollzeit",
         "aufgaben": ["Winterdienst: räumen &amp; streuen", "Treppenhäuser reinigen", "Garten, Außenanlagen &amp; Mülltonnen",
-                     "Kleinreparaturen &amp; Kontrollen mit Fotoprotokoll"],
-        "lohn": "15–16&nbsp;€ / Std.",
-        "lohn_text": "je nach Erfahrung · Stunden nach Absprache<br>Einarbeitung durch den Inhaber · Schutzausrüstung stellen wir",
-        "ehrlich": ("<b>Ehrlich gesagt:</b> Im Winter geht es bei Schnee und Glätte früh morgens los – die Wege müssen\n"
-                    "  werktags bis 7 Uhr frei sein. Je nach Wetter auch am Wochenende oder an Feiertagen."),
+                     "Kleine Reparaturen &amp; Ausbesserungen"],
+        "lohn": "15–20&nbsp;€ / Std.",
+        "lohn_text": "je nach Erfahrung · Gleitzeit, flexibel<br>Stunden nach Absprache · Einarbeitung durch den&nbsp;Inhaber",
+        "ehrlich": ("<b>Ehrlich gesagt:</b> Nur im Winter Bereitschaft für den Winterdienst – die Wege müssen werktags\n"
+                    "  bis 7 Uhr frei sein, je nach Wetter auch am Wochenende oder an Feiertagen."),
         "streifen": "Job Allrounder (m/w/d)",
         "extra_css": "",
     },
