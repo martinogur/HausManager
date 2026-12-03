@@ -145,12 +145,15 @@ def wort_sauber(roh):
     return re.sub(r"[^\wäöüÄÖÜß'-]", "", roh).replace("-", " ").strip()
 
 
-def zeile_zu_silben(text):
-    """Teilt eine Liedzeile in Wörter und Silben."""
+def zeile_zu_silben(text, aussprache=None):
+    """Teilt eine Liedzeile in Wörter und Silben. aussprache: {Wort: Schreibweise nur für die Stimme}
+    (z. B. {"Betlehems": "Bettle-hems"}); der angezeigte Text bleibt unverändert."""
     woerter = [w for w in re.split(r"\s+", text.strip()) if w]
     alle, wortinfo, rest = [], [], []
     for wi, roh in enumerate(woerter):
         sauber = wort_sauber(roh)
+        if aussprache and sauber in aussprache:
+            sauber = wort_sauber(aussprache[sauber])
         silben, ohne = silben_eines_wortes(sauber) if sauber else ([], [])
         if not silben:
             if alle:
@@ -295,7 +298,7 @@ class Lied:
         return sek * self.tempo / 60.0
 
     def zeile_noten(self, text, art, slot, teil):
-        silben, wortinfo = zeile_zu_silben(text)
+        silben, wortinfo = zeile_zu_silben(text, self.cfg.get("aussprache"))
         n = len(silben)
         eigene = teil.get("melodie")
         if eigene and slot < len(eigene) and len(eigene[slot]) == n and all(

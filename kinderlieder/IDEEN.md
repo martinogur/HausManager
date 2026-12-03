@@ -29,7 +29,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Leise rieselt der Schnee** (Hopsi, Advent) – Text und Melodie Eduard Ebel (†1905), veröffentlicht 1895
 - [x] **Alle Jahre wieder** (Bella, Advent) – Text Wilhelm Hey (†1854), Melodie Friedrich Silcher (†1860)
 - [x] **Weißt du, wie viel Sternlein stehen** (Bella, Gute Nacht) – Text Wilhelm Hey (†1854), Melodie volkstümlich
-- [ ] **Ihr Kinderlein, kommet** (Hopsi, vor Weihnachten) – Text Christoph von Schmid (†1854), Melodie Johann Abraham Peter Schulz (†1800)
+- [x] **Ihr Kinderlein, kommet** (Bruno, vor Weihnachten) – Text Christoph von Schmid (†1854), Melodie Johann Abraham Peter Schulz (†1800)
 - [ ] **A, B, C, die Katze lief im Schnee** (Bella, Januar) – volkstümlich (Text meist Karl Simrock †1876 zugeschrieben, Melodie Volksweise aus Sachsen/Thüringen)
 - [ ] **Hänschen klein** (Hopsi) – Text Franz Wiedemann (†1882), Melodie volkstümlich
 - [ ] **Backe, backe Kuchen** (Bruno) – volkstümlich
@@ -132,7 +132,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wer brummt da?** (Bär, Biene, Flugzeug, Auto; Geräusch raten – Auto/Flugzeug zeichnen)
 - [x] **Was brauchen wir zum Backen?** (Mehl, Ei, Schüssel, Ofen)
 - [x] **Was ist warm, was ist kalt?** (Sonne, Schneemann, Ofen, Schneeflocke)
-- [ ] **Wie viele Äpfel?** (Zählen; Apfel zeichnen)
+- [x] **Wie viele Äpfel?** (Zählen; Apfel zeichnen)
 - [ ] **Was ist rund?** (Ball, Sonne, Kreis, Pizza)
 - [ ] **Rate mal! Fahrzeuge** (Feuerwehr, Bus, Zug, Traktor)
 - [ ] **Was ist blau?** (Fisch, Himmel, Meer, Handtuch; Farben)
@@ -188,3 +188,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-12-02 – Was brauchen wir zum Backen? Rate mal mit Bruno Bär (Schattenbild) – `shorts/22_was_brauchen_wir_zum_backen.json`
 - 2026-12-02 – Hopsi hüpft – Bewegungslied mit Hopsi Hase (Zusatzlauf 13 Uhr; „Brunos Bärentanz“ bleibt offen, weil Bruno heute schon sang) – `songs/26_hopsi_hase_huepft.json`
 - 2026-12-02 – Warm oder kalt? Rate mal mit Bella Biene (Zuordnungs-Rätsel) – `shorts/23_warm_oder_kalt.json`
+- 2026-12-03 – Ihr Kinderlein, kommet – Weihnachtslied mit Bruno Bär (Klassiker-Agent; Strophen 1–4) – `songs/27_bruno_baer_kinderlein_kommet.json`
+- 2026-12-03 – Wie viele Äpfel? Zählen bis 5 mit Hopsi Hase (Zählspiel) – `shorts/24_wie_viele_aepfel.json`

@@ -877,7 +877,7 @@ def bild_sprite(typ, groesse, farbe=None, t=0.0, silhouette=False):
     elif typ in ZEICHNER:
         # Inhalt auf eigene Ebene zeichnen und auf den Kreis beschneiden
         inhalt = Zeichner(groesse)
-        ZEICHNER[typ](inhalt, f if typ in ("blume", "fisch") or typ in FORMFARBE else None, t)
+        ZEICHNER[typ](inhalt, f if typ in ("blume", "fisch") or typ in FORMFARBE or typ in FARBIG else None, t)
         maske = Image.new("L", z.img.size, 0)
         ImageDraw.Draw(maske).ellipse([z.P(4.5, 4.5), z.P(95.5, 95.5)], fill=255)
         alpha = Image.composite(inhalt.img.getchannel("A"), Image.new("L", z.img.size, 0), maske)
@@ -1349,7 +1349,7 @@ def menge_sprite(objekt, anzahl, groesse, farbe=None, t=0.0):
     feld = int(S * min(0.5, 0.7 / max(reihen), 0.68 / len(reihen)))  # passt immer in den Kreis
     f = rgb(farbe) if farbe else None
     z = Zeichner(feld)
-    ZEICHNER[objekt](z, f if objekt in ("blume", "fisch") or objekt in FORMFARBE else None, t)
+    ZEICHNER[objekt](z, f if objekt in ("blume", "fisch") or objekt in FORMFARBE or objekt in FARBIG else None, t)
     ding = z.fertig()
     hoehe = len(reihen) * feld * 0.95
     y = (S - hoehe) / 2
@@ -1680,3 +1680,20 @@ def _flugzeug(z, f, t):
 for _n, _fz in (("auto", _auto), ("flugzeug", _flugzeug)):
     ZEICHNER[_n] = _fz
     ANIMIERT.add(_n)
+
+
+def _apfel(z, f, t):
+    """Glänzender Apfel mit Stiel und Blatt, der leicht wippt (Farbe wählbar: rot, grün, gelb)."""
+    farbe = (229, 57, 53, 255) if f is None else f
+    dy = math.sin(t * 3) * 1.5
+    z.ell(37, 56 + dy, 22, 24, farbe)
+    z.ell(63, 56 + dy, 22, 24, farbe)
+    z.ell(50, 57 + dy, 23, 24, farbe, outline=None)
+    z.linie([(50, 36 + dy), (52, 22 + dy)], (109, 76, 65, 255), 2.4)
+    z.ell(62, 25 + dy, 9, 4.5, (67, 160, 71, 255), winkel=-25)
+    z.ell(36, 44 + dy, 6, 9, (255, 255, 255, 150), outline=None, winkel=-20)
+
+
+ZEICHNER["apfel"] = _apfel
+ANIMIERT.add("apfel")
+FARBIG = {"apfel"}  # Bilder, deren Farbe frei gewählt werden kann (ohne Strophenfarbe wie bei FORMFARBE)
