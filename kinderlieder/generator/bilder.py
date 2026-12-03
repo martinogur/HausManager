@@ -1697,3 +1697,37 @@ def _apfel(z, f, t):
 ZEICHNER["apfel"] = _apfel
 ANIMIERT.add("apfel")
 FARBIG = {"apfel"}  # Bilder, deren Farbe frei gewählt werden kann (ohne Strophenfarbe wie bei FORMFARBE)
+
+
+def _regen(z, f, t):
+    """Regenwolke mit fallenden Tropfen und einer kleinen Pfütze."""
+    z.ell(50, 80, 30, 6, (144, 202, 249, 255))
+    for k in range(8):
+        x = 26 + (k * 7) % 50
+        y = 50 + ((t * 40 + k * 13) % 26)
+        z.ell(x, y, 2.2, 3.4, (66, 165, 245, 255), outline=(30, 136, 229, 255), breite=1)
+    for x, y, r in ((34, 34, 14), (52, 28, 17), (70, 35, 13), (50, 40, 20)):
+        z.ell(x, y, r, r * 0.8, (176, 190, 197, 255), outline=None)
+    z.ell(50, 40, 32, 10, (176, 190, 197, 255), outline=None)
+    z.ell(42, 26, 6, 3, (255, 255, 255, 120), outline=None)
+
+
+def _wind(z, f, t):
+    """Wind: geschwungene Luftlinien, ein Blatt und ein Drachen, die durch die Luft wirbeln."""
+    for k, y in enumerate((34, 50, 66)):
+        ph = t * 3 + k
+        pts = [(14 + i * 6, y + 4 * math.sin(i * 0.6 + ph)) for i in range(12)]
+        z.linie(pts, (144, 202, 249, 255), 2.6)
+        ex, ey = pts[-1]
+        z.linie([(ex, ey), (ex + 3, ey - 5), (ex - 2, ey - 8)], (144, 202, 249, 255), 2.6)
+    bx, by = 30 + (t * 20) % 40, 46 + math.sin(t * 4) * 8
+    z.ell(bx, by, 6, 3.5, (255, 143, 0, 255), winkel=t * 120 % 360)
+    dx, dy = 72 + math.sin(t * 2) * 4, 24 + math.cos(t * 2) * 3
+    z.poly([(dx, dy - 10), (dx + 8, dy), (dx, dy + 12), (dx - 8, dy)], (229, 57, 53, 255))
+    z.linie([(dx, dy - 10), (dx, dy + 12)], (255, 235, 59, 255), 1.4)
+    z.linie([(dx, dy + 12), (dx - 4, dy + 22), (dx + 2, dy + 30), (dx - 3, dy + 40)], (90, 90, 90, 255), 1.2)
+
+
+for _n, _fz in (("regen", _regen), ("wind", _wind)):
+    ZEICHNER[_n] = _fz
+    ANIMIERT.add(_n)

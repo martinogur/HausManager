@@ -338,7 +338,9 @@ class Szene:
             return self.statisch[key]
         typ = a["wert"]
         if typ in BI.ANIMIERT or typ == "sonne":
-            spr = BI.bild_sprite(typ, self.bildgroesse, a["farbe"], t)
+            # "sonne_wiegen": Sonne nur sanft wiegen statt ganz drehen (Gesicht bleibt aufrecht)
+            tb = math.sin(t * 1.5) * 0.6 if typ == "sonne" and self.cfg.get("sonne_wiegen") else t
+            spr = BI.bild_sprite(typ, self.bildgroesse, a["farbe"], tb)
         else:
             key = (typ, a["farbe"])
             if key not in self.statisch:

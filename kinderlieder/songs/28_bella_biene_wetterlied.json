@@ -1,0 +1,66 @@
+{
+  "titel": "Bellas Wetterlied – Wetter und Kleidung lernen mit Bella Biene",
+  "kurztitel": "Bellas Wetterlied",
+  "figur": {"typ": "biene", "name": "Bella"},
+  "melodie": "F",
+  "tempo": 106,
+  "tonart": "A",
+  "instrument": "glockenspiel",
+  "begleitung": "gitarre",
+  "akzent": "#0288d1",
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "fenster", "zeilen": [
+      "Wie ist das Wetter heute hier?",
+      {"text": "Schau mal raus, komm, schau mit mir!", "effekt": "plopp"},
+      "Sonne, Regen, Wind und Schnee,",
+      {"text": "für jedes Wetter: juchhe!", "effekt": "glitzer"}
+    ]},
+    "sonne": {"art": "strophe", "farbe": "#ff8f00", "wort": "SONNE", "zeilen": [
+      {"text": "Scheint die Sonne warm und hell,", "bild": "sonne", "effekt": "glitzer"},
+      {"text": "setz den Sonnenhut auf, schnell!", "bild": "sonne"},
+      {"text": "Spielen draußen, Ball und Sand,", "bild": "ball", "effekt": "boing"},
+      {"text": "Sonnencreme auf die Hand!", "bild": "haende"}
+    ]},
+    "regen": {"art": "strophe", "farbe": "#1e88e5", "wort": "REGEN", "zeilen": [
+      {"text": "Tropf, tropf, tropf, es regnet sehr,", "bild": "regen", "effekt": "platsch"},
+      {"text": "Gummistiefel müssen her!", "bild": "stiefel"},
+      {"text": "Regenjacke zieh ich an,", "bild": "jacke"},
+      {"text": "dass ich Pfützen springen kann!", "bild": "regen", "effekt": "platsch"}
+    ]},
+    "wind": {"art": "strophe", "farbe": "#43a047", "wort": "WIND", "zeilen": [
+      {"text": "Hui, der Wind, er bläst ganz doll,", "bild": "wind", "effekt": "wusch"},
+      {"text": "Blätter fliegen – wundervoll!", "bild": "blatt"},
+      {"text": "Jacke zu und Mütze auf,", "bild": "muetze"},
+      {"text": "mit dem Wind um die Wette lauf!", "bild": "wind", "effekt": "wusch"}
+    ]},
+    "schnee": {"art": "strophe", "farbe": "#5e35b1", "wort": "SCHNEE", "zeilen": [
+      {"text": "Weiße Flocken, kalt und klein,", "bild": "schneeflocke", "effekt": "glitzer"},
+      {"text": "Mütze, Schal und Handschuh fein!", "bild": "schal"},
+      {"text": "Schneemann bauen, eins, zwei, drei,", "zahlen": true, "zaehlobjekt": "schneeflocke"},
+      {"text": "Winterzeit, juchhe, juchhei!", "bild": "schneemann", "effekt": "tada"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Bella Biene! Schau mal aus dem Fenster. Wie ist das Wetter heute? Und was ziehen wir dann an?"},
+    "refrain",
+    {"sprich": "Die Sonne scheint! Was brauchen wir? Einen Sonnenhut!"},
+    "sonne",
+    "refrain",
+    {"sprich": "Oh, jetzt regnet es! Was ziehen wir an?"},
+    "regen",
+    "refrain",
+    {"sprich": "Hui, jetzt ist es windig! Halt dich gut fest!"},
+    "wind",
+    "refrain",
+    {"sprich": "Und jetzt schneit es! Was brauchen wir im Schnee?"},
+    "schnee",
+    "refrain"
+  ],
+  "tschuess": "Sonne, Regen, Wind und Schnee. Für jedes Wetter gibt es die richtigen Sachen! Summ, summ, tschüss!",
+  "vorschau_bilder": ["regen", "wind", "schneeflocke"],
+  "beschreibung": "Wie ist das Wetter heute? Bella Biene schaut aus dem Fenster: Sonne, Regen, Wind oder Schnee – und für jedes Wetter gibt es die richtigen Sachen zum Anziehen! Ein fröhliches Lernlied über Wetter und Kleidung für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Wetterlied Kinder", "Wetter lernen Kinder", "Kinderlied Wetter", "Jahreszeiten Kinder", "Lernlied Kleinkinder"],
+  "tags": ["Kinderlied", "Wetter", "Lernlied", "Kleidung", "Biene"]
+}

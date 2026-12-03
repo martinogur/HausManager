@@ -64,7 +64,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [ ] **Bruno hält Winterschlaf**: warum Bären im Winter schlafen, Höhle, Schnee draußen, im Frühling aufwachen (Januar)
 - [ ] **Hallo, neues Jahr!** (alle drei, um den 30. Dezember): Uhr, zählen von 5 bis 1, Wünsche fürs neue Jahr (ohne Feuerwerk)
 - [x] **Bella räumt auf**: Aufräumlied, Spielzeug in die Kiste, Bücher ins Regal, Teddy aufs Bett
-- [ ] **Brunos Wetterlied**: Sonne, Regen, Wind, Schnee, Gewitter, und was man dann anzieht
+- [x] **Brunos Wetterlied** (als „Bellas Wetterlied“, ohne Gewitter, weil Bruno heute schon singt): Sonne, Regen, Wind, Schnee, Gewitter, und was man dann anzieht
 - [ ] **Hopsis Gefühle**: fröhlich, traurig, wütend, müde, erschrocken, und was dann hilft
 - [ ] **Das Ampel-Lied mit Bella**: Rot = stehen, Gelb = warten, Grün = gehen (Verkehrssicherheit)
 - [ ] **Bitte und Danke**: Höflichkeitslied mit allen drei Freunden
@@ -133,7 +133,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was brauchen wir zum Backen?** (Mehl, Ei, Schüssel, Ofen)
 - [x] **Was ist warm, was ist kalt?** (Sonne, Schneemann, Ofen, Schneeflocke)
 - [x] **Wie viele Äpfel?** (Zählen; Apfel zeichnen)
-- [ ] **Was ist rund?** (Ball, Sonne, Kreis, Pizza)
+- [x] **Was ist rund?** (Ball, Sonne, Pizza, Keks)
 - [ ] **Rate mal! Fahrzeuge** (Feuerwehr, Bus, Zug, Traktor)
 - [ ] **Was ist blau?** (Fisch, Himmel, Meer, Handtuch; Farben)
 - [ ] **Wer schläft da?** (Figuren als Schattenbild im Bett)
@@ -190,3 +190,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-12-02 – Warm oder kalt? Rate mal mit Bella Biene (Zuordnungs-Rätsel) – `shorts/23_warm_oder_kalt.json`
 - 2026-12-03 – Ihr Kinderlein, kommet – Weihnachtslied mit Bruno Bär (Klassiker-Agent; Strophen 1–4) – `songs/27_bruno_baer_kinderlein_kommet.json`
 - 2026-12-03 – Wie viele Äpfel? Zählen bis 5 mit Hopsi Hase (Zählspiel) – `shorts/24_wie_viele_aepfel.json`
+- 2026-12-03 – Bellas Wetterlied – Wetter und Kleidung mit Bella Biene (Lernlied-Agent) – `songs/28_bella_biene_wetterlied.json`
+- 2026-12-03 – Was ist rund? Formen raten mit Bruno Bär (Schattenbild) – `shorts/25_was_ist_rund.json`

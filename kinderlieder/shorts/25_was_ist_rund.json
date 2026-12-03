@@ -1,0 +1,22 @@
+{
+  "titel": "Was ist rund? Formen raten mit Bruno Bär 🐻 Ratespiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "WAS IST RUND?",
+  "akzent": "#fb8c00",
+  "palette": 3,
+  "tempo": 116,
+  "tonart": "E",
+  "instrument": "marimba",
+  "start": "Rund, rund, rund! Was ist alles rund? Rate mal!",
+  "fragen": ["Und was ist auch rund?", "Was ist das? Auch rund!", "Und das letzte runde Ding?"],
+  "dinge": [
+    {"bild": "ball", "wort": "BALL", "antwort": "Ein Ball! Rund und rollt! Boing, boing!", "farbe": "#1e88e5"},
+    {"bild": "sonne", "wort": "SONNE", "antwort": "Die Sonne! Rund und hell!", "farbe": "#ffb300"},
+    {"bild": "pizza", "wort": "PIZZA", "antwort": "Eine Pizza! Rund und lecker!", "farbe": "#e53935"},
+    {"bild": "keks_kreis", "wort": "KEKS", "antwort": "Ein runder Keks! Knusper, knusper!", "farbe": "#bf6d2a"}
+  ],
+  "ende": "Was ist bei dir zu Hause rund?",
+  "beschreibung": "Ball, Sonne, Pizza oder Keks – alles ist rund! Rate mit Bruno Bär, was sich im Schatten versteckt. Ein Formen-Ratespiel für Kinder ab 2 Jahren. 3, 2, 1 – und los!",
+  "suchbegriffe": ["Formen lernen Kinder", "rund Kinder", "Rate mal Kinder", "Formen Ratespiel"],
+  "tags": ["Ratespiel für Kinder", "Formen", "Kreis", "Kinder Quiz", "Liederwiese"]
+}
