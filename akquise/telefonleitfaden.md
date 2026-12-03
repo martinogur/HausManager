@@ -1,4 +1,4 @@
-# Telefonleitfaden – Hausmeister Helden (Version 2, 30.11.2026)
+# Telefonleitfaden – Hausmeister Helden (Version 3, 03.12.2026)
 
 > Für Martin Ogur. B2B-Anrufe sind bei mutmaßlichem Interesse erlaubt (§ 7 Abs. 2 Nr. 1 UWG).
 > Der Leitfaden ist ein Gerüst und kein Skript zum Ablesen. Natürlich sprechen und vor allem zuhören.
@@ -113,6 +113,37 @@ Ein „Ja“ gilt für diesen Zusammenhang, nicht für Newsletter oder regelmä�
 - Ergebnis in `akquise/anrufliste.md` eintragen: erreicht / nicht erreicht / Termin / Rückruf / kein Interesse / E-Mail-Einwilligung
 - Nicht erreicht: höchstens 3 Versuche an verschiedenen Tagen und zu verschiedenen Uhrzeiten, danach Brief bzw. Postkarte
 - Den Status in `leads/leads.csv` ändert der Inhaber (z. B. `angeschrieben`, `termin`, `kein_bedarf`)
+
+---
+
+## Nachfass zur Briefaktion (neu in Version 3, 03.12.2026)
+
+Für die 79 Empfänger des Serienbriefs vom 25.11.2026. Liste und Reihenfolge stehen in `akquise/nachfass-briefaktion-2511.md`.
+**Ziel:** ein Termin für die **kostenlose Probereinigung** oder eine **kostenlose Besichtigung**. Spielregeln: 1 Treppenhaus je Auftraggeber, Anfrage bis 31.01.2027, Objekt im Umkreis von ca. 25 km. Keine weiteren Rabatte oder Zusagen.
+
+**Einstieg (höchstens 15 Sekunden):**
+> „Guten Tag, Martin Ogur, Inhaber von Hausmeister Helden aus Gütersloh. Sie haben Ende November einen Brief von uns bekommen, mit dem Angebot, ein Treppenhaus kostenlos zur Probe zu reinigen. Ich rufe kurz an, weil ich fragen wollte, ob es bei Ihnen ein Objekt gibt, bei dem sich das lohnt.“
+
+Danach eine Frage stellen und zuhören: „Wie ist die Treppenhausreinigung bei Ihnen heute geregelt?“ Wenn es passt, geht es mit den Bedarfsfragen aus Abschnitt 2 weiter.
+
+**Einwand 1: „Den Brief habe ich nicht gesehen.“ / „Welcher Brief?“**
+> „Kein Problem, in einem Satz: Zum Kennenlernen reinigen wir ein Treppenhaus in einem Ihrer Objekte kostenlos, ohne Verpflichtung. So sehen Sie unsere Arbeit, bevor Sie über einen Auftrag nachdenken. Haben Sie ein Haus im Kreis Gütersloh oder im Bielefelder Süden?“
+
+**Einwand 2: „Wir haben schon jemanden und sind zufrieden.“**
+> „Das freut mich, dann ist das Wichtigste geregelt. Die Probereinigung kostet Sie nichts und verpflichtet zu nichts. Sie haben danach einen Vergleich und einen zweiten Partner, falls es mal hakt, zum Beispiel beim Winterdienst. Darf ich mir ein Objekt kostenlos ansehen?“
+Wenn das Nein bleibt: freundlich verabschieden und fragen, ob ein Anruf im Frühjahr passt.
+
+**Einwand 3: „Wo ist der Haken?“ / „Was kostet es danach?“**
+> „Es gibt keinen Haken. Nach der Probereinigung entscheiden Sie in Ruhe. Wenn Sie möchten, bekommen Sie ein unverbindliches Angebot. Wir rechnen nach Aufwand, nicht pauschal pro Wohnung. Die Richtpreise stehen offen auf unserer Webseite, mit Preisrechner. Den genauen Preis für Ihr Haus nenne ich Ihnen, sobald ich es gesehen habe.“
+
+**Abschluss (Alternativfrage):**
+> „Wollen wir die Probereinigung gleich festmachen? Passt Ihnen [Termin 1] oder lieber [Termin 2]? Dafür brauche ich nur die Adresse, wie viele Etagen es sind und wie ich ins Haus komme.“
+Ist keine Probereinigung möglich, die kostenlose Besichtigung anbieten. Termine erst zusagen, wenn sie in Martins Kalender passen. Bei Objekten am Rand des Gebiets die Termine bündeln.
+
+**Wichtig:**
+- Jeder Auftraggeber bekommt nur eine Probereinigung. Bei Firmengruppen wie Geno/immoEINS (L003 und immoTEC CASA) gilt das für die ganze Gruppe.
+- Zum Schluss immer nach der E-Mail-Einwilligung fragen (Abschnitt 5). Ohne klares „Ja“ geht keine E-Mail raus.
+- Ergebnis sofort in `akquise/nachfass-briefaktion-2511.md` eintragen.
 
 ---
 

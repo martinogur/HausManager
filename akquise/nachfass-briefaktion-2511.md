@@ -1,0 +1,125 @@
+# Nachfass zur Briefaktion vom 25.11.2026 – Anrufliste (Stand 03.12.2026)
+
+> Briefe am 25.11.2026 über den Druckdienst beauftragt, also **Tag 7 ab ca. 02.12.2026**. Alle Zeilen sind jetzt fällig.
+> **Aufhänger für alle Anrufe:** das Kennenlern-Angebot aus dem Brief, also **1 kostenlose Probereinigung (1 Treppenhaus) je Auftraggeber, Anfrage bis 31.01.2027**, im Umkreis von ca. 25 km.
+> Leitfaden: `akquise/telefonleitfaden.md`, Abschnitt „Nachfass zur Briefaktion“. Ziel jedes Gesprächs: **Termin für die Probereinigung oder eine kostenlose Besichtigung.**
+> Quelle der Liste: `akquise/briefaktion-2511.csv` (79 Empfänger). **Nicht aufgenommen:** S2 Immobilien- und Projektentwicklung GmbH (Verl), T. Knoop Immobilienverwaltungs GmbH (Bielefeld, L019) und Dari Immobilien (L010). Diese drei Firmen nicht anrufen.
+> Bei L005 (Golücke) und L009 (Santak) **nie** Bewertungen oder frühere Probleme mit anderen Dienstleistern ansprechen.
+> **Ergebnis** bitte so eintragen: Datum, erreicht/nicht erreicht, dann Termin (Probereinigung/Besichtigung), Rückruf am …, kein Interesse oder Vertrag bis …. Eine E-Mail-Einwilligung nur bei klarem „Ja“ notieren (Datum, Uhrzeit, Funktion, Adresse, Zweck). Ohne Einwilligung geht **keine E-Mail** raus.
+> Pro Firma höchstens 3 Versuche an verschiedenen Tagen und zu verschiedenen Uhrzeiten (am besten 9–11:30 Uhr). Den Status in `leads/leads.csv` ändert der Inhaber.
+
+## Block 1 – A-Leads (zuerst)
+
+| # | ID | Firma | Ort | Telefon | Aufhänger | Ergebnis |
+|---|---|---|---|---|---|---|
+| 1 | L009 | Hausverwaltung Santak | Rheda-Wiedenbrück | 05242 404641 | Ihre Objekte in Rheda-Wiedenbrück, Gütersloh und Rietberg liegen in unserem Gebiet. Zum Kennenlernen reinigen wir eins Ihrer Treppenhäuser kostenlos zur Probe. | |
+| 2 | L001 | Gemeinnütziger Bauverein Gütersloh eG | Gütersloh | 05241 9037-0 | Bei über 1.600 Wohnungen: Testen Sie uns mit einer kostenlosen Probereinigung in einer Anlage Ihrer Wahl, als Ergänzung zu Ihrem Team. | |
+| 3 | L002 | SKW Hausverwaltung GmbH | Gütersloh | 05241 5046250 | Für Ihre Objekte im Kreis Gütersloh: Lernen Sie uns mit einer kostenlosen Probereinigung kennen, bevor wir über eine Rahmenvereinbarung sprechen. | |
+| 4 | L003 | GENO Hausverwaltung GmbH (immoEINS) | Gütersloh | 05241 23488-0 | Probereinigung in einer Ihrer WEG-Anlagen, damit Beirat und Eigentümer sehen, wie wir arbeiten. **Hinweis:** immoTEC CASA (Bielefeld, Zeile 32) leitet ebenfalls auf immoEINS weiter, also möglicherweise zwei Briefe an dieselbe Gruppe. Nur eine Probereinigung zusagen. | |
+| 5 | L006 | HVG Hausverwaltungsgesellschaft Oesterhelweg mbH | Gütersloh | 05241 5352-0 | Für WEG-, Miet- und Gewerbeobjekte aus einer Hand: Zum Start reinigen wir ein Treppenhaus kostenlos zur Probe. | |
+| 6 | L004 | LH Miet- und Hausverwaltungs GmbH | Gütersloh | 05241 13060 | Wir sitzen beide in Gütersloh. Bei einer kostenlosen Probereinigung sehen Sie, wie wir arbeiten. | |
+| 7 | L005 | Hausverwaltung Golücke GmbH | Gütersloh | 05241 2101818 | Ihre Objekte in Gütersloh, Harsewinkel, Steinhagen und Rheda liegen in unserem Gebiet. Wählen Sie ein Treppenhaus für die kostenlose Probereinigung. | |
+| 8 | L008 | HVW Lüke Hausverwaltung | Verl | 05246 7017817 | Sie arbeiten mit externen Dienstleistern für Reinigung und Grün. Testen Sie uns mit einer kostenlosen Probereinigung in Verl. | |
+| 9 | L007 | Hausverwaltung S. Stephan GbR | Rheda-Wiedenbrück | 05242 982655 | Zum Kennenlernen reinigen wir ein Treppenhaus kostenlos zur Probe. Danach entscheiden Sie in Ruhe. | |
+| 10 | L027 | M. Böcker Hausverwaltungen GmbH | Herzebrock-Clarholz | 05245 92462-0 | Sie holen für Ihre Objekte selbst Angebote ein. Mit einer kostenlosen Probereinigung sehen Sie unsere Arbeit, bevor Sie vergleichen. | |
+| 11 | L053 | Haus und Hof Haselhorst Immoservice | Bielefeld | 0521 5237283 | Rund 150 Objekte: Haben Sie Häuser im Bielefelder Süden oder im Kreis Gütersloh? Dort reinigen wir ein Treppenhaus kostenlos zur Probe. | |
+
+## Block 2 – größere Verwaltungen und übrige Leads
+
+| # | ID | Firma | Ort | Telefon | Aufhänger | Ergebnis |
+|---|---|---|---|---|---|---|
+| 12 | L020 | BGW Bielefelder Gemeinnützige Wohnungsgesellschaft mbH | Bielefeld | 0521 8809-01 | Sie haben eigene Hausmeister. Wir springen in Brackwede und Sennestadt ein, wenn es eng wird, und zeigen das gern mit einer kostenlosen Probereinigung. | |
+| 13 | L014 | Haus & Grund GmbH Bielefeld | Bielefeld | 0521 96430-0 | Für Ihre WEG-Anlagen in Brackwede, Senne und Sennestadt: eine kostenlose Probereinigung zum Kennenlernen. | |
+| 14 | L021 | Sennestadt GmbH | Bielefeld-Sennestadt | 05205 879300 | Wir möchten uns früh als Hausmeister aus der Region vorstellen. Gibt es schon ein Objekt, an dem wir eine kostenlose Probereinigung zeigen können? | |
+| 15 | L018 | E+S Immobilien GmbH | Harsewinkel | 05247 9256-250 | Sie haben einen eigenen Hausmeisterservice. Wir bieten Vertretung bei Spitzen an (nur nach Okay des Inhabers zur Kooperation). | |
+| 16 | L016 | LMK Immobilien GmbH | Gütersloh | 05241 3010450 | Für Ihre neu gekauften Mehrfamilienhäuser: Probereinigung kostenlos, danach Treppenhaus, Tonnen und Winterdienst aus einer Hand. | |
+| 17 | L039 | Outoffice Immobilien-Verwaltungs GmbH | Steinhagen | 05204 889955 | Für Ihre Objekte zwischen Steinhagen und Gütersloh: Lernen Sie uns mit einer kostenlosen Probereinigung kennen. | |
+| 18 | L015 | Kai Wackermann Immobilien und Hausverwaltung | Rheda-Wiedenbrück | 05242 9859769 | Sie koordinieren und kontrollieren die Pflege, wir führen sie aus. Prüfen Sie uns bei einer kostenlosen Probereinigung. | |
+| 19 | L013 | BUSKE Hausverwaltung | Herzebrock-Clarholz | 05245 180123 | Persönlich und mit kurzen Wegen, so arbeiten wir auch. Zum Kennenlernen gibt es eine kostenlose Probereinigung. | |
+| 20 | L012 | Rasspe Verwaltungs UG | Steinhagen | 05204 9925024 | Ihre Objekte in Steinhagen ließen sich auf eine feste Tour legen. Starten wir mit einer kostenlosen Probereinigung? | |
+| 21 | L032 | Manss Hausverwaltung | Gütersloh | 05241 24870 | Aus der Nachbarschaft in Gütersloh: eine kostenlose Probereinigung für eins Ihrer Mietshäuser. | |
+| 22 | L011 | Müller Immobilien Verwaltung & Vermietung | Gütersloh | 0170 5521638 (Impressum), Festnetz 05241 35507 (Verzeichnis) | Für Ihre Häuser in Gütersloh: kostenlose Probereinigung, danach fester Ansprechpartner für alles rund ums Haus. | |
+| 23 | L055 | Jäkel Immobilien e.K. | Bielefeld-Senne | 0521 93846974 | Für Ihre WEGs in Gütersloh, Steinhagen und Bielefeld-Süd: eine Probereinigung, damit Sie den Dienstleister vor Ort kennen. | |
+| 24 | L017 | HVG Verwaltungsgesellschaft mbH & Co. KG | Rheda-Wiedenbrück | 05242 57248 | Zuerst klären, ob Sie Objekte mit Hausmeisterbedarf verwalten. Falls ja, bieten wir eine kostenlose Probereinigung an. | |
+| 25 | L031 | Borsig Hausverwaltung | Rheda-Wiedenbrück | 05242 1821263 | Sie bauen Ihren Dienstleisterstamm gerade auf. Eine kostenlose Probereinigung ist ein guter Anfang. | |
+
+## Block 3 – neue Empfänger, Telefonnummer am 03.12. aus dem Impressum ergänzt
+
+| # | ID | Firma | Ort | Telefon | Aufhänger | Ergebnis |
+|---|---|---|---|---|---|---|
+| 26 | – | Hausverwaltung Claudia Krüger | Versmold | 05423 474547 | Unser Brief: kostenlose Probereinigung eines Treppenhauses bis 31.01.2027. Haben Sie Objekte Richtung Gütersloh, Halle oder Steinhagen? (Randlage, Termine bündeln) | |
+| 27 | – | Heinisch Immobilien & Verwaltung | Bielefeld (33659, Süden) | 0521 44815301 | Sie sitzen im Bielefelder Süden, also in unserem Gebiet. Zum Kennenlernen bieten wir eine kostenlose Probereinigung an. | |
+| 28 | – | VERWA Hausverwaltungen GmbH & Co. KG | Bielefeld | 0521 39911080 | Haben Sie Objekte im Bielefelder Süden oder im Kreis Gütersloh? Dort reinigen wir ein Treppenhaus kostenlos zur Probe. | |
+| 29 | – | BHV-Hausverwaltung (BHV Hausverwaltung Marietta Rose GmbH) | Bielefeld | 0521 911814 | wie Zeile 28 | |
+| 30 | – | Dirk Wittler Hausverwaltungen | Bielefeld | 0521 2018970 | wie Zeile 28 | |
+| 31 | – | Jennifer Raulf Immobilien + Hausverwaltungen GmbH & Co. KG | Bad Rothenfelde | 05424 2070690 | Unser Brief: kostenlose Probereinigung. Randort, also nur zusagen, wenn das Objekt im Umkreis liegt oder sich mehrere Termine bündeln lassen. | |
+| 32 | – | immoTEC CASA (jetzt immoEINS, Geno immobilien GmbH) | Bielefeld | 0521 120095-0 | **Erst nach dem Anruf bei L003 (Zeile 4)** und nur, wenn dort niemand für Bielefeld zuständig ist. Gleiche Gruppe, also nur 1 Probereinigung. | |
+
+## Block 4 – neue Empfänger ohne Telefonnummer (vor dem Anruf im Impressum nachschlagen)
+
+Aufhänger für alle Zeilen: *„Sie haben Ende November unseren Brief bekommen. Zum Kennenlernen reinigen wir ein Treppenhaus kostenlos zur Probe, Anfrage bis 31.01.2027. Haben Sie Objekte im Kreis Gütersloh oder im Bielefelder Süden?“*
+Reihenfolge: zuerst Kreis Gütersloh, dann größere Bielefelder Verwalter, dann die übrigen. Gefundene Nummern bitte in `akquise/briefaktion-2511.csv` eintragen, mit URL und Abrufdatum in `quelle_telefon`.
+
+| # | Firma | Ort | Telefon | Hinweis | Ergebnis |
+|---|---|---|---|---|---|
+| 33 | Dr. Aßmann Vermögens- und Verwaltungs-GmbH | Gütersloh | [OFFEN] | | |
+| 34 | G & W Immobilien GmbH | Gütersloh | [OFFEN] | | |
+| 35 | Hausverwaltung Dieter Muschalla | Gütersloh | [OFFEN] | keine Webseite gefunden | |
+| 36 | OVD Objektverwaltungs-GmbH & Co. KG | Gütersloh | [OFFEN] | | |
+| 37 | LEG Management GmbH, Kundencenter Gütersloh | Gütersloh | [OFFEN] | Prüfen, ob es dieselbe Firma ist wie E005 (LEG, Dienstleister nur über Youtilly). Falls ja, nicht anrufen. | |
+| 38 | A.S. Immobilien Service GmbH | Rheda-Wiedenbrück | [OFFEN] | | |
+| 39 | Manfred Oekenpöhler Immobilien e.K. | Schloß Holte-Stukenbrock | [OFFEN] | Webseite derzeit ohne Impressum | |
+| 40 | KESPA Immobilien GmbH | Schloß Holte-Stukenbrock | [OFFEN] | Webseite blockt automatischen Abruf, bitte im Browser öffnen | |
+| 41 | Berens & Knoche Hausverwaltung | Schloß Holte-Stukenbrock | [OFFEN] | | |
+| 42 | Hausverwaltung Renate Krause | Steinhagen | [OFFEN] | | |
+| 43 | Bau + Grund Nagel GmbH & Co. | Versmold | [OFFEN] | Impressum der Webseite enthält nur Platzhaltertext | |
+| 44 | Hausverwaltung Dr. Didier | Werther (Westf.) | [OFFEN] | | |
+| 45 | GOLDBECK Property Services GmbH | Bielefeld | [OFFEN] | groß, Zuständigkeit für Wohnobjekte erfragen | |
+| 46 | Deutsche Immobilien Management GmbH | Bielefeld | [OFFEN] | | |
+| 47 | Rudolf H. Eckmann Grundbesitzverwaltung GmbH & Co. KG | Bielefeld | [OFFEN] | | |
+| 48 | DBG Verwaltungsgesellschaft mbH | Bielefeld | [OFFEN] | | |
+| 49 | Domgasse Grundstücksverwaltungs-GmbH | Bielefeld | [OFFEN] | | |
+| 50 | Michael Kuhlmann Immobilienverwaltung | Bielefeld | [OFFEN] | Prüfen, ob es dieselbe Firma ist wie L030 (Kuhlmann, Halle) | |
+| 51 | Koring Hausverwaltung GmbH | Bielefeld | [OFFEN] | | |
+| 52 | Hausverwaltung Sielmann GmbH | Bielefeld | [OFFEN] | | |
+| 53 | Egon Krüger KG Immobilien | Bielefeld | [OFFEN] | | |
+| 54 | Waldstadt Hausverwaltung e.K. | Bielefeld | [OFFEN] | | |
+| 55 | Hausverwaltung Moster | Bielefeld | [OFFEN] | | |
+| 56 | Krebs Immobilien | Bielefeld | [OFFEN] | | |
+| 57 | M & N Hausverwaltung | Bielefeld | [OFFEN] | | |
+| 58 | Sabine Mitri Hausverwaltungen | Bielefeld | [OFFEN] | | |
+| 59 | Immobilien Tewes GmbH | Bielefeld | [OFFEN] | | |
+| 60 | Telememo Immobilien Verwaltung GmbH | Bielefeld | [OFFEN] | | |
+| 61 | Der Haus Profi | Bielefeld | [OFFEN] | | |
+| 62 | Hausverwaltung Friedhelm Menke | Bielefeld | [OFFEN] | | |
+| 63 | Schröder Immobilien GmbH | Bielefeld | [OFFEN] | | |
+| 64 | HVW Winkler | Bielefeld | [OFFEN] | | |
+| 65 | Hausverwaltung Gilbert Linn | Bielefeld | [OFFEN] | | |
+| 66 | Anja Euskirchen Hausverwaltung | Bielefeld | [OFFEN] | | |
+| 67 | Hausverwaltung Sabine Fenger | Bielefeld | [OFFEN] | | |
+| 68 | 2H Immobilien GmbH | Bielefeld | [OFFEN] | | |
+| 69 | Bein Immobilien IVD | Bielefeld | [OFFEN] | | |
+| 70 | Hausverwaltung D. & M. Wesemann | Bielefeld | [OFFEN] | | |
+| 71 | Wend Immobilienverwaltung | Bielefeld | [OFFEN] | | |
+| 72 | Strauch Hausverwaltung OHG | Bielefeld | [OFFEN] | | |
+| 73 | Hausverwaltung Waltraud Loose | Bielefeld | [OFFEN] | | |
+| 74 | Hausverwaltung Dirk Linnert | Bielefeld | [OFFEN] | | |
+| 75 | Petra Müller Hausverwaltung | Bielefeld | [OFFEN] | | |
+| 76 | Kaldek Haus- und Immobilienverwaltung | Bielefeld | [OFFEN] | | |
+| 77 | ELLBA Immobilienverwaltung GmbH | Bielefeld | [OFFEN] | | |
+| 78 | Winter Haus & Verwaltung | Bad Rothenfelde | [OFFEN] | Randort | |
+| 79 | Hausverwaltung Hollenberg | Bad Rothenfelde | [OFFEN] | Randort | |
+
+Kontrolle: Die Blöcke 1–4 enthalten 32 + 47 = 79 Zeilen, das entspricht allen Empfängern aus `briefaktion-2511.csv`.
+
+---
+
+## Nachhalte-Liste – offene Vorgänge (aus `berichte/2026-12-02-mac-stand.md`)
+
+| Vorgang | Stand | Nächster Schritt | Bis wann | Ergebnis |
+|---|---|---|---|---|
+| **TMG Immobilien** – Angebot | Angebot am 24.11. per E-Mail verschickt (mit Einwilligung), kostenlose Besichtigung angeboten, keine Rückmeldung | Martin Ogur meldet sich auf dem bekannten Kanal (Telefon/WhatsApp) und bietet zwei konkrete Besichtigungstermine an. Die Einwilligung (Datum, Kanal, Zweck, ohne Personendaten) in `leads/email-erlaubt.md` nachtragen, dort steht sie noch nicht. | Fr 04.12. | |
+| **S. Vermietungen, Spenge (E014)** – Angebot | Angebot verschickt, Besichtigung offen | Im bestehenden Kleinanzeigen-Verlauf nachfragen, ob das Angebot passt, und zwei Besichtigungstermine vorschlagen. Spenge ist ein Randort, also den Termin mit anderen Terminen im Bielefelder Raum bündeln. | Fr 04.12. | |
+| **Stadt Bielefeld, Umweltbetrieb (E010)** – Anbieterliste Winterdienst | Bitte um Aufnahme am 24.11. per E-Mail, Antwort offen | Ab Mo 07.12. anrufen (Zentrale 0521 51-0, nach Winterdienst/Anbieterliste fragen): Ist die Anfrage angekommen, fehlen Angaben, wann wird die Liste aktualisiert? Danach die Liste auf bielefeld.de prüfen. | Mo 07.12. | |
+| **Fedder und Zünkler (E001)** – Partnernetz | Partneranfrage am 24.11. per E-Mail, Antwort offen | Anruf 02554 91954-11: Eingang bestätigen lassen, nach den nächsten Schritten und den nötigen Unterlagen fragen. Betriebshaftpflicht und Gewerbeanmeldung nur zusagen, wenn sie vorliegen (im Profil noch [OFFEN]). | Di 08.12. | |
+| **Seibel365 (E009)** – Partnernetz | Partneranfrage am 24.11. per E-Mail, Antwort offen | Anruf 0176 16051988 (geschäftliche Nummer laut Partnerseite): Konditionen klären (Provision?) und welche Aufträge im Raum Bielefeld-Süd/Gütersloh anfallen. Nur Kleinreparaturen anbieten, Entrümpelung ist im Profil noch [OFFEN]. | Di 08.12. | |
