@@ -1731,3 +1731,61 @@ def _wind(z, f, t):
 for _n, _fz in (("regen", _regen), ("wind", _wind)):
     ZEICHNER[_n] = _fz
     ANIMIERT.add(_n)
+
+
+def _honig(z, f, t):
+    """Honigtopf mit tropfendem Honig und einer kleinen Biene."""
+    z.ell(50, 86, 26, 5, (0, 0, 0, 40), outline=None)
+    z.ell(50, 60, 28, 26, (255, 179, 0, 255))
+    z.rrect(26, 30, 74, 40, 4, (230, 150, 0, 255))
+    z.rrect(30, 56, 70, 72, 3, (255, 248, 225, 255))
+    z.linie([(36, 62), (64, 62)], (230, 150, 0, 255), 1.4)
+    z.linie([(40, 67), (60, 67)], (230, 150, 0, 255), 1.4)
+    tropfen = (t * 0.8) % 1
+    z.ell(36, 41 + tropfen * 10, 3, 4 + tropfen * 3, (255, 193, 7, 255), outline=None)
+    z.ell(36, 42, 4, 3, (255, 193, 7, 255), outline=None)
+    bx, by = 76 + math.sin(t * 3) * 6, 24 + math.cos(t * 3) * 4
+    z.ell(bx - 3, by - 5, 4, 3, (220, 240, 255, 230), outline=(150, 180, 210, 255), breite=1)
+    z.ell(bx + 3, by - 5, 4, 3, (220, 240, 255, 230), outline=(150, 180, 210, 255), breite=1)
+    z.ell(bx, by, 6, 4.5, (255, 213, 0, 255))
+    for dx in (-2, 2):
+        z.linie([(bx + dx, by - 4), (bx + dx, by + 4)], (40, 40, 40, 255), 1.4)
+
+
+def _tatze(z, f, t):
+    """Zwei Bärentatzen-Abdrücke, die nacheinander erscheinen."""
+    braun = (121, 85, 72, 255)
+    for k, (x, y) in enumerate(((36, 64), (64, 38))):
+        sicht = min(1.0, max(0.0, ((t * 0.9) % 2) - k * 0.6) * 3)
+        if sicht <= 0:
+            continue
+        a = int(255 * sicht)
+        farbe = braun[:3] + (a,)
+        z.ell(x, y + 6, 13, 11, farbe, outline=None)
+        for dx, dy in ((-12, -8), (-4, -14), (5, -14), (13, -8)):
+            z.ell(x + dx, y + dy, 4.5, 5.5, farbe, outline=None)
+
+
+def _zug(z, f, t):
+    """Kleine bunte Lok mit Wagen, Dampfwolken und drehenden Rädern."""
+    z.rrect(6, 78, 94, 81, 1, (141, 110, 99, 255), outline=None)
+    z.rrect(58, 48, 90, 72, 4, (67, 160, 71, 255))
+    z.rrect(62, 52, 72, 60, 2, (200, 230, 255, 255))
+    z.rrect(76, 52, 86, 60, 2, (200, 230, 255, 255))
+    z.rrect(12, 46, 50, 72, 4, (229, 57, 53, 255))
+    z.rrect(30, 30, 50, 50, 3, (229, 57, 53, 255))
+    z.rrect(34, 34, 46, 44, 2, (200, 230, 255, 255))
+    z.rrect(14, 34, 22, 46, 2, (60, 60, 60, 255))
+    z.ell(12, 64, 4, 3, (255, 235, 59, 255))
+    for x in (20, 40, 66, 82):
+        z.ell(x, 74, 6, 6, (60, 60, 60, 255))
+        w = t * 6
+        z.linie([(x, 74), (x + 4 * math.cos(w), 74 + 4 * math.sin(w))], (200, 200, 200, 255), 1.4)
+    for k in range(3):
+        a = (t * 0.9 + k / 3) % 1
+        z.ell(18 + a * 10, 28 - a * 20, 4 + a * 5, 3 + a * 4, (230, 230, 230, int(230 * (1 - a))), outline=None)
+
+
+for _n, _fz in (("honig", _honig), ("tatze", _tatze), ("zug", _zug)):
+    ZEICHNER[_n] = _fz
+    ANIMIERT.add(_n)

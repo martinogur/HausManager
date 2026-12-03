@@ -90,7 +90,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wir schmücken den Weihnachtsbaum** (Hopsi): hoch strecken, Kugeln aufhängen, Stern ganz oben, drehen
 - [x] **Der Schneemann schmilzt** (Bruno): groß und stolz stehen, dann langsam zusammensinken
 - [x] **Die Schlittenfahrt** (Bruno, weil Bella und Hopsi am selben Tag schon singen): hinsetzen, festhalten, in die Kurve lehnen, bremsen, den Berg hinaufstapfen
-- [ ] **Brunos Bärentanz** (Bruno): stampfen, drehen, brummen, Tatzen hoch
+- [x] **Brunos Bärentanz** (Bruno): stampfen, drehen, brummen, Tatzen hoch
 - [x] **Hopsi hüpft** (Hopsi): auf zwei Beinen, auf einem Bein, Hasensprung, ganz hoch
 - [ ] **Klatsch mit Bella** (Bella): klatschen, stampfen, schnipsen, patschen auf die Knie
 - [ ] **Leise wie die Maus, laut wie der Bär** (Bruno): leise und laut singen, schleichen und stampfen
@@ -134,7 +134,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was ist warm, was ist kalt?** (Sonne, Schneemann, Ofen, Schneeflocke)
 - [x] **Wie viele Äpfel?** (Zählen; Apfel zeichnen)
 - [x] **Was ist rund?** (Ball, Sonne, Uhr, Keks)
-- [ ] **Rate mal! Fahrzeuge** (Feuerwehr, Bus, Zug, Traktor)
+- [x] **Rate mal! Fahrzeuge** (Feuerwehr, Zug, Flugzeug, Auto; Geräusche)
 - [ ] **Was ist blau?** (Fisch, Himmel, Meer, Handtuch; Farben)
 - [ ] **Wer schläft da?** (Figuren als Schattenbild im Bett)
 - [ ] **Was ist im Kinderzimmer?** (Ball, Bett, Buch, Kuscheltier)
@@ -192,3 +192,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-12-03 – Wie viele Äpfel? Zählen bis 5 mit Hopsi Hase (Zählspiel) – `shorts/24_wie_viele_aepfel.json`
 - 2026-12-03 – Bellas Wetterlied – Wetter und Kleidung mit Bella Biene (Lernlied-Agent) – `songs/28_bella_biene_wetterlied.json`
 - 2026-12-03 – Was ist rund? Formen raten mit Bruno Bär (Schattenbild) – `shorts/25_was_ist_rund.json`
+- 2026-12-03 – Brunos Bärentanz – Bewegungslied mit Bruno Bär (Mitmach-Agent) – `songs/29_bruno_baer_baerentanz.json`
+- 2026-12-03 – Rate mal! Fahrzeuge – Geräusche raten mit Hopsi Hase – `shorts/26_fahrzeuge.json`
