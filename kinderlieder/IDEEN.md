@@ -133,7 +133,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was brauchen wir zum Backen?** (Mehl, Ei, Schüssel, Ofen)
 - [x] **Was ist warm, was ist kalt?** (Sonne, Schneemann, Ofen, Schneeflocke)
 - [x] **Wie viele Äpfel?** (Zählen; Apfel zeichnen)
-- [x] **Was ist rund?** (Ball, Sonne, Pizza, Keks)
+- [x] **Was ist rund?** (Ball, Sonne, Uhr, Keks)
 - [ ] **Rate mal! Fahrzeuge** (Feuerwehr, Bus, Zug, Traktor)
 - [ ] **Was ist blau?** (Fisch, Himmel, Meer, Handtuch; Farben)
 - [ ] **Wer schläft da?** (Figuren als Schattenbild im Bett)
