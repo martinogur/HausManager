@@ -1,6 +1,8 @@
 # Google-Unternehmensprofil – Hausmeister Helden
 
 > Stand 24.11.2026, ergänzt am 28.11.2026 (Beiträge KW 49) – Entwurf von `seo-reichweite`. **Nichts davon ist veröffentlicht.**
+> **03.12.2026:** Das Profil läuft laut Inhaber. Gültige Fassung für Kategorien, Beschreibung und Leistungen mit Preisen: `marketing/online-werbeplan.md` 1.2–1.4.
+> Beiträge dieser Woche: `marketing/seo/google-beitraege-2026-KW49.md`. In Abschnitt 4 und 6 wurden Haftungs- und Kapazitätsaussagen sowie ein nicht belegter Gartenpreis korrigiert.
 > Der Inhaber trägt die Inhalte selbst ein unter https://business.google.com (oder direkt in der
 > Google-Suche/Maps, wenn er mit dem Firmen-Google-Konto angemeldet ist).
 
@@ -66,8 +68,8 @@ Preise nur eintragen, wenn geklärt ist, ob sie **netto oder brutto** sind. [OFF
 | Leistung | Beschreibung (Vorschlag) | Preis (laut Webseite, erst nach Klärung eintragen) |
 |---|---|---|
 | Treppenhausreinigung | Regelmäßige Reinigung von Treppenhäusern, Fluren und Gemeinschaftsräumen in Mehrfamilienhäusern und Wohnanlagen. Wöchentlich oder nach Plan, Gebäudekontrolle mit Fotoprotokoll inklusive. | ab 12 € je Reinigung + 8 € je Etage (netto) |
-| Winterdienst | Schnee räumen und Glätte streuen auf Gehwegen, Zugängen und Parkflächen – zuverlässig in der Saison November bis März. Wir übernehmen die Räum- und Streupflicht für Ihr Objekt. Jeder Einsatz wird protokolliert. [OFFEN: Haftungsübernahme vertraglich?] | ab 220 € / Saison + 9,50 € je Meter (netto) |
-| Gartenpflege | Rasen mähen, Hecken schneiden, Laub entfernen, Beete und Außenanlagen pflegen. | nach Fläche, ca. 0,30–0,40 € je m² / Monat (netto) |
+| Winterdienst | Schnee räumen und Glätte streuen auf Gehwegen, Zugängen und Parkflächen in der Saison November bis März. Werktags bis 7 Uhr geräumt und gestreut, jeder Einsatz wird protokolliert. (Korrigiert 03.12.2026: keine Haftungszusage wie „Wir übernehmen die Räum- und Streupflicht“.) | Preise: siehe `marketing/online-werbeplan.md` 1.4 (brutto + netto aus `preisliste.json`) |
+| Gartenpflege | Rasen mähen, Hecken schneiden, Laub entfernen, Beete und Außenanlagen pflegen. | Preise: siehe `marketing/online-werbeplan.md` 1.4 (der frühere Wert „0,30–0,40 € je m²/Monat“ stammt nicht aus der Preisliste und gilt nicht) |
 | Kleinreparaturen | Türen einstellen, Leuchtmittel wechseln, kleine Defekte beheben – schnell und unkompliziert. | 53,50 € / Stunde (netto) |
 | Mülltonnen-Service | Tonnen zur Abfuhr bereitstellen und zurückstellen, Müllplätze sauber halten. | 6,50 € je Abfuhrtermin + 1,34 € je Leerung (netto) |
 | Gebäudekontrolle mit Fotoprotokoll | Bei jedem Auftrag inklusive (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen): Wir prüfen das Objekt und halten Auffälligkeiten mit Foto fest. Nur Kontrolle ohne weiteren Auftrag: Preis auf Anfrage. | bei jedem Auftrag inklusive; nur Kontrolle: Preis auf Anfrage |
@@ -102,7 +104,7 @@ Ist es weg, bitte trotzdem nutzen: Die Texte kommen als FAQ auf die Webseite (an
 Google die Antworten für seine KI-Antworten.
 
 **1. Übernehmen Sie den Winterdienst auch kurzfristig noch für diese Saison?**
-Ja, sofern wir noch Kapazität haben. Rufen Sie uns an oder schreiben Sie per WhatsApp an 05241 3389748. Wir melden uns innerhalb von 24 Stunden, schauen uns das Objekt kostenlos an und können meist zeitnah starten. [OFFEN: freie Kapazität bestätigen]
+Fragen Sie gern an. Rufen Sie uns an oder schreiben Sie per WhatsApp an 05241 3389748. Wir melden uns innerhalb von 24 Stunden, schauen uns das Objekt kostenlos an und sagen Ihnen, ab wann wir übernehmen können. (Korrigiert 03.12.2026: keine Kapazitätszusage.)
 
 **2. Für welche Orte sind Sie tätig?**
 Für Gütersloh mit allen Stadtteilen und die Umgebung im Kreis Gütersloh, z. B. Rheda-Wiedenbrück, Verl, Harsewinkel, Herzebrock-Clarholz, Steinhagen, Halle (Westf.) und Schloß Holte-Stukenbrock. Fragen Sie gern nach, wenn Ihr Ort nicht dabei ist.
@@ -111,7 +113,7 @@ Für Gütersloh mit allen Stadtteilen und die Umgebung im Kreis Gütersloh, z. B
 Ja, Hausverwaltungen und Eigentümergemeinschaften sind unser Schwerpunkt. Sie haben mit Inhaber Martin Ogur einen festen Ansprechpartner. Bei jedem Auftrag ist die Gebäudekontrolle mit Fotoprotokoll inklusive, damit Sie über den Zustand Ihrer Objekte immer im Bild sind.
 
 **4. Was kostet ein Hausmeisterservice bei Ihnen?**
-Das hängt vom Objekt ab. Richtwerte (netto zzgl. MwSt.): Treppenhausreinigung mit 3 Etagen wöchentlich ca. 156 € im Monat, Winterdienst ab 220 € je Saison plus 9,50 € je Meter Gehweg, Kleinreparaturen 53,50 € pro Stunde. Mit dem Preisrechner auf www.haus-meister-helden.de bekommen Sie eine erste Einschätzung, das genaue Angebot nach einer kostenlosen Besichtigung.
+Das hängt vom Objekt ab, abgerechnet wird nach Aufwand. Richtwerte für Privatkunden inkl. 19 % MwSt. (Firmen netto in Klammern): Treppenhausreinigung mit 3 Etagen wöchentlich ca. 185,64 € im Monat (156 €), Winterdienst Bereitstellung 148,75 € je Saison (125 €) plus je Einsatz, z. B. Streueinsatz bis 25 m 29,75 € (25 €), Kleinreparaturen 63,67 € pro Stunde (53,50 €). [03.12.2026 an die Preisliste angepasst: Winterdienst-Standard statt Saisonpauschale, brutto zuerst] Mit dem Preisrechner auf www.haus-meister-helden.de bekommen Sie eine erste Einschätzung, das genaue Angebot nach einer kostenlosen Besichtigung.
 
 **5. Was ist die Gebäudekontrolle mit Fotoprotokoll?**
 Bei jedem Auftrag, ob Treppenhaus, Winterdienst, Garten, Mülltonnen oder Reparaturen, achten wir auf Schäden und Auffälligkeiten, z. B. defekte Beleuchtung, Feuchtigkeit oder beschädigte Türen, und halten das mit Fotos im Protokoll fest. So erfahren Sie davon, bevor ein Mieter anruft oder ein größerer Schaden entsteht. Das ist bei jedem Auftrag inklusive. Möchten Sie nur die Kontrolle ohne weiteren Auftrag, nennen wir Ihnen den Preis gern auf Anfrage.
@@ -173,7 +175,7 @@ Typ: Neuigkeit · Button: **Angebot anfordern** / **Mehr erfahren** → Webseite
 Typ: Neuigkeit · Button: **Anrufen** · Foto: ordentlicher Müllplatz
 
 > Rund um die Feiertage verschieben sich oft die Abfuhrtermine – und volle Tonnen stehen dann länger herum.
-> Mit unserem Mülltonnen-Service stellen wir die Tonnen pünktlich zur Abfuhr bereit, holen sie wieder zurück und halten den Müllplatz sauber. Auch zwischen den Jahren. [OFFEN: Einsatz zwischen Weihnachten und Neujahr bestätigen]
+> Mit unserem Mülltonnen-Service stellen wir die Tonnen pünktlich zur Abfuhr bereit, holen sie wieder zurück und halten den Müllplatz sauber. [Satz „Auch zwischen den Jahren“ am 03.12.2026 gestrichen, solange der Einsatz an den Feiertagen nicht bestätigt ist]
 > Ideal kombiniert mit Winterdienst und Treppenhausreinigung – alles aus einer Hand, ein fester Ansprechpartner.
 > Für Objekte in Gütersloh und Umgebung. Rufen Sie an: 05241 3389748.
 
@@ -199,7 +201,7 @@ Typ: Neuigkeit · Button: **Anrufen** · Foto: Hauseingang in der Dämmerung mit
 > Der erste Advent ist vorbei, die Tage werden kurz und die Nächte frostig. Morgens um 7 Uhr ist es noch dunkel, und genau dann sind Gehwege und Hauseingänge am glattesten.
 > Hausmeister Helden kümmert sich um den Winterdienst für Mehrfamilienhäuser, Wohnanlagen und Gewerbeobjekte in Gütersloh und Umgebung: Schnee räumen, Glätte streuen, Zugänge und Parkflächen frei halten – in der Saison von November bis März. Werktags ist bis 7 Uhr geräumt und gestreut, und jeder Einsatz wird protokolliert. Dazu kommt die Gebäudekontrolle mit Fotoprotokoll, die bei jedem Auftrag inklusive ist: Fällt uns z. B. eine defekte Eingangsbeleuchtung auf, sagen wir Bescheid.
 > Für Hausverwaltungen, WEGs und Vermieter: ein fester Ansprechpartner, Rückmeldung innerhalb von 24 Stunden, Objektbesichtigung kostenlos.
-> Fragen Sie jetzt nach einem freien Termin: 05241 3389748 (Telefon und WhatsApp).
+> Fragen Sie jetzt nach einem Angebot – per Telefon oder WhatsApp. [03.12.2026: „freien Termin“ → „Angebot“; Nummer aus dem Text genommen, Button „Anrufen“ nutzen]
 
 *Länge ca. 700 Zeichen (Google erlaubt 1.500). Prüfung: Saison Nov–März ✓, 24 h ✓, Besichtigung kostenlos ✓, Einsatzprotokoll laut Profil ✓, kein Preis, keine Haftungs- oder Kapazitätszusage.*
 

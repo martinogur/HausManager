@@ -3,6 +3,51 @@
 > Stand 24.11.2026, Status geprüft am 28.11.2026 (unverändert: alles offen) – Entwurf von `seo-reichweite`. Eintragen muss der Inhaber selbst, weil dafür ein Konto,
 > eine Bestätigung per Telefon, Post oder SMS und die Zustimmung zu den AGB nötig sind.
 > **Bei der Websuche am 24.11.2026 wurde kein bestehender Eintrag für „Hausmeister Helden“ gefunden.** Darum steht überall „offen“.
+> **Aktueller Stand: Statusupdate 03.12.2026 direkt unten.** Die älteren Abschnitte bleiben zum Nachlesen stehen.
+
+## Statusupdate 03.12.2026: Status-Tabelle (nichts von Agenten eingetragen)
+
+**Neu seit 28.11.:** Das Google-Unternehmensprofil und WhatsApp Business laufen (Angabe des Inhabers). Instagram läuft als @haus.meisterhelden (`berichte/2026-12-02-mac-stand.md`).
+Die Facebook-Seite heißt laut demselben Bericht **noch „Cledo“**. Das ist ein Name-Fehler im Sinne der NAP-Regel und sollte vor allen weiteren Einträgen behoben werden.
+**Websuche 03.12.2026** nach „Hausmeister Helden“ + Gütersloh: weiterhin **kein Verzeichniseintrag** gefunden (auch nicht bei werkenntdenbesten.de, golocal, Gelbe Seiten).
+Google-Profile tauchen in der Websuche nicht zuverlässig auf. Das Ergebnis sagt also nichts über das Google-Profil.
+
+**Reihenfolge = Wirkung.** Zeit = Arbeitszeit des Inhabers, geschätzt. „Kosten“ = Grundeintrag. Bezahlpakete und „3 Monate gratis“ immer ablehnen.
+
+| # | Verzeichnis | Link | Kosten | Status 03.12. | Was der Inhaber tun muss | Zeit |
+|---|---|---|---|---|---|---|
+| 1 | Google-Unternehmensprofil | https://business.google.com | kostenlos | **läuft** (laut Inhaber) | (a) Profil-Link in `firma/profil.md` eintragen lassen (einfach im Chat nennen). (b) Bewertungslink kopieren („Bewertungen einholen“) und an `bewertungs-manager` geben. (c) Prüfen, ob Kategorien, Beschreibung und Leistungen der Fassung im Online-Werbeplan 1.2–1.4 entsprechen. **Wichtig:** Beim Winterdienst darf nicht „Wir übernehmen die Räum- und Streupflicht“ stehen (alte Fassung aus `google-profil.md`, inzwischen korrigiert). | 2 + 2 + 10 Min. |
+| 2 | Bing Places | https://www.bingplaces.com | kostenlos | offen | Mit Microsoft-Konto anmelden → „Aus Google Unternehmensprofil importieren“ → Daten prüfen → speichern. Das geht jetzt, weil das Google-Profil steht. | 10 Min. |
+| 3 | Apple Business Connect | https://businessconnect.apple.com | kostenlos | offen | Mit Apple-ID anmelden → Standort hinzufügen → NAP unten → Kategorie Hausmeister/Gebäudeservice → Bestätigung per Anruf oder Unterlagen (dauert einige Tage) | 15 Min. |
+| 4 | Facebook-Seite | https://www.facebook.com | kostenlos | **falscher Name („Cledo“)** | Passwort zurücksetzen, Seite in „Hausmeister Helden“ umbenennen, Adresse/Telefon/Zeiten wie unten | 15 Min. |
+| 5 | Gelbe Seiten | https://www.gelbeseiten.de/starteintrag | Grundeintrag kostenlos | offen | Starteintrag ausfüllen, Redaktion prüft vor der Freischaltung | 15 Min. |
+| 6 | Das Örtliche | https://www.dasoertliche.de (Link „Eintrag anlegen“) | Grundeintrag kostenlos | offen | Eintrag anlegen, Bestätigung per Telefon/Post | 10 Min. |
+| 7 | 11880 | https://www.11880.com (Link „Firma eintragen“) | Grundeintrag kostenlos | offen | Firma eintragen. Danach prüfen, ob der Eintrag bei werkenntdenbesten.de auftaucht | 10 Min. |
+| 8 | werkenntdenbesten.de | https://www.werkenntdenbesten.de | kostenlos | offen | Erst nach 11880 und Google prüfen, ob ein Eintrag automatisch entstanden ist. Wenn ja: beanspruchen, wenn nein: anlegen | 5 Min. |
+| 9 | golocal | https://www.golocal.de | kostenlos | offen | Firma eintragen. Die Hausmeister-Kategorie Gütersloh ist dort fast leer | 10 Min. |
+| 10 | kennstdueinen.de | https://www.kennstdueinen.de | Grundeintrag kostenlos | offen | Grundeintrag, Kategorie Hausmeister | 10 Min. |
+| 11 | Wer liefert was (wlw) | https://www.wlw.de | Grundeintrag kostenlos | offen | Grundeintrag für B2B (Hausverwaltungen, Gewerbe) | 15 Min. |
+| 12 | meinestadt.de Gütersloh | https://www.meinestadt.de/guetersloh | Basis kostenlos | offen | Basiseintrag im Branchenbuch | 10 Min. |
+| 13 | Cylex | https://www.cylex.de | kostenlos | offen | Eintrag anlegen | 10 Min. |
+| 14 | auftragsbank.de | https://www.auftragsbank.de | Basis kostenlos | offen | Firmenprofil anlegen. Dort sind auch Wettbewerber wie A&S Services gelistet | 10 Min. |
+| 15 | Nextdoor | https://business.nextdoor.com | kostenlos | offen | Unternehmensseite anlegen. Nur auf Empfehlungsfragen antworten, keine Werbung in Nachbarschaftsbeiträgen | 10 Min. |
+| 16 | nebenan.de | https://nebenan.de | **unklar** (kostenpflichtige Gewerbeprofile belegt, Gratisvariante nicht geprüft) | zu prüfen | Nachsehen, ob es eine kostenlose Variante gibt. Nur diese anlegen | 10 Min. |
+| 17 | LinkedIn-Unternehmensseite | https://www.linkedin.com/company/setup/new | kostenlos | offen | Seite mit NAP anlegen (B2B, hilft auch bei der Akquise) | 15 Min. |
+| – | MyHammer | https://www.my-hammer.de | **kostenpflichtig** (Abo bzw. Gebühr je Kontakt) | **nicht jetzt** | nichts tun. Erst nach Entscheidung über bezahlte Werbung (Online-Werbeplan Teil 2) | – |
+| – | Check24 Profis | https://www.check24.de/profis/ | **kostenpflichtig** (Gebühr je Auftrag/Kontakt) | **nicht jetzt** | wie MyHammer | – |
+
+**Lokale Chancen (unverändert offen):** Anbieterliste Winterdienst der Stadt Bielefeld (nur wenn Bielefeld-Süd bedient wird), Stadt Gütersloh nach einer ähnlichen Liste fragen, pro Wirtschaft GT, Haus & Grund Gütersloh. Siehe Tabelle „Lokale und Branchen-spezifische Chancen“ unten.
+
+**Vorschlag für diese Woche (KW49, Rest):** Nr. 1 (14 Min.), Nr. 2 + 3 (25 Min.), danach Nr. 5–7 (35 Min.). **Zusammen etwa 75 Minuten.**
+**KW50:** Nr. 4, 8, 9, 10 (40 Min.) · **KW51:** Nr. 11–13 (35 Min.) · **KW52:** Nr. 14–17 (45 Min.).
+
+**Kurzbeschreibung für alle Verzeichnisse** (einheitlich, ca. 240 Zeichen, ohne Preise):
+```
+Hausmeister Helden ist Ihr Hausmeisterservice in Gütersloh und Umgebung: Treppenhausreinigung, Winterdienst, Gartenpflege, Kleinreparaturen und Mülltonnen-Service. Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive. Besichtigung kostenlos.
+```
+Ist mehr Platz da, die Beschreibung aus dem Online-Werbeplan 1.3 nehmen.
+
+**Bitte nach jedem Eintrag melden:** „erledigt + Datum + Link“. Der Agent trägt es im nächsten Lauf hier ein. Zugangsdaten gehören in den Passwortmanager, **nicht** ins Repository.
 
 ## Statusupdate 28.11.2026: Top 5 zuerst (je ca. 10–30 Minuten)
 

@@ -1,6 +1,6 @@
 # Keywords – Leistung × Ort (für `webseiten-bauer`)
 
-> Stand 24.11.2026, ergänzt am 28.11.2026 (Keyword-Paket nächster Ratgeber) – Entwurf von `seo-reichweite`.
+> Stand 24.11.2026, ergänzt am 28.11.2026 (Keyword-Paket nächster Ratgeber) und 03.12.2026 (Winter/Feiertage, Probereinigung, Jobs – Abschnitt „Pflege 03.12.2026“) – Entwurf von `seo-reichweite`.
 > **Wichtig:** Die Prioritäten sind **geschätzt**, also nach Kaufabsicht, Saison, Zielkunde und Wettbewerb.
 > Messwerte zum Suchvolumen gab es nicht. Sobald die Google Search Console läuft (Sitemap einreichen),
 > prüfe ich die Liste monatlich mit echten Zahlen und passe sie an.
@@ -140,6 +140,50 @@ und Gehwege ohne Gehsteig. Beide Artikel verlinken aufeinander. So konkurrieren 
 
 **Danach (Januar):** Artikel #3 „Streusalz, Splitt oder Sand: Was ist in Gütersloh erlaubt?“ (Keyword „Streusalz erlaubt Gütersloh“) baut auf derselben Satzung auf. Also alles in einem Arbeitsgang recherchieren.
 **Alternative, falls die Satzung nicht rechtzeitig vorliegt:** Artikel #8 vorziehen, „Leerstand im Winter: Frostschäden vermeiden“ (Keyword „Frostschutz Leerstand“). Der braucht keine Ortssatzung.
+
+## Pflege 03.12.2026: Winter/Feiertage, Probereinigung, Jobs (an `webseiten-bauer`)
+
+> Prioritäten wieder **geschätzt**, ohne Messdaten (Search Console noch nicht eingerichtet). Zielseiten nur aus dem vorhandenen Bestand in `webseite/public/`.
+> Keine eigenen Seiten für Keywords, die nur kurz gelten (Feiertage, Probereinigung bis 31.01.2027). Stattdessen Abschnitte auf vorhandenen Seiten, die später ohne Weiterleitung wieder entfernt werden können.
+
+**Neu seit 28.11.: Die Gütersloher Satzung liegt vor.** `instagram-manager` hat am 02.12. die Straßenreinigungs- und Gebührensatzung Gütersloh (Lesefassung inkl. XIX. Nachtrag vom 18.12.2025, in Kraft 01.01.2026) gefunden:
+https://www.guetersloh.de/de-wAssets/docs/fachbereich-70-stadtreinigung/Strassenreinigungssatzung.pdf (Quelle in `marketing/instagram/fuer-mac/2026-KW49-50/plan.md`).
+Damit ist der Ratgeber **„Räumpflicht Gütersloh“** (Paket oben vom 28.11.) nicht mehr blockiert. `webseiten-bauer` kann ihn schreiben. Vorher die Werte selbst im PDF prüfen und die Satzung verlinken, nicht abschreiben.
+
+### A. Winter- und Feiertags-Keywords (Saison jetzt bis Januar)
+| Keyword | Prio | Zielseite / Umsetzung | Hinweis |
+|---|---|---|---|
+| Winterdienst Gütersloh Kosten / Winterdienst Preis pro Einsatz | P1 | `winterdienst-guetersloh.html`, H2 „Was kostet der Winterdienst?“ | Preise nur aus `preisliste.json`, brutto zuerst, netto für Firmen |
+| Winterdienst Einzeleinsatz Gütersloh / Winterdienst ohne Vertrag | P2 | `winterdienst-guetersloh.html`, ein Absatz | Einzeleinsatz ohne Vertrag gibt es laut Preisliste. **Keine** Zusage „kurzfristig“ oder „sofort“ |
+| Räumpflicht Sonntag Gütersloh / Räumpflicht Feiertag Gütersloh / Schnee räumen an Feiertagen | P1 (Dez./Jan.) | neuer Ratgeber `ratgeber-raeumpflicht-guetersloh.html`, H2 „Ab wann und bis wann?“ + FAQ „Muss ich an Sonn- und Feiertagen räumen?“ | Wert aus der Satzung (laut Instagram-Plan: sonn- und feiertags bis 9 Uhr) vor dem Schreiben im PDF prüfen. Rein informativ. **Keine** Zusage, dass wir an Feiertagen räumen [OFFEN: Einsätze an Sonn- und Feiertagen?] |
+| Schnee nach 20 Uhr räumen Gütersloh / Räumpflicht Uhrzeit Gütersloh | P1 | gleicher Ratgeber | Unser Satz dazu: „werktags bis 7 Uhr geräumt und gestreut“ (Inhaber 02.12.) |
+| Streusalz Gütersloh erlaubt / Streusalz Verbot Gütersloh | P2 (Jan.) | gleicher Ratgeber, kurzer Abschnitt. Ausführlich später in Ratgeber #3 | Satzungswert (laut Instagram-Plan § 4 Abs. 2: Salz grundsätzlich verboten, Ausnahmen) im PDF prüfen |
+| Glatteis Gehweg Haftung Vermieter | P2 | vorhandener Ratgeber `ratgeber-winterdienst-pflichten-vermieter.html` | Keine Rechtsberatung, keine Haftungszusage |
+| Haus über Weihnachten kontrollieren lassen / Leerstand Winter Kontrolle / Frostschutz Leerstand | P2 (KW51–KW52) | Startseite oder `hausverwaltungen.html`, Abschnitt Gebäudekontrolle; später Ratgeber #8 | Kontrolle: „bei jedem Auftrag inklusive, nur Kontrolle ohne weiteren Auftrag: Preis auf Anfrage“. **Kontrollpreis nie nennen** |
+| Mülltonnen Abfuhr Feiertage Gütersloh / Abfuhrkalender Weihnachten | P3 | **keine Zielseite** | Das sucht man bei der Stadt (Abfuhrkalender), nicht bei uns. In Google Ads ausschließen (steht schon auf der Liste: „abfuhrkalender“) |
+| Silvester Böllerreste entfernen / Gehweg nach Silvester reinigen | P3 (KW53) | höchstens ein Google-Beitrag (Themenspeicher), keine Seite | Satzung: Gehwegreinigung ist Eigentümerpflicht (§ 2/§ 3 laut Instagram-Plan) |
+
+### B. Probereinigung (bis 31.01.2027)
+| Keyword | Prio | Zielseite / Umsetzung | Hinweis |
+|---|---|---|---|
+| Treppenhausreinigung Hausverwaltung Gütersloh | P1 | `hausverwaltungen.html` (Haupt) + `treppenhausreinigung-guetersloh.html` | dauerhaftes Keyword, die Probereinigung ist nur der Aufhänger |
+| Treppenhausreinigung WEG Gütersloh / Treppenhausreinigung Eigentümergemeinschaft | P1 | `hausverwaltungen.html` | WEGs auch selbstverwaltet (Inhaber 02.12.) |
+| Probereinigung Treppenhaus / Treppenhausreinigung kostenlos testen / Treppenhausreinigung Probe | P2 | Abschnitt mit Anker `#probereinigung` auf `hausverwaltungen.html`, Link von der Treppenhaus-Seite | Suchvolumen vermutlich sehr klein. Wichtig ist der Abschnitt vor allem als Ziel für die Briefaktion, Google-Beitrag B und Instagram. Bedingungen wörtlich: 1 Treppenhaus je Auftraggeber, Anfrage bis 31.01.2027, Hausverwaltungen, WEGs (auch selbstverwaltete), private Vermieter, die selbst verwalten. **Ab 01.02.2027 Abschnitt entfernen** |
+| Reinigungsfirma wechseln Hausverwaltung / Hausmeisterservice wechseln | P3 | `hausverwaltungen.html`, FAQ „Wie läuft ein Wechsel ab?“ | Keine Aussagen über Wettbewerber |
+| Treppenhausreinigung Vermieter Gütersloh / Treppenhausreinigung Mehrfamilienhaus Gütersloh | P2 | `treppenhausreinigung-guetersloh.html` | private Vermieter = Zielgruppe 3 |
+
+### C. Jobs Gütersloh (für `karriere.html`, Abstimmung mit `personal-recruiter`)
+| Keyword | Prio | Zielseite / Umsetzung | Hinweis |
+|---|---|---|---|
+| Hausmeister Job Gütersloh / Hausmeister Stelle Gütersloh | P1 | `karriere.html` (live), `<title>` und H1 prüfen | Wettbewerb um Bewerber: z. B. ANIMO Services sucht Hausmeister in Gütersloh (https://www.stepstone.de/cmp/de/animo-services-gmbh-5058801/jobs, Websuche 03.12.) |
+| Minijob Gütersloh / Minijob Winterdienst Gütersloh / Aushilfe Winterdienst Gütersloh | P1 | `karriere.html`, Abschnitt Minijob | Stundenlohn 15–16 €/h (Inhaber 02.12.). Nur nennen, was in den freigegebenen Stellen steht |
+| Reinigungskraft Treppenhaus Gütersloh / Minijob Reinigung Gütersloh | P2 | `karriere.html` | |
+| Hausmeister Teilzeit Gütersloh / Hausmeisterhelfer Gütersloh | P2 | `karriere.html` | |
+| Nebenjob Verl / Minijob Rheda-Wiedenbrück | P3 | `karriere.html`, ein Satz „Einsatzorte“ | nur Orte aus dem Einsatzgebiet |
+
+**Technik Jobs:** Für jede **freigegebene** Stelle auf `karriere.html` ein `JobPosting`-Schema (title, description, datePosted, validThrough, employmentType, hiringOrganization, jobLocation Gütersloh, baseSalary 15–16 €/h). So erscheint die Stelle in der Google-Jobsuche. Nur für Stellen, die wirklich offen sind, und nach Ablauf entfernen (Google-Regel).
+Die kostenlose **Jobbörse der Bundesagentur für Arbeit** wird ebenfalls von Google-Jobs gelesen (Kanal laut `personal/kanaele.md`).
+**Google Ads:** Die Job-Keywords bleiben bei Kundenanzeigen **ausgeschlossen** (job, jobs, minijob, stelle … stehen schon auf der Liste im Online-Werbeplan). Jobsuchende sollen nicht über die Kundenanzeigen kommen.
 
 ## Technik-Checkliste (an `webseiten-bauer`)
 - [ ] `sitemap.xml` in der Google Search Console und den Bing Webmaster Tools einreichen (nach dem Livegang)
