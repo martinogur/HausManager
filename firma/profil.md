@@ -19,7 +19,7 @@
 - Google-Unternehmensprofil vorhanden? [OFFEN] (ja/nein, Link)
 - Gegründet: [OFFEN]
 - Anzahl Mitarbeiter: [OFFEN]
-- Personal: Stundenlohn individuell, Einstieg 15–16 €/h (Inhaber 02.12.2026)
+- Personal (gewerbliche Stellen): Stundenlohn 15–20 €/h je nach Erfahrung, Gleitzeit/flexibel; Bereitschaft nur im Winterdienst (Hausmeister, Allrounder), Aushilfe Treppenhausreinigung ohne Winterdienst (Inhaber 03.12.2026)
 - Vertrieb: Grundgehalt + Provision je gewonnenem Auftrag, vor Ort in Gütersloh, darf Preise laut Preisliste nennen und Verträge abschließen (Inhaber 02.12.2026)
 
 ## Einsatzgebiet
@@ -67,6 +67,7 @@ Einzige Quelle: `portal/app/vertrieb/preisliste.json`. Herleitung: `akquise/ange
 - Gebäudekontrolle mit Fotoprotokoll inklusive bei jedem Auftrag (z. B. Treppenhaus, Winterdienst, Garten, Mülltonnen, Reparaturen). Nur Kontrolle ohne weiteren Auftrag: 27 € netto pauschal (32,13 € inkl. MwSt.)
 <!-- PREISE:ENDE -->
 - Kein Treuerabatt mehr. Einführungsangebot „Startpaket“ (3 Monate ≈ 8 % günstiger bei 12 Monaten Laufzeit): [OFFEN – noch nicht freigegeben]
+- Preise öffentlich weiter mit MwSt. (brutto für Privatkunden) neben netto – Inhaber 03.12.2026: „Preise mit MwSt. lassen, damit rechtlich alles sauber ist“
 - Kleinunternehmerregelung § 19 UStG: [OFFEN – mit Steuerberater klären]
 
 ## Stärken / Alleinstellung (was macht euch besser?)
