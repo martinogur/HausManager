@@ -145,12 +145,14 @@ LEISTUNGEN = [
                           f"{brutto(WD['streu_je_weiterer_m'])} bzw. {brutto(WD['raeum_je_weiterer_m'])}), darüber {brutto(P['stunde'])} je Stunde. "
                           f"Saisonpauschale {brutto(P['wd_grund'])} + {brutto(P['wd_lfm'])} je Meter. Einzeleinsatz ohne Vertrag ab {brutto(P['wd_einzeleinsatz'])}."),
         "titel": "Winterdienst in Gütersloh",
+        "ratgeber": [("ratgeber-raeumpflicht-guetersloh.html", "Räumpflicht in Gütersloh: Was Vermieter und Eigentümer wissen müssen"),
+                     ("ratgeber-winterdienst-pflichten-vermieter.html", "Winterdienst: Diese Pflichten haben Vermieter und Verwaltungen")],
         "intro": "Als Eigentümer oder Verwalter tragen Sie die Verkehrssicherungspflicht – rutscht jemand vor Ihrem Haus aus, kann das teuer werden. Wir übernehmen das Räumen und Streuen zuverlässig und dokumentieren jeden Einsatz, damit Sie im Ernstfall einen Nachweis haben.",
         "umfang": ["Räumen von Gehwegen, Hauszugängen, Treppen und Mülltonnenplätzen", "Streuen mit abstumpfenden bzw. zulässigen Streumitteln",
                    "Werktags bis 7 Uhr geräumt und gestreut – passend zu den Räumzeiten in Gütersloh", "Kontrollfahrten bei Glätte- und Schneewarnung",
                    "Einsatzdokumentation mit Datum und Uhrzeit", "Saisonvertrag von November bis März"],
         "fuer": "Hausverwaltungen, Vermieter, Gewerbeobjekte, Praxen und Privathäuser in Gütersloh und Umgebung.",
-        "faq": [("Ab wann muss geräumt werden?", "Die genauen Zeiten regelt die Straßenreinigungssatzung der jeweiligen Stadt. Wir richten unsere Einsätze danach aus – sprechen Sie uns an."),
+        "faq": [("Ab wann muss geräumt werden?", "Die genauen Zeiten regelt die Straßenreinigungssatzung der jeweiligen Stadt. In Gütersloh muss Schnee, der nach 20 Uhr gefallen ist, werktags bis 7 Uhr und an Sonn- und Feiertagen bis 9 Uhr des folgenden Tages beseitigt sein (§ 4 der Straßenreinigungssatzung). Wir räumen und streuen werktags bis 7 Uhr – sprechen Sie uns an."),
                 ("Übernehmen Sie die Haftung?", "Wir übernehmen die Durchführung des Winterdienstes vertraglich und dokumentieren jeden Einsatz. Details regelt der Winterdienstvertrag."),
                 ("Kann ich noch mitten in der Saison einsteigen?", "Ja, solange Kapazitäten frei sind. Fragen Sie am besten frühzeitig an.")],
     },
@@ -213,7 +215,7 @@ LEISTUNGEN = [
 ]
 
 # Entscheidung Inhaber 02.12.2026: Kennenlern-Angebot gilt für Verwaltungen, WEGs (auch selbstverwaltete) und private Vermieter
-PROBEREINIGUNG = ("Kostenlose Probereinigung eines Treppenhauses für Hausverwaltungen, WEGs (auch selbstverwaltete) und private Vermieter, "
+PROBEREINIGUNG = ("Eine kostenlose Probereinigung (1 Treppenhaus je Auftraggeber) für Hausverwaltungen, WEGs (auch selbstverwaltete) und private Vermieter, "
                   "die ihre Häuser selbst verwalten – Anfrage bis 31.01.2027.")
 
 FAQ = [
@@ -588,6 +590,7 @@ def startseite(artikel):
 # ---------------------------------------------------------------- Leistungsseiten
 def leistungsseite(l):
     umfang = "".join(f"<li>{e(x)}</li>" for x in l["umfang"])
+    ratgeber = ("<h2>Mehr zum Thema</h2><ul>" + "".join(f'<li><a href="{h}">{e(t)}</a></li>' for h, t in l["ratgeber"]) + "</ul>") if l.get("ratgeber") else ""
     andere = "".join(f'<li><a href="{x["slug"]}.html">{x["name"]} in Gütersloh</a></li>' for x in LEISTUNGEN if x["slug"] and x is not l)
     body = f"""
 <section class="page-hero"><div class="container">
@@ -611,7 +614,7 @@ def leistungsseite(l):
     <p>Preise netto zzgl. 19 % MwSt., für Privatkunden inkl. MwSt. wie oben angegeben. Das genaue Festpreis-Angebot erstellen wir nach einer kostenlosen Besichtigung. Eine Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive.</p>
     <h2>Häufige Fragen</h2>
     {faq_html(l['faq'])}
-    <h2>Weitere Leistungen</h2>
+    {ratgeber}<h2>Weitere Leistungen</h2>
     <ul>{andere}</ul>
   </div>
   <aside class="aside-card">

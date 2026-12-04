@@ -19,7 +19,7 @@ Die genauen Zeiten stehen in der Satzung der jeweiligen Stadt. Häufig gilt:
 - an Sonn- und Feiertagen etwas später am Morgen
 - bei anhaltendem Schneefall oder Glätte wiederholt
 
-Für Objekte in Gütersloh lohnt sich ein Blick in die Straßenreinigungssatzung der Stadt – oder eine kurze Nachfrage bei uns.
+Für Objekte in Gütersloh lohnt sich ein Blick in die Straßenreinigungssatzung der Stadt – was sie zu Zeiten, Breite und Streumitteln regelt, haben wir hier zusammengefasst: [Räumpflicht in Gütersloh: Was Vermieter und Eigentümer wissen müssen](ratgeber-raeumpflicht-guetersloh.html).
 
 ## Was muss geräumt werden?
 
