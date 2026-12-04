@@ -1,0 +1,47 @@
+{
+  "woche": "KW 50/2026 – Facebook (Mo 07.12. - So 13.12.)",
+  "hinweis": "Entwurf facebook-manager 04.12.2026 – NICHT veröffentlicht. Facebook-Fassung (Ansprache Sie) der Instagram-Grafiken aus marketing/instagram/fuer-mac/2026-KW49-50/beitraege.json (01-probereinigung-verwaltungen, 02-wusstest-du-raeumzeiten-reel) und personal/stellen/allrounder.json + vertrieb.json. Inhalte unverändert, nur du -> Sie, DM -> Telefon, Reel -> Karussell 1080x1350. Satzungs-Fakten am 04.12.2026 in der Straßenreinigungs- und Gebührensatzung Gütersloh (Lesefassung inkl. XIX. Nachtrag vom 18.12.2025) nachgelesen: § 2 Abs. 2, § 4 Abs. 1 und 2. Preise nur in 03-raeumpflicht-guetersloh, aus portal/app/vertrieb/preisliste.json (Stand 2026-12-02), netto zzgl. 19 % MwSt. + brutto. Kein Kontrollpreis, keine Anfahrt. Rendern: python3 marketing/instagram/grafik.py marketing/facebook/2026-KW50.json",
+  "posts": [
+    {
+      "id": "01-probereinigung",
+      "format": "karussell",
+      "folien": [
+        {"art": "titel", "kicker": "Für Hausverwaltungen, WEGs & private Vermieter", "titel": "Probereinigung *kostenlos*", "text": "Lernen Sie uns kennen – an einem Treppenhaus aus Ihrem Bestand.", "schrift": 112},
+        {"art": "punkt", "nr": "1", "titel": "Sie *schreiben* uns", "text": "Per WhatsApp oder Telefon: Objekt, Ort und Anzahl der Etagen."},
+        {"art": "punkt", "nr": "2", "titel": "Wir *stimmen* den Termin ab", "text": "Termin und Zugang klären wir vorher kurz mit Ihnen."},
+        {"art": "punkt", "nr": "3", "titel": "Wir *reinigen* – kostenlos", "text": "Treppenhaus und Flure wie bei einer regulären Reinigung. Gebäudekontrolle mit Fotoprotokoll inklusive."},
+        {"art": "punkt", "nr": "4", "titel": "Sie *entscheiden*", "text": "Passt es, bekommen Sie ein Angebot nach Aufwand. Wenn nicht, ist nichts passiert."},
+        {"art": "liste", "titel": "Die *Bedingungen*", "punkte": ["1 Treppenhaus je Auftraggeber", "Anfrage bis 31.01.2027", "Gütersloh & Umgebung (ca. 25 km)", "Termin nach Absprache"]},
+        {"art": "cta", "titel": "Jetzt *Probe* anfragen", "text": "Schreiben Sie „Probe“ per WhatsApp oder rufen Sie an – Antwort innerhalb von 24 Stunden."}
+      ]
+    },
+    {
+      "id": "02-stellen-allrounder-vertrieb",
+      "format": "karussell",
+      "folien": [
+        {"art": "titel", "kicker": "Jobs in Gütersloh & Umgebung", "titel": "Wir suchen *Verstärkung*", "text": "Allrounder (m/w/d) und Vertrieb & Kundenbetreuung (m/w/d) – Minijob, Teilzeit oder Vollzeit.", "schrift": 130},
+        {"art": "liste", "titel": "Allrounder: Ihre *Aufgaben*", "punkte": ["Winterdienst: räumen und streuen", "Treppenhäuser reinigen", "Garten und Außenanlagen pflegen", "Mülltonnen raus und rein", "Kleine Reparaturen und kleine Ausbesserungen", "Kontrollen mit Fotoprotokoll"]},
+        {"art": "punkt", "titel": "*Ehrlich* gesagt", "text": "Gleitzeit – Sie teilen Ihre Zeit flexibel ein. Nur im Winter gibt es Bereitschaft für den Winterdienst: Werktags müssen die Wege bis 7 Uhr frei sein, je nach Wetter auch am Wochenende oder an Feiertagen."},
+        {"art": "liste", "titel": "Allrounder: Das *bieten* wir", "punkte": ["15–20 € pro Stunde, je nach Erfahrung", "Gleitzeit – Minijob, Teilzeit oder Vollzeit", "Einarbeitung durch den Inhaber", "Schutzausrüstung stellen wir", "Bezahlter Urlaub, Lohn auch bei Krankheit"]},
+        {"art": "liste", "titel": "Vertrieb: Ihre *Aufgaben*", "punkte": ["Hausverwaltungen, Vermieter und Gewerbe anrufen", "Besichtigungstermine vereinbaren", "Angebote nach unserer Preisliste erstellen", "Verträge selbstständig abschließen", "Anfragen per Telefon, WhatsApp und E-Mail beantworten"]},
+        {"art": "liste", "titel": "Das bringen Sie *mit*", "punkte": ["Gutes Deutsch in Wort und Schrift", "Freundlich am Telefon", "Organisationstalent", "Sicher mit Smartphone und PC", "Erfahrung in Vertrieb oder Immobilien: von Vorteil"]},
+        {"art": "liste", "titel": "Vertrieb: Das *bieten* wir", "punkte": ["Grundgehalt plus Provision für jeden gewonnenen Auftrag", "Fester Arbeitsort vor Ort in Gütersloh", "Minijob, Teilzeit oder Vollzeit – Stunden nach Absprache", "Einarbeitung durch den Inhaber", "Bezahlter Urlaub, Lohn auch bei Krankheit"]},
+        {"art": "titel", "kicker": "Bewerben per WhatsApp", "titel": "05241 *3389748*", "schrift": 150, "text": "Kein Anschreiben nötig – eine kurze Nachricht reicht. Alle Infos: haus-meister-helden.de/karriere.html"}
+      ]
+    },
+    {
+      "id": "03-raeumpflicht-guetersloh",
+      "format": "karussell",
+      "folien": [
+        {"art": "titel", "kicker": "Wussten Sie?", "titel": "Räumpflicht in *Gütersloh*", "text": "Was die städtische Satzung für Eigentümer regelt", "schrift": 124},
+        {"art": "punkt", "nr": "1", "titel": "Tagsüber: *sofort*", "text": "Schnee und Glätte zwischen 7 und 20 Uhr: unverzüglich nach Ende des Schneefalls beseitigen."},
+        {"art": "punkt", "nr": "2", "titel": "Abends: bis *7 Uhr*", "text": "Nach 20 Uhr gefallen? Werktags bis 7 Uhr am nächsten Morgen weg – sonn- und feiertags bis 9 Uhr."},
+        {"art": "punkt", "nr": "3", "titel": "*1,50 m* frei", "text": "So breit muss der Gehweg geräumt sein. In Fußgängerzonen 2 Meter."},
+        {"art": "punkt", "nr": "4", "titel": "*Salz* nur ausnahmsweise", "text": "Auf Gehwegen grundsätzlich verboten – erlaubt nur z. B. bei Eisregen oder an Treppen, Rampen und starkem Gefälle."},
+        {"art": "punkt", "nr": "5", "titel": "Nicht auf die *Straße*", "text": "Schnee vom Grundstück darf nicht auf die Straße. Hydranten und Kanaleinläufe frei halten."},
+        {"art": "liste", "titel": "So rechnen *wir* ab", "punkte": ["Bereitstellung: 125 € je Objekt und Saison", "Streuen: 25 € je Einsatz", "Räumen + Streuen bis 15 cm: 53 € je Einsatz", "bis 25 m · netto zzgl. 19 % MwSt.", "Privat brutto: 148,75 € · 29,75 € · 63,07 €"]},
+        {"art": "cta", "titel": "Wir *räumen* für Sie", "text": "Werktags bis 7 Uhr, mit Einsatzprotokoll. Quelle: Straßenreinigungssatzung Gütersloh, § 4."}
+      ]
+    }
+  ]
+}
