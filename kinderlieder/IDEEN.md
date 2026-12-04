@@ -30,8 +30,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Alle Jahre wieder** (Bella, Advent) – Text Wilhelm Hey (†1854), Melodie Friedrich Silcher (†1860)
 - [x] **Weißt du, wie viel Sternlein stehen** (Bella, Gute Nacht) – Text Wilhelm Hey (†1854), Melodie volkstümlich
 - [x] **Ihr Kinderlein, kommet** (Bruno, vor Weihnachten) – Text Christoph von Schmid (†1854), Melodie Johann Abraham Peter Schulz (†1800)
-- [ ] **A, B, C, die Katze lief im Schnee** (Bella, Januar) – volkstümlich (Text meist Karl Simrock †1876 zugeschrieben, Melodie Volksweise aus Sachsen/Thüringen)
-- [ ] **Hänschen klein** (Hopsi) – Text Franz Wiedemann (†1882), Melodie volkstümlich
+- [x] **Hänschen klein** (Hopsi) – Text Franz Wiedemann (†1882), Melodie volkstümlich
 - [ ] **Backe, backe Kuchen** (Bruno) – volkstümlich
 - [ ] **Schlaf, Kindlein, schlaf** (Bruno) – volkstümlich
 - [ ] **Alle meine Entchen** (Bella) – volkstümlich
@@ -50,6 +49,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [ ] **Alle Vögel sind schon da** (Bella, Frühling) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
 - [ ] **Kuckuck, Kuckuck, ruft's aus dem Wald** (Hopsi, Frühling) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
 - [ ] **Ein Männlein steht im Walde** (Bruno, Herbst) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
+- [ ] **A, B, C, die Katze lief im Schnee** (am 4.12. übersprungen: keine verlässliche Notenquelle gefunden – vor Verwendung Noten aus einer verlässlichen Quelle beschaffen) (Bella, Januar) – volkstümlich (Text meist Karl Simrock †1876 zugeschrieben, Melodie Volksweise aus Sachsen/Thüringen)
 
 ## Eigene Lieder (Lernlied-Agent)
 
@@ -135,7 +135,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wie viele Äpfel?** (Zählen; Apfel zeichnen)
 - [x] **Was ist rund?** (Ball, Sonne, Uhr, Keks)
 - [x] **Rate mal! Fahrzeuge** (Feuerwehr, Zug, Flugzeug, Auto; Geräusche)
-- [ ] **Was ist blau?** (Fisch, Himmel, Meer, Handtuch; Farben)
+- [x] **Was ist blau?** (Fisch, Hose, Himmel, Handtuch; Farben)
 - [ ] **Wer schläft da?** (Figuren als Schattenbild im Bett)
 - [ ] **Was ist im Kinderzimmer?** (Ball, Bett, Buch, Kuscheltier)
 - [ ] **Was isst der Hase?** (Möhre, Blatt, Gras, Apfel)
@@ -194,3 +194,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-12-03 – Was ist rund? Formen raten mit Bruno Bär (Schattenbild) – `shorts/25_was_ist_rund.json`
 - 2026-12-03 – Brunos Bärentanz – Bewegungslied mit Bruno Bär (Mitmach-Agent) – `songs/29_bruno_baer_baerentanz.json`
 - 2026-12-03 – Rate mal! Fahrzeuge – Geräusche raten mit Hopsi Hase – `shorts/26_fahrzeuge.json`
+- 2026-12-04 – Hänschen klein – Kinderlied mit Hopsi Hase (Klassiker-Agent) – `songs/30_hopsi_hase_haenschen_klein.json`
+- 2026-12-04 – Was ist blau? Farben lernen mit Bella Biene – `shorts/27_was_ist_blau.json`
