@@ -1827,3 +1827,30 @@ def _ampel_zeichnen(z, zustand, t):
 for _n, _zu in (("ampel", "wechsel"), ("ampel_rot", "rot"), ("ampel_gruen", "gruen")):
     ZEICHNER[_n] = (lambda zu: (lambda z, f, t: _ampel_zeichnen(z, zu, t)))(_zu)
     ANIMIERT.add(_n)
+
+
+def _maus(z, f, t):
+    """Kleine graue Maus auf Zehenspitzen, die leise schleicht (wippt) und mit den Schnurrhaaren zuckt."""
+    grau, rosa = (176, 190, 197, 255), (248, 187, 208, 255)
+    dx = math.sin(t * 2) * 3
+    z.ell(50 + dx, 84, 22, 4, (0, 0, 0, 35), outline=None)
+    z.linie([(70 + dx, 70), (84 + dx, 62), (88 + dx, 50), (84 + dx, 42)], (144, 164, 174, 255), 2.2)
+    z.ell(54 + dx, 66, 20, 15, grau)
+    z.ell(34 + dx, 56, 14, 12, grau)
+    z.ell(28 + dx, 42, 8, 8, grau)
+    z.ell(28 + dx, 42, 4.5, 4.5, rosa, outline=None)
+    z.ell(42 + dx, 44, 8, 8, grau)
+    z.ell(42 + dx, 44, 4.5, 4.5, rosa, outline=None)
+    z.ell(30 + dx, 55, 2.2, 2.6, LINIE, outline=None)
+    z.ell(30.6 + dx, 54.2, 0.8, 0.8, (255, 255, 255, 255), outline=None)
+    z.ell(21 + dx, 60, 2.6, 2.2, rosa)
+    zuck = math.sin(t * 9) * 1.2
+    for dy in (-2, 2):
+        z.linie([(22 + dx, 60 + dy), (12 + dx, 58 + dy * 2 + zuck)], (120, 120, 120, 255), 0.8)
+    z.ell(26 + dx, 64, 3, 1.6, (255, 150, 170, 200), outline=None)
+    for x in (44, 62):
+        z.ell(x + dx, 80, 4, 2.5, rosa)
+
+
+ZEICHNER["maus"] = _maus
+ANIMIERT.add("maus")

@@ -93,7 +93,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Brunos Bärentanz** (Bruno): stampfen, drehen, brummen, Tatzen hoch
 - [x] **Hopsi hüpft** (Hopsi): auf zwei Beinen, auf einem Bein, Hasensprung, ganz hoch
 - [ ] **Klatsch mit Bella** (Bella): klatschen, stampfen, schnipsen, patschen auf die Knie
-- [ ] **Leise wie die Maus, laut wie der Bär** (Bruno): leise und laut singen, schleichen und stampfen
+- [x] **Leise wie die Maus, laut wie der Bär** (Bruno): leise und laut singen, schleichen und stampfen
 - [ ] **Morgengymnastik mit Hopsi** (Hopsi): strecken, gähnen, recken, Zehen berühren
 - [ ] **Das Wackel-Lied** (Bruno): Kopf, Schultern, Bauch und Po wackeln
 - [ ] **Fünf kleine Finger** (Bella): Fingerspiel, jeder Finger winkt, zählen bis fünf
@@ -137,7 +137,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Rate mal! Fahrzeuge** (Feuerwehr, Zug, Flugzeug, Auto; Geräusche)
 - [x] **Was ist blau?** (Fisch, Hose, Himmel, Handtuch; Farben)
 - [x] **Wer schläft da?** (Schnarch- und Gähn-Geräusche; Bär, Biene, Katze, Schaf)
-- [ ] **Was ist im Kinderzimmer?** (Ball, Bett, Buch, Kuscheltier)
+- [x] **Was ist im Kinderzimmer?** (Ball, Bett, Buch, Kuscheltier)
 - [ ] **Was isst der Hase?** (Möhre, Blatt, Gras, Apfel)
 - [ ] **Was fliegt?** (Biene, Vogel, Flugzeug, Drachen, Schmetterling)
 - [ ] **Wie viele Blumen?** (Zählen; `anzahl`)
@@ -198,3 +198,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-12-04 – Was ist blau? Farben lernen mit Bella Biene – `shorts/27_was_ist_blau.json`
 - 2026-12-04 – Das Ampel-Lied – Verkehrserziehung mit Bella Biene (Lernlied-Agent; „Hopsis Gefühle“ bleibt offen, weil Hopsi zuletzt sang) – `songs/31_bella_biene_ampel.json`
 - 2026-12-04 – Wer schläft da? Rate mal mit Hopsi Hase (Geräusch-Rätsel) – `shorts/28_wer_schlaeft_da.json`
+- 2026-12-04 – Leise wie die Maus, laut wie der Bär – Bewegungslied mit Bruno Bär (Mitmach-Agent; „Klatsch mit Bella“ bleibt offen, weil Bella zuletzt sang) – `songs/32_bruno_baer_leise_laut.json`
+- 2026-12-04 – Was ist im Kinderzimmer? Rate mal mit Bella Biene (Schattenbild) – `shorts/29_kinderzimmer.json`
