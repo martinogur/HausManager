@@ -66,7 +66,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Bella räumt auf**: Aufräumlied, Spielzeug in die Kiste, Bücher ins Regal, Teddy aufs Bett
 - [x] **Brunos Wetterlied** (als „Bellas Wetterlied“, ohne Gewitter, weil Bruno heute schon singt): Sonne, Regen, Wind, Schnee, Gewitter, und was man dann anzieht
 - [ ] **Hopsis Gefühle**: fröhlich, traurig, wütend, müde, erschrocken, und was dann hilft
-- [ ] **Das Ampel-Lied mit Bella**: Rot = stehen, Gelb = warten, Grün = gehen (Verkehrssicherheit)
+- [x] **Das Ampel-Lied mit Bella**: Rot = stehen, Grün = gehen, links und rechts schauen (Fußgängerampel hat kein Gelb)
 - [ ] **Bitte und Danke**: Höflichkeitslied mit allen drei Freunden
 - [ ] **Groß und klein, laut und leise**: Gegensätze-Lied
 - [ ] **Die Wochentage mit Bella**: Montag bis Sonntag, jeden Tag ein anderes Erlebnis
@@ -136,7 +136,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was ist rund?** (Ball, Sonne, Uhr, Keks)
 - [x] **Rate mal! Fahrzeuge** (Feuerwehr, Zug, Flugzeug, Auto; Geräusche)
 - [x] **Was ist blau?** (Fisch, Hose, Himmel, Handtuch; Farben)
-- [ ] **Wer schläft da?** (Figuren als Schattenbild im Bett)
+- [x] **Wer schläft da?** (Schnarch- und Gähn-Geräusche; Bär, Biene, Katze, Schaf)
 - [ ] **Was ist im Kinderzimmer?** (Ball, Bett, Buch, Kuscheltier)
 - [ ] **Was isst der Hase?** (Möhre, Blatt, Gras, Apfel)
 - [ ] **Was fliegt?** (Biene, Vogel, Flugzeug, Drachen, Schmetterling)
@@ -196,3 +196,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-12-03 – Rate mal! Fahrzeuge – Geräusche raten mit Hopsi Hase – `shorts/26_fahrzeuge.json`
 - 2026-12-04 – Hänschen klein – Kinderlied mit Hopsi Hase (Klassiker-Agent) – `songs/30_hopsi_hase_haenschen_klein.json`
 - 2026-12-04 – Was ist blau? Farben lernen mit Bella Biene – `shorts/27_was_ist_blau.json`
+- 2026-12-04 – Das Ampel-Lied – Verkehrserziehung mit Bella Biene (Lernlied-Agent; „Hopsis Gefühle“ bleibt offen, weil Hopsi zuletzt sang) – `songs/31_bella_biene_ampel.json`
+- 2026-12-04 – Wer schläft da? Rate mal mit Hopsi Hase (Geräusch-Rätsel) – `shorts/28_wer_schlaeft_da.json`

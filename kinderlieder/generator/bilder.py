@@ -1789,3 +1789,41 @@ def _zug(z, f, t):
 for _n, _fz in (("honig", _honig), ("tatze", _tatze), ("zug", _zug)):
     ZEICHNER[_n] = _fz
     ANIMIERT.add(_n)
+
+
+def _ampelmann(z, cx, cy, farbe, gehen):
+    """Kleines Ampelmännchen: stehend (Arme seitlich) oder gehend (Schritt)."""
+    z.ell(cx, cy - 9, 3.2, 3.2, farbe, outline=None)
+    z.poly([(cx - 3.5, cy - 5), (cx + 3.5, cy - 5), (cx + 3, cy + 4), (cx - 3, cy + 4)], farbe, outline=None)
+    if gehen:
+        z.linie([(cx - 1, cy + 4), (cx - 6, cy + 11)], farbe, 2.6)
+        z.linie([(cx + 1, cy + 4), (cx + 6, cy + 11)], farbe, 2.6)
+        z.linie([(cx - 3, cy - 3), (cx - 7, cy + 2)], farbe, 2.2)
+        z.linie([(cx + 3, cy - 3), (cx + 7, cy - 6)], farbe, 2.2)
+    else:
+        z.linie([(cx - 2, cy + 4), (cx - 2, cy + 11)], farbe, 2.6)
+        z.linie([(cx + 2, cy + 4), (cx + 2, cy + 11)], farbe, 2.6)
+        z.linie([(cx - 3.5, cy - 4), (cx - 7, cy + 3)], farbe, 2.2)
+        z.linie([(cx + 3.5, cy - 4), (cx + 7, cy + 3)], farbe, 2.2)
+
+
+def _ampel_zeichnen(z, zustand, t):
+    """Fußgängerampel: zustand 'rot', 'gruen' oder 'wechsel' (schaltet langsam um)."""
+    if zustand == "wechsel":
+        zustand = "rot" if (t % 4) < 2 else "gruen"
+    z.rrect(47, 66, 53, 94, 1, (120, 120, 120, 255))
+    rot_an, gruen_an = zustand == "rot", zustand == "gruen"
+    if rot_an:
+        z.ell(50, 24, 18, 18, (255, 120, 120, 255), outline=None)
+    if gruen_an:
+        z.ell(50, 53, 18, 18, (130, 240, 150, 255), outline=None)
+    z.rrect(32, 8, 68, 70, 7, (55, 71, 79, 255))
+    z.ell(50, 24, 13, 13, (25, 30, 34, 255))
+    z.ell(50, 53, 13, 13, (25, 30, 34, 255))
+    _ampelmann(z, 50, 24, (255, 61, 61, 255) if rot_an else (60, 66, 70, 255), False)
+    _ampelmann(z, 50, 53, (80, 230, 110, 255) if gruen_an else (60, 66, 70, 255), True)
+
+
+for _n, _zu in (("ampel", "wechsel"), ("ampel_rot", "rot"), ("ampel_gruen", "gruen")):
+    ZEICHNER[_n] = (lambda zu: (lambda z, f, t: _ampel_zeichnen(z, zu, t)))(_zu)
+    ANIMIERT.add(_n)

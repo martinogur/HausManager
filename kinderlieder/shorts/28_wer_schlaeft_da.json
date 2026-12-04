@@ -1,0 +1,21 @@
+{
+  "titel": "Wer schläft da? Rate mal mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "WER SCHLÄFT DA?",
+  "akzent": "#3949ab",
+  "palette": 3,
+  "tempo": 100,
+  "tonart": "F",
+  "instrument": "musikbox",
+  "start": "Psst! Wer schläft denn da? Hör mal ganz leise zu!",
+  "dinge": [
+    {"bild": "figur:baer", "frage": "Chrrr, brumm! Wer schnarcht so tief?", "geraeusch": "gaehn", "wort": "BRUNO BÄR", "antwort": "Bruno Bär! Er macht Winterschlaf!", "farbe": "#8d6e63"},
+    {"bild": "figur:biene", "frage": "Summ, summ … chrrr! Wer schläft da?", "geraeusch": "summ", "wort": "BELLA BIENE", "antwort": "Bella Biene! Schlaf schön, Bella!", "farbe": "#f9b800"},
+    {"bild": "figur:katze", "frage": "Miau … schnurr! Wer kuschelt sich ein?", "wort": "KATZE", "antwort": "Die Katze! Schnurr, schnurr!", "farbe": "#f4511e"},
+    {"bild": "schaf", "frage": "Mäh … gähn! Und wer ist das?", "geraeusch": "gaehn", "wort": "SCHAF", "antwort": "Das Schäfchen! Gute Nacht!", "farbe": "#90a4ae"}
+  ],
+  "ende": "Psst … gute Nacht, ihr alle!",
+  "beschreibung": "Psst! Wer schläft denn da? Bruno Bär, Bella Biene, die Katze oder das Schäfchen? Rate mit Hopsi Hase am Schnarchen und Gähnen! Ein ruhiges Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Ratespiel Kinder", "Tiere raten Kinder", "Gute Nacht Kinder", "Rate mal Kinder"],
+  "tags": ["Ratespiel für Kinder", "Tiere", "Gute Nacht", "Kinder Quiz", "Liederwiese"]
+}
