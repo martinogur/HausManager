@@ -1,0 +1,874 @@
+{
+  "titel": "Backe, backe Kuchen – Kinderlied mit Hopsi Hase",
+  "kurztitel": "Backe, backe Kuchen",
+  "herkunft": "Text und Melodie: volkstümlich (Sachsen/Thüringen, vor 1840)",
+  "figur": {
+    "typ": "hase",
+    "name": "Hopsi"
+  },
+  "tempo": 116,
+  "tonart": "D",
+  "instrument": "klavier",
+  "begleitung": "gitarre",
+  "akzent": "#ff8f00",
+  "winter": true,
+  "zwischenspiele": false,
+  "veroeffentlichen_um": "07:30",
+  "aussprache": {
+    "in'n": "in",
+    "'nein": "nein"
+  },
+  "teile": {
+    "eins": {
+      "art": "strophe",
+      "farbe": "#ff8f00",
+      "wort": "BACKEN",
+      "melodie": [
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            12
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            7,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Backe, backe Kuchen, der",
+          "bild": "teig"
+        },
+        {
+          "text": "Bäcker hat gerufen.",
+          "bild": "schuessel",
+          "effekt": "plopp"
+        },
+        {
+          "text": "Wer will guten Kuchen backen,",
+          "bild": "schuessel"
+        },
+        {
+          "text": "der muss haben sieben Sachen:",
+          "bild": "mehl"
+        },
+        {
+          "text": "Eier und Schmalz, Zucker und Salz,",
+          "bild": "ei"
+        },
+        {
+          "text": "Milch und Mehl,",
+          "bild": "mehl"
+        },
+        {
+          "text": "Safran macht den Kuchen gehl!",
+          "bild": "teig",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Schieb, schieb in'n Ofen 'nein!",
+          "bild": "ofen",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "zwei": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "SIEBEN SACHEN",
+      "melodie": [
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            12
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            7,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Backe, backe Kuchen, der",
+          "bild": "teig"
+        },
+        {
+          "text": "Bäcker hat gerufen.",
+          "bild": "schuessel",
+          "effekt": "plopp"
+        },
+        {
+          "text": "Wer will guten Kuchen backen,",
+          "bild": "mehl"
+        },
+        {
+          "text": "der muss haben sieben Sachen:",
+          "bild": "ei"
+        },
+        {
+          "text": "Eier und Schmalz, Zucker und Salz,",
+          "bild": "ei"
+        },
+        {
+          "text": "Milch und Mehl,",
+          "bild": "mehl"
+        },
+        {
+          "text": "Safran macht den Kuchen gehl!",
+          "bild": "plaetzchen",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Schieb, schieb in'n Ofen 'nein!",
+          "bild": "ofen",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "drei": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "AB IN DEN OFEN",
+      "melodie": [
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            12
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            7,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Backe, backe Kuchen, der",
+          "bild": "schuessel"
+        },
+        {
+          "text": "Bäcker hat gerufen.",
+          "bild": "teig",
+          "effekt": "plopp"
+        },
+        {
+          "text": "Wer will guten Kuchen backen,",
+          "bild": "mehl"
+        },
+        {
+          "text": "der muss haben sieben Sachen:",
+          "bild": "ei"
+        },
+        {
+          "text": "Eier und Schmalz, Zucker und Salz,",
+          "bild": "ei"
+        },
+        {
+          "text": "Milch und Mehl,",
+          "bild": "mehl"
+        },
+        {
+          "text": "Safran macht den Kuchen gehl!",
+          "bild": "plaetzchen",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Schieb, schieb in'n Ofen 'nein!",
+          "bild": "ofen",
+          "effekt": "tada"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Hopsi Hase! Heute backen wir einen Kuchen. Kennst du das Lied? Sing mit mir!"
+    },
+    "eins",
+    {
+      "sprich": "Was brauchen wir alles? Eier, Zucker, Milch und Mehl. Und jetzt noch einmal!"
+    },
+    "zwei",
+    {
+      "sprich": "Mmh, das riecht schon lecker! Zum Schluss singen wir es ganz laut!"
+    },
+    "drei"
+  ],
+  "tschuess": "Der Kuchen ist im Ofen. Mmh, lecker! Hopp, hopp, tschüss!",
+  "vorschau_bilder": [
+    "teig",
+    "ei",
+    "ofen"
+  ],
+  "beschreibung": "Backe, backe Kuchen, der Bäcker hat gerufen! Das bekannte Kinderlied zum Mitsingen mit Text, gesungen von Hopsi Hase – mit Eiern, Mehl, Schüssel und Ofen. Für Kinder ab 2 Jahren, für Kita, Kindergarten und die Weihnachtsbäckerei zu Hause.",
+  "suchbegriffe": [
+    "Backe backe Kuchen",
+    "Backe backe Kuchen Kinderlied",
+    "Kinderlieder zum Mitsingen",
+    "Kinderlieder Klassiker",
+    "Backen mit Kindern"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Volkslied",
+    "Klassiker",
+    "Backen",
+    "Hase"
+  ]
+}

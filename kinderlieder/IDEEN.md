@@ -31,7 +31,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Weißt du, wie viel Sternlein stehen** (Bella, Gute Nacht) – Text Wilhelm Hey (†1854), Melodie volkstümlich
 - [x] **Ihr Kinderlein, kommet** (Bruno, vor Weihnachten) – Text Christoph von Schmid (†1854), Melodie Johann Abraham Peter Schulz (†1800)
 - [x] **Hänschen klein** (Hopsi) – Text Franz Wiedemann (†1882), Melodie volkstümlich
-- [ ] **Backe, backe Kuchen** (Bruno) – volkstümlich
+- [x] **Backe, backe Kuchen** (Hopsi) – volkstümlich
 - [ ] **Schlaf, Kindlein, schlaf** (Bruno) – volkstümlich
 - [ ] **Alle meine Entchen** (Bella) – volkstümlich
 - [ ] **Bruder Jakob** (Bruno) – volkstümlich
@@ -138,7 +138,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was ist blau?** (Fisch, Hose, Himmel, Handtuch; Farben)
 - [x] **Wer schläft da?** (Schnarch- und Gähn-Geräusche; Bär, Biene, Katze, Schaf)
 - [x] **Was ist im Kinderzimmer?** (Ball, Bett, Buch, Kuscheltier)
-- [ ] **Was isst der Hase?** (Möhre, Blatt, Gras, Apfel)
+- [x] **Was isst der Hase?** (Möhre, Apfel, Salat, Löwenzahn; Hinweis-Rätsel)
 - [ ] **Was fliegt?** (Biene, Vogel, Flugzeug, Drachen, Schmetterling)
 - [ ] **Wie viele Blumen?** (Zählen; `anzahl`)
 - [ ] **Rate mal! Musikinstrumente** (Glocke, Trommel, Flöte, Klavier – fehlende zeichnen)
@@ -200,3 +200,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-12-04 – Wer schläft da? Rate mal mit Hopsi Hase (Geräusch-Rätsel) – `shorts/28_wer_schlaeft_da.json`
 - 2026-12-04 – Leise wie die Maus, laut wie der Bär – Bewegungslied mit Bruno Bär (Mitmach-Agent; „Klatsch mit Bella“ bleibt offen, weil Bella zuletzt sang) – `songs/32_bruno_baer_leise_laut.json`
 - 2026-12-04 – Was ist im Kinderzimmer? Rate mal mit Bella Biene (Schattenbild) – `shorts/29_kinderzimmer.json`
+- 2026-12-05 – Backe, backe Kuchen – Kinderlied mit Hopsi Hase (Klassiker-Agent; „Mehl“ einen Takt länger gehalten, damit der dreitaktige Mittelteil in Zweitakt-Zeilen passt) – `songs/33_hopsi_hase_backe_kuchen.json`
+- 2026-12-05 – Was isst der Hase? Rate mal mit Bruno Bär (Hinweis-Rätsel) – `shorts/30_was_isst_der_hase.json`
