@@ -94,7 +94,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Hopsi hüpft** (Hopsi): auf zwei Beinen, auf einem Bein, Hasensprung, ganz hoch
 - [ ] **Klatsch mit Bella** (Bella): klatschen, stampfen, schnipsen, patschen auf die Knie
 - [x] **Leise wie die Maus, laut wie der Bär** (Bruno): leise und laut singen, schleichen und stampfen
-- [ ] **Morgengymnastik mit Hopsi** (Hopsi): strecken, gähnen, recken, Zehen berühren
+- [x] **Morgengymnastik mit Hopsi** (Hopsi): strecken, gähnen, recken, Zehen berühren
 - [ ] **Das Wackel-Lied** (Bruno): Kopf, Schultern, Bauch und Po wackeln
 - [ ] **Fünf kleine Finger** (Bella): Fingerspiel, jeder Finger winkt, zählen bis fünf
 - [ ] **Tanzen und Stopp!** (alle drei): tanzen, bei „Stopp“ ganz still stehen wie eine Statue
@@ -140,7 +140,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was ist im Kinderzimmer?** (Ball, Bett, Buch, Kuscheltier)
 - [x] **Was isst der Hase?** (Möhre, Apfel, Salat, Löwenzahn; Hinweis-Rätsel)
 - [x] **Was fliegt?** (Vogel, Schmetterling, Flugzeug, Biene)
-- [ ] **Wie viele Blumen?** (Zählen; `anzahl`)
+- [x] **Wie viele Blumen?** (Zählen; `anzahl`)
 - [ ] **Rate mal! Musikinstrumente** (Glocke, Trommel, Flöte, Klavier – fehlende zeichnen)
 - [ ] **Was ist im Garten?** (Blume, Blatt, Frosch, Biene)
 - [ ] **Was ist im Meer?** (Fisch, Meer, Muschel, Schiff – fehlende zeichnen)
@@ -204,3 +204,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-12-05 – Was isst der Hase? Rate mal mit Bruno Bär (Hinweis-Rätsel) – `shorts/30_was_isst_der_hase.json`
 - 2026-12-05 – Bitte und Danke – Zauberwörter-Lied mit Bella Biene (Lernlied-Agent; „Hopsis Gefühle“ bleibt offen, weil Hopsi zuletzt sang) – `songs/34_bella_biene_bitte_danke.json`
 - 2026-12-05 – Was fliegt? Rate mal mit Hopsi Hase (Schattenbild) – `shorts/31_was_fliegt.json`
+- 2026-12-05 – Morgengymnastik mit Hopsi – Bewegungslied mit Hopsi Hase (Mitmach-Agent; „Klatsch mit Bella“ bleibt offen, weil Bella zuletzt sang) – `songs/35_hopsi_hase_morgengymnastik.json`
+- 2026-12-05 – Wie viele Blumen? Zählen bis 5 mit Bruno Bär (Zählspiel) – `shorts/32_wie_viele_blumen.json`
