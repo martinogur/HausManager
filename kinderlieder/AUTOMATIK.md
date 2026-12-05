@@ -223,6 +223,11 @@ Instrumente, Farben, Themen und Short-Formate. Lieber ein Video weniger als eine
   `ELEVENLABS_API_KEY` gesetzt ist (im Log steht dann `***`). Im Bericht kurz sagen: „ElevenLabs aktiv“ oder
   „noch kostenlose Stimme“. Bei ElevenLabs die „Abweichung“ der Ausrichtung nennen und bei hohen Werten warnen.
 - Keine Secrets lesen oder setzen; Secrets kann nur der Nutzer eintragen.
+- **Samstags: Sammelvideo starten.** Der Zeitplan (cron) im Workflow greift nur auf dem Standard-Branch `main`, auf dem
+  der Liederwiese-Workflow nicht liegt. Deshalb startet samstags der erste Agent, der läuft, das Sammelvideo selbst –
+  aber nur, wenn es an diesem Tag noch keinen `workflow_dispatch`-Lauf gibt:
+  `gh api -X POST repos/martinogur/hausmanager/actions/workflows/liederwiese-youtube.yml/dispatches -f ref=claude/brave-lovelace-klsf6s -f "inputs[sammlung]=true" -f "inputs[hochladen]=true" -f "inputs[dateien]="`
+  (Upload wie bei jedem Push privat über GitHub Actions; im Bericht erwähnen.)
 
 ### 4. Abschließen
 - In `IDEEN.md` beide Ideen auf `[x]` setzen und unter „Erledigt“ eintragen: `JJJJ-MM-TT – Titel – Datei`.

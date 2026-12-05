@@ -1854,3 +1854,39 @@ def _maus(z, f, t):
 
 ZEICHNER["maus"] = _maus
 ANIMIERT.add("maus")
+
+
+def _vogel(z, f, t):
+    """Kleiner runder Vogel, der mit den Flügeln schlägt."""
+    farbe = (66, 165, 245, 255) if f is None else f
+    dy = math.sin(t * 4) * 3
+    schlag = math.sin(t * 12) * 10
+    z.poly([(66, 52 + dy), (86, 44 + dy), (84, 60 + dy)], farbe)
+    z.ell(52, 54 + dy, 22, 18, farbe)
+    z.ell(46, 60 + dy, 12, 9, (255, 255, 255, 230), outline=None)
+    z.ell(60, 34 + dy - schlag * 0.6, 17, 7, mischen(farbe, (0, 0, 0, 255), 0.15), winkel=-55 - schlag * 2)
+    for x in (46, 56):
+        z.linie([(x, 71 + dy), (x, 80 + dy), (x + 4, 82 + dy)], (255, 167, 38, 255), 1.8)
+    z.ell(38, 46 + dy, 4, 4.5, (255, 255, 255, 255))
+    z.ell(37, 46.5 + dy, 2, 2.4, LINIE, outline=None)
+    z.poly([(28, 52 + dy), (18, 55 + dy), (28, 58 + dy)], (255, 167, 38, 255))
+
+
+def _schmetterling(z, f, t):
+    """Bunter Schmetterling, der mit den Flügeln klappt."""
+    klapp = 0.55 + 0.45 * abs(math.cos(t * 5))
+    dy = math.sin(t * 2.5) * 4
+    for seite in (-1, 1):
+        z.ell(50 + seite * 15 * klapp, 42 + dy, 16 * klapp, 15, (236, 64, 122, 255))
+        z.ell(50 + seite * 12 * klapp, 64 + dy, 11 * klapp, 11, (255, 167, 38, 255))
+        z.ell(50 + seite * 17 * klapp, 42 + dy, 5 * klapp, 5, (255, 235, 59, 255), outline=None)
+    z.ell(50, 54 + dy, 4, 18, LINIE, outline=None)
+    z.linie([(49, 37 + dy), (42, 24 + dy)], LINIE, 1.4)
+    z.linie([(51, 37 + dy), (58, 24 + dy)], LINIE, 1.4)
+    z.ell(42, 24 + dy, 2, 2, LINIE, outline=None)
+    z.ell(58, 24 + dy, 2, 2, LINIE, outline=None)
+
+
+for _n, _fz in (("vogel", _vogel), ("schmetterling", _schmetterling)):
+    ZEICHNER[_n] = _fz
+    ANIMIERT.add(_n)

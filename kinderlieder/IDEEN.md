@@ -67,7 +67,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Brunos Wetterlied** (als „Bellas Wetterlied“, ohne Gewitter, weil Bruno heute schon singt): Sonne, Regen, Wind, Schnee, Gewitter, und was man dann anzieht
 - [ ] **Hopsis Gefühle**: fröhlich, traurig, wütend, müde, erschrocken, und was dann hilft
 - [x] **Das Ampel-Lied mit Bella**: Rot = stehen, Grün = gehen, links und rechts schauen (Fußgängerampel hat kein Gelb)
-- [ ] **Bitte und Danke**: Höflichkeitslied mit allen drei Freunden
+- [x] **Bitte und Danke**: Höflichkeitslied (Bella, mit Bitte schön und Entschuldigung)
 - [ ] **Groß und klein, laut und leise**: Gegensätze-Lied
 - [ ] **Die Wochentage mit Bella**: Montag bis Sonntag, jeden Tag ein anderes Erlebnis
 - [ ] **Obst und Gemüse**: gesund essen, Apfel, Birne, Gurke, Tomate, Brokkoli
@@ -139,7 +139,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wer schläft da?** (Schnarch- und Gähn-Geräusche; Bär, Biene, Katze, Schaf)
 - [x] **Was ist im Kinderzimmer?** (Ball, Bett, Buch, Kuscheltier)
 - [x] **Was isst der Hase?** (Möhre, Apfel, Salat, Löwenzahn; Hinweis-Rätsel)
-- [ ] **Was fliegt?** (Biene, Vogel, Flugzeug, Drachen, Schmetterling)
+- [x] **Was fliegt?** (Vogel, Schmetterling, Flugzeug, Biene)
 - [ ] **Wie viele Blumen?** (Zählen; `anzahl`)
 - [ ] **Rate mal! Musikinstrumente** (Glocke, Trommel, Flöte, Klavier – fehlende zeichnen)
 - [ ] **Was ist im Garten?** (Blume, Blatt, Frosch, Biene)
@@ -202,3 +202,5 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - 2026-12-04 – Was ist im Kinderzimmer? Rate mal mit Bella Biene (Schattenbild) – `shorts/29_kinderzimmer.json`
 - 2026-12-05 – Backe, backe Kuchen – Kinderlied mit Hopsi Hase (Klassiker-Agent; „Mehl“ einen Takt länger gehalten, damit der dreitaktige Mittelteil in Zweitakt-Zeilen passt) – `songs/33_hopsi_hase_backe_kuchen.json`
 - 2026-12-05 – Was isst der Hase? Rate mal mit Bruno Bär (Hinweis-Rätsel) – `shorts/30_was_isst_der_hase.json`
+- 2026-12-05 – Bitte und Danke – Zauberwörter-Lied mit Bella Biene (Lernlied-Agent; „Hopsis Gefühle“ bleibt offen, weil Hopsi zuletzt sang) – `songs/34_bella_biene_bitte_danke.json`
+- 2026-12-05 – Was fliegt? Rate mal mit Hopsi Hase (Schattenbild) – `shorts/31_was_fliegt.json`
