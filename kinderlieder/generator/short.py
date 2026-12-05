@@ -230,7 +230,7 @@ class ShortSzene:
 
     def ding(self, d, t, sil):
         bild = d["bild"]
-        key = (bild, sil)
+        key = (bild, sil, d.get("anzahl"), d.get("farbe"))  # gleiches Bild mit anderer Anzahl/Farbe nicht verwechseln
         animiert = (not sil or d.get("anzahl")) and (bild in BI.ANIMIERT or bild == "sonne")
         if key in self.cache and not animiert:
             return self.cache[key]
