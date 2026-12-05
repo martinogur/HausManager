@@ -1,0 +1,23 @@
+{
+  "titel": "Was gehört ins Bad? Rate mal mit Bruno Bär 🐻 Ratespiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "WAS IST DAS?",
+  "akzent": "#00897b",
+  "palette": 2,
+  "tempo": 116,
+  "tonart": "D",
+  "instrument": "xylophon",
+  "start": "Was gehört ins Bad? Rate mal!",
+  "fragen": ["Und was ist das?", "Was brauchen wir im Bad?", "Und jetzt?", "Und das hier?"],
+  "dinge": [
+    {"bild": "zahnbuerste", "wort": "ZAHNBÜRSTE", "antwort": "Die Zahnbürste! Schrubb, schrubb!", "farbe": "#1e88e5"},
+    {"bild": "seife", "wort": "SEIFE", "antwort": "Die Seife! Viel Schaum!", "farbe": "#ec407a"},
+    {"bild": "ente", "wort": "ENTE", "antwort": "Die Quietscheente! Quietsch, quietsch!", "farbe": "#fbc02d"},
+    {"bild": "handtuch", "wort": "HANDTUCH", "antwort": "Das Handtuch! Schön abtrocknen!", "farbe": "#1e88e5"},
+    {"bild": "zahnpasta", "wort": "ZAHNPASTA", "antwort": "Die Zahnpasta! Ein bisschen auf die Bürste!", "farbe": "#e53935"}
+  ],
+  "ende": "Wie viele Bad-Sachen hast du erraten?",
+  "beschreibung": "Zahnbürste, Seife, Quietscheente, Handtuch oder Zahnpasta? Rate mit Bruno Bär, was im Bad versteckt ist! 3, 2, 1 – und los! Ein Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Ratespiel Kinder Bad", "Badezimmer Kinder", "Zähneputzen Kinder", "Rate mal Kinder"],
+  "tags": ["Ratespiel für Kinder", "Bad", "Zähneputzen", "Kinder Quiz", "Liederwiese"]
+}

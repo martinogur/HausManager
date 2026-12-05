@@ -1,0 +1,22 @@
+{
+  "titel": "Was ist im Kinderzimmer? Rate mal mit Bella Biene 🐝 Ratespiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "WAS IST DAS?",
+  "akzent": "#8e24aa",
+  "palette": 0,
+  "tempo": 116,
+  "tonart": "A",
+  "instrument": "xylophon",
+  "start": "Was ist alles im Kinderzimmer? Rate mal!",
+  "fragen": ["Und was ist das?", "Was liegt denn hier?", "Und das letzte?"],
+  "dinge": [
+    {"bild": "ball", "wort": "BALL", "antwort": "Ein Ball! Boing, boing!", "farbe": "#1e88e5"},
+    {"bild": "bett", "wort": "BETT", "antwort": "Das Bett! Hier schlafe ich!", "farbe": "#3949ab"},
+    {"bild": "buch", "wort": "BUCH", "antwort": "Ein Buch! Liest du mir vor?", "farbe": "#43a047"},
+    {"bild": "kuscheltier", "wort": "KUSCHELTIER", "antwort": "Das Kuscheltier! So weich!", "farbe": "#ec407a"}
+  ],
+  "ende": "Was ist dein liebstes Spielzeug?",
+  "beschreibung": "Ball, Bett, Buch oder Kuscheltier? Rate mit Bella Biene, was im Kinderzimmer versteckt ist! 3, 2, 1 – und los! Ein Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Ratespiel Kinder", "Kinderzimmer Kinder", "Rate mal Kinder", "Kinder Quiz"],
+  "tags": ["Ratespiel für Kinder", "Kinderzimmer", "Spielzeug", "Kinder Quiz", "Liederwiese"]
+}

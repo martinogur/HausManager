@@ -1,0 +1,57 @@
+{
+  "titel": "Der Winter-Tanz – Bewegungslied zum Mitmachen mit Bella Biene",
+  "kurztitel": "Der Winter-Tanz",
+  "figur": {"typ": "biene", "name": "Bella"},
+  "melodie": "B",
+  "tempo": 112,
+  "tonart": "D",
+  "instrument": "xylophon",
+  "begleitung": "klavier",
+  "akzent": "#00acc1",
+  "winter": true,
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "stiefel", "zeilen": [
+      {"text": "Komm, wir tanzen, eins, zwei, drei,", "effekt": "plopp"},
+      "Winter-Tanz, sei mit dabei!",
+      {"text": "Stampfen, klatschen, dreh dich um,", "effekt": {"typ": "boing", "wort": "dreh"}},
+      {"text": "warm wird's uns, bum, bum, bum, bum!", "effekt": "glitzer"}
+    ]},
+    "zittern": {"art": "strophe", "farbe": "#5e35b1", "wort": "ZITTERN", "zeilen": [
+      {"text": "Draußen ist es bitterkalt,", "bild": "schneeflocke"},
+      {"text": "zittern, zittern, Jung und Alt!", "bild": "schneemann"},
+      {"text": "Zittre mit, so wie ein Blatt,", "bild": "blatt"},
+      {"text": "bis man warme Füße hat!", "bild": "stiefel"}
+    ]},
+    "haende": {"art": "strophe", "farbe": "#e53935", "wort": "HÄNDE REIBEN", "zeilen": [
+      {"text": "Reib die Hände, schnell, schnell, schnell,", "bild": "haende", "effekt": "schrubb"},
+      {"text": "pust hinein, so warm und hell.", "bild": "haende"},
+      {"text": "Und die Flocken, weiß und klein,", "bild": "schneeflocke"},
+      {"text": "fang sie mit den Händen ein!", "bild": "schneeflocke", "effekt": "glitzer"}
+    ]},
+    "stampfen": {"art": "strophe", "farbe": "#2e7d32", "wort": "STAMPFEN", "zeilen": [
+      {"text": "Stampfe, stampfe durch den Schnee,", "bild": "stiefel", "effekt": "boing"},
+      {"text": "eins, zwei, drei, vier, juchhe!", "zahlen": true, "zaehlobjekt": "stiefel"},
+      {"text": "Hüpf nach oben, hüpf ganz hoch,", "bild": "ball", "effekt": "boing"},
+      {"text": "warm sind wir jetzt alle doch!", "bild": "herz", "effekt": "glitzer"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Bella Biene! Brr, heute ist es kalt. Komm, wir tanzen uns warm! Steh auf und mach mit!"},
+    "refrain",
+    {"sprich": "Zitterst du auch? Zittere mit mir, ganz doll!"},
+    "zittern",
+    "refrain",
+    {"sprich": "Jetzt reiben wir die Hände ganz schnell. Und dann fangen wir Schneeflocken!"},
+    "haende",
+    "refrain",
+    {"sprich": "Und jetzt stampfen wir mit den Füßen! Zählst du mit?"},
+    "stampfen",
+    "refrain"
+  ],
+  "tschuess": "Zittern, Hände reiben, Flocken fangen, stampfen und hüpfen. Jetzt ist uns schön warm! Summ, summ, tschüss!",
+  "vorschau_bilder": ["stiefel", "schneeflocke", "haende"],
+  "beschreibung": "Brr, ist das kalt! Bella Biene tanzt sich warm – und alle machen mit: zittern wie ein Blatt, Hände reiben, Schneeflocken fangen, stampfen und hüpfen. Ein fröhliches Bewegungslied zum Mitmachen für Kita und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Bewegungslied Kinder", "Bewegungslieder Kita", "Winterlied Bewegung", "Mitmachlied Kinder", "Tanzlied für Kinder"],
+  "tags": ["Kinderlied", "Bewegungslied", "Mitmachlied", "Winter", "Tanzen", "Biene"]
+}

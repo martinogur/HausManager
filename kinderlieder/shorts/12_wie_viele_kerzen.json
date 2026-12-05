@@ -1,0 +1,20 @@
+{
+  "titel": "Wie viele Kerzen? Zählen im Advent mit Bruno Bär 🐻 Zählspiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "WIE VIELE?",
+  "akzent": "#c62828",
+  "palette": 1,
+  "tempo": 112,
+  "tonart": "F",
+  "instrument": "glockenspiel",
+  "dinge": [
+    {"bild": "kerze", "anzahl": 4, "frage": "Wie viele Kerzen sind das? Zähl mit!", "wort": "VIER", "antwort": "Vier Kerzen! Eins, zwei, drei, vier!", "farbe": "#c62828"},
+    {"bild": "stern", "anzahl": 3, "frage": "Wie viele Sterne funkeln hier?", "wort": "DREI", "antwort": "Drei Sterne! Funkel, funkel!", "farbe": "#f9b800"},
+    {"bild": "glocke", "anzahl": 2, "frage": "Und wie viele Glocken?", "wort": "ZWEI", "antwort": "Zwei Glocken! Bimm, bamm!", "farbe": "#ff8f00"},
+    {"bild": "geschenk", "anzahl": 1, "frage": "Und jetzt? Wie viele Geschenke?", "wort": "EINS", "antwort": "Ein Geschenk! Für dich!", "farbe": "#2e7d32"}
+  ],
+  "ende": "Toll gezählt! Schöne Adventszeit!",
+  "beschreibung": "Wie viele Kerzen, Sterne, Glocken und Geschenke siehst du? Zähl mit Bruno Bär von eins bis vier – passend zur Adventszeit! 3, 2, 1 – und los! Ein Zählspiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Zählen lernen Kinder", "Advent Kinder", "Zahlen lernen Kleinkinder", "Zählspiel für Kinder"],
+  "tags": ["Ratespiel für Kinder", "Zahlen lernen", "Advent", "Weihnachten Kinder", "Liederwiese"]
+}

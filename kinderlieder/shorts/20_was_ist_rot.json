@@ -1,0 +1,60 @@
+{
+  "titel": "Was ist rot? Farben lernen mit Bella Biene 🐝 Ratespiel für Kinder",
+  "figur": {
+    "typ": "biene"
+  },
+  "banner": "WAS IST ROT?",
+  "akzent": "#e53935",
+  "palette": 2,
+  "tempo": 116,
+  "tonart": "C",
+  "instrument": "glockenspiel",
+  "start": "Heute ist alles rot! Was versteckt sich hier? Rate mal!",
+  "fragen": [
+    "Und was ist auch rot?",
+    "Was ist das? Es ist auch rot!",
+    "Und das letzte rote Ding?"
+  ],
+  "dinge": [
+    {
+      "bild": "erdbeere",
+      "wort": "ERDBEERE",
+      "antwort": "Die Erdbeere! Rot und lecker!",
+      "farbe": "#e53935"
+    },
+    {
+      "bild": "feuerwehr",
+      "wort": "FEUERWEHR",
+      "antwort": "Die Feuerwehr! Tatü, tata!",
+      "farbe": "#d32f2f",
+      "geraeusch": "tatue"
+    },
+    {
+      "bild": "herz",
+      "wort": "HERZ",
+      "antwort": "Ein rotes Herz! Für dich!",
+      "farbe": "#e91e63"
+    },
+    {
+      "bild": "stiefel",
+      "wort": "STIEFEL",
+      "antwort": "Rote Stiefel! Stapf, stapf!",
+      "farbe": "#c62828"
+    }
+  ],
+  "ende": "Was ist bei dir zu Hause rot?",
+  "beschreibung": "Erdbeere, Feuerwehr, Herz oder Stiefel – alles ist rot! Rate mit Bella Biene, was sich im Schatten versteckt. Ein Farben-Ratespiel für Kinder ab 2 Jahren. 3, 2, 1 – und los!",
+  "suchbegriffe": [
+    "Farben lernen Kinder",
+    "Farbe rot Kinder",
+    "Rate mal Kinder",
+    "Farben Ratespiel"
+  ],
+  "tags": [
+    "Ratespiel für Kinder",
+    "Farben lernen",
+    "Rot",
+    "Kinder Quiz",
+    "Liederwiese"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "titel": "Was braucht der Schneemann? Rate mal mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "WAS IST DAS?",
+  "akzent": "#0288d1",
+  "palette": 4,
+  "tempo": 116,
+  "tonart": "D",
+  "instrument": "xylophon",
+  "start": "Wir bauen einen Schneemann! Was braucht er? Rate mal!",
+  "fragen": ["Und was braucht er noch?", "Was fehlt jetzt?", "Und das hier?"],
+  "dinge": [
+    {"bild": "moehre", "wort": "MÖHRE", "antwort": "Eine Möhre! Für die Nase!", "farbe": "#fb8c00"},
+    {"bild": "muetze", "wort": "MÜTZE", "antwort": "Eine Mütze! Damit er nicht friert!", "farbe": "#e53935"},
+    {"bild": "schal", "wort": "SCHAL", "antwort": "Ein Schal! Schön warm!", "farbe": "#1e88e5"},
+    {"bild": "schneeflocke", "wort": "SCHNEE", "antwort": "Ganz viel Schnee! Ohne Schnee geht es nicht!", "farbe": "#03a9f4"}
+  ],
+  "ende": "Und jetzt? Fertig ist der Schneemann!",
+  "beschreibung": "Möhre, Mütze, Schal oder Schnee? Rate mit Hopsi Hase, was der Schneemann braucht! 3, 2, 1 – und los! Ein Winter-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Ratespiel Kinder Winter", "Schneemann Kinder", "Rate mal Kinder", "Kinder Quiz Winter"],
+  "tags": ["Ratespiel für Kinder", "Winter", "Schneemann", "Kinder Quiz", "Liederwiese"]
+}

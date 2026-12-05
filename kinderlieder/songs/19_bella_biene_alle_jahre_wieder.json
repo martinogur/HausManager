@@ -1,0 +1,556 @@
+{
+  "titel": "Alle Jahre wieder – Weihnachtslied mit Bella Biene",
+  "kurztitel": "Alle Jahre wieder",
+  "herkunft": "Text: Wilhelm Hey (†1854), 1837; Melodie: Friedrich Silcher (†1860), 1842",
+  "figur": {
+    "typ": "biene",
+    "name": "Bella"
+  },
+  "melodie": "A",
+  "tempo": 88,
+  "tonart": "D",
+  "instrument": "klavier",
+  "begleitung": "gitarre",
+  "akzent": "#f9a825",
+  "winter": true,
+  "zwischenspiele": false,
+  "veroeffentlichen_um": "07:30",
+  "teile": {
+    "wieder": {
+      "art": "strophe",
+      "farbe": "#f9a825",
+      "wort": "WEIHNACHTEN",
+      "melodie": [
+        [
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            8
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            6,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            8
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Alle Jahre wieder",
+          "bild": "stern",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "kommt das Christuskind",
+          "bild": "stern"
+        },
+        {
+          "text": "auf die Erde nieder,",
+          "bild": "schneeflocke"
+        },
+        {
+          "text": "wo wir Menschen sind;",
+          "bild": "herz"
+        }
+      ]
+    },
+    "segen": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "IN JEDES HAUS",
+      "melodie": [
+        [
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            8
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            6,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            8
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "kehrt mit seinem Segen",
+          "bild": "kerze"
+        },
+        {
+          "text": "ein in jedes Haus,",
+          "bild": "tuer",
+          "effekt": "klingel"
+        },
+        {
+          "text": "geht auf allen Wegen",
+          "bild": "stiefel"
+        },
+        {
+          "text": "mit uns ein und aus;",
+          "bild": "tuer"
+        }
+      ]
+    },
+    "seite": {
+      "art": "strophe",
+      "farbe": "#5e35b1",
+      "wort": "AN DER HAND",
+      "melodie": [
+        [
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            8
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            6,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            8
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "ist auch mir zur Seite",
+          "bild": "herz"
+        },
+        {
+          "text": "still und unerkannt,",
+          "bild": "kerze"
+        },
+        {
+          "text": "dass es treu mich leite",
+          "bild": "stern",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "an der lieben Hand.",
+          "bild": "haende"
+        }
+      ]
+    },
+    "wieder_ende": {
+      "art": "strophe",
+      "farbe": "#f9a825",
+      "wort": "WEIHNACHTEN",
+      "melodie": [
+        [
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            8
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            6,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            8
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Alle Jahre wieder",
+          "bild": "stern",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "kommt das Christuskind",
+          "bild": "stern"
+        },
+        {
+          "text": "auf die Erde nieder,",
+          "bild": "schneeflocke"
+        },
+        {
+          "text": "wo wir Menschen sind.",
+          "bild": "herz",
+          "effekt": "glitzer"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bella Biene! Summ, summ! Bald ist Weihnachten. Kennst du das Lied Alle Jahre wieder? Sing mit mir!"
+    },
+    "wieder",
+    "segen",
+    {
+      "sprich": "Weihnachten ist in jedem Haus. Bei dir auch? Halt mal ganz lieb jemanden an der Hand!"
+    },
+    "seite",
+    {
+      "sprich": "Das war schön! Singen wir die erste Strophe noch einmal zusammen?"
+    },
+    "wieder_ende"
+  ],
+  "tschuess": "Alle Jahre wieder! Eine schöne Adventszeit wünscht dir Bella Biene! Summ, summ, tschüss!",
+  "vorschau_bilder": [
+    "stern",
+    "kerze",
+    "herz"
+  ],
+  "beschreibung": "Alle Jahre wieder – das bekannte Weihnachtslied zum Mitsingen mit Text, gesungen von Bella Biene. Mit Sternen, Kerzen und weihnachtlicher Winterlandschaft. Für Kinder ab 2 Jahren, für Kita, Kindergarten und die Adventszeit zu Hause.",
+  "suchbegriffe": [
+    "Alle Jahre wieder",
+    "Alle Jahre wieder Kinderlied",
+    "Weihnachtslieder für Kinder",
+    "Weihnachtslieder zum Mitsingen",
+    "Kinderlieder Weihnachten"
+  ],
+  "tags": [
+    "Weihnachtslied",
+    "Adventslied",
+    "Weihnachten",
+    "Biene"
+  ]
+}

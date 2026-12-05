@@ -1,0 +1,21 @@
+{
+  "titel": "Wer brummt da? Geräusche raten mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "WER BRUMMT DA?",
+  "akzent": "#6d4c41",
+  "palette": 3,
+  "tempo": 112,
+  "tonart": "G",
+  "instrument": "marimba",
+  "start": "Brumm, brumm! Hörst du das? Wer brummt denn da? Rate mal!",
+  "dinge": [
+    {"bild": "figur:baer", "frage": "Brumm, brumm! Wer ist groß und brummt so tief?", "wort": "BRUNO BÄR", "antwort": "Bruno Bär! Brumm, brumm!", "farbe": "#8d6e63"},
+    {"bild": "figur:biene", "frage": "Summ, summ! Wer fliegt da von Blume zu Blume?", "geraeusch": "summ", "wort": "BELLA BIENE", "antwort": "Bella Biene! Summ, summ!", "farbe": "#f9b800"},
+    {"bild": "auto", "frage": "Brumm, brumm, tut, tut! Was fährt da auf der Straße?", "wort": "AUTO", "antwort": "Ein Auto! Brumm, brumm!", "farbe": "#1e88e5"},
+    {"bild": "flugzeug", "frage": "Brumm! Was fliegt da hoch am Himmel?", "geraeusch": "wusch", "wort": "FLUGZEUG", "antwort": "Ein Flugzeug! Wuuusch!", "farbe": "#e53935"}
+  ],
+  "ende": "Kannst du auch so brummen? Brumm, brumm!",
+  "beschreibung": "Brumm, brumm – wer brummt denn da? Bruno Bär, Bella Biene, ein Auto oder ein Flugzeug? Rate mit Hopsi Hase die Geräusche! 3, 2, 1 – und los! Ein Geräusche-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Geräusche raten Kinder", "Ratespiel Kinder", "Rate mal Kinder", "Fahrzeuge Kinder"],
+  "tags": ["Ratespiel für Kinder", "Geräusche", "Fahrzeuge", "Kinder Quiz", "Liederwiese"]
+}

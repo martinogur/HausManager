@@ -1,0 +1,21 @@
+{
+  "titel": "Wer macht Muh, Mäh und Wau? Bauernhof-Tiere raten mit Bruno Bär 🐻 Ratespiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "WER MACHT DAS?",
+  "akzent": "#6d4c41",
+  "palette": 2,
+  "tempo": 112,
+  "tonart": "C",
+  "instrument": "floete",
+  "start": "Auf dem Bauernhof ist was los! Hör mal gut zu!",
+  "dinge": [
+    {"bild": "kuh", "frage": "Muh, muh! Wer macht so? Rate mal!", "wort": "KUH", "antwort": "Die Kuh! Muuuh!", "farbe": "#6d4c41"},
+    {"bild": "hund", "frage": "Wau, wau! Wer bellt denn da?", "wort": "HUND", "antwort": "Der Hund! Wau, wau!", "farbe": "#8d6e63"},
+    {"bild": "ente", "frage": "Quak, quak! Wer schwimmt da?", "geraeusch": "quak", "wort": "ENTE", "antwort": "Die Ente! Quak, quak!", "farbe": "#fbc02d"},
+    {"bild": "schaf", "frage": "Mäh, mäh! Und wer ist das?", "wort": "SCHAF", "antwort": "Das Schaf! Mäh, mäh!", "farbe": "#90a4ae"}
+  ],
+  "ende": "Welches Tier magst du am liebsten?",
+  "beschreibung": "Muh, wau, quak oder mäh – wer macht dieses Geräusch? Rate mit Bruno Bär die Tiere vom Bauernhof: Kuh, Hund, Ente und Schaf! 3, 2, 1 – und los! Ein Tierstimmen-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Tierstimmen Bauernhof", "Bauernhoftiere Kinder", "Tiergeräusche raten", "Tierstimmen lernen"],
+  "tags": ["Ratespiel für Kinder", "Bauernhof", "Tiere für Kinder", "Kinder Quiz", "Liederwiese"]
+}

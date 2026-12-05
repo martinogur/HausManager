@@ -1,0 +1,1112 @@
+{
+  "titel": "Ihr Kinderlein, kommet – Weihnachtslied mit Bruno Bär",
+  "kurztitel": "Ihr Kinderlein, kommet",
+  "herkunft": "Text: Christoph von Schmid (†1854), um 1808/10; Melodie: Johann Abraham Peter Schulz (†1800), 1794",
+  "figur": {
+    "typ": "baer",
+    "name": "Bruno"
+  },
+  "auftakt": 1,
+  "tempo": 96,
+  "tonart": "G",
+  "instrument": "floete",
+  "begleitung": "klavier",
+  "akzent": "#6a1b9a",
+  "winter": true,
+  "zwischenspiele": false,
+  "veroeffentlichen_um": "07:30",
+  "teile": {
+    "kommet": {
+      "art": "strophe",
+      "farbe": "#6a1b9a",
+      "wort": "WEIHNACHTEN",
+      "melodie": [
+        [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Ihr Kinderlein, kommet, o kommet doch all!",
+          "bild": "sterne",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Zur Krippe her kommet in Betlehems Stall",
+          "bild": "sterne"
+        },
+        {
+          "text": "und seht, was in dieser hochheiligen Nacht",
+          "bild": "kerze"
+        },
+        {
+          "text": "der Vater im Himmel für Freude uns macht!",
+          "bild": "herz",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "krippe": {
+      "art": "strophe",
+      "farbe": "#f9a825",
+      "wort": "IM STALL",
+      "melodie": [
+        [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "O seht in der Krippe, im nächtlichen Stall,",
+          "bild": "sterne"
+        },
+        {
+          "text": "seht hier bei des Lichtleins hellglänzendem Strahl",
+          "bild": "kerze",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "den lieblichen Knaben, das himmlische Kind,",
+          "bild": "sterne"
+        },
+        {
+          "text": "viel schöner und holder, als Engelein sind.",
+          "bild": "herz"
+        }
+      ]
+    },
+    "hirten": {
+      "art": "strophe",
+      "farbe": "#2e7d32",
+      "wort": "DIE HIRTEN",
+      "melodie": [
+        [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Da liegt es, das Kindlein, auf Heu und auf Stroh,",
+          "bild": "sterne"
+        },
+        {
+          "text": "Maria und Josef betrachten es froh;",
+          "bild": "herz"
+        },
+        {
+          "text": "die redlichen Hirten knien betend davor,",
+          "bild": "schaf"
+        },
+        {
+          "text": "hoch oben schwebt jubelnd der Engelein Chor.",
+          "bild": "sterne",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "gaben": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "GESCHENKE",
+      "melodie": [
+        [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Manch Hirtenkind trägt wohl mit freudigem Sinn",
+          "bild": "schaf"
+        },
+        {
+          "text": "Milch, Butter und Honig nach Betlehem hin;",
+          "bild": "geschenk"
+        },
+        {
+          "text": "ein Körblein voll Früchte, das purpurrot glänzt,",
+          "bild": "traube"
+        },
+        {
+          "text": "ein schneeweißes Lämmchen mit Blumen bekränzt.",
+          "bild": "blume",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "kommet_ende": {
+      "art": "strophe",
+      "farbe": "#6a1b9a",
+      "wort": "WEIHNACHTEN",
+      "melodie": [
+        [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Ihr Kinderlein, kommet, o kommet doch all!",
+          "bild": "sterne",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Zur Krippe her kommet in Betlehems Stall",
+          "bild": "sterne"
+        },
+        {
+          "text": "und seht, was in dieser hochheiligen Nacht",
+          "bild": "kerze"
+        },
+        {
+          "text": "der Vater im Himmel für Freude uns macht!",
+          "bild": "herz",
+          "effekt": "glitzer"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bruno Bär! Bald ist Weihnachten. Kennst du das Lied Ihr Kinderlein, kommet? Sing mit mir!"
+    },
+    "kommet",
+    "krippe",
+    {
+      "sprich": "Im Stall sind auch Schafe, und die Hirten kommen zu Besuch."
+    },
+    "hirten",
+    "gaben",
+    {
+      "sprich": "Das war schön! Singen wir die erste Strophe noch einmal zusammen?"
+    },
+    "kommet_ende"
+  ],
+  "tschuess": "Ihr Kinderlein, kommet! Eine schöne Adventszeit wünscht dir Bruno Bär. Brumm, brumm, tschüss!",
+  "vorschau_bilder": [
+    "sterne",
+    "kerze",
+    "schaf"
+  ],
+  "beschreibung": "Ihr Kinderlein, kommet – das bekannte Weihnachtslied zum Mitsingen mit Text, gesungen von Bruno Bär. Mit Sternen, Kerzenlicht und Schäfchen. Für Kinder ab 2 Jahren, für Kita, Kindergarten und die Adventszeit zu Hause.",
+  "suchbegriffe": [
+    "Ihr Kinderlein kommet",
+    "Ihr Kinderlein kommet Kinderlied",
+    "Weihnachtslieder für Kinder",
+    "Weihnachtslieder zum Mitsingen",
+    "Kinderlieder Weihnachten"
+  ],
+  "tags": [
+    "Weihnachtslied",
+    "Adventslied",
+    "Weihnachten",
+    "Bär"
+  ],
+  "aussprache": {
+    "Betlehems": "Bettle-hems",
+    "Betlehem": "Bettle-hem"
+  }
+}

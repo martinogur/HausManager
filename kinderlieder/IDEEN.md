@@ -1,0 +1,208 @@
+# Ideen-Liste für den Tagesagenten
+
+Jeder Agent nimmt jeden Morgen die **erste offene Idee** (`[ ]`) aus der Liste seiner Spur, setzt sie danach auf `[x]` und trägt
+Datum und Dateiname ein. Du kannst die Liste jederzeit umsortieren, ergänzen oder Ideen streichen.
+
+## Abwechslung (Ideen-Agent, Stand 2026-11-29)
+
+Auswertung der Lieder 07–15 und Shorts 04–12 (letzte 7 Tage):
+- **Figuren:** Bella 4×, Bruno 3×, Hopsi nur 2× → die nächsten Ideen sind öfter Hopsi zugeordnet.
+- **Tonart:** F 4× von 9 → öfter G, C, D oder E wählen.
+- **Begleitung:** Klavier 6× von 9 → öfter Gitarre oder andere Begleitung.
+- **Tempo:** dreimal 84 (ruhige Lieder) → bei den nächsten Liedern eher 100–116, Gute-Nacht-Lieder nur gelegentlich.
+- **Themen:** fast nur Winter/Advent – passt zur Jahreszeit, aber jedes zweite eigene Lied sollte ein ganzjähriges Thema haben.
+- **Shorts:** „Was ist das?“/Schattenbild 3×, Zählen 2×, Geräusch 2×, Farbe 1×, Form 1× → Farben und Formen sind als Nächstes eingeplant.
+- **Melodie-Vorlagen:** A, B, D je 2× – gut verteilt; Vorlage F erst einmal benutzt.
+
+## Klassiker (Klassiker-Agent, gemeinfrei)
+
+Nur Lieder, deren Text- und Melodie-Urheber seit über 70 Jahren tot sind oder die volkstümlich (traditionell) sind.
+Immer den traditionellen Text und die traditionelle Melodie verwenden, nie Bearbeitungen, Aufnahmen, Figuren oder
+Zusatzstrophen anderer Kanäle oder Verlage. Herkunft in der Lied-Datei unter `"herkunft"` eintragen.
+Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
+
+- [x] **Lasst uns froh und munter sein** (Nikolaus, Hopsi) – Text und Melodie volkstümlich (19. Jh.) – vor dem 6. Dezember
+- [x] **Schneeflöckchen, Weißröckchen** (Bella) – Text Hedwig Haberkern (†1902), Melodie volkstümlich
+- [x] ~~**Morgen kommt der Weihnachtsmann**~~ (übersprungen: Originaltext nennt Gewehr, Säbel und „Kriegesheer“; entschärfte Fassungen evtl. noch geschützt) (alle drei) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich (französisch)
+- [x] **Kling, Glöckchen, klingelingeling** (Bella) – Text Karl Enslin (†1875), Melodie volkstümlich
+- [x] **O Tannenbaum** (Bruno) – Text Ernst Anschütz (†1861), Melodie volkstümlich
+- [x] **Leise rieselt der Schnee** (Hopsi, Advent) – Text und Melodie Eduard Ebel (†1905), veröffentlicht 1895
+- [x] **Alle Jahre wieder** (Bella, Advent) – Text Wilhelm Hey (†1854), Melodie Friedrich Silcher (†1860)
+- [x] **Weißt du, wie viel Sternlein stehen** (Bella, Gute Nacht) – Text Wilhelm Hey (†1854), Melodie volkstümlich
+- [x] **Ihr Kinderlein, kommet** (Bruno, vor Weihnachten) – Text Christoph von Schmid (†1854), Melodie Johann Abraham Peter Schulz (†1800)
+- [x] **Hänschen klein** (Hopsi) – Text Franz Wiedemann (†1882), Melodie volkstümlich
+- [x] **Backe, backe Kuchen** (Hopsi) – volkstümlich
+- [ ] **Schlaf, Kindlein, schlaf** (Bruno) – volkstümlich
+- [ ] **Alle meine Entchen** (Bella) – volkstümlich
+- [ ] **Bruder Jakob** (Bruno) – volkstümlich
+- [ ] **Summ, summ, summ, Bienchen summ herum** (Bella) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
+- [ ] **Häschen in der Grube** (Hopsi) – Text Friedrich Fröbel (†1852), Melodie volkstümlich
+- [ ] **Guten Abend, gut' Nacht** (Bruno) – Melodie Johannes Brahms (†1897), Text volkstümlich (Des Knaben Wunderhorn)
+- [ ] **Grün, grün, grün sind alle meine Kleider** (Bella, Farben) – volkstümlich
+- [ ] **Hopp, hopp, hopp, Pferdchen lauf Galopp** (Hopsi) – Text Karl Hahn (Lebensdaten vor Verwendung prüfen), Melodie Carl Gottlieb Hering (†1853)
+- [ ] **Zeigt her eure Füße** (Hopsi) – volkstümlich
+- [ ] **Auf der Mauer, auf der Lauer** (Hopsi) – volkstümlich
+- [ ] **Wer will fleißige Handwerker sehn** (Bruno) – volkstümlich
+- [ ] **Kommt ein Vogel geflogen** (Bella) – volkstümlich
+- [ ] **Ein Vogel wollte Hochzeit machen** (Bella) – volkstümlich
+- [ ] **Winter ade** (Hopsi, Ende Februar) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
+- [ ] **Alle Vögel sind schon da** (Bella, Frühling) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
+- [ ] **Kuckuck, Kuckuck, ruft's aus dem Wald** (Hopsi, Frühling) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
+- [ ] **Ein Männlein steht im Walde** (Bruno, Herbst) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
+- [ ] **A, B, C, die Katze lief im Schnee** (am 4.12. übersprungen: keine verlässliche Notenquelle gefunden – vor Verwendung Noten aus einer verlässlichen Quelle beschaffen) (Bella, Januar) – volkstümlich (Text meist Karl Simrock †1876 zugeschrieben, Melodie Volksweise aus Sachsen/Thüringen)
+
+## Eigene Lieder (Lernlied-Agent)
+
+- [x] **Schlaf gut, Bruno**: Gute-Nacht-Lied, ruhig und langsam (Tempo ~84), Nachtszene, Mond, Sterne, Kuscheltier, Gähnen
+- [x] **Bella und der erste Schnee**: Winterlied, Schneeflocken zählen, Schneemann bauen, Mütze und Schal
+- [x] ~~**Hopsi wartet auf den Nikolaus**~~ (übersprungen: Thema und Figur schon im Nikolauslied `08`, Wiederholung vermeiden): Stiefel putzen, Nüsse, Mandarine, Apfel (rechtzeitig vor dem 6. Dezember)
+- [x] **Bruno backt Plätzchen**: Mehl, Eier, Teig rühren, ausstechen (Stern, Herz, Mond), Formen wiederholen
+- [x] **Die Tiere auf der Liederwiese**: Tierstimmen (Kuh muh, Hund wau, Katze miau, Ente quak, Schaf mäh)
+- [x] **Hopsis Adventskalender** (als „Brunos Adventskalender“, weil Hopsi schon das Klassiker-Lied vom selben Tag singt): jeden Morgen ein Türchen öffnen, was steckt dahinter? (Stern, Glocke, Plätzchen, Kerze), bis 4 zählen
+- [x] **Bella packt Geschenke ein** (als „Hopsi packt Geschenke ein“, weil Bella das Klassiker-Lied vom selben Tag singt): Karton, Papier, Schleife, ein Geschenk für jeden Freund (Teilen und Freude machen)
+- [x] **Hopsi zieht sich an**: Unterhemd, Hose, Pulli, Socken, Schuhe, Jacke, Mütze, in der richtigen Reihenfolge
+- [ ] **Bruno hält Winterschlaf**: warum Bären im Winter schlafen, Höhle, Schnee draußen, im Frühling aufwachen (Januar)
+- [ ] **Hallo, neues Jahr!** (alle drei, um den 30. Dezember): Uhr, zählen von 5 bis 1, Wünsche fürs neue Jahr (ohne Feuerwerk)
+- [x] **Bella räumt auf**: Aufräumlied, Spielzeug in die Kiste, Bücher ins Regal, Teddy aufs Bett
+- [x] **Brunos Wetterlied** (als „Bellas Wetterlied“, ohne Gewitter, weil Bruno heute schon singt): Sonne, Regen, Wind, Schnee, Gewitter, und was man dann anzieht
+- [ ] **Hopsis Gefühle**: fröhlich, traurig, wütend, müde, erschrocken, und was dann hilft
+- [x] **Das Ampel-Lied mit Bella**: Rot = stehen, Grün = gehen, links und rechts schauen (Fußgängerampel hat kein Gelb)
+- [x] **Bitte und Danke**: Höflichkeitslied (Bella, mit Bitte schön und Entschuldigung)
+- [ ] **Groß und klein, laut und leise**: Gegensätze-Lied
+- [ ] **Die Wochentage mit Bella**: Montag bis Sonntag, jeden Tag ein anderes Erlebnis
+- [ ] **Obst und Gemüse**: gesund essen, Apfel, Birne, Gurke, Tomate, Brokkoli
+- [ ] **Fahrzeuge auf der Liederwiese**: Auto, Bus, Zug, Traktor, Feuerwehr, Flugzeug, mit Geräuschen
+- [ ] **Hopsi zählt Finger**: zählen bis 5 an einer Hand, dann bis 10
+- [ ] **Bruno geht baden**: Badewanne, Quietscheente, Haare waschen, Schaum
+- [ ] **Mein Körper**: Augen, Ohren, Nase, Mund, Hände, Füße, was sie alles können
+- [ ] **Die Jahreszeiten**: Frühling, Sommer, Herbst, Winter
+- [ ] **Geburtstag auf der Liederwiese**: eigenes Geburtstagslied mit Kuchen und Kerzen zählen
+- [ ] **Bella zählt Blumen**: 1 bis 10, jede Strophe eine neue Farbe
+- [ ] **Der Bauernhof**: Traktor, Heu, Eier, Milch, woher das Essen kommt
+- [ ] **Gute Freunde**: teilen, trösten, zusammen spielen
+- [ ] **Hopsi im Herbst**: Blätter, Kastanien, Drachen steigen lassen
+
+## Mitmach- und Bewegungslieder (Mitmach-Agent, eigene Lieder)
+
+Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekannten Bewegungslieder nachbauen).
+
+- [x] **Der Winter-Tanz** (Bella): frieren und zittern, Hände reiben, Schneeflocken fangen, Füße stampfen
+- [x] **Wir schmücken den Weihnachtsbaum** (Hopsi): hoch strecken, Kugeln aufhängen, Stern ganz oben, drehen
+- [x] **Der Schneemann schmilzt** (Bruno): groß und stolz stehen, dann langsam zusammensinken
+- [x] **Die Schlittenfahrt** (Bruno, weil Bella und Hopsi am selben Tag schon singen): hinsetzen, festhalten, in die Kurve lehnen, bremsen, den Berg hinaufstapfen
+- [x] **Brunos Bärentanz** (Bruno): stampfen, drehen, brummen, Tatzen hoch
+- [x] **Hopsi hüpft** (Hopsi): auf zwei Beinen, auf einem Bein, Hasensprung, ganz hoch
+- [ ] **Klatsch mit Bella** (Bella): klatschen, stampfen, schnipsen, patschen auf die Knie
+- [x] **Leise wie die Maus, laut wie der Bär** (Bruno): leise und laut singen, schleichen und stampfen
+- [x] **Morgengymnastik mit Hopsi** (Hopsi): strecken, gähnen, recken, Zehen berühren
+- [ ] **Das Wackel-Lied** (Bruno): Kopf, Schultern, Bauch und Po wackeln
+- [ ] **Fünf kleine Finger** (Bella): Fingerspiel, jeder Finger winkt, zählen bis fünf
+- [ ] **Tanzen und Stopp!** (alle drei): tanzen, bei „Stopp“ ganz still stehen wie eine Statue
+- [ ] **Langsam wie die Schnecke, schnell wie der Hase** (Hopsi): Tempo-Spiel, langsam und schnell bewegen
+- [ ] **Arme hoch, Arme runter** (Bella): oben und unten, vorne und hinten, rechts und links
+- [ ] **Tiere bewegen sich** (Hopsi): watscheln wie die Ente, hüpfen wie der Frosch, schleichen wie die Katze
+- [ ] **Wir fahren Auto** (Bruno): lenken, hupen, bremsen, um die Kurve
+- [ ] **Wir sind Flugzeuge** (Bella): Arme ausbreiten, fliegen, landen, Kurve fliegen
+- [ ] **Hüpf so oft wie die Zahl** (Hopsi): Zahl sehen, so oft hüpfen (1 bis 5)
+- [ ] **Der Bienen-Summ-Tanz** (Bella): summen, flattern, von Blume zu Blume fliegen
+- [ ] **Mach mir nach!** (Bruno): Spiegel-Spiel, Grimassen, Bewegungen nachmachen
+- [ ] **Der Luftballon** (Hopsi): Ballon aufblasen (groß werden), fliegen lassen, sanft landen
+- [ ] **Kuscheltanz zum Schluss** (Bruno): ruhig, sanft schaukeln, sich selbst umarmen (zum Runterkommen)
+- [ ] **Der Regentanz** (Bella): Finger tropfen lassen, in Pfützen springen, Schirm aufspannen
+
+## Shorts (3 pro Tag, je Agent eins, „Rate mal!“-Format; nächste offene Idee nehmen)
+
+- [x] **Welche Farbe ist das?** (Dinge in einer Farbe → Farbe raten)
+- [x] **Wer macht dieses Geräusch?** (Tiergeräusch hören → Tier erscheint)
+- [x] **Wie viele sind das?** (Möhren, Sterne, Bälle zählen)
+- [x] **Welche Form ist das?** (Kreis, Dreieck, Viereck, Stern, Herz)
+- [x] **Was ist im Winter?** (Schneemann, Mütze, Schlitten, Schneeflocke)
+- [x] **Rate mal! Was gehört ins Bad?** (Zahnbürste, Seife, Handtuch, Ente)
+- [x] **Wer bin ich? Die Liederwiese-Freunde** (Bella, Bruno, Hopsi, Mimi Katze, Fritz Frosch)
+- [x] **Was schmeckt süß?** (Erdbeere, Banane, Plätzchen, Trauben)
+- [x] **Wie viele Kerzen?** (Zählen 1 bis 4, Adventskerzen; `anzahl`)
+- [x] **Rate mal! Weihnachten** (Tannenbaum, Glocke, Plätzchen, Nikolaus; Schattenbild)
+- [x] **Was ist gelb?** (Banane, Sonne, Küken, Biene; Farben)
+- [x] **Wer macht Muh, Mäh und Wau?** (Geräusch raten; Kuh, Hund, Ente, Schaf)
+- [x] **Welche Form hat das Plätzchen?** (Stern, Herz, Mond, Kreis; Formen)
+- [x] **Wie viele Sterne?** (Zählen; `anzahl`)
+- [x] **Was braucht der Schneemann?** (Möhre, Mütze, Schal, Schnee)
+- [x] **Was leuchtet?** (Sonne, Mond, Kerze, Stern)
+- [x] **Was ist rot?** (Erdbeere, Feuerwehr, Herz, Stiefel; Farben)
+- [x] **Wer brummt da?** (Bär, Biene, Flugzeug, Auto; Geräusch raten – Auto/Flugzeug zeichnen)
+- [x] **Was brauchen wir zum Backen?** (Mehl, Ei, Schüssel, Ofen)
+- [x] **Was ist warm, was ist kalt?** (Sonne, Schneemann, Ofen, Schneeflocke)
+- [x] **Wie viele Äpfel?** (Zählen; Apfel zeichnen)
+- [x] **Was ist rund?** (Ball, Sonne, Uhr, Keks)
+- [x] **Rate mal! Fahrzeuge** (Feuerwehr, Zug, Flugzeug, Auto; Geräusche)
+- [x] **Was ist blau?** (Fisch, Hose, Himmel, Handtuch; Farben)
+- [x] **Wer schläft da?** (Schnarch- und Gähn-Geräusche; Bär, Biene, Katze, Schaf)
+- [x] **Was ist im Kinderzimmer?** (Ball, Bett, Buch, Kuscheltier)
+- [x] **Was isst der Hase?** (Möhre, Apfel, Salat, Löwenzahn; Hinweis-Rätsel)
+- [x] **Was fliegt?** (Vogel, Schmetterling, Flugzeug, Biene)
+- [x] **Wie viele Blumen?** (Zählen; `anzahl`)
+- [ ] **Rate mal! Musikinstrumente** (Glocke, Trommel, Flöte, Klavier – fehlende zeichnen)
+- [ ] **Was ist im Garten?** (Blume, Blatt, Frosch, Biene)
+- [ ] **Was ist im Meer?** (Fisch, Meer, Muschel, Schiff – fehlende zeichnen)
+
+## Erledigt
+
+<!-- Der Tagesagent trägt hier ein: Datum – Titel – Datei -->
+- 2026-11-24 – Schlaf gut, Bruno – Das Gute-Nacht-Lied mit Bruno Bär – `songs/07_bruno_baer_gute_nacht.json`
+- 2026-11-24 – Welche Farbe ist das? Rate mal mit Bella Biene – `shorts/04_welche_farbe.json`
+- 2026-11-24 – Lasst uns froh und munter sein – Nikolauslied mit Hopsi Hase – `songs/08_hopsi_hase_nikolaus.json`
+- 2026-11-24 – Wer macht dieses Geräusch? Tierstimmen raten mit Bruno Bär – `shorts/05_wer_macht_geraeusch.json`
+- 2026-11-25 – Bella und der erste Schnee – Winterlied zum Mitsingen und Zählen – `songs/09_bella_biene_schnee.json`
+- 2026-11-25 – Wie viele sind das? Zählen lernen mit Hopsi Hase – `shorts/06_wie_viele.json`
+- 2026-11-26 – Schneeflöckchen, Weißröckchen – Winterlied mit Bella Biene – `songs/10_bella_biene_schneefloeckchen.json`
+- 2026-11-26 – Welche Form ist das? Formen raten mit Bella Biene – `shorts/07_welche_form.json`
+- 2026-11-27 – Bruno backt Plätzchen – Plätzchen-Backlied für die Adventszeit – `songs/11_bruno_baer_plaetzchen.json`
+- 2026-11-27 – Was ist im Winter? Rate mal mit Hopsi Hase – `shorts/08_was_ist_im_winter.json`
+- 2026-11-28 – Kling, Glöckchen, klingelingeling – Weihnachtslied mit Bella Biene – `songs/12_bella_biene_kling_gloeckchen.json`
+- 2026-11-28 – Was gehört ins Bad? Rate mal mit Bruno Bär – `shorts/09_was_gehoert_ins_bad.json`
+- 2026-11-29 – O Tannenbaum – Weihnachtslied mit Bruno Bär (Klassiker-Agent) – `songs/13_bruno_baer_tannenbaum.json`
+- 2026-11-29 – Wer bin ich? Die Liederwiese-Freunde raten mit Hopsi Hase (Geräusch-Rätsel) – `shorts/10_wer_bin_ich_freunde.json`
+- 2026-11-29 – Die Tiere auf der Liederwiese – Tierstimmen-Lied mit Hopsi Hase (Lernlied-Agent) – `songs/14_hopsi_hase_tierstimmen.json`
+- 2026-11-29 – Was schmeckt süß? Rate mal mit Bella Biene (Schattenbild) – `shorts/11_was_schmeckt_suess.json`
+- 2026-11-29 – Der Winter-Tanz – Bewegungslied mit Bella Biene (Mitmach-Agent) – `songs/15_bella_biene_wintertanz.json`
+- 2026-11-29 – Wie viele Kerzen? Zählen im Advent mit Bruno Bär (Zählspiel) – `shorts/12_wie_viele_kerzen.json`
+- 2026-11-30 – Leise rieselt der Schnee – Adventslied mit Hopsi Hase (Klassiker-Agent, erstes Lied im 6/8-Takt) – `songs/16_hopsi_hase_leise_rieselt.json`
+- 2026-11-30 – Rate mal! Was gehört zu Weihnachten? Mit Hopsi Hase (Schattenbild) – `shorts/13_rate_mal_weihnachten.json`
+- 2026-11-30 – Brunos Adventskalender – Zählen von 1 bis 4 mit Bruno Bär (Lernlied-Agent) – `songs/17_bruno_baer_adventskalender.json`
+- 2026-11-30 – Was ist gelb? Farben-Rätsel mit Hinweisen mit Bella Biene – `shorts/14_was_ist_gelb.json`
+- 2026-11-30 – Wir schmücken den Weihnachtsbaum – Bewegungslied mit Hopsi Hase (Mitmach-Agent) – `songs/18_hopsi_hase_weihnachtsbaum.json`
+- 2026-11-30 – Wer macht Muh, Mäh und Wau? Bauernhof-Tiere raten mit Bruno Bär (Geräusch-Rätsel) – `shorts/15_muh_maeh_wau.json`
+- 2026-12-01 – Alle Jahre wieder – Weihnachtslied mit Bella Biene (Klassiker-Agent) – `songs/19_bella_biene_alle_jahre_wieder.json`
+- 2026-12-01 – Welche Form hat das Plätzchen? Formen raten mit Hopsi Hase – `shorts/16_plaetzchen_formen.json`
+- 2026-12-01 – Hopsi packt Geschenke ein – Reihenfolge-Lied mit Hopsi Hase (Lernlied-Agent) – `songs/20_hopsi_hase_geschenke.json`
+- 2026-12-01 – Wie viele Sterne? Zählen bis 5 mit Bruno Bär (Zählspiel) – `shorts/17_wie_viele_sterne.json`
+- 2026-12-01 – Der Schneemann schmilzt – Bewegungslied mit Bruno Bär (Mitmach-Agent) – `songs/21_bruno_baer_schneemann_schmilzt.json`
+- 2026-12-01 – Was braucht der Schneemann? Rate mal mit Hopsi Hase (Schattenbild) – `shorts/18_was_braucht_der_schneemann.json`
+- 2026-12-02 – Weißt du, wie viel Sternlein stehen – Schlaflied mit Bella Biene (Klassiker-Agent) – `songs/22_bella_biene_sternlein.json`
+- 2026-12-02 – Was leuchtet? Rate mal mit Bruno Bär (Hinweis-Rätsel) – `shorts/19_was_leuchtet.json`
+- 2026-12-02 – Hopsi zieht sich an – Anziehlied mit Hopsi Hase (Lernlied-Agent) – `songs/23_hopsi_hase_anziehen.json`
+- 2026-12-02 – Was ist rot? Farben lernen mit Bella Biene – `shorts/20_was_ist_rot.json`
+- 2026-12-02 – Die Schlittenfahrt – Bewegungslied mit Bruno Bär (Mitmach-Agent) – `songs/24_bruno_baer_schlittenfahrt.json`
+- 2026-12-02 – Wer brummt da? Geräusche raten mit Hopsi Hase (Geräusch-Rätsel) – `shorts/21_wer_brummt_da.json`
+- 2026-12-02 – Bella räumt auf – Aufräumlied mit Bella Biene (Zusatzlauf 11 Uhr) – `songs/25_bella_biene_aufraeumen.json`
+- 2026-12-02 – Was brauchen wir zum Backen? Rate mal mit Bruno Bär (Schattenbild) – `shorts/22_was_brauchen_wir_zum_backen.json`
+- 2026-12-02 – Hopsi hüpft – Bewegungslied mit Hopsi Hase (Zusatzlauf 13 Uhr; „Brunos Bärentanz“ bleibt offen, weil Bruno heute schon sang) – `songs/26_hopsi_hase_huepft.json`
+- 2026-12-02 – Warm oder kalt? Rate mal mit Bella Biene (Zuordnungs-Rätsel) – `shorts/23_warm_oder_kalt.json`
+- 2026-12-03 – Ihr Kinderlein, kommet – Weihnachtslied mit Bruno Bär (Klassiker-Agent; Strophen 1–4) – `songs/27_bruno_baer_kinderlein_kommet.json`
+- 2026-12-03 – Wie viele Äpfel? Zählen bis 5 mit Hopsi Hase (Zählspiel) – `shorts/24_wie_viele_aepfel.json`
+- 2026-12-03 – Bellas Wetterlied – Wetter und Kleidung mit Bella Biene (Lernlied-Agent) – `songs/28_bella_biene_wetterlied.json`
+- 2026-12-03 – Was ist rund? Formen raten mit Bruno Bär (Schattenbild) – `shorts/25_was_ist_rund.json`
+- 2026-12-03 – Brunos Bärentanz – Bewegungslied mit Bruno Bär (Mitmach-Agent) – `songs/29_bruno_baer_baerentanz.json`
+- 2026-12-03 – Rate mal! Fahrzeuge – Geräusche raten mit Hopsi Hase – `shorts/26_fahrzeuge.json`
+- 2026-12-04 – Hänschen klein – Kinderlied mit Hopsi Hase (Klassiker-Agent) – `songs/30_hopsi_hase_haenschen_klein.json`
+- 2026-12-04 – Was ist blau? Farben lernen mit Bella Biene – `shorts/27_was_ist_blau.json`
+- 2026-12-04 – Das Ampel-Lied – Verkehrserziehung mit Bella Biene (Lernlied-Agent; „Hopsis Gefühle“ bleibt offen, weil Hopsi zuletzt sang) – `songs/31_bella_biene_ampel.json`
+- 2026-12-04 – Wer schläft da? Rate mal mit Hopsi Hase (Geräusch-Rätsel) – `shorts/28_wer_schlaeft_da.json`
+- 2026-12-04 – Leise wie die Maus, laut wie der Bär – Bewegungslied mit Bruno Bär (Mitmach-Agent; „Klatsch mit Bella“ bleibt offen, weil Bella zuletzt sang) – `songs/32_bruno_baer_leise_laut.json`
+- 2026-12-04 – Was ist im Kinderzimmer? Rate mal mit Bella Biene (Schattenbild) – `shorts/29_kinderzimmer.json`
+- 2026-12-05 – Backe, backe Kuchen – Kinderlied mit Hopsi Hase (Klassiker-Agent; „Mehl“ einen Takt länger gehalten, damit der dreitaktige Mittelteil in Zweitakt-Zeilen passt) – `songs/33_hopsi_hase_backe_kuchen.json`
+- 2026-12-05 – Was isst der Hase? Rate mal mit Bruno Bär (Hinweis-Rätsel) – `shorts/30_was_isst_der_hase.json`
+- 2026-12-05 – Bitte und Danke – Zauberwörter-Lied mit Bella Biene (Lernlied-Agent; „Hopsis Gefühle“ bleibt offen, weil Hopsi zuletzt sang) – `songs/34_bella_biene_bitte_danke.json`
+- 2026-12-05 – Was fliegt? Rate mal mit Hopsi Hase (Schattenbild) – `shorts/31_was_fliegt.json`
+- 2026-12-05 – Morgengymnastik mit Hopsi – Bewegungslied mit Hopsi Hase (Mitmach-Agent; „Klatsch mit Bella“ bleibt offen, weil Bella zuletzt sang) – `songs/35_hopsi_hase_morgengymnastik.json`
+- 2026-12-05 – Wie viele Blumen? Zählen bis 5 mit Bruno Bär (Zählspiel) – `shorts/32_wie_viele_blumen.json`
