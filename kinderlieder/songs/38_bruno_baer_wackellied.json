@@ -1,0 +1,64 @@
+{
+  "titel": "Das Wackel-Lied mit Bruno Bär – Bewegungslied zum Mitmachen für Kinder",
+  "kurztitel": "Das Wackel-Lied",
+  "figur": {"typ": "baer", "name": "Bruno"},
+  "melodie": "C",
+  "tempo": 108,
+  "tonart": "E",
+  "instrument": "pizzicato",
+  "begleitung": "klavier",
+  "akzent": "#00acc1",
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "tatze", "zeilen": [
+      {"text": "Wackel, wackel, hin und her,", "effekt": "boing"},
+      "wackeln ist doch gar nicht schwer!",
+      "Bruno wackelt – wackel mit,",
+      {"text": "wackel, wackel, Schritt für Schritt!", "effekt": "boing"}
+    ]},
+    "kopf": {"art": "strophe", "farbe": "#e53935", "wort": "KOPF", "zeilen": [
+      {"text": "Erst der Kopf, der wackelt los:", "bild": "muetze", "effekt": "boing"},
+      {"text": "Nicken, schütteln – ganz famos!", "bild": "muetze"},
+      {"text": "Ja, ja, ja und nein, nein, nein,", "bild": "muetze", "effekt": "plopp"},
+      {"text": "meine Mütze wackelt fein.", "bild": "muetze", "effekt": "glitzer"}
+    ]},
+    "schultern": {"art": "strophe", "farbe": "#1e88e5", "wort": "SCHULTERN", "zeilen": [
+      {"text": "Hoch die Schultern, runter, hoch,", "bild": "schal", "effekt": "boing"},
+      {"text": "wackel, wackel, weiter noch!", "bild": "schal"},
+      {"text": "Rechts und links und kreuz und quer,", "bild": "schal", "effekt": "wusch"},
+      {"text": "Schultern wackeln, bitte sehr!", "bild": "schal", "effekt": "tada"}
+    ]},
+    "bauch": {"art": "strophe", "farbe": "#f9a825", "wort": "BAUCH", "zeilen": [
+      {"text": "Jetzt der Bauch, ganz rund und dick,", "bild": "honig"},
+      {"text": "kreist und wackelt, Stück für Stück.", "bild": "honig", "effekt": "wusch"},
+      {"text": "Bauch rein, Bauch raus, wie ein Ball,", "bild": "ball", "effekt": "boing"},
+      {"text": "Bruno lacht: Das ist ja toll!", "bild": "ball", "effekt": "glitzer"}
+    ]},
+    "po": {"art": "strophe", "farbe": "#8e24aa", "wort": "PO", "zeilen": [
+      {"text": "Und zum Schluss der kleine Po,", "bild": "hose", "effekt": "boing"},
+      {"text": "wackelt hin und her, so froh!", "bild": "hose"},
+      {"text": "Popo-Wackeln, eins, zwei, drei,", "zahlen": true, "zaehlobjekt": "hose"},
+      {"text": "Bruno ist auch mit dabei!", "bild": "herz", "effekt": "tada"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Bruno Bär! Heute wird gewackelt. Steh auf und mach mit!"},
+    "refrain",
+    {"sprich": "Zuerst wackelt der Kopf. Nicken und schütteln!"},
+    "kopf",
+    "refrain",
+    {"sprich": "Und jetzt die Schultern. Hoch und runter!"},
+    "schultern",
+    {"sprich": "Jetzt kommt der Bauch. Lass ihn kreisen!"},
+    "bauch",
+    "refrain",
+    {"sprich": "Und zum Schluss – hihi – der Po! Wackel, wackel!"},
+    "po",
+    "refrain"
+  ],
+  "tschuess": "Kopf, Schultern, Bauch und Po – alles hat gewackelt. Super gemacht! Brumm, brumm, tschüss!",
+  "vorschau_bilder": ["muetze", "honig", "hose"],
+  "beschreibung": "Wackel, wackel, hin und her! Bruno Bär wackelt mit dem Kopf, den Schultern, dem Bauch und zum Schluss mit dem Po – und alle machen mit! Ein lustiges Bewegungslied zum Mitmachen für Kita und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Bewegungslied Kinder", "Mitmachlied Kinder", "Wackellied", "Tanzlied Kinder", "Bewegungslieder Kita"],
+  "tags": ["Kinderlied", "Bewegungslied", "Mitmachlied", "Tanzen", "Bär"]
+}

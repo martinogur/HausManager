@@ -92,10 +92,10 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Die Schlittenfahrt** (Bruno, weil Bella und Hopsi am selben Tag schon singen): hinsetzen, festhalten, in die Kurve lehnen, bremsen, den Berg hinaufstapfen
 - [x] **Brunos Bärentanz** (Bruno): stampfen, drehen, brummen, Tatzen hoch
 - [x] **Hopsi hüpft** (Hopsi): auf zwei Beinen, auf einem Bein, Hasensprung, ganz hoch
-- [ ] **Klatsch mit Bella** (Bella): klatschen, stampfen, schnipsen, patschen auf die Knie
+- [ ] **Klatsch mit Bella** (Bella): klatschen, stampfen, schnipsen, patschen auf die Knie – *am 6.12. übersprungen, weil Bella das Lied davor gesungen hat; nächstes Mal dran*
 - [x] **Leise wie die Maus, laut wie der Bär** (Bruno): leise und laut singen, schleichen und stampfen
 - [x] **Morgengymnastik mit Hopsi** (Hopsi): strecken, gähnen, recken, Zehen berühren
-- [ ] **Das Wackel-Lied** (Bruno): Kopf, Schultern, Bauch und Po wackeln
+- [x] **Das Wackel-Lied** (Bruno): Kopf, Schultern, Bauch und Po wackeln
 - [ ] **Fünf kleine Finger** (Bella): Fingerspiel, jeder Finger winkt, zählen bis fünf
 - [ ] **Tanzen und Stopp!** (alle drei): tanzen, bei „Stopp“ ganz still stehen wie eine Statue
 - [ ] **Langsam wie die Schnecke, schnell wie der Hase** (Hopsi): Tempo-Spiel, langsam und schnell bewegen
@@ -143,9 +143,10 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wie viele Blumen?** (Zählen; `anzahl`)
 - [x] **Rate mal! Musikinstrumente** (Glocke, Trommel, Flöte, Klavier – fehlende zeichnen)
 - [x] **Was ist im Garten?** (Blume, Blatt, Frosch, Biene)
-- [ ] **Was ist im Meer?** (Fisch, Meer, Muschel, Schiff – fehlende zeichnen)
+- [x] **Was ist im Meer?** (Fisch, Meer, Muschel, Schiff – fehlende zeichnen)
 
 ## Erledigt
+- 2026-12-06: Lied 38 „Das Wackel-Lied“ (Bruno; Kopf, Schultern, Bauch, Po; Melodie C, Pizzicato); Short 35 „Was ist im Meer?“ (Bella)
 - 2026-12-06: Lied 37 „Bruno hält Winterschlaf“ (gesungen von Bella, damit Bruno nicht zweimal hintereinander singt; Bär, Igel, Frosch; Melodie F, Glockenspiel); Short 34 „Was ist im Garten?“ (Rätsel-Tipps, Bruno)
 - 2026-12-06: Lied 36 „Schlaf, Kindlein, schlaf“ (Bruno, 2/4, Melodie nach Reichardt aus den LilyPond-Noten der Wikipedia; Strophen 1, 2, 4, 6 aus „Des Knaben Wunderhorn“ – Strophen mit Tod und beißendem Hund weggelassen); Short 33 „Musikinstrumente“ (Hopsi)
 

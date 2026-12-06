@@ -2029,3 +2029,70 @@ def _igel(z, f, t):
 for _n, _fz in (("hoehle", _hoehle), ("igel", _igel)):
     ZEICHNER[_n] = _fz
     ANIMIERT.add(_n)
+
+
+def _wellen(z, t, y=82, farbe=(66, 165, 245, 255)):
+    pts = [(0, 100)]
+    for i in range(41):
+        x = i * 2.5
+        pts.append((x, y + 2.2 * math.sin(x * 0.18 + t * 3)))
+    pts.append((100, 100))
+    z.poly(pts, farbe, outline=None)
+
+
+def _muschel(z, f, t):
+    """Rosa Jakobsmuschel mit Rillen am Strand, die kurz glitzert."""
+    farbe = (248, 187, 208, 255) if f is None else f
+    rand = (216, 120, 150, 255)
+    z.poly([(40, 74), (60, 74), (56, 82), (44, 82)], farbe, outline=LINIE)
+    pts = [(50 + 34 * math.cos(math.radians(a)), 74 - 34 * math.sin(math.radians(a))) for a in range(0, 181, 6)]
+    z.poly(pts, farbe)
+    for a in range(18, 180, 18):
+        z.linie([(50, 76), (50 + 31 * math.cos(math.radians(a)), 74 - 31 * math.sin(math.radians(a)))], rand, 1.0)
+    z.ell(38, 54, 3, 5, (255, 255, 255, 200), outline=None, winkel=30)
+    s = 3 * max(0.0, math.sin(t * 3))
+    if s > 0.2:
+        z.stern(70, 40, s, (255, 255, 255, 255))
+
+
+def _schiff(z, f, t):
+    """Kleines Segelschiff, das auf den Wellen schaukelt."""
+    farbe = (229, 57, 53, 255) if f is None else f
+    w = math.sin(t * 2.5) * 6
+    c, si = math.cos(math.radians(w)), math.sin(math.radians(w))
+
+    def R(x, y):
+        x, y = x - 50, y - 70
+        return (50 + x * c - y * si, 70 + x * si + y * c)
+    z.linie([R(50, 70), R(50, 18)], (109, 76, 65, 255), 1.8)
+    z.poly([R(52, 20), R(52, 62), R(80, 62)], WEISS)
+    z.poly([R(48, 26), R(48, 62), R(26, 62)], (255, 241, 118, 255))
+    z.poly([R(50, 18), R(62, 22), R(50, 26)], (30, 136, 229, 255), outline=None)
+    z.poly([R(18, 64), R(84, 64), R(74, 78), R(28, 78)], farbe)
+    for x in (38, 50, 62):
+        z.ell(*R(x, 71), 2.5, 2.5, (200, 230, 255, 255))
+    _wellen(z, t)
+
+
+def _seestern(z, f, t):
+    """Orangefarbener Seestern mit Punkten, der freundlich winkt (dreht sich ein wenig)."""
+    farbe = (255, 138, 101, 255) if f is None else f
+    d = -90 + math.sin(t * 2) * 8
+    pts = []
+    for i in range(10):
+        rr = 36 if i % 2 == 0 else 15
+        a = math.radians(d + i * 36)
+        pts.append((50 + rr * math.cos(a), 52 + rr * math.sin(a)))
+    z.poly(pts, farbe)
+    for i in range(5):
+        a = math.radians(d + i * 72)
+        for r in (14, 24):
+            z.ell(50 + r * math.cos(a), 52 + r * math.sin(a), 1.8, 1.8, mischen(farbe, WEISS, 0.5), outline=None)
+    z.ell(45, 50, 2.2, 2.6, LINIE, outline=None)
+    z.ell(55, 50, 2.2, 2.6, LINIE, outline=None)
+    z.linie([(45, 57), (50, 60), (55, 57)], LINIE, 1.1)
+
+
+for _n, _fz in (("muschel", _muschel), ("schiff", _schiff), ("seestern", _seestern)):
+    ZEICHNER[_n] = _fz
+    ANIMIERT.add(_n)
