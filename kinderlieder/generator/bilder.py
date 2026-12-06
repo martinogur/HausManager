@@ -1890,3 +1890,83 @@ def _schmetterling(z, f, t):
 for _n, _fz in (("vogel", _vogel), ("schmetterling", _schmetterling)):
     ZEICHNER[_n] = _fz
     ANIMIERT.add(_n)
+
+
+def _note(z, x, y, s, farbe):
+    """Kleine Achtelnote als Deko für Musikinstrumente."""
+    z.ell(x, y, 3.2 * s, 2.4 * s, farbe, outline=None, winkel=-20)
+    z.linie([(x + 2.8 * s, y - 0.5 * s), (x + 2.8 * s, y - 11 * s)], farbe, 1.2 * s)
+    z.linie([(x + 2.8 * s, y - 11 * s), (x + 6.5 * s, y - 7 * s)], farbe, 1.2 * s)
+
+
+def _noten_deko(z, t, farbe=(94, 53, 177, 255)):
+    for k, (x, y) in enumerate(((16, 30), (84, 24), (86, 70))):
+        a = t * 3 + k * 2.1
+        _note(z, x, y + 3 * math.sin(a), 1.0 + 0.12 * math.sin(a * 2), farbe)
+
+
+def _trommel(z, f, t):
+    """Rote Kindertrommel mit Zickzack-Schnur und zwei Schlägeln, die abwechselnd tippen."""
+    farbe = (229, 57, 53, 255) if f is None else f
+    hell = (255, 248, 225, 255)
+    z.rrect(24, 44, 76, 78, 4, farbe)
+    z.ell(50, 78, 26, 6, farbe)
+    z.rrect(24, 44, 76, 78, 4, farbe, outline=None)
+    for x in range(26, 74, 8):
+        z.linie([(x, 48), (x + 4, 74), (x + 8, 48)], (255, 214, 64, 255), 1.3)
+    z.rrect(23, 72, 77, 78, 2, (255, 214, 64, 255))
+    z.ell(50, 44, 26, 7, hell)
+    for seite, phase in ((-1, 0.0), (1, math.pi)):
+        h = max(0.0, math.sin(t * 7 + phase)) * 8
+        x0, y0 = 50 + seite * 12, 40 - h
+        x1, y1 = 50 + seite * 30, 18 - h
+        z.linie([(x0, y0), (x1, y1)], (141, 110, 99, 255), 2.2)
+        z.ell(x0, y0, 3.4, 3.4, (255, 214, 64, 255))
+    _noten_deko(z, t)
+
+
+def _floete(z, f, t):
+    """Blockflöte aus hellem Holz mit Grifflöchern, die leicht schaukelt."""
+    w = math.sin(t * 2.5) * 4 - 35
+    c, si = math.cos(math.radians(w)), math.sin(math.radians(w))
+
+    def R(x, y):
+        x, y = x - 50, y - 50
+        return (50 + x * c - y * si, 50 + x * si + y * c)
+    holz, rand = (255, 204, 128, 255), (191, 128, 64, 255)
+    z.poly([R(16, 46), R(78, 45), R(78, 55), R(16, 54)], holz, outline=LINIE)
+    z.poly([R(78, 43), R(88, 41), R(88, 59), R(78, 57)], holz, outline=LINIE)
+    z.poly([R(10, 47), R(18, 46), R(18, 54), R(10, 52)], (161, 110, 70, 255), outline=LINIE)
+    z.poly([R(22, 46), R(28, 46), R(28, 49), R(22, 49)], (90, 60, 40, 255), outline=None)
+    for k in range(6):
+        x, y = R(36 + k * 7, 50)
+        z.ell(x, y, 1.9, 1.9, (110, 70, 40, 255), outline=None)
+    z.linie([R(60, 46), R(60, 54)], rand, 0.8)
+    _noten_deko(z, t, (30, 136, 229, 255))
+
+
+def _klavier(z, f, t):
+    """Kleines Spielzeugklavier mit weißen und schwarzen Tasten; eine Taste wird gerade gedrückt."""
+    farbe = (236, 64, 122, 255) if f is None else f
+    z.rrect(12, 30, 88, 74, 6, farbe)
+    z.ell(26, 38, 3, 3, (255, 235, 59, 255))
+    z.ell(36, 38, 3, 3, (102, 187, 106, 255))
+    z.ell(46, 38, 3, 3, (66, 165, 245, 255))
+    n = 8
+    b = 68 / n
+    gedrueckt = int(t * 3) % n
+    for i in range(n):
+        x0 = 16 + i * b
+        tief = 2 if i == gedrueckt else 0
+        z.rrect(x0, 46 + tief, x0 + b, 70, 1.5, (235, 235, 235, 255) if tief else WEISS)
+    for i in (0, 1, 3, 4, 5):
+        x = 16 + (i + 1) * b
+        z.rrect(x - 2.6, 46, x + 2.6, 60, 1, (50, 40, 45, 255), outline=None)
+    for x in (20, 80):
+        z.rrect(x - 3, 74, x + 3, 84, 1.5, mischen(farbe, (0, 0, 0, 255), 0.25))
+    _noten_deko(z, t)
+
+
+for _n, _fz in (("trommel", _trommel), ("floete", _floete), ("klavier", _klavier)):
+    ZEICHNER[_n] = _fz
+    ANIMIERT.add(_n)

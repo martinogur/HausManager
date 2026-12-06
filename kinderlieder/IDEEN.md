@@ -32,7 +32,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Ihr Kinderlein, kommet** (Bruno, vor Weihnachten) – Text Christoph von Schmid (†1854), Melodie Johann Abraham Peter Schulz (†1800)
 - [x] **Hänschen klein** (Hopsi) – Text Franz Wiedemann (†1882), Melodie volkstümlich
 - [x] **Backe, backe Kuchen** (Hopsi) – volkstümlich
-- [ ] **Schlaf, Kindlein, schlaf** (Bruno) – volkstümlich
+- [x] **Schlaf, Kindlein, schlaf** (Bruno) – volkstümlich
 - [ ] **Alle meine Entchen** (Bella) – volkstümlich
 - [ ] **Bruder Jakob** (Bruno) – volkstümlich
 - [ ] **Summ, summ, summ, Bienchen summ herum** (Bella) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
@@ -141,11 +141,12 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was isst der Hase?** (Möhre, Apfel, Salat, Löwenzahn; Hinweis-Rätsel)
 - [x] **Was fliegt?** (Vogel, Schmetterling, Flugzeug, Biene)
 - [x] **Wie viele Blumen?** (Zählen; `anzahl`)
-- [ ] **Rate mal! Musikinstrumente** (Glocke, Trommel, Flöte, Klavier – fehlende zeichnen)
+- [x] **Rate mal! Musikinstrumente** (Glocke, Trommel, Flöte, Klavier – fehlende zeichnen)
 - [ ] **Was ist im Garten?** (Blume, Blatt, Frosch, Biene)
 - [ ] **Was ist im Meer?** (Fisch, Meer, Muschel, Schiff – fehlende zeichnen)
 
 ## Erledigt
+- 2026-12-06: Lied 36 „Schlaf, Kindlein, schlaf“ (Bruno, 2/4, Melodie nach Reichardt aus den LilyPond-Noten der Wikipedia; Strophen 1, 2, 4, 6 aus „Des Knaben Wunderhorn“ – Strophen mit Tod und beißendem Hund weggelassen); Short 33 „Musikinstrumente“ (Hopsi)
 
 <!-- Der Tagesagent trägt hier ein: Datum – Titel – Datei -->
 - 2026-11-24 – Schlaf gut, Bruno – Das Gute-Nacht-Lied mit Bruno Bär – `songs/07_bruno_baer_gute_nacht.json`

@@ -522,6 +522,17 @@ def begleitung_midi(lied, pfad):
             for e in range(tb):
                 note(9, b + e, 0.1, 70, 30)
             continue
+        if tb == 2:
+            # 2/4: Bass auf 1, Akkord auf 2 (ruhig, für Wiegen- und Kinderlieder im Zweiertakt)
+            note(2, b, 0.9, wurzel - 12, 90)
+            for m in akk:
+                note(1, b + 1, 0.45, m, 60)
+            for m in akk:
+                note(1, b, 0.9, m, 44)
+            note(9, b, 0.2, 36, 70)
+            for e in range(4):
+                note(9, b + e / 2, 0.1, 70 if art == "intro" else 42, 40 if e % 2 == 0 else 26)
+            continue
         if lied.sechsachtel:
             # 6/8 (wiegend): Bass auf 1 und 4, Akkorde auf den Achteln 2-3 und 5-6
             note(2, b, 1.4, wurzel - 12, 95)
