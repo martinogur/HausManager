@@ -61,7 +61,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Hopsis Adventskalender** (als „Brunos Adventskalender“, weil Hopsi schon das Klassiker-Lied vom selben Tag singt): jeden Morgen ein Türchen öffnen, was steckt dahinter? (Stern, Glocke, Plätzchen, Kerze), bis 4 zählen
 - [x] **Bella packt Geschenke ein** (als „Hopsi packt Geschenke ein“, weil Bella das Klassiker-Lied vom selben Tag singt): Karton, Papier, Schleife, ein Geschenk für jeden Freund (Teilen und Freude machen)
 - [x] **Hopsi zieht sich an**: Unterhemd, Hose, Pulli, Socken, Schuhe, Jacke, Mütze, in der richtigen Reihenfolge
-- [ ] **Bruno hält Winterschlaf**: warum Bären im Winter schlafen, Höhle, Schnee draußen, im Frühling aufwachen (Januar)
+- [x] **Bruno hält Winterschlaf**: warum Bären im Winter schlafen, Höhle, Schnee draußen, im Frühling aufwachen (Januar)
 - [ ] **Hallo, neues Jahr!** (alle drei, um den 30. Dezember): Uhr, zählen von 5 bis 1, Wünsche fürs neue Jahr (ohne Feuerwerk)
 - [x] **Bella räumt auf**: Aufräumlied, Spielzeug in die Kiste, Bücher ins Regal, Teddy aufs Bett
 - [x] **Brunos Wetterlied** (als „Bellas Wetterlied“, ohne Gewitter, weil Bruno heute schon singt): Sonne, Regen, Wind, Schnee, Gewitter, und was man dann anzieht
@@ -142,10 +142,11 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was fliegt?** (Vogel, Schmetterling, Flugzeug, Biene)
 - [x] **Wie viele Blumen?** (Zählen; `anzahl`)
 - [x] **Rate mal! Musikinstrumente** (Glocke, Trommel, Flöte, Klavier – fehlende zeichnen)
-- [ ] **Was ist im Garten?** (Blume, Blatt, Frosch, Biene)
+- [x] **Was ist im Garten?** (Blume, Blatt, Frosch, Biene)
 - [ ] **Was ist im Meer?** (Fisch, Meer, Muschel, Schiff – fehlende zeichnen)
 
 ## Erledigt
+- 2026-12-06: Lied 37 „Bruno hält Winterschlaf“ (gesungen von Bella, damit Bruno nicht zweimal hintereinander singt; Bär, Igel, Frosch; Melodie F, Glockenspiel); Short 34 „Was ist im Garten?“ (Rätsel-Tipps, Bruno)
 - 2026-12-06: Lied 36 „Schlaf, Kindlein, schlaf“ (Bruno, 2/4, Melodie nach Reichardt aus den LilyPond-Noten der Wikipedia; Strophen 1, 2, 4, 6 aus „Des Knaben Wunderhorn“ – Strophen mit Tod und beißendem Hund weggelassen); Short 33 „Musikinstrumente“ (Hopsi)
 
 <!-- Der Tagesagent trägt hier ein: Datum – Titel – Datei -->

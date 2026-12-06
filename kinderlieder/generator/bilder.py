@@ -1970,3 +1970,62 @@ def _klavier(z, f, t):
 for _n, _fz in (("trommel", _trommel), ("floete", _floete), ("klavier", _klavier)):
     ZEICHNER[_n] = _fz
     ANIMIERT.add(_n)
+
+
+def _hoehle(z, f, t):
+    """Felshöhle im Schnee; drinnen schläft ein Bär (nur Ohren und Rücken), kleine Zzz steigen auf."""
+    fels, rand = (141, 128, 120, 255), (93, 82, 76, 255)
+    z.poly([(8, 82), (14, 50), (28, 30), (50, 22), (72, 28), (88, 48), (92, 82)], fels, outline=rand)
+    z.poly([(20, 40), (32, 27), (50, 21), (68, 26), (80, 40), (64, 32), (50, 29), (34, 33)], (227, 242, 253, 255), outline=None)
+    z.ell(50, 70, 24, 22, (62, 49, 46, 255), outline=None)
+    z.poly([(24, 82), (24, 70), (76, 70), (76, 82)], (62, 49, 46, 255), outline=None)
+    atem = math.sin(t * 2) * 1.2
+    braun = (121, 85, 72, 255)
+    z.ell(57, 76 - atem * 0.5, 17, 8 + atem, braun)
+    for x in (31, 45):
+        z.ell(x, 63, 3.6, 3.6, braun)
+        z.ell(x, 63, 1.6, 1.6, (215, 168, 140, 255), outline=None)
+    z.ell(38, 71, 10, 8.5, braun)
+    z.ell(36, 75, 4.5, 3.2, (215, 168, 140, 255), outline=None)
+    z.ell(36, 73.5, 1.6, 1.1, LINIE, outline=None)
+    for x in (33.5, 42.5):
+        z.linie([(x - 2, 68.5), (x, 69.5), (x + 2, 68.5)], LINIE, 0.9)
+    z.poly([(4, 84), (30, 79), (50, 82), (72, 78), (96, 84), (96, 92), (4, 92)], (227, 242, 253, 255))
+    for k in range(3):
+        ph = (t * 0.6 + k / 3) % 1.0
+        s = 0.6 + ph * 0.8
+        x, y = 60 + ph * 22 + k * 2, 56 - ph * 40
+        g = schrift(int(9 * s * z.u))
+        z.d.text(z.P(x, y), "z", font=g, fill=(255, 255, 255, int(255 * (1 - ph))), anchor="mm",
+                 stroke_width=max(1, int(0.6 * z.u)), stroke_fill=(57, 73, 171, int(255 * (1 - ph))))
+
+
+def _igel(z, f, t):
+    """Kleiner Igel, der eingekuschelt in einem Laubhaufen schläft."""
+    atem = math.sin(t * 2) * 1.0
+    for k, (x, y, w, farbe) in enumerate(((22, 74, 20, (230, 81, 0, 255)), (40, 80, -15, (251, 140, 0, 255)),
+                                          (62, 80, 25, (192, 57, 43, 255)), (80, 74, -30, (255, 179, 0, 255)),
+                                          (30, 84, 60, (255, 160, 0, 255)), (70, 85, -60, (216, 67, 21, 255)))):
+        z.ell(x, y, 11, 5, farbe, winkel=w)
+    stacheln = (109, 76, 65, 255)
+    pts = []
+    for i in range(23):
+        a = math.pi + i * math.pi / 22
+        r = 26 + atem if i % 2 == 0 else 21 + atem
+        pts.append((52 + r * math.cos(a), 66 + r * 0.8 * math.sin(a)))
+    z.poly(pts + [(76, 70), (28, 70)], stacheln)
+    z.ell(28, 64, 10, 7, (215, 168, 140, 255))
+    z.ell(18.5, 66, 2.2, 1.8, LINIE, outline=None)
+    z.linie([(24, 61), (28, 62)], LINIE, 0.9)
+    z.ell(32, 59, 2.4, 2.4, (215, 168, 140, 255))
+    for k in range(2):
+        ph = (t * 0.6 + k / 2) % 1.0
+        x, y = 66 + ph * 16, 40 - ph * 24
+        g = schrift(int(8 * (0.6 + ph * 0.7) * z.u))
+        z.d.text(z.P(x, y), "z", font=g, fill=(255, 255, 255, int(255 * (1 - ph))), anchor="mm",
+                 stroke_width=max(1, int(0.6 * z.u)), stroke_fill=(57, 73, 171, int(255 * (1 - ph))))
+
+
+for _n, _fz in (("hoehle", _hoehle), ("igel", _igel)):
+    ZEICHNER[_n] = _fz
+    ANIMIERT.add(_n)
