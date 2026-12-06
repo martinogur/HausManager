@@ -3,16 +3,18 @@
 Jeder Agent nimmt jeden Morgen die **erste offene Idee** (`[ ]`) aus der Liste seiner Spur, setzt sie danach auf `[x]` und trägt
 Datum und Dateiname ein. Du kannst die Liste jederzeit umsortieren, ergänzen oder Ideen streichen.
 
-## Abwechslung (Ideen-Agent, Stand 2026-11-29)
+## Abwechslung (Ideen-Agent, Stand 2026-12-06)
 
-Auswertung der Lieder 07–15 und Shorts 04–12 (letzte 7 Tage):
-- **Figuren:** Bella 4×, Bruno 3×, Hopsi nur 2× → die nächsten Ideen sind öfter Hopsi zugeordnet.
-- **Tonart:** F 4× von 9 → öfter G, C, D oder E wählen.
-- **Begleitung:** Klavier 6× von 9 → öfter Gitarre oder andere Begleitung.
-- **Tempo:** dreimal 84 (ruhige Lieder) → bei den nächsten Liedern eher 100–116, Gute-Nacht-Lieder nur gelegentlich.
-- **Themen:** fast nur Winter/Advent – passt zur Jahreszeit, aber jedes zweite eigene Lied sollte ein ganzjähriges Thema haben.
-- **Shorts:** „Was ist das?“/Schattenbild 3×, Zählen 2×, Geräusch 2×, Farbe 1×, Form 1× → Farben und Formen sind als Nächstes eingeplant.
-- **Melodie-Vorlagen:** A, B, D je 2× – gut verteilt; Vorlage F erst einmal benutzt.
+Auswertung der Lieder 16–38 und Shorts 13–35 (letzte 7 Tage, inkl. Zusatzläufe):
+- **Figuren:** Lieder Hopsi 8×, Bruno 8×, Bella 7× – ausgeglichen. Shorts: Hopsi 9×, Bruno 8×, Bella 6× → bei Shorts öfter Bella.
+- **Begleitung:** Gitarre 15× von 23 → wieder öfter Klavier (oder Pizzicato/Ukulele) als Begleitung wählen.
+- **Instrumente:** gut verteilt; Pizzicato erst 1×, Flöte bei Shorts erst 1× → gern öfter.
+- **Tonart:** G 6× → öfter B, E oder A.
+- **Themen:** 10 von 23 Liedern Winter/Advent – passt zur Jahreszeit; ab dem 27.12. wieder mehr ganzjährige Themen.
+- **Short-Formate:** Schattenbild/„Was ist das?“ am häufigsten (≈9×), Zählen 4×, Geräusch 4×, Farben 3×, Formen 2×,
+  Hinweis-Rätsel 2× → die neuen Shorts wechseln strikt die Formate (Spuren, Zählen, Farben, Geräusch, Formen, Rätsel).
+- **Ablauf:** Wenn die erste offene Idee dieselbe Figur wie das Lied davor hätte, singt eine andere Figur (wie bei
+  Lied 37) oder die Idee wird einmal übersprungen (wie „Klatsch mit Bella“).
 
 ## Klassiker (Klassiker-Agent, gemeinfrei)
 
@@ -33,6 +35,11 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Hänschen klein** (Hopsi) – Text Franz Wiedemann (†1882), Melodie volkstümlich
 - [x] **Backe, backe Kuchen** (Hopsi) – volkstümlich
 - [x] **Schlaf, Kindlein, schlaf** (Bruno) – volkstümlich
+- [ ] **Süßer die Glocken nie klingen** (Bella, Advent) – Text Friedrich Wilhelm Kritzinger (†1890), Melodie volkstümlich (Thüringen, gedruckt 1860)
+- [ ] **Morgen, Kinder, wird's was geben** (Hopsi, vor Weihnachten) – Text nach Karl Friedrich Splittegarb (†1802), Melodie Carl Gottlieb Hering (†1853) – nur Strophen ohne Spielzeugwaffen verwenden, vorher prüfen
+- [ ] **Kommet, ihr Hirten** (Bruno, Weihnachten) – Text Carl Riedel (†1888), Melodie böhmisch (Olmütz 1847)
+- [ ] **O du fröhliche** (Bella, Weihnachten) – Text Johannes Daniel Falk (†1826), Melodie sizilianisches Volkslied
+- [ ] **Stille Nacht, heilige Nacht** (Bruno, ruhig, 24.12.) – Text Joseph Mohr (†1848), Melodie Franz Xaver Gruber (†1863)
 - [ ] **Alle meine Entchen** (Bella) – volkstümlich
 - [ ] **Bruder Jakob** (Bruno) – volkstümlich
 - [ ] **Summ, summ, summ, Bienchen summ herum** (Bella) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
@@ -62,6 +69,10 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Bella packt Geschenke ein** (als „Hopsi packt Geschenke ein“, weil Bella das Klassiker-Lied vom selben Tag singt): Karton, Papier, Schleife, ein Geschenk für jeden Freund (Teilen und Freude machen)
 - [x] **Hopsi zieht sich an**: Unterhemd, Hose, Pulli, Socken, Schuhe, Jacke, Mütze, in der richtigen Reihenfolge
 - [x] **Bruno hält Winterschlaf**: warum Bären im Winter schlafen, Höhle, Schnee draußen, im Frühling aufwachen (Januar)
+- [ ] **Futter für die Vögel** (Bella, Dezember): Vogelhäuschen, Körner, Meisenknödel, wer kommt zu Besuch (Vogel, Spatz, Amsel)
+- [ ] **Spuren im Schnee** (Hopsi, Dezember): wer war das? Hasenspur, Vogelspur, Katzenspur, Bärentatze – raten und zählen
+- [ ] **Wie bleiben Tiere warm?** (Bruno, Dezember): dickes Fell, Federn aufplustern, eng kuscheln, Winterschlaf (kurz)
+- [ ] **Heiligabend auf der Liederwiese** (alle drei, 23./24.12.): Lichter, Tannenbaum, Geschenke teilen, zusammen singen (ohne Weihnachtsmann-Marke)
 - [ ] **Hallo, neues Jahr!** (alle drei, um den 30. Dezember): Uhr, zählen von 5 bis 1, Wünsche fürs neue Jahr (ohne Feuerwerk)
 - [x] **Bella räumt auf**: Aufräumlied, Spielzeug in die Kiste, Bücher ins Regal, Teddy aufs Bett
 - [x] **Brunos Wetterlied** (als „Bellas Wetterlied“, ohne Gewitter, weil Bruno heute schon singt): Sonne, Regen, Wind, Schnee, Gewitter, und was man dann anzieht
@@ -96,6 +107,8 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Leise wie die Maus, laut wie der Bär** (Bruno): leise und laut singen, schleichen und stampfen
 - [x] **Morgengymnastik mit Hopsi** (Hopsi): strecken, gähnen, recken, Zehen berühren
 - [x] **Das Wackel-Lied** (Bruno): Kopf, Schultern, Bauch und Po wackeln
+- [ ] **Eislaufen im Wohnzimmer** (Hopsi, Dezember): gleiten auf Socken, Arme ausbreiten, Kreis drehen, vorsichtig bremsen
+- [ ] **Wir bauen eine Schneeburg** (Bruno, Dezember): Schnee schaufeln, klopfen, Mauer hoch, Tür bauen, reinkrabbeln
 - [ ] **Fünf kleine Finger** (Bella): Fingerspiel, jeder Finger winkt, zählen bis fünf
 - [ ] **Tanzen und Stopp!** (alle drei): tanzen, bei „Stopp“ ganz still stehen wie eine Statue
 - [ ] **Langsam wie die Schnecke, schnell wie der Hase** (Hopsi): Tempo-Spiel, langsam und schnell bewegen
@@ -144,6 +157,23 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Rate mal! Musikinstrumente** (Glocke, Trommel, Flöte, Klavier – fehlende zeichnen)
 - [x] **Was ist im Garten?** (Blume, Blatt, Frosch, Biene)
 - [x] **Was ist im Meer?** (Fisch, Meer, Muschel, Schiff – fehlende zeichnen)
+
+- [ ] **Wer hat diese Spuren gemacht?** (Hase, Vogel, Katze, Bärentatze; Schattenbild – Spuren zeichnen)
+- [ ] **Wie viele Schneemänner?** (Zählen; `anzahl`)
+- [ ] **Was ist weiß?** (Schneeflocke, Schaf, Ei, Schneemann; Farben)
+- [ ] **Was klingelt und klingt da?** (Glocke, Wecker, Feuerwehr, Zug; Geräusch raten)
+- [ ] **Welche Form hat der Baumschmuck?** (Kugel = Kreis, Stern, Herz, Glocke; Formen)
+- [ ] **Wie viele Geschenke?** (Zählen; `anzahl`)
+- [ ] **Was ist grün?** (Frosch, Tannenbaum, Blatt, Apfel; Farben)
+- [ ] **Wer macht Quak, Summ und Piep?** (Frosch, Biene, Vogel, Ente; Geräusch raten)
+- [ ] **Was ist eckig?** (Buch, Fenster, Geschenk, Schachtel; Formen)
+- [ ] **Was essen wir zum Frühstück?** (Ei, Apfel, Banane, Honig; Hinweis-Rätsel)
+- [ ] **Was braucht man im Regen?** (Jacke, Stiefel, Regen, Pfütze; Schattenbild)
+- [ ] **Wie viele Fische?** (Zählen; `anzahl`)
+- [ ] **Was ist orange?** (Möhre, Fisch, Seestern, Ball; Farben)
+- [ ] **Wer wohnt auf dem Bauernhof?** (Kuh, Schaf, Hund, Ente; Hinweis-Rätsel)
+- [ ] **Was ist im Wald?** (Igel, Blatt, Tannenbaum, Vogel; Schattenbild)
+- [ ] **Was fährt auf Schienen, was fliegt?** (Zug, Flugzeug, Auto, Schiff; Hinweis-Rätsel)
 
 ## Erledigt
 - 2026-12-06: Lied 38 „Das Wackel-Lied“ (Bruno; Kopf, Schultern, Bauch, Po; Melodie C, Pizzicato); Short 35 „Was ist im Meer?“ (Bella)
