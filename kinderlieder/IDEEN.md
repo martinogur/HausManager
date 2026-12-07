@@ -103,7 +103,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Die Schlittenfahrt** (Bruno, weil Bella und Hopsi am selben Tag schon singen): hinsetzen, festhalten, in die Kurve lehnen, bremsen, den Berg hinaufstapfen
 - [x] **Brunos Bärentanz** (Bruno): stampfen, drehen, brummen, Tatzen hoch
 - [x] **Hopsi hüpft** (Hopsi): auf zwei Beinen, auf einem Bein, Hasensprung, ganz hoch
-- [ ] **Klatsch mit Bella** (Bella): klatschen, stampfen, schnipsen, patschen auf die Knie – *am 6.12. übersprungen, weil Bella das Lied davor gesungen hat; nächstes Mal dran*
+- [x] **Klatsch mit Bella** (Bella): klatschen, stampfen, schnipsen, patschen auf die Knie
 - [x] **Leise wie die Maus, laut wie der Bär** (Bruno): leise und laut singen, schleichen und stampfen
 - [x] **Morgengymnastik mit Hopsi** (Hopsi): strecken, gähnen, recken, Zehen berühren
 - [x] **Das Wackel-Lied** (Bruno): Kopf, Schultern, Bauch und Po wackeln
@@ -160,7 +160,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 
 - [x] **Wer hat diese Spuren gemacht?** (Hase, Vogel, Katze, Bärentatze; Schattenbild – Spuren zeichnen)
 - [x] **Wie viele Schneemänner?** (Zählen; `anzahl`)
-- [ ] **Was ist weiß?** (Schneeflocke, Schaf, Ei, Schneemann; Farben)
+- [x] **Was ist weiß?** (Schneeflocke, Schaf, Ei, Schneemann; Farben)
 - [ ] **Was klingelt und klingt da?** (Glocke, Wecker, Feuerwehr, Zug; Geräusch raten)
 - [ ] **Welche Form hat der Baumschmuck?** (Kugel = Kreis, Stern, Herz, Glocke; Formen)
 - [ ] **Wie viele Geschenke?** (Zählen; `anzahl`)
@@ -176,6 +176,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Was fährt auf Schienen, was fliegt?** (Zug, Flugzeug, Auto, Schiff; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-07: Lied 41 „Klatsch mit Bella“ (neue Geräusche klatsch/stampf/schnips/patsch; Melodie B, Marimba); Short 38 „Was ist weiß?“ (Bruno, Farben)
 - 2026-12-07: Lied 40 „Futter für die Vögel“ (gesungen von Hopsi statt Bella, weil Bella das Lied davor sang; Melodie A, Flöte, Klavier); Short 37 „Wie viele Schneemänner?“ (Bella, Zählen)
 - 2026-12-07: Lied 39 „Süßer die Glocken nie klingen“ (Bella, 6/8, Melodie aus den LilyPond-Noten der Wikipedia, alle 3 Strophen nach Kritzinger; bei „seliger Weihnachtszeit“ (6 Silben) liegt „Weihnachts“ auf zwei Tönen); Short 36 „Wer hat diese Spuren gemacht?“ (Bruno, neues Format mit `hinweis_bild`)
 - 2026-12-06: Lied 38 „Das Wackel-Lied“ (Bruno; Kopf, Schultern, Bauch, Po; Melodie C, Pizzicato); Short 35 „Was ist im Meer?“ (Bella)

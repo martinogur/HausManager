@@ -453,14 +453,22 @@ class Lied:
         eff = zinfo.get("effekt")
         if not eff:
             return
+        if isinstance(eff, list):  # mehrere Effekte in einer Zeile
+            for e in eff:
+                self._effekt_planen({"effekt": e}, zeil)
+            return
         if isinstance(eff, str):
             eff = {"typ": eff}
         zeit = zeil["ende"] + 0.05
         if eff.get("wort"):
-            for (w, a, e) in zeil["woerter"]:
-                if a is not None and wort_sauber(w).lower() == eff["wort"].lower():
-                    zeit = a
-                    break
+            treffer = [a for (w, a, e) in zeil["woerter"]
+                       if a is not None and wort_sauber(w).lower() == eff["wort"].lower()]
+            if treffer and eff.get("alle"):  # z. B. bei jedem „klatsch“ ein Klatschen
+                for a in treffer:
+                    self.effekte.append((a, eff["typ"]))
+                return
+            if treffer:
+                zeit = treffer[0]
         self.effekte.append((zeit, eff["typ"]))
 
     @property
@@ -791,6 +799,24 @@ def effekt_klang(typ):
         x = r * np.sin(np.pi * tt / 0.35) * 0.35
     elif typ == "gaehn":
         x = _ton(520, 260, 0.8, "sinus", np.sin(np.pi * np.arange(int(SR * 0.8)) / (SR * 0.8))) * 0.5
+    elif typ in ("klatsch", "patsch", "schnips"):
+        # Klatschen: kurzer, heller Rauschstoß; Patschen (auf die Knie): dumpfer; Schnipsen: sehr kurz und hoch
+        rng = np.random.default_rng({"klatsch": 11, "patsch": 12, "schnips": 13}[typ])
+        dauer = {"klatsch": 0.12, "patsch": 0.14, "schnips": 0.05}[typ]
+        n = int(SR * dauer)
+        tt = np.arange(n) / SR
+        r = rng.standard_normal(n)
+        glatt = {"klatsch": 3, "patsch": 14, "schnips": 1}[typ]
+        r = np.convolve(r, np.ones(glatt) / glatt, "same")
+        if typ != "patsch":
+            r = r - np.convolve(r, np.ones(40) / 40, "same")
+        x = r * np.exp(-tt * {"klatsch": 45, "patsch": 35, "schnips": 90}[typ]) * {"klatsch": 0.9, "patsch": 1.3, "schnips": 0.32}[typ]
+    elif typ == "stampf":
+        n = int(SR * 0.3)
+        tt = np.arange(n) / SR
+        rng = np.random.default_rng(14)
+        x = np.sin(2 * np.pi * np.cumsum(90 * np.exp(-tt * 8) + 45) / SR) * np.exp(-tt * 12) * 0.9
+        x[:int(SR * 0.02)] += np.convolve(rng.standard_normal(int(SR * 0.02)), np.ones(8) / 8, "same") * 0.4
     else:
         x = _ton(800, 800, 0.1)
     return x.astype(np.float32)

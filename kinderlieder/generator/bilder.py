@@ -2207,3 +2207,23 @@ for _n, _fz in (("amsel", _amsel), ("spatz", _spatz), ("meise", _meise), ("vogel
                 ("meisenknoedel", _meisenknoedel)):
     ZEICHNER[_n] = _fz
     ANIMIERT.add(_n)
+
+
+def _klatschen(z, f, t):
+    """Zwei Hände, die im Takt zusammenklatschen; beim Zusammentreffen kleine Striche und ein Stern."""
+    ph = abs(math.sin(t * 5))
+    auf = ph * 7
+    _hand(z, 39 - auf, 60, -12 - ph * 15, 1, g=1.15)
+    _hand(z, 61 + auf, 60, 12 + ph * 15, -1, g=1.15)
+    if ph < 0.35:
+        for a in (-60, -30, 0, 30, 60):
+            r = math.radians(a - 90)
+            z.linie([(50 + 18 * math.cos(r), 42 + 18 * math.sin(r)), (50 + 26 * math.cos(r), 42 + 26 * math.sin(r))],
+                    (255, 179, 0, 255), 1.6)
+        z.stern(50, 26, 5, (255, 214, 64, 255))
+
+
+
+for _n, _fz in (("klatschen", _klatschen),):
+    ZEICHNER[_n] = _fz
+    ANIMIERT.add(_n)

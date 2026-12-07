@@ -16,7 +16,7 @@ import grafik as G    # noqa: E402
 import musik as M     # noqa: E402
 
 BEKANNTE_BILDER = set(BI.ZEICHNER) | {"sonne", "leer"}
-EFFEKTE = {"plopp", "boing", "piep", "tatue", "glitzer", "schrubb", "klingel", "summ", "platsch", "blubb",
+EFFEKTE = {"klatsch", "patsch", "schnips", "stampf", "plopp", "boing", "piep", "tatue", "glitzer", "schrubb", "klingel", "summ", "platsch", "blubb",
            "quak", "gaehn", "tick", "tada", "wusch"}
 
 
@@ -52,9 +52,10 @@ def pruefe_lied(cfg):
             elif n not in (6, 7, 8) and not cfg.get("herkunft"):
                 warn.append(f"{tname}: {n} Silben (ideal 7): „{text}“")
             eff = z.get("effekt") if isinstance(z, dict) else None
-            typ = eff.get("typ") if isinstance(eff, dict) else eff
-            if typ and typ not in EFFEKTE:
-                fehler.append(f"{tname}: unbekannter Effekt '{typ}'")
+            for e in (eff if isinstance(eff, list) else [eff]):
+                typ = e.get("typ") if isinstance(e, dict) else e
+                if typ and typ not in EFFEKTE:
+                    fehler.append(f"{tname}: unbekannter Effekt '{typ}'")
     if not cfg.get("suchbegriffe"):
         warn.append("Keine \"suchbegriffe\" – für mehr Reichweite 3–6 Suchbegriffe eintragen")
     if not fehler:
