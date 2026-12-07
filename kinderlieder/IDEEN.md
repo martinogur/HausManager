@@ -69,7 +69,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Bella packt Geschenke ein** (als „Hopsi packt Geschenke ein“, weil Bella das Klassiker-Lied vom selben Tag singt): Karton, Papier, Schleife, ein Geschenk für jeden Freund (Teilen und Freude machen)
 - [x] **Hopsi zieht sich an**: Unterhemd, Hose, Pulli, Socken, Schuhe, Jacke, Mütze, in der richtigen Reihenfolge
 - [x] **Bruno hält Winterschlaf**: warum Bären im Winter schlafen, Höhle, Schnee draußen, im Frühling aufwachen (Januar)
-- [ ] **Futter für die Vögel** (Bella, Dezember): Vogelhäuschen, Körner, Meisenknödel, wer kommt zu Besuch (Vogel, Spatz, Amsel)
+- [x] **Futter für die Vögel** (Bella, Dezember): Vogelhäuschen, Körner, Meisenknödel, wer kommt zu Besuch (Vogel, Spatz, Amsel)
 - [ ] **Spuren im Schnee** (Hopsi, Dezember): wer war das? Hasenspur, Vogelspur, Katzenspur, Bärentatze – raten und zählen
 - [ ] **Wie bleiben Tiere warm?** (Bruno, Dezember): dickes Fell, Federn aufplustern, eng kuscheln, Winterschlaf (kurz)
 - [ ] **Heiligabend auf der Liederwiese** (alle drei, 23./24.12.): Lichter, Tannenbaum, Geschenke teilen, zusammen singen (ohne Weihnachtsmann-Marke)
@@ -159,7 +159,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was ist im Meer?** (Fisch, Meer, Muschel, Schiff – fehlende zeichnen)
 
 - [x] **Wer hat diese Spuren gemacht?** (Hase, Vogel, Katze, Bärentatze; Schattenbild – Spuren zeichnen)
-- [ ] **Wie viele Schneemänner?** (Zählen; `anzahl`)
+- [x] **Wie viele Schneemänner?** (Zählen; `anzahl`)
 - [ ] **Was ist weiß?** (Schneeflocke, Schaf, Ei, Schneemann; Farben)
 - [ ] **Was klingelt und klingt da?** (Glocke, Wecker, Feuerwehr, Zug; Geräusch raten)
 - [ ] **Welche Form hat der Baumschmuck?** (Kugel = Kreis, Stern, Herz, Glocke; Formen)
@@ -176,6 +176,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Was fährt auf Schienen, was fliegt?** (Zug, Flugzeug, Auto, Schiff; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-07: Lied 40 „Futter für die Vögel“ (gesungen von Hopsi statt Bella, weil Bella das Lied davor sang; Melodie A, Flöte, Klavier); Short 37 „Wie viele Schneemänner?“ (Bella, Zählen)
 - 2026-12-07: Lied 39 „Süßer die Glocken nie klingen“ (Bella, 6/8, Melodie aus den LilyPond-Noten der Wikipedia, alle 3 Strophen nach Kritzinger; bei „seliger Weihnachtszeit“ (6 Silben) liegt „Weihnachts“ auf zwei Tönen); Short 36 „Wer hat diese Spuren gemacht?“ (Bruno, neues Format mit `hinweis_bild`)
 - 2026-12-06: Lied 38 „Das Wackel-Lied“ (Bruno; Kopf, Schultern, Bauch, Po; Melodie C, Pizzicato); Short 35 „Was ist im Meer?“ (Bella)
 - 2026-12-06: Lied 37 „Bruno hält Winterschlaf“ (gesungen von Bella, damit Bruno nicht zweimal hintereinander singt; Bär, Igel, Frosch; Melodie F, Glockenspiel); Short 34 „Was ist im Garten?“ (Rätsel-Tipps, Bruno)

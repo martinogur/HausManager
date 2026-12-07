@@ -2145,3 +2145,65 @@ def _vogelspur(z, f, t):
 
 for _n, _fz in (("katzenspur", _katzenspur), ("hasenspur", _hasenspur), ("vogelspur", _vogelspur)):
     ZEICHNER[_n] = _fz
+
+
+def _amsel(z, f, t):
+    """Schwarze Amsel mit orangem Schnabel (Vogel-Zeichnung in Schwarz)."""
+    _vogel(z, (55, 55, 62, 255), t)
+    dy = math.sin(t * 4) * 3
+    z.ell(46, 60 + dy, 12.5, 9.5, (55, 55, 62, 255), outline=None)
+
+
+def _spatz(z, f, t):
+    """Kleiner brauner Spatz."""
+    _vogel(z, (141, 110, 99, 255), t)
+
+
+def _meise(z, f, t):
+    """Blaumeise: blau mit gelbem Bauch."""
+    _vogel(z, (30, 136, 229, 255), t)
+    dy = math.sin(t * 4) * 3
+    z.ell(46, 60 + dy, 12, 9, (255, 235, 59, 255), outline=None)
+
+
+def _vogelhaus(z, f, t):
+    """Vogelhäuschen aus Holz mit Schnee auf dem Dach und Körnern; ein Körnchen hüpft."""
+    holz, dunkel = (188, 130, 80, 255), (141, 92, 52, 255)
+    z.rrect(47, 62, 53, 92, 1, dunkel)
+    z.rrect(24, 54, 76, 64, 2, holz)
+    z.rrect(28, 38, 32, 56, 1, dunkel)
+    z.rrect(68, 38, 72, 56, 1, dunkel)
+    z.poly([(16, 40), (50, 16), (84, 40)], (198, 40, 40, 255))
+    z.poly([(22, 36), (50, 16), (78, 36), (70, 32), (50, 22), (30, 32)], (227, 242, 253, 255), outline=None)
+    rng = random.Random(4)
+    for _ in range(14):
+        z.ell(rng.uniform(32, 68), rng.uniform(51, 54), 1.6, 1.1, (230, 190, 90, 255), outline=None)
+    h = abs(math.sin(t * 4)) * 6
+    z.ell(56, 50 - h, 1.6, 1.1, (230, 190, 90, 255), outline=None)
+
+
+def _meisenknoedel(z, f, t):
+    """Meisenknödel mit Körnern im grünen Netz, der an einem Ast leicht schaukelt."""
+    w = math.sin(t * 2) * 6
+    c, si = math.cos(math.radians(w)), math.sin(math.radians(w))
+
+    def R(x, y):
+        x, y = x - 50, y - 18
+        return (50 + x * c - y * si, 18 + x * si + y * c)
+    z.linie([(14, 18), (86, 16)], (121, 85, 72, 255), 3.0)
+    z.linie([R(50, 18), R(50, 34)], (90, 90, 90, 255), 1.0)
+    cx, cy = R(50, 56)
+    z.ell(cx, cy, 20, 20, (215, 175, 110, 255))
+    rng = random.Random(7)
+    for _ in range(40):
+        a, r = rng.uniform(0, 6.28), rng.uniform(0, 17)
+        z.ell(cx + r * math.cos(a), cy + r * math.sin(a), 1.4, 1.0, rng.choice([(150, 105, 50, 255), (240, 210, 130, 255), (90, 70, 50, 255)]), outline=None)
+    for k in range(-2, 3):
+        z.linie([(cx + k * 7, cy - 19 + abs(k) * 1.5), (cx + k * 7, cy + 19 - abs(k) * 1.5)], (67, 160, 71, 255), 0.8)
+        z.linie([(cx - 19 + abs(k) * 1.5, cy + k * 7), (cx + 19 - abs(k) * 1.5, cy + k * 7)], (67, 160, 71, 255), 0.8)
+
+
+for _n, _fz in (("amsel", _amsel), ("spatz", _spatz), ("meise", _meise), ("vogelhaus", _vogelhaus),
+                ("meisenknoedel", _meisenknoedel)):
+    ZEICHNER[_n] = _fz
+    ANIMIERT.add(_n)

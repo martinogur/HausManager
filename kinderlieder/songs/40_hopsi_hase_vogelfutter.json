@@ -1,0 +1,64 @@
+{
+  "titel": "Futter für die Vögel – Winterlied über Vögel mit Hopsi Hase",
+  "kurztitel": "Futter für die Vögel",
+  "figur": {"typ": "hase", "name": "Hopsi"},
+  "melodie": "A",
+  "tempo": 104,
+  "tonart": "B",
+  "instrument": "floete",
+  "begleitung": "klavier",
+  "akzent": "#d84315",
+  "winter": true,
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "vogelhaus", "zeilen": [
+      {"text": "Piep, piep, piep, im Winterwald", "effekt": "piep"},
+      "ist es draußen bitterkalt.",
+      "Kommt, ihr Vögel, groß und klein,",
+      {"text": "Hopsi lädt euch alle ein!", "effekt": "glitzer"}
+    ]},
+    "haus": {"art": "strophe", "farbe": "#8d6e63", "wort": "VOGELHAUS", "zeilen": [
+      {"text": "Hier im Garten steht ein Haus", "bild": "vogelhaus"},
+      {"text": "für die Vögel, sieht schön aus.", "bild": "vogelhaus", "effekt": "glitzer"},
+      {"text": "Hopsi streut die Körner rein:", "bild": "vogelhaus", "effekt": "plopp"},
+      {"text": "Picke, picke, kommt herein!", "bild": "spatz", "effekt": "piep"}
+    ]},
+    "knoedel": {"art": "strophe", "farbe": "#1e88e5", "wort": "MEISENKNÖDEL", "zeilen": [
+      {"text": "Einen Knödel, rund und fett,", "bild": "meisenknoedel"},
+      {"text": "hängt am Ast – das ist so nett!", "bild": "meisenknoedel", "effekt": "boing"},
+      {"text": "Blaue Meise, gelber Bauch,", "bild": "meise", "effekt": "piep"},
+      {"text": "hängt kopfüber – kann sie auch!", "bild": "meise", "effekt": "tada"}
+    ]},
+    "besuch": {"art": "strophe", "farbe": "#455a64", "wort": "BESUCH", "zeilen": [
+      {"text": "Eine Amsel, schwarz wie Nacht,", "bild": "amsel"},
+      {"text": "hat sich auf den Weg gemacht.", "bild": "amsel", "effekt": "wusch"},
+      {"text": "Und der Spatz, ganz klein und braun,", "bild": "spatz", "effekt": "piep"},
+      {"text": "sitzt schon oben auf dem Zaun.", "bild": "spatz", "effekt": "plopp"}
+    ]},
+    "koerner": {"art": "strophe", "farbe": "#f9a825", "wort": "KÖRNER STATT BROT", "zeilen": [
+      {"text": "Brot ist nicht gut für den Bauch,", "bild": "spatz"},
+      {"text": "Körner gibt's und Nüsse auch.", "bild": "vogelhaus", "effekt": "plopp"},
+      {"text": "Alle Vögel, satt und froh,", "bild": "meise", "effekt": "glitzer"},
+      {"text": "singen: Danke! Piep, hallo!", "bild": "amsel", "effekt": "piep"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Hopsi Hase. Brrr, es ist Winter! Die Vögel finden jetzt nur wenig Futter. Komm, wir helfen ihnen!"},
+    "refrain",
+    {"sprich": "Zuerst füllen wir das Vogelhaus mit Körnern."},
+    "haus",
+    {"sprich": "Und hier hängt ein Meisenknödel. Wer kommt denn da?"},
+    "knoedel",
+    "refrain",
+    {"sprich": "Schau mal, noch mehr Besuch!"},
+    "besuch",
+    {"sprich": "Ganz wichtig: Brot ist nicht gut für Vögel. Sie mögen Körner und Nüsse."},
+    "koerner",
+    "refrain"
+  ],
+  "tschuess": "Vogelhaus, Meisenknödel, Körner und Nüsse. Die Vögel sind satt! Hopp, hopp, tschüss!",
+  "vorschau_bilder": ["vogelhaus", "meise", "amsel"],
+  "beschreibung": "Im Winter finden Vögel nur wenig Futter – Hopsi Hase hilft! Mit Vogelhaus, Meisenknödel, Körnern und Nüssen. Zu Besuch kommen Meise, Amsel und Spatz. Und wir lernen: Brot ist nicht gut für Vögel. Ein Lernlied über Vögel im Winter für Kita und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Vögel im Winter Kinder", "Vögel füttern Kinder", "Winterlied Kinder", "Lernlied Kinder", "Vogellied Kinder"],
+  "tags": ["Kinderlied", "Lernlied", "Vögel", "Winter", "Natur", "Hase"]
+}
