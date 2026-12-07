@@ -52,6 +52,8 @@ Leitfaden: `akquise/telefonleitfaden.md`. Aufhänger pro Lead: `akquise/anruflis
 >
 > Ende November habe ich Ihnen Hausmeister Helden aus Gütersloh vorgestellt. Telefonisch habe ich Sie leider nicht erreicht, deshalb diese kurze Karte.
 >
+> *(Für Empfänger ohne veröffentlichte Telefonnummer stattdessen: „Ende November habe ich Ihnen Hausmeister Helden aus Gütersloh vorgestellt. Ich möchte mich kurz in Erinnerung bringen.“)*
+>
 > Mein Angebot gilt weiter: Wir reinigen ein Treppenhaus in einem Ihrer Objekte **kostenlos zur Probe**, einmal je Auftraggeber, bei Anfrage bis 31.01.2027. Danach entscheiden Sie in Ruhe. Bei jedem Auftrag ist eine Gebäudekontrolle mit Fotoprotokoll inklusive, und im Winterdienst räumen und streuen wir werktags bis 7 Uhr.
 >
 > Rufen Sie mich an oder schreiben Sie per WhatsApp an 05241 3389748. Nennen Sie mir einfach das Objekt, ich melde mich innerhalb von 24 Stunden mit einem Termin.
