@@ -13,6 +13,7 @@
 - E-Mail: info@haus-meister-helden.de
 - Webseite: https://www.haus-meister-helden.de (gehostet bei IONOS, Website-Baukasten)
 - Geschäftszeiten / Erreichbarkeit: Mo–Sa, 7:00–20:00 Uhr
+  - Über Weihnachten/Silvester wie gewohnt erreichbar, keine Betriebsferien (Inhaber 07.12.2026)
 - Slogan Webseite: „Ihr Haus. Unsere Pflicht.“
 - Instagram: [OFFEN] (@…)
 - Facebook / LinkedIn / TikTok: [OFFEN]

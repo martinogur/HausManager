@@ -118,7 +118,7 @@ Alle Preise netto zzgl. 19 % MwSt. Für Privatkunden brutto: 7,74 € je Abfuhrt
 **Alt-Text:** Karussell „Feiertage & Abfuhr – Tonnen raus, Tonnen rein: wer macht's?“. Folie 2: Termine verschieben sich rund um Weihnachten und Neujahr. Folie 3: Häkchenliste – Tonnen an die Straße, zurückstellen, Müllplatz sauber halten, Gebäudekontrolle mit Fotoprotokoll inklusive. Folie 4: 6,50 € je Abfuhrtermin plus 1,34 € je geleerte Tonne, Müllplatz kehren 4,45 € pro Woche, netto. Folie 5: Beispiel 3 Tonnen = 10,52 € netto, 12,52 € inkl. MwSt. Schluss: „Wie viele Tonnen hast du?“, WhatsApp 05241 3389748.
 
 ### 4 · Do 17.12., 12:00 · Text-Reel „Probereinigung: 4 Fragen, 4 Antworten“
-**Ziel:** Erinnerung an das Kennenlern-Angebot vor der Feiertagspause. Begleitet die Briefaktion vom 25.11. Das Format ist ein anderes als beim Ablauf-Karussell vom 04.12.
+**Ziel:** Erinnerung an das Kennenlern-Angebot vor den Feiertagen. Begleitet die Briefaktion vom 25.11. Das Format ist ein anderes als beim Ablauf-Karussell vom 04.12.
 ```
 Probereinigung kostenlos – die 4 häufigsten Fragen 🧹
 

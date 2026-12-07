@@ -26,20 +26,18 @@ Platzhalter in `[eckigen Klammern]` ersetzen, `[OFFEN: …]` vorher mit dem Inha
 > Schreiben Sie uns gern schon jetzt, worum es geht, mit Adresse und Fotos.
 > [OFFEN: Notdienst? Falls ja: „Bei Glätte oder einem Notfall an einem von uns betreuten Objekt: [Notdienst-Nummer]“ – sonst Zeile streichen.]
 
-### 2a. Feiertage – nur Entwurf, [OFFEN: Betriebsferien?]
-*Abwesenheitsnachricht → Planen: Benutzerdefinierter Zeitplan (Start/Ende eintragen) – danach wieder auf „Außerhalb der Geschäftszeiten“ stellen.*
-Erst eintragen, wenn der Inhaber festgelegt hat, ob und wann geschlossen ist und wie der Winterdienst an diesen Tagen läuft.
+### 2a. Feiertage – keine Betriebsferien (Inhaber 07.12.2026)
+*Keinen eigenen Zeitplan anlegen. Die Abwesenheitsnachricht bleibt auf „Außerhalb der Geschäftszeiten“ (Mo–Sa 7:00–20:00 Uhr) – auch am 24.–26.12. und 31.12./1.1.*
+Innerhalb der Geschäftszeiten antwortet der Inhaber wie gewohnt selbst. Wer möchte, kann den Text der Abwesenheitsnachricht für die Feiertage festlich austauschen und danach wieder auf den Standardtext (Abschnitt 2) zurückstellen:
 
-**Weihnachten (Do 24.12. – Sa 26.12.2026):**
+**Weihnachten (Do 24.12. – Sa 26.12.2026), nur außerhalb der Geschäftszeiten:**
 > Frohe Weihnachten von **Hausmeister Helden**! 🎄
-> Vom 24. bis 26.12. ist unser Büro [OFFEN: geschlossen / eingeschränkt erreichbar]. Ab [OFFEN: Datum] sind wir wieder für Sie da, Rückmeldung innerhalb von 24 Stunden.
-> [OFFEN: Winterdienst für Vertragskunden läuft an den Feiertagen wie gewohnt? Nur schreiben, wenn es stimmt.]
+> Auch über die Feiertage sind wir wie gewohnt für Sie da: Mo–Sa von 7:00–20:00 Uhr, Telefon/WhatsApp 05241 3389748.
 > Worum geht es und an welcher Adresse? Schreiben Sie es gern schon hier rein.
 
-**Jahreswechsel (Do 31.12.2026 – Fr 1.1.2027):**
+**Jahreswechsel (Do 31.12.2026 – Fr 1.1.2027), nur außerhalb der Geschäftszeiten:**
 > Einen guten Rutsch wünscht **Hausmeister Helden**! 🎆
-> Am 31.12. und 1.1. ist unser Büro [OFFEN: geschlossen / eingeschränkt erreichbar]. Ab [OFFEN: Datum] sind wir wieder für Sie da, Rückmeldung innerhalb von 24 Stunden.
-> [OFFEN: Winterdienst für Vertragskunden wie gewohnt? Nur schreiben, wenn es stimmt.]
+> Auch zum Jahreswechsel sind wir wie gewohnt für Sie da: Mo–Sa von 7:00–20:00 Uhr, Telefon/WhatsApp 05241 3389748.
 > Schreiben Sie uns gern schon jetzt Adresse und Anliegen.
 
 ## 3. Schnellantworten

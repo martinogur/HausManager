@@ -8,8 +8,9 @@
 > Nur Grafiken: keine Fotos, keine Kundenstimmen, keine erfundenen Zahlen.
 > **Kein Beitrag mit Leistungspreisen.** Nur das Reel am 25.12. nennt den freigegebenen Stundenlohn der Stellenanzeige (15–20 €/h).
 > Kein Kontrollpreis, keine Anfahrtskosten.
-> **Erreichbarkeit über die Feiertage nur allgemein:** „Nachricht per WhatsApp hinterlassen – wir melden uns zurück“.
-> Für die Feiertage gibt es keine Zusage, innerhalb von 24 Stunden zu antworten, und keine Öffnungs- oder Notdienstzeiten (Notdienst ist im Profil noch `[OFFEN]`).
+> **Erreichbarkeit über die Feiertage (Inhaber 07.12.2026):** keine Betriebsferien, „Auch über die Feiertage wie gewohnt für dich da: Mo–Sa 7–20 Uhr, Tel./WhatsApp 05241 3389748“.
+> Keine Reaktionszeit-Zusage über die normalen Zeiten hinaus und kein Notdienst (Notdienst ist im Profil noch `[OFFEN]`).
+> **Aktualisiert 07.12.2026:** Reel 4 (Folien 3 und 5, reel.mp4), Karussell 3 (Folie 7) sowie die Storys `23-1-whatsapp-feiertage` und `24-1-notruf-112` neu gerendert, Captions und `uebersicht.jpg` angepasst. Bereits eingeplante alte Dateien bitte austauschen.
 
 ## Dateien
 - Quellen: `beitraege.json`, `storys.json` (Format wie `marketing/instagram/grafik.py`)
@@ -26,7 +27,7 @@
 | Mo 21.12. | 12:00 | Karussell (6) | Probereinigung: jetzt anfragen – was wir von dir brauchen (bis 31.01.2027) | `grafiken/beitraege/01-probereinigung-anfragen/folie-01…06.png` |
 | Di 22.12. | 12:00 | Text-Reel (5 Folien, 20 s) | Frost ums Haus: 3 Mythen, die teuer werden | `grafiken/beitraege/02-frost-mythen-reel/reel.mp4` |
 | Mi 23.12. | 12:00 | Karussell (7) | Jahresrückblick „Unser 2026“ – ohne Zahlen | `grafiken/beitraege/03-jahresrueckblick-2026/folie-01…07.png` |
-| Do 24.12. | 12:00 | Text-Reel (5 Folien, 17,5 s) | Frohe Weihnachten, Gütersloh + Nachricht per WhatsApp hinterlassen | `grafiken/beitraege/04-frohe-weihnachten-reel/reel.mp4` |
+| Do 24.12. | 12:00 | Text-Reel (5 Folien, 17,5 s) | Frohe Weihnachten, Gütersloh + wie gewohnt Mo–Sa 7–20 Uhr erreichbar | `grafiken/beitraege/04-frohe-weihnachten-reel/reel.mp4` |
 | Fr 25.12. | 12:00 | Text-Reel (5 Folien, 17,5 s) | Jobs: Neues Jahr, neuer Minijob? (Aushilfe Treppenhausreinigung) | `grafiken/beitraege/05-minijob-treppenhaus-reel/reel.mp4` |
 | Sa 26.12. | 12:00 | Karussell (8) | Wohin mit dem Weihnachtsbaum? 4 Wege in Gütersloh (Quelle Stadt) | `grafiken/beitraege/06-weihnachtsbaum-guetersloh/folie-01…08.png` |
 | So 27.12. | 12:00 | Karussell (7) | Treppenhaus nach den Feiertagen wieder fit | `grafiken/beitraege/07-treppenhaus-nach-feiertagen/folie-01…07.png` |
@@ -44,10 +45,10 @@ Instagram bietet bei Storys kein Alt-Text-Feld. Der Text steht vollständig auf 
 | Di 22.12. | 08:15 | `22-1-quiz-heisses-wasser` | Quiz per DM: Heißes Wasser auf die vereiste Treppe? A/B |
 | Di 22.12. | 12:15 | `22-2-reel-hinweis` | Neu im Feed: 3 Frost-Mythen |
 | Di 22.12. | 19:15 | `22-3-aufloesung-bloss-nicht` | Auflösung: B – bloß nicht, räumen und abstumpfend streuen |
-| Mi 23.12. | 08:15 | `23-1-whatsapp-feiertage` | Über die Feiertage: Nachricht per WhatsApp hinterlassen (Link-Sticker wa.me/4952413389748) |
+| Mi 23.12. | 08:15 | `23-1-whatsapp-feiertage` | Über die Feiertage wie gewohnt für dich da: Mo–Sa 7–20 Uhr, Tel./WhatsApp 05241 3389748 (Link-Sticker wa.me/4952413389748) |
 | Mi 23.12. | 12:15 | `23-2-feed-hinweis` | Neu im Feed: Unser 2026 |
 | Mi 23.12. | 19:15 | `23-3-dm-2027` | Antworte per DM: Was soll 2027 besser laufen? A–D |
-| Do 24.12. | 08:15 | `24-1-notruf-112` | Bei Gefahr: 112 – für alles andere Nachricht per WhatsApp hinterlassen |
+| Do 24.12. | 08:15 | `24-1-notruf-112` | Bei Gefahr: 112 – für alles andere Mo–Sa 7–20 Uhr, Tel./WhatsApp 05241 3389748 |
 | Do 24.12. | 12:15 | `24-2-reel-hinweis` | Neu im Feed: Frohe Weihnachten |
 | Do 24.12. | 19:15 | `24-3-schoene-feiertage` | Schöne Feiertage aus Gütersloh an die Nachbarorte |
 | Fr 25.12. | 08:15 | `25-1-umfrage-baum` | Umfrage per DM: Dein Baum – echt oder künstlich? |
@@ -119,26 +120,26 @@ Unser 2026 – ohne Zahlenspiele. 5 Dinge, die wir dieses Jahr angepackt haben �
 5️⃣ Verstärkung gesucht: Wir suchen Leute für Treppenhaus, Winterdienst und Vertrieb.
 
 Danke fürs Folgen, Kommentieren und Teilen hier in Gütersloh & Umgebung. 2027 geht's weiter.
-Fragen über die Feiertage? Hinterlass uns eine Nachricht per WhatsApp: 05241 3389748
+Auch über die Feiertage wie gewohnt für dich da: Mo–Sa 7–20 Uhr, Tel./WhatsApp 05241 3389748
 ```
 **Hashtags:** `#gütersloh #kreisgütersloh #jahresrückblick #2026 #hausmeisterservice #hausmeistergütersloh #hausverwaltung #vermieter #lokal`
-**Alt-Text:** Karussell „Jahresrückblick – Unser 2026. Ohne Zahlenspiele: 5 Dinge, die wir dieses Jahr angepackt haben.“ 1 Preise offen, Webseite mit Preisrechner, netto und mit MwSt. 2 Fotoprotokoll bei jedem Auftrag inklusive. 3 Winterdienst werktags bis 7 Uhr mit Einsatzprotokoll. 4 Kostenlose Probereinigung. 5 Verstärkung gesucht für Treppenhaus, Winterdienst und Vertrieb. Schluss: „Danke fürs Folgen“, Nachricht per WhatsApp hinterlassen, 05241 3389748.
+**Alt-Text:** Karussell „Jahresrückblick – Unser 2026. Ohne Zahlenspiele: 5 Dinge, die wir dieses Jahr angepackt haben.“ 1 Preise offen, Webseite mit Preisrechner, netto und mit MwSt. 2 Fotoprotokoll bei jedem Auftrag inklusive. 3 Winterdienst werktags bis 7 Uhr mit Einsatzprotokoll. 4 Kostenlose Probereinigung. 5 Verstärkung gesucht für Treppenhaus, Winterdienst und Vertrieb. Schluss: „Danke fürs Folgen“, auch über die Feiertage wie gewohnt Mo–Sa 7–20 Uhr erreichbar, WhatsApp 05241 3389748.
 
 ### 4 · Do 24.12., 12:00 · Text-Reel „Frohe Weihnachten, Gütersloh“
-**Ziel:** Weihnachtsgruß ohne Kitsch, mit regionalem Bezug und Dank an die Menschen, die an Heiligabend arbeiten. Dazu ein allgemeiner Hinweis zur Erreichbarkeit, ohne Antwortzeit-Zusage.
+**Ziel:** Weihnachtsgruß ohne Kitsch, mit regionalem Bezug und Dank an die Menschen, die an Heiligabend arbeiten. Dazu der Hinweis, dass wir auch über die Feiertage wie gewohnt Mo–Sa 7–20 Uhr erreichbar sind (keine Betriebsferien, kein Notdienst, keine Antwortzeit-Zusage).
 ```
 Frohe Weihnachten, Gütersloh – und an Verl, Rheda-Wiedenbrück, Harsewinkel, Steinhagen und alle Nachbarn 🎄
 
 Danke an alle, die heute arbeiten: in der Pflege, im Rettungsdienst, bei Feuerwehr, Polizei und Stadtwerken.
 
-Und wenn rund ums Haus etwas ist? Hinterlass uns eine Nachricht per WhatsApp an 05241 3389748: Ort, Anliegen, gern ein Foto. Wir melden uns zurück.
+Und wenn rund ums Haus etwas ist? Auch über die Feiertage sind wir wie gewohnt für dich da: Mo–Sa 7–20 Uhr, Tel./WhatsApp 05241 3389748.
 Bei akuter Gefahr – Wasser, Feuer, Gas – immer zuerst den Notruf 112 wählen.
 
 Schöne Feiertage!
 Dein Team von Hausmeister Helden
 ```
 **Hashtags:** `#gütersloh #kreisgütersloh #froheweihnachten #weihnachten #heiligabend #verl #rhedawiedenbrück #harsewinkel #steinhagen #hausmeistergütersloh`
-**Alt-Text:** Text-Reel mit fünf Tafeln: „24. Dezember – Frohe Weihnachten, Gütersloh. Und an Verl, Rheda-Wiedenbrück, Harsewinkel, Steinhagen und alle Nachbarn.“ „Danke an alle, die heute arbeiten: Pflege, Rettungsdienst, Feuerwehr, Stadtwerke, Polizei.“ „Und wenn was ist? Nachricht per WhatsApp hinterlassen: Ort, Anliegen, gern ein Foto.“ „Bei Gefahr: 112.“ Schluss: „Schöne Feiertage!“, WhatsApp 05241 3389748.
+**Alt-Text:** Text-Reel mit fünf Tafeln: „24. Dezember – Frohe Weihnachten, Gütersloh. Und an Verl, Rheda-Wiedenbrück, Harsewinkel, Steinhagen und alle Nachbarn.“ „Danke an alle, die heute arbeiten: Pflege, Rettungsdienst, Feuerwehr, Stadtwerke, Polizei.“ „Und wenn was ist? Auch über die Feiertage wie gewohnt für dich da: Mo–Sa 7–20 Uhr, Tel./WhatsApp 05241 3389748.“ „Bei Gefahr: 112.“ Schluss: „Schöne Feiertage! Ruf an oder schreib uns – wie gewohnt Mo–Sa 7–20 Uhr“, WhatsApp 05241 3389748.
 
 ### 5 · Fr 25.12., 12:00 · Text-Reel „Neues Jahr, neuer Minijob?“
 **Ziel:** Bewerbungen für die freigegebene Stelle „Aushilfe Treppenhausreinigung (m/w/d) – Minijob“ (`personal/stellen/aushilfe-minijob.md`). Zwischen den Jahren denken viele über Veränderungen nach. Anders als die Reels vom 12.12. (Allrounder) und 19.12. (Allrounder + Vertrieb) geht es hier nur um die Stelle ohne Winterdienst.
@@ -200,7 +201,7 @@ Lieber abgeben? Wir reinigen Treppenhäuser in Gütersloh & Umgebung regelmäßi
 ## Hinweise für den Mac / Inhaber
 - **Abstimmung mit dem Mac-Plan:** Die Mac-Stichworte bleiben frei. „Silvester-Reste“ ab 01.01., „Jahreswechsel-Check“ als Gebäude-Rundgang (Dach, Keller, Heizung), „Januar-Frost“ im Januar und „Vermieter-Pflichten“ – keines davon kommt in KW52 vor. Der Frost-Beitrag (22.12.) arbeitet nur mit Mythen und nennt keine Januar-Tipps.
 - **Weihnachtsbaum:** Im Mac-Plan 10.–16.12. stand „Entsorgung nach Weihnachten“. Falls der Mac dort schon Weihnachtsbäume für Gütersloh behandelt hat, den Beitrag vom 26.12. bitte gegen einen anderen Tag tauschen oder weglassen. Sobald die Stadt die Januar-Termine 2027 veröffentlicht, können sie als Story ergänzt werden (nur mit Quelle guetersloh.de).
-- **Erreichbarkeit:** Bitte in keiner Antwort und keiner Story über die Feiertage „Antwort innerhalb von 24 Stunden“ versprechen. Der Standard lautet: „Nachricht per WhatsApp hinterlassen – wir melden uns zurück.“ Falls der Inhaber feste Feiertagszeiten oder einen Notdienst festlegt, kann eine Story ergänzt werden.
+- **Erreichbarkeit:** Laut Inhaber (07.12.2026) keine Betriebsferien – auch über Weihnachten/Silvester wie gewohnt Mo–Sa 7–20 Uhr per Telefon/WhatsApp 05241 3389748. Der Standard lautet: „Auch über die Feiertage wie gewohnt für dich da: Mo–Sa 7–20 Uhr, Tel./WhatsApp 05241 3389748.“ Keine Reaktionszeit-Zusage über die normalen Zeiten hinaus und keinen Notdienst versprechen (Notdienst ist im Profil noch `[OFFEN]`).
 - **Kein Preis-Beitrag** in dieser Woche. Nur der Stundenlohn der freigegebenen Stellenanzeige (15–20 €/h) steht im Jobs-Reel und in der Story 25-3.
 - Die Probereinigung gilt laut Inhaber nur für Anfragen bis 31.01.2027.
 - Bei Glatteis oder Schnee: Den Jahresrückblick (23.12.) mit einem anderen Tag tauschen. Winterdienst-Inhalte kommen dann vom Mac.
