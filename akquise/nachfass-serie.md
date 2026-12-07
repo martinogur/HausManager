@@ -36,6 +36,54 @@ Leitfaden: `akquise/telefonleitfaden.md`. Aufhänger pro Lead: `akquise/anruflis
 > wenn bei einer Ihrer Gemeinschaften der Hausmeisterdienst auf der Tagesordnung steht: Ich sehe mir die Anlage kostenlos an und schicke Ihnen ein unverbindliches Angebot, das Sie direkt vorlegen können.
 > Hausmeister Helden, Inhaber Martin Ogur · Auf der Benkert 68, 33330 Gütersloh · Telefon und WhatsApp 05241 3389748 · www.haus-meister-helden.de
 
+## Tag 14 zur Briefaktion vom 25.11.2026 (Entwurf 07.12.2026, Versand frühestens Mi 09.12.)
+
+> **status: entwurf** – Versand nur nach Freigabe durch Martin Ogur. Nur per Post (Postkarte oder kurzer Brief), **keine E-Mail** ohne dokumentierte Einwilligung (§ 7 UWG).
+> **Empfänger:** Firmen aus `akquise/briefaktion-2511.csv`, bei denen bis zum Versandtag in `akquise/nachfass-briefaktion-2511.md` kein Gespräch eingetragen ist (nicht erreicht oder keine Nummer, also auch Block 4).
+> **Nicht verschicken an:** Firmen mit „kein Interesse“, mit vereinbartem Termin oder Rückruf. Außerdem S2 Immobilien (Verl), T. Knoop (L019) und Dari (L010), solange der Inhaber nicht anders entscheidet. LEG (Zeile 37) nur, wenn der Inhaber den LEG-Kontakt freigibt. Bei Randorten (Versmold, Bad Rothenfelde, Werther) entscheidet der Inhaber.
+> Bei immoTEC CASA und GENO (L003) nur eine Karte an die Gruppe. Bei L005 und L009 keine Bewertungen oder früheren Dienstleister erwähnen (der Text tut das nicht).
+> Keine Preise auf der Karte. So bleibt sie unabhängig von Preisänderungen, und das Angebot steht im Vordergrund.
+
+### Variante A: Postkarte „nicht erreicht“
+**Vorderseite:** Ihr Haus. Unsere Pflicht. 1 Treppenhaus kostenlos zur Probe.
+
+**Rückseite:**
+> Sehr geehrte Damen und Herren, *(oder: Sehr geehrte/r [Anrede Name], wenn der Ansprechpartner aus der Leadliste bekannt ist)*
+>
+> Ende November habe ich Ihnen Hausmeister Helden aus Gütersloh vorgestellt. Telefonisch habe ich Sie leider nicht erreicht, deshalb diese kurze Karte.
+>
+> Mein Angebot gilt weiter: Wir reinigen ein Treppenhaus in einem Ihrer Objekte **kostenlos zur Probe**, einmal je Auftraggeber, bei Anfrage bis 31.01.2027. Danach entscheiden Sie in Ruhe. Bei jedem Auftrag ist eine Gebäudekontrolle mit Fotoprotokoll inklusive, und im Winterdienst räumen und streuen wir werktags bis 7 Uhr.
+>
+> Rufen Sie mich an oder schreiben Sie per WhatsApp an 05241 3389748. Nennen Sie mir einfach das Objekt, ich melde mich innerhalb von 24 Stunden mit einem Termin.
+>
+> Martin Ogur, Inhaber
+> Hausmeister Helden, Inhaber Martin Ogur · Auf der Benkert 68, 33330 Gütersloh · Telefon und WhatsApp 05241 3389748 · www.haus-meister-helden.de
+
+### Variante B: kurzer zweiter Brief „erreicht, aber noch keine Entscheidung“
+Nur für Firmen, bei denen im Gespräch „Schicken Sie mir etwas“ oder „Melden Sie sich später“ eingetragen ist. Per Post, oder per E-Mail nur mit dokumentierter Einwilligung (dann die Vorlage aus `akquise/emails/` nehmen).
+
+**Betreff:** Unser Telefonat vom [Datum]: kostenlose Probereinigung bis 31.01.2027
+
+> Sehr geehrte/r [Anrede Name],
+>
+> vielen Dank für das Gespräch am [Datum]. Wie besprochen hier noch einmal kurz das Wichtigste:
+>
+> - Kostenlose Probereinigung eines Treppenhauses in einem Ihrer Objekte, einmal je Auftraggeber, Anfrage bis 31.01.2027
+> - Ein fester Ansprechpartner: ich, Martin Ogur, per Telefon und WhatsApp
+> - Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive
+> - Winterdienst mit Einsatzprotokoll, geräumt und gestreut werktags bis 7 Uhr
+>
+> Nennen Sie mir ein Objekt, dann schlage ich Ihnen zwei Termine für die Probereinigung oder eine kostenlose Besichtigung vor.
+>
+> Mit freundlichen Grüßen
+> Martin Ogur, Inhaber
+> Hausmeister Helden, Inhaber Martin Ogur · Auf der Benkert 68, 33330 Gütersloh · Telefon und WhatsApp 05241 3389748 · www.haus-meister-helden.de
+>
+> P.S. Am schnellsten geht es per WhatsApp an 05241 3389748.
+
+### Danach (Tag 30, ca. 28.12.)
+Wer auch auf die Karte nicht reagiert: Tag-30-Brief unten in der Winter-Variante, frühestens nach den Feiertagen (Vorschlag: Versand ab 04.01.2027, Hinweis „Probereinigung noch bis 31.01.2027“). Entscheidung Inhaber.
+
 ## Tag 30: Saisonangebot (zweiter Brief, kurz)
 
 **Betreff:** Für Ihre Objekte: [Winterdienst für den Rest der Saison / Gartensaison 2027], kostenlose Besichtigung

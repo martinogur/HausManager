@@ -1,6 +1,7 @@
-# Nachfass zur Briefaktion vom 25.11.2026 – Anrufliste (Stand 04.12.2026)
+# Nachfass zur Briefaktion vom 25.11.2026 – Anrufliste (Stand 07.12.2026)
 
 > Briefe am 25.11.2026 über den Druckdienst beauftragt, also **Tag 7 ab ca. 02.12.2026**. Alle Zeilen sind jetzt fällig.
+> **Stand 07.12.2026 (Mo), morgens:** Auch nach dem Freitag ist noch **kein** Ergebnis eingetragen, weder hier noch in der Nachhalte-Liste. `leads/leads.csv` bleibt deshalb unverändert. **Tag 14 ist ca. Mi 09.12.:** Wer bis dahin nicht erreicht wurde, bekommt nach Freigabe die Postkarte „Tag 14 zur Briefaktion 25.11.“ aus `akquise/nachfass-serie.md` (Post, keine E-Mail).
 > **Stand 04.12.2026 (Fr), morgens:** Noch keine Ergebnisse eingetragen. Bitte nach jedem Anruf die Spalte „Ergebnis“ füllen, sonst kann der Status in `leads/leads.csv` nicht gepflegt werden. Freitags sind viele Verwaltungen nur bis ca. 12:00/12:30 Uhr telefonisch erreichbar (z. B. Euskirchen laut Webseite Fr 9:00–12:30 Uhr), also vormittags anrufen.
 > **Aufhänger für alle Anrufe:** das Kennenlern-Angebot aus dem Brief, also **1 kostenlose Probereinigung (1 Treppenhaus) je Auftraggeber, Anfrage bis 31.01.2027**, im Umkreis von ca. 25 km.
 > Leitfaden: `akquise/telefonleitfaden.md`, Abschnitt „Nachfass zur Briefaktion“. Ziel jedes Gesprächs: **Termin für die Probereinigung oder eine kostenlose Besichtigung.**
@@ -71,6 +72,15 @@ Reihenfolge: zuerst Kreis Gütersloh (Zeilen 33, 34, 36, 38), dann Bielefeld. Qu
 | 63 | – | Schröder Immobilien GmbH | Bielefeld (Stieghorst) | 0521 92471-0 | Haben Sie verwaltete Häuser im Bielefelder Süden oder im Kreis Gütersloh? Dort reinigen wir ein Treppenhaus kostenlos zur Probe. | |
 | 66 | – | Anja Euskirchen Hausverwaltungen GmbH | Bielefeld (Westerfeldstraße) | 0521 30520400 | Telefonzeiten laut Webseite Mo–Fr 9:00–12:30 Uhr. Haben Sie Objekte im Bielefelder Süden oder im Kreis Gütersloh? Dort reinigen wir ein Treppenhaus kostenlos zur Probe. | |
 
+## Block 3c – Telefonnummer am 07.12. aus dem Impressum ergänzt
+
+Quelle jeder Nummer: Spalte `quelle_telefon` in `akquise/briefaktion-2511.csv`.
+
+| # | ID | Firma | Ort | Telefon | Aufhänger | Ergebnis |
+|---|---|---|---|---|---|---|
+| 57 | – | M & N Hausverwaltung (M&N Hausverwaltung e. K.) | Bielefeld (Feilenstraße, Innenstadt) | 0521 78715350 | Bürozeiten laut Webseite Mo–Do 8–16 Uhr, Fr 8–13 Uhr. Sie haben einen kleinen Pool eigener Handwerker für Reparaturen. Für Treppenhausreinigung, Winterdienst und Tonnen im Bielefelder Süden oder im Kreis Gütersloh springen wir ein, zum Kennenlernen mit einer kostenlosen Probereinigung. | |
+| 68 | – | 2H Immobilien GmbH | Bielefeld (Wertherstraße 20) | 0521 98832880 | WEG- und Mietverwaltung in Bielefeld. Haben Sie Häuser im Bielefelder Süden oder im Kreis Gütersloh? Dort reinigen wir ein Treppenhaus kostenlos zur Probe. | |
+
 ## Block 4 – neue Empfänger ohne Telefonnummer (vor dem Anruf im Impressum nachschlagen)
 
 Aufhänger für alle Zeilen: *„Sie haben Ende November unseren Brief bekommen. Zum Kennenlernen reinigen wir ein Treppenhaus kostenlos zur Probe, Anfrage bis 31.01.2027. Haben Sie Objekte im Kreis Gütersloh oder im Bielefelder Süden?“*
@@ -79,7 +89,7 @@ Reihenfolge: zuerst Kreis Gütersloh, dann größere Bielefelder Verwalter, dann
 | # | Firma | Ort | Telefon | Hinweis | Ergebnis |
 |---|---|---|---|---|---|
 | 35 | Hausverwaltung Dieter Muschalla | Gütersloh | [OFFEN] | keine Webseite gefunden | |
-| 37 | LEG Management GmbH, Kundencenter Gütersloh | Gütersloh | [OFFEN] | Prüfen, ob es dieselbe Firma ist wie E005 (LEG, Dienstleister nur über Youtilly). Falls ja, nicht anrufen. | |
+| 37 | LEG Management GmbH, Kundencenter Gütersloh | Gütersloh | [OFFEN] | **Nicht anrufen** (Vorschlag 07.12.): gehört wie E005 (LEG Wohnen NRW) zur LEG-Gruppe, Herausgeber von leg-wohnen.de ist die LEG Immobilien SE. Dienstleister laut E005 nur über Youtilly. Inhaber bitte bestätigen. | |
 | 39 | Manfred Oekenpöhler Immobilien e.K. | Schloß Holte-Stukenbrock | [OFFEN] | Webseite derzeit ohne Impressum | |
 | 40 | KESPA Immobilien GmbH | Schloß Holte-Stukenbrock | [OFFEN] | Webseite blockt automatischen Abruf, bitte im Browser öffnen | |
 | 41 | Berens & Knoche Hausverwaltung | Schloß Holte-Stukenbrock | [OFFEN] | | |
@@ -96,7 +106,6 @@ Reihenfolge: zuerst Kreis Gütersloh, dann größere Bielefelder Verwalter, dann
 | 52 | Hausverwaltung Sielmann GmbH | Bielefeld | [OFFEN] | | |
 | 54 | Waldstadt Hausverwaltung e.K. | Bielefeld | [OFFEN] | | |
 | 56 | Krebs Immobilien | Bielefeld | [OFFEN] | | |
-| 57 | M & N Hausverwaltung | Bielefeld | [OFFEN] | | |
 | 58 | Sabine Mitri Hausverwaltungen | Bielefeld | [OFFEN] | | |
 | 59 | Immobilien Tewes GmbH | Bielefeld | [OFFEN] | | |
 | 60 | Telememo Immobilien Verwaltung GmbH | Bielefeld | [OFFEN] | | |
@@ -105,7 +114,6 @@ Reihenfolge: zuerst Kreis Gütersloh, dann größere Bielefelder Verwalter, dann
 | 64 | HVW Winkler | Bielefeld | [OFFEN] | | |
 | 65 | Hausverwaltung Gilbert Linn | Bielefeld | [OFFEN] | | |
 | 67 | Hausverwaltung Sabine Fenger | Bielefeld | [OFFEN] | | |
-| 68 | 2H Immobilien GmbH | Bielefeld | [OFFEN] | | |
 | 69 | Bein Immobilien IVD | Bielefeld | [OFFEN] | | |
 | 70 | Hausverwaltung D. & M. Wesemann | Bielefeld | [OFFEN] | | |
 | 71 | Wend Immobilienverwaltung | Bielefeld | [OFFEN] | | |
@@ -118,20 +126,24 @@ Reihenfolge: zuerst Kreis Gütersloh, dann größere Bielefelder Verwalter, dann
 | 78 | Winter Haus & Verwaltung | Bad Rothenfelde | [OFFEN] | Randort | |
 | 79 | Hausverwaltung Hollenberg | Bad Rothenfelde | [OFFEN] | Randort | |
 
-Kontrolle: Die Blöcke 1–3 enthalten 32 Zeilen, Block 3b 8 Zeilen (am 04.12. aus Block 4 verschoben), Block 4 noch 39 Zeilen: 32 + 8 + 39 = 79, das entspricht allen Empfängern aus `briefaktion-2511.csv`.
+Kontrolle: Die Blöcke 1–3 enthalten 32 Zeilen, Block 3b 8 Zeilen (am 04.12. aus Block 4 verschoben), Block 3c 2 Zeilen (am 07.12. verschoben), Block 4 noch 37 Zeilen: 32 + 8 + 2 + 37 = 79, das entspricht allen Empfängern aus `briefaktion-2511.csv`.
+
+Am 07.12. erneut gesucht (Webseite über den Gelbe-Seiten-Eintrag, Nummer nur aus dem Impressum): Gefunden nur M & N und 2H (Block 3c). Ohne verwertbares Impressum: HVW Winkler, Wend (wend-immo.de), Waldstadt und Sielmann (hv-sielemann.de): eingetragene Domains nicht erreichbar. Bein (hv24.de) ist nur eine leere STRATO-Domain, DIM (gestrim.de) eine geparkte Domain, Eckmann (ec-grundbesitz.de) „Web space not ready“, Linnert (linnert-immobilien.com) im Wartungsmodus, Petra Müller nur eine leere WordPress-Seite, Oekenpöhler (immobilien-oekenpoehler.de) geparkt, Dr. Didier (rainerdidier.de) leitet auf ein fremdes Institut weiter, Bau + Grund Nagel weiterhin nur Platzhaltertext. Koring (koring-hausverwaltungen.de) leitet auf die Disse Immobilienhandlung GmbH weiter. Eine Übernahme ist nicht belegt, Nummer daher nicht übernommen. KESPA und GOLDBECK blocken den automatischen Abruf weiter (bitte im Browser öffnen). Im Gelbe-Seiten-Eintrag keine Webseite angegeben, auch sonst keine eigene Seite gefunden: Telememo, Fenger, DBG, Domgasse, Strauch, Mitri, Menke, Linn, Loose, Michael Kuhlmann, ELLBA, Krebs, Der Haus Profi, Muschalla, Renate Krause, Winter, Hollenberg. Berens & Knoche: kein Eintrag, keine Seite gefunden. Tewes: immobilien-tewes.de gehört weiterhin zu Jürgen Tewes in Hardegsen. Bei diesen Firmen geht nur der Anruf über die Verzeichnisnummer (Entscheidung Inhaber) oder die Postkarte an Tag 14.
 
 Am 04.12. ohne Impressums-Nummer geblieben (nur Verzeichniseinträge, nicht übernommen): Muschalla, Renate Krause, Berens & Knoche, Dr. Didier, DIM, Eckmann, DBG, Domgasse, Strauch, Mitri, Menke, Linn, Petra Müller, Waltraud Loose, Winter, Hollenberg. Webseite ohne verwertbares Impressum: Kaldek (nur Baukasten-Musterseite), M & N (Seite nicht erreichbar), Koring (leere Seite). Immobilien Tewes: gefundene Webseite gehört zu Jürgen Tewes in Hardegsen, also andere Firma. GOLDBECK: Impressum blockt automatischen Abruf, bitte im Browser öffnen.
 
 ---
 
-## Nachhalte-Liste – offene Vorgänge (aus `berichte/2026-12-02-mac-stand.md`, Stand 04.12.2026)
+## Nachhalte-Liste – offene Vorgänge (aus `berichte/2026-12-02-mac-stand.md`, Stand 07.12.2026)
 
-> **Heute fällig (Fr 04.12.): TMG Immobilien und S. Vermietungen Spenge.** Bis heute früh ist bei beiden kein Ergebnis eingetragen. Wenn heute niemand erreicht wird oder keine Antwort kommt: zweiter Versuch am Mo 07.12. vormittags, dritter und letzter Versuch Mi 09.12. Danach ruhen lassen und im Januar mit dem Saisonhinweis (Probereinigung bis 31.01.2027) noch einmal melden.
+> **Heute fällig (Mo 07.12.):** TMG Immobilien und S. Vermietungen Spenge, jeweils **2. Versuch** vormittags. Außerdem **ab heute** Stadt Bielefeld (Umweltbetrieb). **Bis Di 08.12.:** Fedder und Zünkler sowie Seibel365. Auch am 07.12. morgens ist in dieser Liste kein Ergebnis eingetragen. Ohne Antwort von TMG/Spenge: 3. und letzter Versuch Mi 09.12., danach ruhen lassen bis Januar.
+>
+> Stand 04.12. (zur Nachverfolgung): **Heute fällig (Fr 04.12.): TMG Immobilien und S. Vermietungen Spenge.** Bis heute früh ist bei beiden kein Ergebnis eingetragen. Wenn heute niemand erreicht wird oder keine Antwort kommt: zweiter Versuch am Mo 07.12. vormittags, dritter und letzter Versuch Mi 09.12. Danach ruhen lassen und im Januar mit dem Saisonhinweis (Probereinigung bis 31.01.2027) noch einmal melden.
 
 | Vorgang | Stand | Nächster Schritt | Bis wann | Ergebnis |
 |---|---|---|---|---|
-| **TMG Immobilien** – Angebot | Angebot am 24.11. per E-Mail verschickt (mit Einwilligung), kostenlose Besichtigung angeboten, keine Rückmeldung | Martin Ogur meldet sich auf dem bekannten Kanal (Telefon/WhatsApp) und bietet zwei konkrete Besichtigungstermine an. Die Einwilligung (Datum, Kanal, Zweck, ohne Personendaten) in `leads/email-erlaubt.md` nachtragen, dort steht sie noch nicht (Stand 04.12. weiterhin nicht eingetragen). Wichtig: Eine neue E-Mail an TMG erst schicken, wenn die Einwilligung dort dokumentiert ist. | **Fr 04.12. (heute)**, sonst Mo 07.12. | |
-| **S. Vermietungen, Spenge (E014)** – Angebot | Angebot verschickt, Besichtigung offen | Im bestehenden Kleinanzeigen-Verlauf nachfragen, ob das Angebot passt, und zwei Besichtigungstermine vorschlagen. Spenge ist ein Randort, also den Termin mit anderen Terminen im Bielefelder Raum bündeln. Nur im Kleinanzeigen-Verlauf antworten, keine E-Mail oder Telefonnummer von dort ableiten. | **Fr 04.12. (heute)**, sonst Mo 07.12. | |
-| **Stadt Bielefeld, Umweltbetrieb (E010)** – Anbieterliste Winterdienst | Bitte um Aufnahme am 24.11. per E-Mail, Antwort offen | Ab Mo 07.12. anrufen (Zentrale 0521 51-0, nach Winterdienst/Anbieterliste fragen): Ist die Anfrage angekommen, fehlen Angaben, wann wird die Liste aktualisiert? Danach die Liste auf bielefeld.de prüfen. | Mo 07.12. | |
-| **Fedder und Zünkler (E001)** – Partnernetz | Partneranfrage am 24.11. per E-Mail, Antwort offen | Anruf 02554 91954-11: Eingang bestätigen lassen, nach den nächsten Schritten und den nötigen Unterlagen fragen. Betriebshaftpflicht und Gewerbeanmeldung nur zusagen, wenn sie vorliegen (im Profil noch [OFFEN]). | Di 08.12. | |
-| **Seibel365 (E009)** – Partnernetz | Partneranfrage am 24.11. per E-Mail, Antwort offen | Anruf 0176 16051988 (geschäftliche Nummer laut Partnerseite): Konditionen klären (Provision?) und welche Aufträge im Raum Bielefeld-Süd/Gütersloh anfallen. Nur Kleinreparaturen anbieten, Entrümpelung ist im Profil noch [OFFEN]. | Di 08.12. | |
+| **TMG Immobilien** – Angebot | Angebot am 24.11. per E-Mail verschickt (mit Einwilligung), kostenlose Besichtigung angeboten, keine Rückmeldung | Martin Ogur meldet sich auf dem bekannten Kanal (Telefon/WhatsApp) und bietet zwei konkrete Besichtigungstermine an. Die Einwilligung (Datum, Kanal, Zweck, ohne Personendaten) in `leads/email-erlaubt.md` nachtragen, dort steht sie noch nicht (Stand 04.12. weiterhin nicht eingetragen). Wichtig: Eine neue E-Mail an TMG erst schicken, wenn die Einwilligung dort dokumentiert ist. | **Mo 07.12. (heute), 2. Versuch**, 3. Versuch Mi 09.12. | |
+| **S. Vermietungen, Spenge (E014)** – Angebot | Angebot verschickt, Besichtigung offen | Im bestehenden Kleinanzeigen-Verlauf nachfragen, ob das Angebot passt, und zwei Besichtigungstermine vorschlagen. Spenge ist ein Randort, also den Termin mit anderen Terminen im Bielefelder Raum bündeln. Nur im Kleinanzeigen-Verlauf antworten, keine E-Mail oder Telefonnummer von dort ableiten. | **Mo 07.12. (heute), 2. Versuch**, 3. Versuch Mi 09.12. | |
+| **Stadt Bielefeld, Umweltbetrieb (E010)** – Anbieterliste Winterdienst | Bitte um Aufnahme am 24.11. per E-Mail, Antwort offen | Ab Mo 07.12. anrufen (Zentrale 0521 51-0, nach Winterdienst/Anbieterliste fragen): Ist die Anfrage angekommen, fehlen Angaben, wann wird die Liste aktualisiert? Danach die Liste auf bielefeld.de prüfen. | **ab Mo 07.12. (heute)** | |
+| **Fedder und Zünkler (E001)** – Partnernetz | Partneranfrage am 24.11. per E-Mail, Antwort offen | Anruf 02554 91954-11: Eingang bestätigen lassen, nach den nächsten Schritten und den nötigen Unterlagen fragen. Betriebshaftpflicht und Gewerbeanmeldung nur zusagen, wenn sie vorliegen (im Profil noch [OFFEN]). | bis Di 08.12. | |
+| **Seibel365 (E009)** – Partnernetz | Partneranfrage am 24.11. per E-Mail, Antwort offen | Anruf 0176 16051988 (geschäftliche Nummer laut Partnerseite): Konditionen klären (Provision?) und welche Aufträge im Raum Bielefeld-Süd/Gütersloh anfallen. Nur Kleinreparaturen anbieten, Entrümpelung ist im Profil noch [OFFEN]. | bis Di 08.12. | |
