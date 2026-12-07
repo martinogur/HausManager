@@ -1,0 +1,297 @@
+{
+ "zeitraum": "Zusatz-Storys Mo 21.12. - So 27.12.2026 (KW52), je 3 (zusaetzlich zu den 10 Mac-Storys)",
+ "hinweis": "Entwurf instagram-manager 07.12.2026. 1080x1920 mit Story-Rand; Antworten per DM, Sticker optional (platz_unten). Keine Antwortzeit-Zusage fuer die Feiertage.",
+ "posts": [
+  {
+   "id": "21-1-checkliste-probe",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Probereinigung",
+     "titel": "5 Angaben – *fertig* angefragt",
+     "text": "Ort, Etagen, Aufzug, Zugang, Wunschzeitraum. Per WhatsApp an uns."
+    }
+   ]
+  },
+  {
+   "id": "21-2-feed-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "Probereinigung: *jetzt* anfragen",
+     "text": "Was wir von dir brauchen. Anfrage bis 31.01.2027.",
+     "schrift": 98
+    }
+   ]
+  },
+  {
+   "id": "21-3-dm-etagen",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Antworte per DM",
+     "titel": "Wie viele *Etagen* hat dein Treppenhaus?",
+     "text": "A 1–2 · B 3–4 · C 5 und mehr",
+     "schrift": 112,
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "22-1-quiz-heisses-wasser",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Quiz",
+     "titel": "Heißes Wasser auf die *vereiste* Treppe?",
+     "text": "Antworte per DM: A Gute Idee · B Bloß nicht",
+     "schrift": 112,
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "22-2-reel-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "3 Frost-*Mythen*",
+     "text": "Mythos oder Fakt? Rund um Leitung, Keller und Treppe."
+    }
+   ]
+  },
+  {
+   "id": "22-3-aufloesung-bloss-nicht",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Auflösung",
+     "titel": "B: *Bloß* nicht",
+     "text": "Es friert schnell wieder, dann ist es glatter als vorher. Räumen und abstumpfend streuen."
+    }
+   ]
+  },
+  {
+   "id": "23-1-whatsapp-feiertage",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Über die Feiertage",
+     "titel": "Nachricht per *WhatsApp* hinterlassen",
+     "text": "Mit Ort, Anliegen und gern einem Foto. Wir melden uns zurück."
+    }
+   ]
+  },
+  {
+   "id": "23-2-feed-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "Unser *2026*",
+     "text": "5 Dinge, die wir dieses Jahr angepackt haben."
+    }
+   ]
+  },
+  {
+   "id": "23-3-dm-2027",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Antworte per DM",
+     "titel": "Was soll *2027* besser laufen?",
+     "text": "A Treppenhaus · B Winterdienst · C Garten · D Mülltonnen",
+     "schrift": 120,
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "24-1-notruf-112",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Heute wichtig",
+     "titel": "Bei Gefahr: *112*",
+     "text": "Wasser, Feuer, Gas: erst Notruf. Für alles andere: Nachricht per WhatsApp hinterlassen."
+    }
+   ]
+  },
+  {
+   "id": "24-2-reel-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "Frohe *Weihnachten*",
+     "text": "Ein kurzer Gruß aus Gütersloh.",
+     "schrift": 118
+    }
+   ]
+  },
+  {
+   "id": "24-3-schoene-feiertage",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Aus Gütersloh",
+     "titel": "Schöne *Feiertage*",
+     "text": "An Verl, Rheda-Wiedenbrück, Harsewinkel, Steinhagen und alle Nachbarn."
+    }
+   ]
+  },
+  {
+   "id": "25-1-umfrage-baum",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Umfrage",
+     "titel": "Dein Baum: *echt* oder künstlich?",
+     "text": "Antworte per DM: A Echt · B Künstlich · C Gar keiner",
+     "schrift": 112,
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "25-2-reel-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "Neues Jahr, neuer *Minijob*?",
+     "text": "Aushilfe Treppenhausreinigung, ohne Winterdienst."
+    }
+   ]
+  },
+  {
+   "id": "25-3-teilen-job",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Kennst du jemanden?",
+     "titel": "Minijob *ohne* Winterdienst",
+     "text": "15–20 € pro Stunde je nach Erfahrung, Gleitzeit. Teil die Story mit Leuten aus Gütersloh.",
+     "schrift": 110
+    }
+   ]
+  },
+  {
+   "id": "26-1-quiz-lametta",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Quiz",
+     "titel": "Baum mit *Lametta* in die Komposttonne?",
+     "text": "Antworte per DM: A Geht schon · B Nein, erst alles ab",
+     "schrift": 108,
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "26-2-feed-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "Wohin mit dem *Baum*?",
+     "text": "4 Wege in Gütersloh. Zum Speichern für Januar."
+    }
+   ]
+  },
+  {
+   "id": "26-3-aufloesung-alles-ab",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Auflösung",
+     "titel": "B: *Alles* ab",
+     "text": "Laut Abfallberatung der Stadt Gütersloh muss der Baum komplett frei von Schmuck sein."
+    }
+   ]
+  },
+  {
+   "id": "27-1-umfrage-hausflur",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Umfrage",
+     "titel": "Dein Hausflur nach den *Feiertagen*?",
+     "text": "Antworte per DM: A Alles gut · B Nadeln & Wachs · C Lieber nicht fragen",
+     "schrift": 108,
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "27-2-feed-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "Treppenhaus *wieder* fit",
+     "text": "5 Dinge, die nach Weihnachten auffallen.",
+     "schrift": 118
+    }
+   ]
+  },
+  {
+   "id": "27-3-kontakt-treppenhaus",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Kontakt",
+     "titel": "Treppenhaus *abgeben*?",
+     "text": "Schreib „Treppenhaus“ per WhatsApp an 05241 3389748. Besichtigung kostenlos.",
+     "platz_unten": 380,
+     "schrift": 118
+    }
+   ]
+  }
+ ]
+}

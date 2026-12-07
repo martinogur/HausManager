@@ -1,0 +1,303 @@
+{
+ "zeitraum": "Zweiter Feed-Beitrag pro Tag, Mo 21.12. - So 27.12.2026 (KW52, Weihnachten), Vorschlag 12:00 Uhr (Mac-Beitrag bleibt 18:00 bzw. Sa/So 10:00)",
+ "hinweis": "Entwurf instagram-manager 07.12.2026. Nur Grafiken, keine Fotos, keine Kundenstimmen, keine erfundenen Zahlen. Kein Beitrag mit Leistungspreisen (nur Stundenlohn in der Stellenanzeige). Kein Kontrollpreis, keine Anfahrtskosten, keine Antwortzeit-Zusage für die Feiertage. Weihnachtsbaum-Fakten: Abfallberatung Stadt Gütersloh, guetersloh.de (Meldung Weihnachtsbaumentsorgung, Archiv 2025).",
+ "posts": [
+  {
+   "id": "01-probereinigung-anfragen",
+   "format": "karussell",
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Verwaltungen, WEGs & Vermieter",
+     "titel": "Probereinigung: *jetzt* anfragen",
+     "text": "Kostenlos, 1 Treppenhaus je Auftraggeber. Anfrage bis 31.01.2027."
+    },
+    {
+     "art": "liste",
+     "titel": "Das *brauchen* wir",
+     "punkte": [
+      "Ort und Straße des Objekts",
+      "Anzahl Etagen, Aufzug ja oder nein",
+      "Zugang: Schlüssel, Code oder Termin vor Ort",
+      "Wunschzeitraum für die Probe",
+      "Ansprechpartner für Rückfragen"
+     ]
+    },
+    {
+     "art": "punkt",
+     "nr": "1",
+     "titel": "Zwischen den Jahren *schreiben*",
+     "text": "Gerade etwas Ruhe? Schick die Angaben per WhatsApp. Den Termin stimmen wir danach mit dir ab."
+    },
+    {
+     "art": "punkt",
+     "nr": "2",
+     "titel": "Fotoprotokoll *inklusive*",
+     "text": "Auch bei der Probereinigung gehört die Gebäudekontrolle mit Fotoprotokoll dazu."
+    },
+    {
+     "art": "punkt",
+     "nr": "3",
+     "titel": "Ohne *Verpflichtung*",
+     "text": "Du entscheidest danach. Passt es, bekommst du ein Angebot nach Aufwand."
+    },
+    {
+     "art": "cta",
+     "titel": "Schreib *„Probe“*",
+     "text": "Anfrage bis 31.01.2027 · Gütersloh und ca. 25 km Umkreis."
+    }
+   ]
+  },
+  {
+   "id": "02-frost-mythen-reel",
+   "format": "reel",
+   "story_rand": true,
+   "sekunden_pro_folie": 4,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Frost ums Haus",
+     "titel": "3 *Mythen*, die teuer werden",
+     "text": "Mythos oder Fakt? Wisch nicht weg."
+    },
+    {
+     "art": "mythos",
+     "mythos": "Eingefrorene Leitung? Mit dem Brenner auftauen.",
+     "fakt": "Nie mit offener Flamme: Brandgefahr, und das Rohr kann platzen. Haupthahn zu und Fachbetrieb rufen."
+    },
+    {
+     "art": "mythos",
+     "mythos": "Im Keller friert schon nichts ein.",
+     "fakt": "Gerade ungeheizte Räume sind kritisch: Keller, Garage, Dachboden. Fenster bei Frost zu, Leitungen dämmen."
+    },
+    {
+     "art": "mythos",
+     "mythos": "Heißes Wasser macht die Treppe eisfrei.",
+     "fakt": "Es gefriert schnell wieder, dann ist es glatter als vorher. Besser räumen und abstumpfend streuen."
+    },
+    {
+     "art": "cta",
+     "titel": "Frost im *Blick*",
+     "text": "Bei laufendem Auftrag schauen wir mit hin: Gebäudekontrolle mit Fotoprotokoll inklusive."
+    }
+   ]
+  },
+  {
+   "id": "03-jahresrueckblick-2026",
+   "format": "karussell",
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Jahresrückblick",
+     "titel": "Unser *2026*",
+     "text": "Ohne Zahlenspiele: 5 Dinge, die wir dieses Jahr angepackt haben."
+    },
+    {
+     "art": "punkt",
+     "nr": "1",
+     "titel": "Preise *offen*",
+     "text": "Unsere Preise stehen auf der Webseite, mit Preisrechner. Netto und mit MwSt."
+    },
+    {
+     "art": "punkt",
+     "nr": "2",
+     "titel": "Fotoprotokoll *inklusive*",
+     "text": "Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag, ohne Aufpreis."
+    },
+    {
+     "art": "punkt",
+     "nr": "3",
+     "titel": "Winterdienst bis *7 Uhr*",
+     "text": "Werktags geräumt und gestreut bis 7 Uhr, mit Einsatzprotokoll."
+    },
+    {
+     "art": "punkt",
+     "nr": "4",
+     "titel": "Kennenlernen *ohne Risiko*",
+     "text": "Kostenlose Probereinigung für Verwaltungen, WEGs und private Vermieter."
+    },
+    {
+     "art": "punkt",
+     "nr": "5",
+     "titel": "Verstärkung *gesucht*",
+     "text": "Wir suchen Leute für Treppenhaus, Winterdienst und Vertrieb in Gütersloh."
+    },
+    {
+     "art": "cta",
+     "titel": "Danke fürs *Folgen*",
+     "text": "2027 geht's weiter. Fragen? Nachricht per WhatsApp hinterlassen."
+    }
+   ]
+  },
+  {
+   "id": "04-frohe-weihnachten-reel",
+   "format": "reel",
+   "story_rand": true,
+   "sekunden_pro_folie": 3.5,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "24. Dezember",
+     "titel": "Frohe *Weihnachten*, Gütersloh",
+     "text": "Und an Verl, Rheda-Wiedenbrück, Harsewinkel, Steinhagen und alle Nachbarn."
+    },
+    {
+     "art": "punkt",
+     "titel": "*Danke*",
+     "text": "an alle, die heute arbeiten: Pflege, Rettungsdienst, Feuerwehr, Stadtwerke, Polizei."
+    },
+    {
+     "art": "punkt",
+     "titel": "Und wenn *was* ist?",
+     "text": "Hinterlass uns eine Nachricht per WhatsApp: Ort, Anliegen, gern ein Foto. Wir melden uns zurück."
+    },
+    {
+     "art": "punkt",
+     "titel": "Bei Gefahr: *112*",
+     "text": "Wasser, Feuer, Gas: Erst den Notruf wählen, dann alles andere."
+    },
+    {
+     "art": "cta",
+     "titel": "Schöne *Feiertage*!",
+     "text": "Nachricht per WhatsApp hinterlassen – wir melden uns zurück."
+    }
+   ]
+  },
+  {
+   "id": "05-minijob-treppenhaus-reel",
+   "format": "reel",
+   "story_rand": true,
+   "sekunden_pro_folie": 3.5,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Jobs in Gütersloh",
+     "titel": "Neues Jahr, neuer *Minijob*?",
+     "text": "Aushilfe Treppenhausreinigung (m/w/d)"
+    },
+    {
+     "art": "punkt",
+     "nr": "1",
+     "titel": "Das *machst* du",
+     "text": "Treppenhäuser und Flure reinigen, Mülltonnen raus und rein, bei Bedarf Außenanlagen."
+    },
+    {
+     "art": "punkt",
+     "nr": "2",
+     "titel": "*Kein* Winterdienst",
+     "text": "Bei dieser Stelle räumst du im Winter nicht früh morgens. Gleitzeit nach Absprache."
+    },
+    {
+     "art": "punkt",
+     "nr": "3",
+     "titel": "15–20 € pro *Stunde*",
+     "text": "Je nach Erfahrung. Einarbeitung direkt durch den Inhaber."
+    },
+    {
+     "art": "cta",
+     "titel": "Kein Anschreiben *nötig*",
+     "text": "Schreib „Job“ per WhatsApp oder per DM."
+    }
+   ]
+  },
+  {
+   "id": "06-weihnachtsbaum-guetersloh",
+   "format": "karussell",
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Gütersloh · Zum Merken",
+     "titel": "Wohin mit dem *Baum*?",
+     "text": "Weihnachtsbaum entsorgen: 4 Wege laut Abfallberatung der Stadt Gütersloh."
+    },
+    {
+     "art": "punkt",
+     "nr": "!",
+     "titel": "Erst komplett *abschmücken*",
+     "text": "Das Wichtigste laut Stadt: keine Kugeln, kein Lametta, keine Haken mehr am Baum."
+    },
+    {
+     "art": "punkt",
+     "nr": "1",
+     "titel": "*Komposttonne*",
+     "text": "Wer eine städtische Komposttonne nutzt: Baum klein sägen oder häckseln und hinein."
+    },
+    {
+     "art": "punkt",
+     "nr": "2",
+     "titel": "*Abgabe* gegen Gebühr",
+     "text": "Kompostwerk Am Stellbrink 25 und Entsorgungspunkt Carl-Zeiss-Str. 58 nehmen Bäume an."
+    },
+    {
+     "art": "punkt",
+     "nr": "3",
+     "titel": "Aktions-*Samstag*",
+     "text": "In den Vorjahren gab es im Januar einen Samstag mit kostenloser Annahme für Gütersloher."
+    },
+    {
+     "art": "punkt",
+     "nr": "4",
+     "titel": "Vereine *sammeln*",
+     "text": "In mehreren Ortsteilen holen Vereine Bäume gegen Spende ab, oft mit Anmeldung."
+    },
+    {
+     "art": "punkt",
+     "titel": "Termine *2027* prüfen",
+     "text": "Aktuelle Januar-Termine auf guetersloh.de. Stand dieses Beitrags: Meldung der Stadt vom Januar 2025."
+    },
+    {
+     "art": "cta",
+     "titel": "Rund ums Haus *entlastet*?",
+     "text": "Treppenhaus, Mülltonnen, Winterdienst – wir übernehmen das."
+    }
+   ]
+  },
+  {
+   "id": "07-treppenhaus-nach-feiertagen",
+   "format": "karussell",
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Nach den Feiertagen",
+     "titel": "Treppenhaus *wieder* fit",
+     "text": "5 Dinge, die nach Weihnachten im Hausflur auffallen."
+    },
+    {
+     "art": "punkt",
+     "nr": "1",
+     "titel": "Tannen*nadeln*",
+     "text": "Der Baum kam durchs Treppenhaus. Erst Ecken und Stufen fegen oder saugen, dann wischen."
+    },
+    {
+     "art": "punkt",
+     "nr": "2",
+     "titel": "Kerzen*wachs*",
+     "text": "Wachs erst hart werden lassen und vorsichtig abheben. Keine scharfen Klingen auf Stein oder Fliesen."
+    },
+    {
+     "art": "punkt",
+     "nr": "3",
+     "titel": "Papiertonne *voll*?",
+     "text": "Kartons klein falten statt im Keller oder Flur stapeln. Abfuhrtermin im Abfallkalender prüfen."
+    },
+    {
+     "art": "punkt",
+     "nr": "4",
+     "titel": "*Deko* ab",
+     "text": "Kranz, Lichterkette, Fensterbilder: abnehmen und Klebereste an Türen und Geländer entfernen."
+    },
+    {
+     "art": "punkt",
+     "nr": "5",
+     "titel": "Griffe & *Schalter*",
+     "text": "Viele Hände über die Feiertage: Handlauf, Lichtschalter, Klingel und Türgriffe abwischen."
+    },
+    {
+     "art": "cta",
+     "titel": "Treppenhaus *abgeben*?",
+     "text": "Regelmäßige Reinigung – Gebäudekontrolle mit Fotoprotokoll inklusive."
+    }
+   ]
+  }
+ ]
+}
