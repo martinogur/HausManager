@@ -1,0 +1,21 @@
+{
+  "titel": "Wer hat diese Spuren gemacht? Rate mal mit Bruno Bär 🐻 Ratespiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "WER WAR DAS?",
+  "akzent": "#5d4037",
+  "palette": 0,
+  "tempo": 100,
+  "tonart": "A",
+  "instrument": "floete",
+  "start": "Schau mal, Spuren im Schnee! Wer war das? Rate mal!",
+  "dinge": [
+    {"bild": "figur:hase", "hinweis_bild": "hasenspur", "frage": "Lange Füße, kleine Füße. Wer hüpft hier?", "wort": "HASE", "antwort": "Hopsi Hase! Hopp, hopp!", "farbe": "#8d6e63"},
+    {"bild": "vogel", "hinweis_bild": "vogelspur", "frage": "Ganz dünne Spuren mit drei Zehen. Wer war das?", "geraeusch": "piep", "wort": "VOGEL", "antwort": "Ein Vogel! Piep, piep!", "farbe": "#42a5f5"},
+    {"bild": "katze", "hinweis_bild": "katzenspur", "frage": "Kleine runde Pfoten, schön in einer Reihe. Wer war das?", "wort": "KATZE", "antwort": "Eine Katze! Miau!", "farbe": "#fb8c00"},
+    {"bild": "figur:baer", "hinweis_bild": "tatze", "frage": "Und diese große Tatze? Wer war das?", "wort": "BÄR", "antwort": "Das war ich, Bruno Bär! Brumm!", "farbe": "#6d4c41"}
+  ],
+  "ende": "Hast du schon einmal Spuren im Schnee gesehen?",
+  "beschreibung": "Spuren im Schnee! Wer war hier unterwegs – Hase, Vogel, Katze oder Bär? Rate mit Bruno Bär, wer die Spuren gemacht hat! 3, 2, 1 – und los! Ein Winter-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Spuren im Schnee Kinder", "Tierspuren Kinder", "Ratespiel Kinder", "Rate mal Kinder"],
+  "tags": ["Ratespiel für Kinder", "Tierspuren", "Winter", "Tiere", "Liederwiese"]
+}

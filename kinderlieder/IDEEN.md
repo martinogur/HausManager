@@ -35,7 +35,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Hänschen klein** (Hopsi) – Text Franz Wiedemann (†1882), Melodie volkstümlich
 - [x] **Backe, backe Kuchen** (Hopsi) – volkstümlich
 - [x] **Schlaf, Kindlein, schlaf** (Bruno) – volkstümlich
-- [ ] **Süßer die Glocken nie klingen** (Bella, Advent) – Text Friedrich Wilhelm Kritzinger (†1890), Melodie volkstümlich (Thüringen, gedruckt 1860)
+- [x] **Süßer die Glocken nie klingen** (Bella, Advent) – Text Friedrich Wilhelm Kritzinger (†1890), Melodie volkstümlich (Thüringen, gedruckt 1860)
 - [ ] **Morgen, Kinder, wird's was geben** (Hopsi, vor Weihnachten) – Text nach Karl Friedrich Splittegarb (†1802), Melodie Carl Gottlieb Hering (†1853) – nur Strophen ohne Spielzeugwaffen verwenden, vorher prüfen
 - [ ] **Kommet, ihr Hirten** (Bruno, Weihnachten) – Text Carl Riedel (†1888), Melodie böhmisch (Olmütz 1847)
 - [ ] **O du fröhliche** (Bella, Weihnachten) – Text Johannes Daniel Falk (†1826), Melodie sizilianisches Volkslied
@@ -158,7 +158,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was ist im Garten?** (Blume, Blatt, Frosch, Biene)
 - [x] **Was ist im Meer?** (Fisch, Meer, Muschel, Schiff – fehlende zeichnen)
 
-- [ ] **Wer hat diese Spuren gemacht?** (Hase, Vogel, Katze, Bärentatze; Schattenbild – Spuren zeichnen)
+- [x] **Wer hat diese Spuren gemacht?** (Hase, Vogel, Katze, Bärentatze; Schattenbild – Spuren zeichnen)
 - [ ] **Wie viele Schneemänner?** (Zählen; `anzahl`)
 - [ ] **Was ist weiß?** (Schneeflocke, Schaf, Ei, Schneemann; Farben)
 - [ ] **Was klingelt und klingt da?** (Glocke, Wecker, Feuerwehr, Zug; Geräusch raten)
@@ -176,6 +176,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Was fährt auf Schienen, was fliegt?** (Zug, Flugzeug, Auto, Schiff; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-07: Lied 39 „Süßer die Glocken nie klingen“ (Bella, 6/8, Melodie aus den LilyPond-Noten der Wikipedia, alle 3 Strophen nach Kritzinger; bei „seliger Weihnachtszeit“ (6 Silben) liegt „Weihnachts“ auf zwei Tönen); Short 36 „Wer hat diese Spuren gemacht?“ (Bruno, neues Format mit `hinweis_bild`)
 - 2026-12-06: Lied 38 „Das Wackel-Lied“ (Bruno; Kopf, Schultern, Bauch, Po; Melodie C, Pizzicato); Short 35 „Was ist im Meer?“ (Bella)
 - 2026-12-06: Lied 37 „Bruno hält Winterschlaf“ (gesungen von Bella, damit Bruno nicht zweimal hintereinander singt; Bär, Igel, Frosch; Melodie F, Glockenspiel); Short 34 „Was ist im Garten?“ (Rätsel-Tipps, Bruno)
 - 2026-12-06: Lied 36 „Schlaf, Kindlein, schlaf“ (Bruno, 2/4, Melodie nach Reichardt aus den LilyPond-Noten der Wikipedia; Strophen 1, 2, 4, 6 aus „Des Knaben Wunderhorn“ – Strophen mit Tod und beißendem Hund weggelassen); Short 33 „Musikinstrumente“ (Hopsi)

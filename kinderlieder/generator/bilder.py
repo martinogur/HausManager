@@ -2096,3 +2096,52 @@ def _seestern(z, f, t):
 for _n, _fz in (("muschel", _muschel), ("schiff", _schiff), ("seestern", _seestern)):
     ZEICHNER[_n] = _fz
     ANIMIERT.add(_n)
+
+
+SPUR = (93, 64, 55, 255)
+
+
+def _schnee_grund(z):
+    z.ell(50, 60, 46, 34, (227, 242, 253, 255), outline=None)
+
+
+def _pfote(z, x, y, s=1.0, zehen=4, w=0.0):
+    c, si = math.cos(math.radians(w)), math.sin(math.radians(w))
+
+    def R(dx, dy):
+        return (x + (dx * c - dy * si) * s, y + (dx * si + dy * c) * s)
+    z.ell(*R(0, 2), 4.2 * s, 3.6 * s, SPUR, outline=None, winkel=w)
+    for k in range(zehen):
+        a = math.radians(-150 + k * (120 / max(1, zehen - 1)))
+        z.ell(*R(6 * math.cos(a), 6 * math.sin(a) - 1), 1.7 * s, 2.0 * s, SPUR, outline=None)
+
+
+def _katzenspur(z, f, t):
+    """Kleine Katzenpfoten im Schnee, schnurgerade hintereinander."""
+    _schnee_grund(z)
+    for x, y in ((44, 84), (56, 68), (44, 52), (56, 36)):
+        _pfote(z, x, y, 1.05)
+
+
+def _hasenspur(z, f, t):
+    """Hasenspur im Schnee: zwei lange Hinterpfoten vorn nebeneinander, zwei kleine Vorderpfoten dahinter."""
+    _schnee_grund(z)
+    for ox, oy in ((-12, 26), (12, -8)):
+        for x in (-6, 6):
+            z.ell(50 + ox + x, 40 + oy, 3.2, 7, SPUR, outline=None, winkel=-15)
+        z.ell(50 + ox - 1, 54 + oy, 2.4, 2.8, SPUR, outline=None)
+        z.ell(50 + ox - 3, 61 + oy, 2.4, 2.8, SPUR, outline=None)
+
+
+def _vogelspur(z, f, t):
+    """Vogelspuren im Schnee: kleine Dreizack-Abdrücke paarweise."""
+    _schnee_grund(z)
+    for k, (x, y) in enumerate(((40, 84), (58, 76), (42, 60), (60, 52), (44, 36))):
+        for a in (-25, 0, 25):
+            r = math.radians(a - 90)
+            z.linie([(x, y), (x + 7 * math.cos(r), y + 7 * math.sin(r))], SPUR, 1.3)
+        z.linie([(x, y), (x, y + 3.5)], SPUR, 1.3)
+
+
+for _n, _fz in (("katzenspur", _katzenspur), ("hasenspur", _hasenspur), ("vogelspur", _vogelspur)):
+    ZEICHNER[_n] = _fz

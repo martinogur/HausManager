@@ -229,6 +229,9 @@ class ShortSzene:
                           rng.choice(farben), rng.uniform(0, 6), rng.uniform(12, 24)) for _ in range(60)]
 
     def ding(self, d, t, sil):
+        if sil and d.get("hinweis_bild"):  # z. B. Spuren: während der Frage ein anderes Bild (nicht als Schatten) zeigen
+            d = {"bild": d["hinweis_bild"], "farbe": d.get("hinweis_farbe")}
+            sil = False
         bild = d["bild"]
         key = (bild, sil, d.get("anzahl"), d.get("farbe"))  # gleiches Bild mit anderer Anzahl/Farbe nicht verwechseln
         animiert = (not sil or d.get("anzahl")) and (bild in BI.ANIMIERT or bild == "sonne")
