@@ -42,7 +42,7 @@ def pruefe_lied(cfg):
         if len(teil.get("zeilen", [])) != 4 and not cfg.get("herkunft"):
             warn.append(f"{tname}: {len(teil.get('zeilen', []))} Zeilen (empfohlen: 4)")
         for b in [teil.get("bild")] + [z.get("bild") for z in teil["zeilen"] if isinstance(z, dict)]:
-            if b and b not in BEKANNTE_BILDER:
+            if b and b not in BEKANNTE_BILDER and not (b.startswith("figur:") and b.split(":")[1] in G.FIGUREN):
                 fehler.append(f"{tname}: Bild '{b}' gibt es nicht (erst in bilder.py zeichnen)")
         for z in teil["zeilen"]:
             text = M._zeilentext(z)

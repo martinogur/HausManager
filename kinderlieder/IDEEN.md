@@ -70,7 +70,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Hopsi zieht sich an**: Unterhemd, Hose, Pulli, Socken, Schuhe, Jacke, Mütze, in der richtigen Reihenfolge
 - [x] **Bruno hält Winterschlaf**: warum Bären im Winter schlafen, Höhle, Schnee draußen, im Frühling aufwachen (Januar)
 - [x] **Futter für die Vögel** (Bella, Dezember): Vogelhäuschen, Körner, Meisenknödel, wer kommt zu Besuch (Vogel, Spatz, Amsel)
-- [ ] **Spuren im Schnee** (Hopsi, Dezember): wer war das? Hasenspur, Vogelspur, Katzenspur, Bärentatze – raten und zählen
+- [x] **Spuren im Schnee** (Hopsi, Dezember): wer war das? Hasenspur, Vogelspur, Katzenspur, Bärentatze – raten und zählen
 - [ ] **Wie bleiben Tiere warm?** (Bruno, Dezember): dickes Fell, Federn aufplustern, eng kuscheln, Winterschlaf (kurz)
 - [ ] **Heiligabend auf der Liederwiese** (alle drei, 23./24.12.): Lichter, Tannenbaum, Geschenke teilen, zusammen singen (ohne Weihnachtsmann-Marke)
 - [ ] **Hallo, neues Jahr!** (alle drei, um den 30. Dezember): Uhr, zählen von 5 bis 1, Wünsche fürs neue Jahr (ohne Feuerwerk)
@@ -162,7 +162,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wie viele Schneemänner?** (Zählen; `anzahl`)
 - [x] **Was ist weiß?** (Schneeflocke, Schaf, Ei, Schneemann; Farben)
 - [x] **Was klingelt und klingt da?** (Glocke, Wecker, Feuerwehr, Zug; Geräusch raten)
-- [ ] **Welche Form hat der Baumschmuck?** (Kugel = Kreis, Stern, Herz, Glocke; Formen)
+- [x] **Welche Form hat der Baumschmuck?** (Kugel = Kreis, Stern, Herz, Glocke; Formen)
 - [ ] **Wie viele Geschenke?** (Zählen; `anzahl`)
 - [ ] **Was ist grün?** (Frosch, Tannenbaum, Blatt, Apfel; Farben)
 - [ ] **Wer macht Quak, Summ und Piep?** (Frosch, Biene, Vogel, Ente; Geräusch raten)
@@ -176,6 +176,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Was fährt auf Schienen, was fliegt?** (Zug, Flugzeug, Auto, Schiff; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-08: Lied 43 „Spuren im Schnee“ (gesungen von Bruno statt Hopsi, weil Hopsi das Lied davor sang; Melodie E, Pizzicato); Short 40 „Welche Form hat der Baumschmuck?“ (Hopsi; Kugel als Farbbild statt Schattenbild, weil der Schatten wie eine Bombe aussah)
 - 2026-12-08: Lied 42 „Morgen, Kinder, wird's was geben“ (Hopsi, 2/4, Melodie Hering 1809 aus den LilyPond-Noten der Wikipedia, nach F transponiert; Strophen 1, 2, 3, 7 nach Splittegarb – Strophe 4 („Jagd von Blei“, Spielzeug-Jagd) und die mahnende Strophe 5 weggelassen); Short 39 „Was klingelt und klingt da?“ (Bella, Geräusche; Zug durch Trommel ersetzt, weil es kein Zuggeräusch gibt)
 - 2026-12-07: Lied 41 „Klatsch mit Bella“ (neue Geräusche klatsch/stampf/schnips/patsch; Melodie B, Marimba); Short 38 „Was ist weiß?“ (Bruno, Farben)
 - 2026-12-07: Lied 40 „Futter für die Vögel“ (gesungen von Hopsi statt Bella, weil Bella das Lied davor sang; Melodie A, Flöte, Klavier); Short 37 „Wie viele Schneemänner?“ (Bella, Zählen)

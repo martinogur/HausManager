@@ -874,6 +874,14 @@ def bild_sprite(typ, groesse, farbe=None, t=0.0, silhouette=False):
         if silhouette:
             s = schatten(s)
         z.img.alpha_composite(s, ((z.S - s.width) // 2, (z.S - s.height) // 2))
+    elif typ.startswith("figur:"):  # eine der Liederwiese-Figuren im Kreis (z. B. als Auflösung)
+        import grafik as G
+        fg = int(z.S * 0.74)
+        fs = G.Figur(typ.split(":", 1)[1]).sprite(fg, mund=0.6, arm=0.5 + 0.3 * math.sin(t * 4))
+        fs = fs.resize((fg, fg), Image.LANCZOS)
+        if silhouette:
+            fs = schatten(fs)
+        z.img.alpha_composite(fs, ((z.S - fg) // 2, int(z.S * 0.15)))
     elif typ in ZEICHNER:
         # Inhalt auf eigene Ebene zeichnen und auf den Kreis beschneiden
         inhalt = Zeichner(groesse)
