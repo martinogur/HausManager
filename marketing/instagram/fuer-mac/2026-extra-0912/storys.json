@@ -1,0 +1,345 @@
+{
+ "zeitraum": "Zusatz-Storys Mi 09.12. - So 13.12.2026, je 5 (09:30/11:30/14:30/16:30/20:00), zusaetzlich zu Mac- und KW49-50-Storys",
+ "hinweis": "Entwurf instagram-manager 08.12.2026. 1080x1920 mit Story-Rand; Antworten per DM, Sticker optional (platz_unten). Kein Leistungspreis in Storys (nur Stundenlohn Stelle).",
+ "posts": [
+  {
+   "id": "09-1-quiz-einmal-streuen",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Quiz",
+     "titel": "Einmal morgens *streuen* – reicht das?",
+     "text": "A Ja · B Nein. Antworte per DM.",
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "09-2-aufloesung-nachstreuen",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Auflösung",
+     "titel": "B: *Nein*",
+     "text": "Bleibt es glatt, wird nachgestreut. Ein Durchgang am Morgen reicht dann nicht."
+    }
+   ]
+  },
+  {
+   "id": "09-3-probe-erinnerung",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Noch bis 31.01.2027",
+     "titel": "Probereinigung *kostenlos*",
+     "text": "1 Treppenhaus je Hausverwaltung, WEG oder privatem Vermieter. Schreib „Probe“ per WhatsApp.",
+     "schrift": 100
+    }
+   ]
+  },
+  {
+   "id": "09-4-umfrage-wer-streut",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Antworte per DM",
+     "titel": "Wer *streut* bei euch?",
+     "text": "A Ich selbst · B Mieter/Nachbarn · C Ein Dienstleister",
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "09-5-reel-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "3 Fehler beim *Streuen*",
+     "text": "Kurz-Reel: So machst du es besser."
+    }
+   ]
+  },
+  {
+   "id": "10-1-quiz-nicht-dabei",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Quiz",
+     "titel": "Was macht der *Hausmeister* nicht?",
+     "text": "A Treppenhaus · B Winterdienst · C Heizung reparieren. Antwort per DM.",
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "10-2-aufloesung-fachbetrieb",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Auflösung",
+     "titel": "C: *Fachbetrieb*",
+     "text": "Die Heizung repariert der Fachbetrieb. Wir sehen Mängel bei der Kontrolle und melden sie sofort.",
+     "schrift": 110
+    }
+   ]
+  },
+  {
+   "id": "10-3-persoenlich",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Bei uns",
+     "titel": "Persönlich statt *Callcenter*",
+     "text": "Der Inhaber ist dein fester Ansprechpartner. Telefon und WhatsApp 05241 3389748."
+    }
+   ]
+  },
+  {
+   "id": "10-4-frag-den-hausmeister",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Frag den Hausmeister",
+     "titel": "Was wolltest du schon immer *wissen*?",
+     "text": "Stell deine Frage rund ums Haus. Antwort per DM.",
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "10-5-reel-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "Was macht ein *Hausmeister*?",
+     "text": "Kurz-Reel: Mehr als Fegen.",
+     "schrift": 104
+    }
+   ]
+  },
+  {
+   "id": "11-1-umfrage-nervt",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Antworte per DM",
+     "titel": "Was nervt im Haus am *meisten*?",
+     "text": "A Tür schließt schlecht · B Flurlicht kaputt · C Briefkasten klemmt",
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "11-2-tipp-melden",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Tipp",
+     "titel": "Mängel *früh* melden",
+     "text": "Kleine Defekte werden mit der Zeit oft teurer. Ein Foto per WhatsApp genügt."
+    }
+   ]
+  },
+  {
+   "id": "11-3-jobs",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Wir suchen Verstärkung",
+     "titel": "15–20 € pro *Stunde*",
+     "text": "Hausmeister/Allrounder in Gütersloh, Gleitzeit. Interesse? WhatsApp 05241 3389748."
+    }
+   ]
+  },
+  {
+   "id": "11-4-samstag-erreichbar",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Auch samstags",
+     "titel": "Mo–Sa *7–⁠20 Uhr*",
+     "text": "Per Telefon und WhatsApp erreichbar: 05241 3389748.",
+     "schrift": 120
+    }
+   ]
+  },
+  {
+   "id": "11-5-reel-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "Kleiner Defekt, *großer* Ärger",
+     "text": "Kurz-Reel: 3 Klassiker im Mehrfamilienhaus."
+    }
+   ]
+  },
+  {
+   "id": "12-1-frag-den-hausmeister",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Frag den Hausmeister",
+     "titel": "Deine *Frage* bitte!",
+     "text": "Treppenhaus, Winter, Garten, Tonnen? Schreib sie uns per DM.",
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "12-2-beispielfragen",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Zum Beispiel",
+     "titel": "Fragen *rund ums Haus*",
+     "text": "Wie oft Treppenhaus? Wer räumt vor dem Haus? Was steht im Fotoprotokoll?"
+    }
+   ]
+  },
+  {
+   "id": "12-3-umfrage-selbst",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Antworte per DM",
+     "titel": "Was machst du *lieber selbst*?",
+     "text": "A Garten · B Treppenhaus · C Nichts davon",
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "12-4-antwort-24h",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Versprochen",
+     "titel": "Antwort in *24 Stunden*",
+     "text": "Per Telefon oder WhatsApp: 05241 3389748."
+    }
+   ]
+  },
+  {
+   "id": "12-5-reel-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "Frag den *Hausmeister*",
+     "text": "Kurz-Reel: So stellst du deine Frage."
+    }
+   ]
+  },
+  {
+   "id": "13-1-dritter-advent",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Aus Gütersloh",
+     "titel": "Schönen *3. Advent*",
+     "text": "Genieß den Sonntag. Ums Haus kümmern wir uns gern.",
+     "schrift": 120
+    }
+   ]
+  },
+  {
+   "id": "13-2-umfrage-wohnungen",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Antworte per DM",
+     "titel": "Wie viele *Wohnungen* hat dein Haus?",
+     "text": "A 1–3 · B 4–8 · C Mehr als 8",
+     "platz_unten": 380
+    }
+   ]
+  },
+  {
+   "id": "13-3-probe-schreib",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Probereinigung",
+     "titel": "Schreib *„Probe“*",
+     "text": "1 Treppenhaus kostenlos, Anfrage bis 31.01.2027. WhatsApp 05241 3389748."
+    }
+   ]
+  },
+  {
+   "id": "13-4-besichtigung",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Kennenlernen",
+     "titel": "Besichtigung *kostenlos*",
+     "text": "Wir schauen uns dein Objekt an. Das Angebot ist unverbindlich.",
+     "schrift": 100
+    }
+   ]
+  },
+  {
+   "id": "13-5-reel-hinweis",
+   "format": "reel",
+   "story_rand": true,
+   "folien": [
+    {
+     "art": "titel",
+     "kicker": "Neu im Feed",
+     "titel": "Erstes *Mietshaus*?",
+     "text": "Kurz-Reel: 4 Dinge, die du regeln solltest."
+    }
+   ]
+  }
+ ]
+}

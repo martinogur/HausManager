@@ -1,0 +1,66 @@
+{
+ "zeitraum": "Zusatz-Text-Reels Mi 09.12. - So 13.12.2026, je 1 pro Tag um 17:00 (Mac-Beitrag 18:00 bzw. Sa/So 10:00, KW49-50-Zusatzbeitrag 12:00 bleiben)",
+ "hinweis": "Entwurf instagram-manager 08.12.2026. Nur Grafiken, keine Fotos, keine Kundenstimmen, keine erfundenen Zahlen. Einziger Preis-Inhalt: Reel 03 (Arbeitsstunde Kleinreparaturen laut preisliste.json, netto + brutto). Kein Kontrollpreis, keine Anfahrt.",
+ "posts": [
+  {
+   "id": "01-drei-fehler-streuen-reel",
+   "format": "reel",
+   "sekunden_pro_folie": 2.9,
+   "folien": [
+    {"art": "titel", "kicker": "Winterdienst", "titel": "3 Fehler beim *Streuen*", "text": "Und wie du sie vermeidest."},
+    {"art": "punkt", "nr": "1", "titel": "Einmal und *fertig*", "text": "Bleibt es glatt, reicht ein Durchgang nicht. Nachstreuen, solange es glatt ist."},
+    {"art": "punkt", "nr": "2", "titel": "Nur bis zur *Haustür*", "text": "Gehweg, Zugang, Weg zu den Mülltonnen: Überall dort wird gelaufen."},
+    {"art": "punkt", "nr": "3", "titel": "Nichts *notiert*", "text": "Wann wurde gestreut? Ohne Notiz ist das später schwer zu belegen."},
+    {"art": "cta", "titel": "Wir *streuen* für dich", "text": "Werktags bis 7 Uhr, mit Einsatzprotokoll."}
+   ]
+  },
+  {
+   "id": "02-was-macht-ein-hausmeister-reel",
+   "format": "reel",
+   "sekunden_pro_folie": 2.9,
+   "folien": [
+    {"art": "titel", "kicker": "Hausmeister-Alltag", "titel": "Was macht ein *Hausmeister* eigentlich?", "text": "Mehr als Fegen."},
+    {"art": "liste", "titel": "Rund ums *Haus*", "punkte": ["Treppenhaus und Flure sauber", "Winterdienst werktags bis 7 Uhr", "Rasen, Hecken, Laub", "Mülltonnen raus und rein"]},
+    {"art": "liste", "titel": "Was du *nicht* siehst", "punkte": ["Gebäudekontrolle mit Fotoprotokoll", "Mängel melden, bevor sie teuer werden", "Kleine Defekte an Türen und Licht beheben"]},
+    {"art": "punkt", "titel": "Ein *Ansprechpartner*", "text": "Der Inhaber persönlich. Kein Callcenter."},
+    {"art": "cta", "titel": "Dein Haus *abgeben*?", "text": "Besichtigung kostenlos, Angebot unverbindlich."}
+   ]
+  },
+  {
+   "id": "03-kleine-defekte-reel",
+   "format": "reel",
+   "sekunden_pro_folie": 2.9,
+   "folien": [
+    {"art": "titel", "kicker": "Kleinreparaturen", "titel": "Kleiner Defekt, *großer* Ärger", "text": "3 Klassiker im Mehrfamilienhaus."},
+    {"art": "liste", "titel": "Die *Klassiker*", "punkte": ["Haustür fällt nicht ins Schloss", "Licht im Flur bleibt dunkel", "Briefkastenklappe klemmt"]},
+    {"art": "punkt", "titel": "Warum *schnell*?", "text": "Offene Haustür, dunkle Treppe: Das ist ein Risiko – und wird mit der Zeit oft teurer."},
+    {"art": "punkt", "titel": "Der *Preis*", "text": "53,50 € pro Stunde netto (63,67 € inkl. MwSt.). Abrechnung je angefangene 15 Minuten, mindestens 30 Minuten."},
+    {"art": "cta", "titel": "Defekt *melden*", "text": "Foto per WhatsApp schicken – wir melden uns."}
+   ]
+  },
+  {
+   "id": "04-frag-den-hausmeister-reel",
+   "format": "reel",
+   "sekunden_pro_folie": 2.9,
+   "folien": [
+    {"art": "titel", "kicker": "Frag den Hausmeister", "titel": "Deine Frage, *unsere* Antwort", "text": "Rund ums Haus – kostenlos per DM."},
+    {"art": "liste", "titel": "Zum *Beispiel*", "punkte": ["Wie oft sollte das Treppenhaus gereinigt werden?", "Wer räumt vor meinem Haus?", "Was steht in einem Fotoprotokoll?"]},
+    {"art": "punkt", "titel": "So *geht's*", "text": "Schreib uns per DM oder WhatsApp. Der Inhaber antwortet persönlich."},
+    {"art": "punkt", "titel": "Ohne *Verpflichtung*", "text": "Eine Frage ist kein Auftrag. Versprochen."},
+    {"art": "cta", "titel": "Frag *los*", "text": "Per DM hier auf Instagram oder per WhatsApp."}
+   ]
+  },
+  {
+   "id": "05-erstes-mietshaus-reel",
+   "format": "reel",
+   "sekunden_pro_folie": 2.9,
+   "folien": [
+    {"art": "titel", "kicker": "Neu als Vermieter?", "titel": "Erstes *Mietshaus*?", "text": "4 Dinge, die du rund ums Haus regeln solltest."},
+    {"art": "liste", "titel": "Regeln *1 + 2*", "punkte": ["Treppenhaus: Wer reinigt, wie oft?", "Winterdienst: Wer räumt und streut – und wer prüft das?"]},
+    {"art": "liste", "titel": "Regeln *3 + 4*", "punkte": ["Mülltonnen: Wer stellt raus und rein?", "Kontrolle: Wer schaut regelmäßig nach dem Haus?"]},
+    {"art": "punkt", "titel": "Unser *Tipp*", "text": "Schriftlich festhalten: in Hausordnung, Mietvertrag oder Dienstleistervertrag."},
+    {"art": "cta", "titel": "Wir *übernehmen*", "text": "Treppenhaus, Winterdienst, Mülltonnen, Kontrolle – aus einer Hand."}
+   ]
+  }
+ ]
+}
