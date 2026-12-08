@@ -2235,3 +2235,44 @@ def _klatschen(z, f, t):
 for _n, _fz in (("klatschen", _klatschen),):
     ZEICHNER[_n] = _fz
     ANIMIERT.add(_n)
+
+
+def _schlittschuh(z, f, t):
+    """Weißer Schlittschuh mit Kufe, der übers Eis gleitet."""
+    dx = math.sin(t * 2) * 6
+    z.ell(50, 86, 40, 5, (227, 242, 253, 255), outline=None)
+    z.poly([(30 + dx, 24), (52 + dx, 24), (54 + dx, 52), (78 + dx, 58), (80 + dx, 70), (28 + dx, 70)], WEISS)
+    z.rrect(28 + dx, 66, 80 + dx, 72, 2, (144, 164, 174, 255))
+    for k in range(4):
+        z.linie([(36 + dx, 30 + k * 7), (48 + dx, 30 + k * 7)], (229, 57, 53, 255), 1.0)
+    z.linie([(26 + dx, 78), (84 + dx, 78), (88 + dx, 74)], (120, 144, 156, 255), 2.4)
+    for x in (34, 74):
+        z.linie([(x + dx, 72), (x + dx, 78)], (120, 144, 156, 255), 1.6)
+    for k in range(3):
+        z.linie([(14 + dx - k * 4, 74 + k * 3), (22 + dx - k * 4, 74 + k * 3)], (144, 202, 249, 255), 1.0)
+
+
+def _pinguin(z, f, t):
+    """Kleiner Pinguin, der watschelt (wackelt hin und her)."""
+    w = math.sin(t * 6) * 8
+    c, si = math.cos(math.radians(w)), math.sin(math.radians(w))
+
+    def R(x, y):
+        x, y = x - 50, y - 86
+        return (50 + x * c - y * si, 86 + x * si + y * c)
+    schwarz, orange = (45, 52, 64, 255), (255, 152, 0, 255)
+    for x in (42, 58):
+        z.ell(*R(x, 86), 7, 3, orange)
+    z.ell(*R(50, 58), 22, 28, schwarz)
+    z.ell(*R(50, 64), 15, 21, WEISS, outline=None)
+    for sx in (-1, 1):
+        z.ell(*R(50 + sx * 22, 62), 5, 14, schwarz, winkel=w + sx * 20)
+    for x in (43, 57):
+        z.ell(*R(x, 44), 3.6, 4, WEISS)
+        z.ell(*R(x, 44.5), 1.8, 2.2, LINIE, outline=None)
+    z.poly([R(46, 50), R(54, 50), R(50, 56)], orange)
+
+
+for _n, _fz in (("schlittschuh", _schlittschuh), ("pinguin", _pinguin)):
+    ZEICHNER[_n] = _fz
+    ANIMIERT.add(_n)

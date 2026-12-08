@@ -107,7 +107,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Leise wie die Maus, laut wie der Bär** (Bruno): leise und laut singen, schleichen und stampfen
 - [x] **Morgengymnastik mit Hopsi** (Hopsi): strecken, gähnen, recken, Zehen berühren
 - [x] **Das Wackel-Lied** (Bruno): Kopf, Schultern, Bauch und Po wackeln
-- [ ] **Eislaufen im Wohnzimmer** (Hopsi, Dezember): gleiten auf Socken, Arme ausbreiten, Kreis drehen, vorsichtig bremsen
+- [x] **Eislaufen im Wohnzimmer** (Hopsi, Dezember): gleiten auf Socken, Arme ausbreiten, Kreis drehen, vorsichtig bremsen
 - [ ] **Wir bauen eine Schneeburg** (Bruno, Dezember): Schnee schaufeln, klopfen, Mauer hoch, Tür bauen, reinkrabbeln
 - [ ] **Fünf kleine Finger** (Bella): Fingerspiel, jeder Finger winkt, zählen bis fünf
 - [ ] **Tanzen und Stopp!** (alle drei): tanzen, bei „Stopp“ ganz still stehen wie eine Statue
@@ -163,7 +163,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was ist weiß?** (Schneeflocke, Schaf, Ei, Schneemann; Farben)
 - [x] **Was klingelt und klingt da?** (Glocke, Wecker, Feuerwehr, Zug; Geräusch raten)
 - [x] **Welche Form hat der Baumschmuck?** (Kugel = Kreis, Stern, Herz, Glocke; Formen)
-- [ ] **Wie viele Geschenke?** (Zählen; `anzahl`)
+- [x] **Wie viele Geschenke?** (Zählen; `anzahl`)
 - [ ] **Was ist grün?** (Frosch, Tannenbaum, Blatt, Apfel; Farben)
 - [ ] **Wer macht Quak, Summ und Piep?** (Frosch, Biene, Vogel, Ente; Geräusch raten)
 - [ ] **Was ist eckig?** (Buch, Fenster, Geschenk, Schachtel; Formen)
@@ -176,6 +176,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Was fährt auf Schienen, was fliegt?** (Zug, Flugzeug, Auto, Schiff; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-08: Lied 44 „Eislaufen im Wohnzimmer“ (Hopsi; gleiten, drehen, Pinguin, bremsen; Hinweis „nur mit einem Erwachsenen“; Melodie D, Xylophon); Short 41 „Wie viele Geschenke?“ (Bruno, Zählen)
 - 2026-12-08: Lied 43 „Spuren im Schnee“ (gesungen von Bruno statt Hopsi, weil Hopsi das Lied davor sang; Melodie E, Pizzicato); Short 40 „Welche Form hat der Baumschmuck?“ (Hopsi; Kugel als Farbbild statt Schattenbild, weil der Schatten wie eine Bombe aussah)
 - 2026-12-08: Lied 42 „Morgen, Kinder, wird's was geben“ (Hopsi, 2/4, Melodie Hering 1809 aus den LilyPond-Noten der Wikipedia, nach F transponiert; Strophen 1, 2, 3, 7 nach Splittegarb – Strophe 4 („Jagd von Blei“, Spielzeug-Jagd) und die mahnende Strophe 5 weggelassen); Short 39 „Was klingelt und klingt da?“ (Bella, Geräusche; Zug durch Trommel ersetzt, weil es kein Zuggeräusch gibt)
 - 2026-12-07: Lied 41 „Klatsch mit Bella“ (neue Geräusche klatsch/stampf/schnips/patsch; Melodie B, Marimba); Short 38 „Was ist weiß?“ (Bruno, Farben)
