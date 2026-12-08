@@ -36,7 +36,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Backe, backe Kuchen** (Hopsi) – volkstümlich
 - [x] **Schlaf, Kindlein, schlaf** (Bruno) – volkstümlich
 - [x] **Süßer die Glocken nie klingen** (Bella, Advent) – Text Friedrich Wilhelm Kritzinger (†1890), Melodie volkstümlich (Thüringen, gedruckt 1860)
-- [ ] **Morgen, Kinder, wird's was geben** (Hopsi, vor Weihnachten) – Text nach Karl Friedrich Splittegarb (†1802), Melodie Carl Gottlieb Hering (†1853) – nur Strophen ohne Spielzeugwaffen verwenden, vorher prüfen
+- [x] **Morgen, Kinder, wird's was geben** (Hopsi, vor Weihnachten) – Text nach Karl Friedrich Splittegarb (†1802), Melodie Carl Gottlieb Hering (†1853) – nur Strophen ohne Spielzeugwaffen verwenden, vorher prüfen
 - [ ] **Kommet, ihr Hirten** (Bruno, Weihnachten) – Text Carl Riedel (†1888), Melodie böhmisch (Olmütz 1847)
 - [ ] **O du fröhliche** (Bella, Weihnachten) – Text Johannes Daniel Falk (†1826), Melodie sizilianisches Volkslied
 - [ ] **Stille Nacht, heilige Nacht** (Bruno, ruhig, 24.12.) – Text Joseph Mohr (†1848), Melodie Franz Xaver Gruber (†1863)
@@ -161,7 +161,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wer hat diese Spuren gemacht?** (Hase, Vogel, Katze, Bärentatze; Schattenbild – Spuren zeichnen)
 - [x] **Wie viele Schneemänner?** (Zählen; `anzahl`)
 - [x] **Was ist weiß?** (Schneeflocke, Schaf, Ei, Schneemann; Farben)
-- [ ] **Was klingelt und klingt da?** (Glocke, Wecker, Feuerwehr, Zug; Geräusch raten)
+- [x] **Was klingelt und klingt da?** (Glocke, Wecker, Feuerwehr, Zug; Geräusch raten)
 - [ ] **Welche Form hat der Baumschmuck?** (Kugel = Kreis, Stern, Herz, Glocke; Formen)
 - [ ] **Wie viele Geschenke?** (Zählen; `anzahl`)
 - [ ] **Was ist grün?** (Frosch, Tannenbaum, Blatt, Apfel; Farben)
@@ -176,6 +176,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Was fährt auf Schienen, was fliegt?** (Zug, Flugzeug, Auto, Schiff; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-08: Lied 42 „Morgen, Kinder, wird's was geben“ (Hopsi, 2/4, Melodie Hering 1809 aus den LilyPond-Noten der Wikipedia, nach F transponiert; Strophen 1, 2, 3, 7 nach Splittegarb – Strophe 4 („Jagd von Blei“, Spielzeug-Jagd) und die mahnende Strophe 5 weggelassen); Short 39 „Was klingelt und klingt da?“ (Bella, Geräusche; Zug durch Trommel ersetzt, weil es kein Zuggeräusch gibt)
 - 2026-12-07: Lied 41 „Klatsch mit Bella“ (neue Geräusche klatsch/stampf/schnips/patsch; Melodie B, Marimba); Short 38 „Was ist weiß?“ (Bruno, Farben)
 - 2026-12-07: Lied 40 „Futter für die Vögel“ (gesungen von Hopsi statt Bella, weil Bella das Lied davor sang; Melodie A, Flöte, Klavier); Short 37 „Wie viele Schneemänner?“ (Bella, Zählen)
 - 2026-12-07: Lied 39 „Süßer die Glocken nie klingen“ (Bella, 6/8, Melodie aus den LilyPond-Noten der Wikipedia, alle 3 Strophen nach Kritzinger; bei „seliger Weihnachtszeit“ (6 Silben) liegt „Weihnachts“ auf zwei Tönen); Short 36 „Wer hat diese Spuren gemacht?“ (Bruno, neues Format mit `hinweis_bild`)

@@ -1,0 +1,1213 @@
+{
+  "titel": "Morgen, Kinder, wird's was geben – Weihnachtslied mit Hopsi Hase",
+  "kurztitel": "Morgen, Kinder, wird's was geben",
+  "herkunft": "Text: Karl Friedrich Splittegarb (†1802), 1795 („Die Weihnachtsfreude“), Strophen 1, 2, 3 und 7; Melodie: Carl Gottlieb Hering (†1853), 1809",
+  "figur": {
+    "typ": "hase",
+    "name": "Hopsi"
+  },
+  "takt": 2,
+  "tempo": 100,
+  "tonart": "F",
+  "instrument": "glockenspiel",
+  "begleitung": "klavier",
+  "akzent": "#2e7d32",
+  "winter": true,
+  "zwischenspiele": false,
+  "veroeffentlichen_um": "07:30",
+  "teile": {
+    "morgen": {
+      "art": "strophe",
+      "farbe": "#2e7d32",
+      "wort": "MORGEN",
+      "melodie": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1,
+            0
+          ],
+          [
+            -1,
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1,
+            0
+          ],
+          [
+            -1,
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Morgen, Kinder, wird's was geben,",
+          "bild": "geschenk"
+        },
+        {
+          "text": "morgen werden wir uns freun!",
+          "bild": "geschenk"
+        },
+        {
+          "text": "Welche Wonne, welches Leben",
+          "bild": "kerze"
+        },
+        {
+          "text": "wird in unserm Hause sein!",
+          "bild": "kerze"
+        },
+        {
+          "text": "Einmal werden wir noch wach,",
+          "bild": "sterne"
+        },
+        {
+          "text": "heißa, dann ist Weihnachtstag!",
+          "bild": "sterne",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "lichter": {
+      "art": "strophe",
+      "farbe": "#f9a825",
+      "wort": "LICHTER",
+      "melodie": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1,
+            0
+          ],
+          [
+            -1,
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1,
+            0
+          ],
+          [
+            -1,
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Wie wird dann die Stube glänzen",
+          "bild": "kerze"
+        },
+        {
+          "text": "von der großen Lichterzahl!",
+          "bild": "kerze"
+        },
+        {
+          "text": "Schöner als bei frohen Tänzen",
+          "bild": "sterne"
+        },
+        {
+          "text": "ein geputzter Kronensaal.",
+          "bild": "sterne"
+        },
+        {
+          "text": "Wisst ihr noch, wie vor'ges Jahr",
+          "bild": "tannenbaum"
+        },
+        {
+          "text": "es am heil'gen Abend war?",
+          "bild": "tannenbaum",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "geschenke": {
+      "art": "strophe",
+      "farbe": "#c62828",
+      "wort": "GESCHENKE",
+      "melodie": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1,
+            0
+          ],
+          [
+            -1,
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1,
+            0
+          ],
+          [
+            -1,
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Wisst ihr noch mein Räderpferdchen?",
+          "bild": "geschenk"
+        },
+        {
+          "text": "Malchens nette Schäferin?",
+          "bild": "schaf"
+        },
+        {
+          "text": "Jettchens Küche mit dem Herdchen",
+          "bild": "ofen"
+        },
+        {
+          "text": "und dem blankgeputzten Zinn?",
+          "bild": "ofen"
+        },
+        {
+          "text": "Heinrichs bunten Harlekin",
+          "bild": "geschenk"
+        },
+        {
+          "text": "mit der gelben Violin?",
+          "bild": "geschenk",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "teilen": {
+      "art": "strophe",
+      "farbe": "#1565c0",
+      "wort": "TEILEN",
+      "melodie": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1,
+            0
+          ],
+          [
+            -1,
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1,
+            0
+          ],
+          [
+            -1,
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Lasst uns nicht bei den Geschenken",
+          "bild": "geschenk"
+        },
+        {
+          "text": "neidisch aufeinander sehn,",
+          "bild": "geschenk"
+        },
+        {
+          "text": "sondern bei den Sachen denken:",
+          "bild": "herz"
+        },
+        {
+          "text": "Wie erhalten wir sie schön,",
+          "bild": "herz"
+        },
+        {
+          "text": "dass uns ihre Niedlichkeit",
+          "bild": "herz"
+        },
+        {
+          "text": "lange noch nachher erfreut?",
+          "bild": "herz",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "morgen_ende": {
+      "art": "strophe",
+      "farbe": "#2e7d32",
+      "wort": "MORGEN",
+      "melodie": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1,
+            0
+          ],
+          [
+            -1,
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            -2,
+            1,
+            0
+          ],
+          [
+            -1,
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Morgen, Kinder, wird's was geben,",
+          "bild": "geschenk"
+        },
+        {
+          "text": "morgen werden wir uns freun!",
+          "bild": "geschenk"
+        },
+        {
+          "text": "Welche Wonne, welches Leben",
+          "bild": "kerze"
+        },
+        {
+          "text": "wird in unserm Hause sein!",
+          "bild": "kerze"
+        },
+        {
+          "text": "Einmal werden wir noch wach,",
+          "bild": "sterne"
+        },
+        {
+          "text": "heißa, dann ist Weihnachtstag!",
+          "bild": "sterne",
+          "effekt": "glitzer"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Hopsi Hase! Bald ist Weihnachten. Ich freu mich schon so! Sing mit mir!"
+    },
+    "morgen",
+    {
+      "sprich": "Weißt du noch, wie schön es letztes Jahr war? Die vielen Lichter!"
+    },
+    "lichter",
+    {
+      "sprich": "Und die Geschenke! Ein Pferdchen, eine kleine Küche und eine Puppe mit Geige."
+    },
+    "geschenke",
+    {
+      "sprich": "Und ganz wichtig: Wir freuen uns über jedes Geschenk und passen gut darauf auf."
+    },
+    "teilen",
+    {
+      "sprich": "Und jetzt noch einmal die erste Strophe!"
+    },
+    "morgen_ende"
+  ],
+  "tschuess": "Einmal werden wir noch wach, dann ist Weihnachtstag! Hopp, hopp, tschüss!",
+  "vorschau_bilder": [
+    "geschenk",
+    "kerze",
+    "sterne"
+  ],
+  "beschreibung": "Morgen, Kinder, wird's was geben – das bekannte Weihnachtslied zum Mitsingen mit Text, gesungen von Hopsi Hase. Mit Geschenken, Kerzen und Sternen für die Vorfreude auf Weihnachten. Für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Morgen Kinder wirds was geben",
+    "Weihnachtslieder für Kinder",
+    "Weihnachtslied Kinder",
+    "Weihnachtslieder zum Mitsingen",
+    "Adventslieder für Kinder"
+  ],
+  "tags": [
+    "Weihnachtslied",
+    "Adventslied",
+    "Geschenke",
+    "Volkslied",
+    "Hase"
+  ]
+}
