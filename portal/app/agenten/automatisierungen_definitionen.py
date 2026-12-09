@@ -173,3 +173,21 @@ def _loeschfristen(_, fenster):
     from personal import loeschung
 
     return loeschung.loeschfristen_anwenden()
+
+
+@automatisierung("loeschfristen_leads", "Löschfristen → Leads löschen (DSGVO)",
+                 "Löscht Leads nach 24 Monaten ohne Aktivität; gesperrte Leads/Widersprüche bleiben als Sperrvermerk ohne Personendaten.",
+                 "zeitplan:taeglich 03:40")
+def _loeschfristen_leads(_, fenster):
+    from vertrieb import loeschung
+
+    return loeschung.lead_loeschfristen_anwenden()
+
+
+@automatisierung("loeschfristen_protokolle", "Löschfristen → Protokolle bereinigen",
+                 "Löscht Agentenaufträge/-Protokoll, KI-Aufrufe, Automatisierungsläufe und verarbeitete Ereignisse nach 12 Monaten.",
+                 "zeitplan:taeglich 03:50")
+def _loeschfristen_protokolle(_, fenster):
+    from agenten import loeschung
+
+    return loeschung.protokolle_bereinigen()

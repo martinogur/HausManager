@@ -51,4 +51,4 @@ erDiagram
 | Auswertungen (Views) | `v_umsatz_monat`, `v_arbeitsstunden_woche`, `v_offene_angebote` |
 
 ## Getestete Regeln (27)
-Siehe Ausgabe von `run.sh`. Unter anderem: Dubletten, Objekt gehört zum Kunden, Angebots- und Mail-Freigabe, keine Doppelbelegung, keine überlappenden Zeiten, keine doppelten wiederkehrenden Einsätze, Rechnung je Auftrag nur einmal, Audit-Log mit Benutzer, Löschfrist Bewerbungen.
+Siehe Ausgabe von `run.sh`. Unter anderem: Dubletten, Objekt gehört zum Kunden, Angebots- und Mail-Freigabe, keine Doppelbelegung, keine überlappenden Zeiten, keine doppelten wiederkehrenden Einsätze, Rechnung je Auftrag nur einmal, Audit-Log mit Benutzer, Löschfrist Bewerbungen, Löschfristen Leads (Sperrvermerk) und Protokolle (Erweiterung 0005, `test_loeschfristen_leads.sql`).

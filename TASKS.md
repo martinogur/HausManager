@@ -28,8 +28,9 @@ Stand 25.11.2026. P0 = blockiert den Betrieb, P1 = vor Produktivsetzung, P2 = da
 ## P1 – vor Produktivsetzung (Entwicklung)
 
 - [x] Löschjob Bewerbungen nach `loeschen_ab` inkl. Dateien und Spuren in Protokollen (02.12., Erweiterung 0004, Automatisierung `loeschfristen`; Löschen im Admin nutzt dieselbe Funktion)
-- [ ] Löschjobs: Leads 24 Monate ohne Aktivität, Protokolle 12 Monate
+- [x] Löschjobs Leads 24 Monate ohne Aktivität (Sperrvermerk bei Widerspruch) und Protokolle 12 Monate (09.12., Erweiterung 0005, Automatisierungen `loeschfristen_leads`/`loeschfristen_protokolle`)
 - [ ] Rate-Limit für `/api/` in Caddy; Worker-Herzschlag in `/gesund` + externe Uptime-Prüfung
+- [ ] Rolle „Vertrieb“ (Hinweis personal-recruiter 02.12.): Angebote/Verträge nur aus der Preisliste, keine Preisänderung, Abweichungen in die Freigaben, Protokoll „wer hat welches Angebot erstellt“ (Provision) – vor Einstellung der Vertriebskraft
 - [ ] E-Mail-Anhänge als Dokumente speichern (IONOS), HTML-Mails in Text umwandeln
 - [ ] Instagram-Veröffentlichung aus dem Redaktionskalender (`posten.py` liest freigegebene `social_beitraege`)
 - [ ] Wochenbericht zusätzlich als E-Mail an den Inhaber (über Freigabe-freien Kanal „an sich selbst“ – Regel klären)

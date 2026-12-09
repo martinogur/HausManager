@@ -18,5 +18,19 @@ class LeadAdmin(admin.ModelAdmin):
     list_display = ("leadnummer", "firma", "zielgruppe", "ort", "prioritaet", "score", "status", "wiedervorlage_am")
     list_filter = ("status", "prioritaet", "zielgruppe", "im_einsatzgebiet")
     search_fields = ("leadnummer", "firma", "ort", "ansprechpartner", "externe_ref")
-    readonly_fields = ("leadnummer", "score", "prioritaet", "score_begruendung", "widerspruch_am", "erstellt_am", "geaendert_am")
+    readonly_fields = ("leadnummer", "score", "prioritaet", "score_begruendung", "widerspruch_am", "anonymisiert_am",
+                       "erstellt_am", "geaendert_am")
     inlines = [KontaktInline]
+
+    # Löschen nutzt die vollständige Löschung (Erweiterung 0005): Spuren werden anonymisiert,
+    # gesperrte Leads bzw. Leads mit Widerspruch bleiben als Sperrvermerk ohne Personendaten.
+    def delete_model(self, request, obj):
+        from .loeschung import lead_loeschen
+
+        lead_loeschen(obj.pk)
+
+    def delete_queryset(self, request, queryset):
+        from .loeschung import lead_loeschen
+
+        for pk in list(queryset.values_list("pk", flat=True)):
+            lead_loeschen(pk)

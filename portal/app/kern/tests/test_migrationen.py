@@ -74,6 +74,16 @@ def test_migrationen_auf_leerer_db_vor_und_zurueck():
             ).fetchone()[0]
             assert anzahl == 1
 
+        # Rückweg der jüngsten Erweiterung (0005 Löschfristen Leads/Protokolle) einzeln
+        ergebnis = _manage(url, "migrate", "kern", "0004_loeschfristen", "--noinput")
+        assert ergebnis.returncode == 0, ergebnis.stdout + ergebnis.stderr
+        with psycopg.connect(url) as db:
+            assert db.execute("SELECT count(*) FROM pg_proc WHERE proname IN ('lead_loeschen', 'protokolle_bereinigen', "
+                              "'leads_loeschfaellig')").fetchone()[0] == 0
+            assert db.execute("SELECT count(*) FROM information_schema.columns WHERE table_schema = 'hh' "
+                              "AND table_name = 'leads' AND column_name = 'anonymisiert_am'").fetchone()[0] == 0
+            assert db.execute("SELECT count(*) FROM hh.firmenparameter WHERE schluessel LIKE 'loeschfrist_%'").fetchone()[0] == 0
+
         ergebnis = _manage(url, "migrate", "kern", "zero", "--noinput")
         assert ergebnis.returncode == 0, ergebnis.stdout + ergebnis.stderr
         with psycopg.connect(url) as db:

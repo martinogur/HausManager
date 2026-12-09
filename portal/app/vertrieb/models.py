@@ -99,6 +99,8 @@ class Lead(DbFelderMixin):
     )
     hubspot_company_id = models.CharField("HubSpot-ID", max_length=50, unique=True, null=True, blank=True)
     notizen = models.TextField("Notizen", null=True, blank=True)
+    # Erweiterung 0005: gesetzt, wenn der Lead nach Ablauf der Löschfrist nur noch Sperrvermerk ist (ohne Personendaten)
+    anonymisiert_am = models.DateTimeField("Sperrvermerk seit", null=True, blank=True, editable=False)
     erstellt_am = erstellt_am_feld()
     geaendert_am = geaendert_am_feld()
 

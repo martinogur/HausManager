@@ -11,7 +11,7 @@ Die Phasen des Projektauftrags sind auf den vorhandenen Portal-Plan (`portal/doc
 | **4 KI-Agenten** | 13 Agenten, Laufzeit, Budgets, Eskalation, Freigaben | ✅ fertig (regelbasiert + KI) | API-Schlüssel (D3), Prompts mit echten Mails nachschärfen |
 | **5 Kundengewinnung** | Lead-Pipeline, Scoring, Kontaktwege nach UWG, Wiedervorlagen, Angebotsrechner | ✅ fertig, 52 Leads importierbar | Erste Brief-Welle freigeben; Fressnapf-Status (D4) |
 | **6 Marketing** | Redaktionskalender (5/3/5 je Woche), Google-Beiträge, Saisonplan | ✅ Planung fertig · ⏳ Veröffentlichung | Instagram-Token, `posten.py` an Redaktionskalender anbinden; Kennzahlen-Import |
-| **7 Vollautomatisierung** | Ereignisse, 19 Automatisierungen (inkl. Löschfristen Bewerbungen), Überwachung, Wochenbericht | ✅ fertig | Externe Uptime-Prüfung (Worker-Herzschlag), Rate-Limit `/api/` |
+| **7 Vollautomatisierung** | Ereignisse, 21 Automatisierungen (inkl. Löschfristen Bewerbungen, Leads, Protokolle), Überwachung, Wochenbericht | ✅ fertig | Externe Uptime-Prüfung (Worker-Herzschlag), Rate-Limit `/api/` |
 | **8 Optimierung & Produktivsetzung** | Datenimport, Lasttest, Datenschutz (VVT, AV-Verträge, Löschjobs), Kosten, Conversion | ⏳ offen | siehe TASKS.md P1 |
 
 ## Nächste 4 Wochen (Vorschlag)

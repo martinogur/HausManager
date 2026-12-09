@@ -67,12 +67,12 @@ Ergänzt `portal/docs/01-architektur.md` (Abschnitt 6) und `portal/docs/04-betri
 
 | Daten | Frist | Umsetzung |
 |---|---|---|
-| Bewerbungen + Unterlagen | 6 Monate nach Eingang (AGG) | `bewerbungen.loeschen_ab` automatisch; *Löschjob offen* |
+| Bewerbungen + Unterlagen | 6 Monate nach Eingang (AGG) | `bewerbungen.loeschen_ab`; Automatisierung `loeschfristen` (täglich 03:30) |
 | Arbeitszeitnachweise | mind. 2 Jahre (MiLoG § 17) | keine automatische Löschung |
 | Rechnungen | 10 Jahre (§ 147 AO) | führend in Lexware |
-| Leads ohne Kontakt/Interesse | 24 Monate nach letztem Kontakt (Vorschlag) | *Löschjob offen* |
-| Widersprüche | dauerhaft (Sperrvermerk, nur Firma + Datum) | Status `gesperrt` |
-| Agenten-/KI-Protokolle | 12 Monate (Vorschlag) | *Löschjob offen* |
+| Leads ohne Kontakt/Interesse | 24 Monate nach letzter Aktivität (Änderung, Kontakt, Wiedervorlage; Vorschlag) | Automatisierung `loeschfristen_leads` (täglich 03:40); gewonnene Leads bleiben |
+| Widersprüche | dauerhaft (Sperrvermerk: Firma, PLZ, CSV-Ref., Datum) | Status `gesperrt`; nach 24 Monaten ohne Aktivität werden alle Personendaten entfernt (`leads.anonymisiert_am`) |
+| Agenten-/KI-Protokolle | 12 Monate (Vorschlag) | Automatisierung `loeschfristen_protokolle` (täglich 03:50); Audit-Log und `sync_protokoll`: Frist offen |
 
 ## 7. Backups und Wiederherstellung
 
