@@ -71,7 +71,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Bruno hält Winterschlaf**: warum Bären im Winter schlafen, Höhle, Schnee draußen, im Frühling aufwachen (Januar)
 - [x] **Futter für die Vögel** (Bella, Dezember): Vogelhäuschen, Körner, Meisenknödel, wer kommt zu Besuch (Vogel, Spatz, Amsel)
 - [x] **Spuren im Schnee** (Hopsi, Dezember): wer war das? Hasenspur, Vogelspur, Katzenspur, Bärentatze – raten und zählen
-- [ ] **Wie bleiben Tiere warm?** (Bruno, Dezember): dickes Fell, Federn aufplustern, eng kuscheln, Winterschlaf (kurz)
+- [x] **Wie bleiben Tiere warm?** (Bruno, Dezember): dickes Fell, Federn aufplustern, eng kuscheln, Winterschlaf (kurz)
 - [ ] **Heiligabend auf der Liederwiese** (alle drei, 23./24.12.): Lichter, Tannenbaum, Geschenke teilen, zusammen singen (ohne Weihnachtsmann-Marke)
 - [ ] **Hallo, neues Jahr!** (alle drei, um den 30. Dezember): Uhr, zählen von 5 bis 1, Wünsche fürs neue Jahr (ohne Feuerwerk)
 - [x] **Bella räumt auf**: Aufräumlied, Spielzeug in die Kiste, Bücher ins Regal, Teddy aufs Bett
@@ -165,7 +165,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Welche Form hat der Baumschmuck?** (Kugel = Kreis, Stern, Herz, Glocke; Formen)
 - [x] **Wie viele Geschenke?** (Zählen; `anzahl`)
 - [x] **Was ist grün?** (Frosch, Tannenbaum, Blatt, Apfel; Farben)
-- [ ] **Wer macht Quak, Summ und Piep?** (Frosch, Biene, Vogel, Ente; Geräusch raten)
+- [x] **Wer macht Quak, Summ und Piep?** (Frosch, Biene, Vogel, Ente; Geräusch raten)
 - [ ] **Was ist eckig?** (Buch, Fenster, Geschenk, Schachtel; Formen)
 - [ ] **Was essen wir zum Frühstück?** (Ei, Apfel, Banane, Honig; Hinweis-Rätsel)
 - [ ] **Was braucht man im Regen?** (Jacke, Stiefel, Regen, Pfütze; Schattenbild)
@@ -176,6 +176,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Was fährt auf Schienen, was fliegt?** (Zug, Flugzeug, Auto, Schiff; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-09: Lied 46 „Wie bleiben Tiere warm?“ (gesungen von Bella statt Bruno, weil Bruno das Lied davor sang; ohne Winterschlaf, der schon in Lied 37 vorkam; Melodie C, Spieluhr); Short 43 „Wer macht Quak, Summ und Piep?“ (Hopsi; Ente durch Fisch ersetzt, weil Ente und Frosch beide „quak“ machen)
 - 2026-12-09: Lied 45 „Kommet, ihr Hirten“ (Bruno, 3/4, Oberstimme aus den LilyPond-Noten der Wikipedia, alle 3 Strophen nach Riedel; Schlussnote „Fraun/nicht“ über die Viertelpause gehalten); Short 42 „Was ist grün?“ (Bella, Farben)
 - 2026-12-08: Lied 44 „Eislaufen im Wohnzimmer“ (Hopsi; gleiten, drehen, Pinguin, bremsen; Hinweis „nur mit einem Erwachsenen“; Melodie D, Xylophon); Short 41 „Wie viele Geschenke?“ (Bruno, Zählen)
 - 2026-12-08: Lied 43 „Spuren im Schnee“ (gesungen von Bruno statt Hopsi, weil Hopsi das Lied davor sang; Melodie E, Pizzicato); Short 40 „Welche Form hat der Baumschmuck?“ (Hopsi; Kugel als Farbbild statt Schattenbild, weil der Schatten wie eine Bombe aussah)

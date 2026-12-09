@@ -1,0 +1,64 @@
+{
+  "titel": "Wie bleiben Tiere warm? – Lernlied über Tiere im Winter mit Bella Biene",
+  "kurztitel": "Wie bleiben Tiere warm?",
+  "figur": {"typ": "biene", "name": "Bella"},
+  "melodie": "C",
+  "tempo": 104,
+  "tonart": "D",
+  "instrument": "musikbox",
+  "begleitung": "klavier",
+  "akzent": "#d81b60",
+  "winter": true,
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "schneeflocke", "zeilen": [
+      {"text": "Draußen weht ein kalter Wind,", "effekt": "wusch"},
+      "wie die Tiere warm wohl sind?",
+      "Fell und Federn, dick und dicht,",
+      {"text": "frieren tun die Tiere nicht!", "effekt": "glitzer"}
+    ]},
+    "fell": {"art": "strophe", "farbe": "#8d6e63", "wort": "FELL", "zeilen": [
+      {"text": "Schaf hat Wolle, weich und warm,", "bild": "schaf"},
+      {"text": "wie ein Mantel ohne Arm!", "bild": "schaf", "effekt": "boing"},
+      {"text": "Und der Bruno, groß und braun,", "bild": "figur:baer"},
+      {"text": "hat ein dickes Fell, schau, schau!", "bild": "tatze", "effekt": "tada"}
+    ]},
+    "federn": {"art": "strophe", "farbe": "#1e88e5", "wort": "FEDERN", "zeilen": [
+      {"text": "Kleiner Spatz im kalten Baum", "bild": "spatz", "effekt": "piep"},
+      {"text": "plustert sich – ein Federtraum!", "bild": "spatz", "effekt": "plopp"},
+      {"text": "Rund wie eine Kugel, schau:", "bild": "spatz"},
+      {"text": "warme Luft im Federbau!", "bild": "spatz", "effekt": "glitzer"}
+    ]},
+    "kuscheln": {"art": "strophe", "farbe": "#f9a825", "wort": "KUSCHELN", "zeilen": [
+      {"text": "Bienen kuscheln sich ganz eng,", "bild": "figur:biene", "effekt": "summ"},
+      {"text": "summen leise im Gedräng.", "bild": "figur:biene"},
+      {"text": "Pinguine stehn im Kreis,", "bild": "pinguin"},
+      {"text": "drehn sich – warm wird's, auch im Eis!", "bild": "pinguin", "effekt": "tada"}
+    ]},
+    "kinder": {"art": "strophe", "farbe": "#d81b60", "wort": "UND WIR?", "zeilen": [
+      {"text": "Und wir Kinder? Mütze, Schal,", "bild": "muetze"},
+      {"text": "Handschuh, Jacke – überall!", "bild": "jacke", "effekt": "plopp"},
+      {"text": "Und dann heim ins warme Haus,", "bild": "kerze"},
+      {"text": "Mama, Papa, Kuschelmaus!", "bild": "herz", "effekt": "tada"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Bella Biene. Brrr, ist das kalt! Wie bleiben die Tiere im Winter warm? Komm, wir schauen nach!"},
+    "refrain",
+    {"sprich": "Manche Tiere haben ein dickes Fell oder ganz viel Wolle."},
+    "fell",
+    {"sprich": "Vögel plustern ihre Federn auf. Dazwischen ist warme Luft."},
+    "federn",
+    "refrain",
+    {"sprich": "Und andere Tiere kuscheln sich ganz eng zusammen. So wie wir Bienen!"},
+    "kuscheln",
+    {"sprich": "Und wie bleiben wir warm?"},
+    "kinder",
+    "refrain"
+  ],
+  "tschuess": "Fell, Federn und ganz viel Kuscheln. So bleiben alle warm! Summ, summ, tschüss!",
+  "vorschau_bilder": ["schaf", "spatz", "pinguin"],
+  "beschreibung": "Wie bleiben Tiere im Winter warm? Bella Biene erklärt es: Das Schaf hat Wolle, Bruno Bär ein dickes Fell, der Spatz plustert seine Federn auf, und Bienen und Pinguine kuscheln sich eng zusammen. Und wir? Mütze, Schal und Jacke! Ein Lernlied über Tiere im Winter für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Tiere im Winter Kinder", "Winterlied Kinder", "Lernlied Kinder", "Wie bleiben Tiere warm", "Kinderlied Tiere"],
+  "tags": ["Kinderlied", "Lernlied", "Tiere", "Winter", "Biene"]
+}
