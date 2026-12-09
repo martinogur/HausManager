@@ -37,7 +37,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Schlaf, Kindlein, schlaf** (Bruno) – volkstümlich
 - [x] **Süßer die Glocken nie klingen** (Bella, Advent) – Text Friedrich Wilhelm Kritzinger (†1890), Melodie volkstümlich (Thüringen, gedruckt 1860)
 - [x] **Morgen, Kinder, wird's was geben** (Hopsi, vor Weihnachten) – Text nach Karl Friedrich Splittegarb (†1802), Melodie Carl Gottlieb Hering (†1853) – nur Strophen ohne Spielzeugwaffen verwenden, vorher prüfen
-- [ ] **Kommet, ihr Hirten** (Bruno, Weihnachten) – Text Carl Riedel (†1888), Melodie böhmisch (Olmütz 1847)
+- [x] **Kommet, ihr Hirten** (Bruno, Weihnachten) – Text Carl Riedel (†1888), Melodie böhmisch (Olmütz 1847)
 - [ ] **O du fröhliche** (Bella, Weihnachten) – Text Johannes Daniel Falk (†1826), Melodie sizilianisches Volkslied
 - [ ] **Stille Nacht, heilige Nacht** (Bruno, ruhig, 24.12.) – Text Joseph Mohr (†1848), Melodie Franz Xaver Gruber (†1863)
 - [ ] **Alle meine Entchen** (Bella) – volkstümlich
@@ -164,7 +164,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was klingelt und klingt da?** (Glocke, Wecker, Feuerwehr, Zug; Geräusch raten)
 - [x] **Welche Form hat der Baumschmuck?** (Kugel = Kreis, Stern, Herz, Glocke; Formen)
 - [x] **Wie viele Geschenke?** (Zählen; `anzahl`)
-- [ ] **Was ist grün?** (Frosch, Tannenbaum, Blatt, Apfel; Farben)
+- [x] **Was ist grün?** (Frosch, Tannenbaum, Blatt, Apfel; Farben)
 - [ ] **Wer macht Quak, Summ und Piep?** (Frosch, Biene, Vogel, Ente; Geräusch raten)
 - [ ] **Was ist eckig?** (Buch, Fenster, Geschenk, Schachtel; Formen)
 - [ ] **Was essen wir zum Frühstück?** (Ei, Apfel, Banane, Honig; Hinweis-Rätsel)
@@ -176,6 +176,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Was fährt auf Schienen, was fliegt?** (Zug, Flugzeug, Auto, Schiff; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-09: Lied 45 „Kommet, ihr Hirten“ (Bruno, 3/4, Oberstimme aus den LilyPond-Noten der Wikipedia, alle 3 Strophen nach Riedel; Schlussnote „Fraun/nicht“ über die Viertelpause gehalten); Short 42 „Was ist grün?“ (Bella, Farben)
 - 2026-12-08: Lied 44 „Eislaufen im Wohnzimmer“ (Hopsi; gleiten, drehen, Pinguin, bremsen; Hinweis „nur mit einem Erwachsenen“; Melodie D, Xylophon); Short 41 „Wie viele Geschenke?“ (Bruno, Zählen)
 - 2026-12-08: Lied 43 „Spuren im Schnee“ (gesungen von Bruno statt Hopsi, weil Hopsi das Lied davor sang; Melodie E, Pizzicato); Short 40 „Welche Form hat der Baumschmuck?“ (Hopsi; Kugel als Farbbild statt Schattenbild, weil der Schatten wie eine Bombe aussah)
 - 2026-12-08: Lied 42 „Morgen, Kinder, wird's was geben“ (Hopsi, 2/4, Melodie Hering 1809 aus den LilyPond-Noten der Wikipedia, nach F transponiert; Strophen 1, 2, 3, 7 nach Splittegarb – Strophe 4 („Jagd von Blei“, Spielzeug-Jagd) und die mahnende Strophe 5 weggelassen); Short 39 „Was klingelt und klingt da?“ (Bella, Geräusche; Zug durch Trommel ersetzt, weil es kein Zuggeräusch gibt)

@@ -1,0 +1,1031 @@
+{
+  "titel": "Kommet, ihr Hirten – Weihnachtslied mit Bruno Bär",
+  "kurztitel": "Kommet, ihr Hirten",
+  "herkunft": "Text: Carl Riedel (†1888), erstmals 1870; Melodie: böhmisches Weihnachtslied „Nesem vám noviny“ (gedruckt Olmütz 1847)",
+  "figur": {
+    "typ": "baer",
+    "name": "Bruno"
+  },
+  "takt": 3,
+  "tempo": 100,
+  "tonart": "F",
+  "instrument": "floete",
+  "begleitung": "gitarre",
+  "akzent": "#ef6c00",
+  "winter": true,
+  "zwischenspiele": false,
+  "veroeffentlichen_um": "07:30",
+  "teile": {
+    "hirten": {
+      "art": "strophe",
+      "farbe": "#ef6c00",
+      "wort": "HIRTEN",
+      "melodie": [
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2,
+            2
+          ],
+          [
+            5,
+            2,
+            3
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2,
+            2
+          ],
+          [
+            5,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2,
+            2
+          ],
+          [
+            5,
+            2,
+            3
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2,
+            2
+          ],
+          [
+            5,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            -3,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            -3,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            6
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Kommet, ihr Hirten, ihr",
+          "bild": "schaf"
+        },
+        {
+          "text": "Männer und Fraun,",
+          "bild": "schaf"
+        },
+        {
+          "text": "kommet, das liebliche",
+          "bild": "stern"
+        },
+        {
+          "text": "Kindlein zu schaun.",
+          "bild": "stern"
+        },
+        {
+          "text": "Christus, der Herr, ist heute geboren,",
+          "bild": "stern"
+        },
+        {
+          "text": "den Gott zum Heiland euch hat erkoren.",
+          "bild": "sterne"
+        },
+        {
+          "text": "Fürchtet euch nicht!",
+          "bild": "herz",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "bethlehem": {
+      "art": "strophe",
+      "farbe": "#5d4037",
+      "wort": "BETHLEHEM",
+      "melodie": [
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2,
+            2
+          ],
+          [
+            5,
+            2,
+            3
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2,
+            2
+          ],
+          [
+            5,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2,
+            2
+          ],
+          [
+            5,
+            2,
+            3
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2,
+            2
+          ],
+          [
+            5,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            -3,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            -3,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            6
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Lasset uns sehen in",
+          "bild": "stern"
+        },
+        {
+          "text": "Bethlehems Stall,",
+          "bild": "stern"
+        },
+        {
+          "text": "was uns verheißen der",
+          "bild": "glocke"
+        },
+        {
+          "text": "himmlische Schall;",
+          "bild": "glocke"
+        },
+        {
+          "text": "was wir dort finden, lasset uns künden,",
+          "bild": "schaf"
+        },
+        {
+          "text": "lasset uns preisen in frommen Weisen:",
+          "bild": "kerze"
+        },
+        {
+          "text": "Halleluja!",
+          "bild": "glocke",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "frieden": {
+      "art": "strophe",
+      "farbe": "#1565c0",
+      "wort": "FRIEDEN",
+      "melodie": [
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2,
+            2
+          ],
+          [
+            5,
+            2,
+            3
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2,
+            2
+          ],
+          [
+            5,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2,
+            2
+          ],
+          [
+            5,
+            2,
+            3
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2,
+            2
+          ],
+          [
+            5,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            -3,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            -3,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            6
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Wahrlich, die Engel ver-",
+          "bild": "sterne"
+        },
+        {
+          "text": "kündigen heut",
+          "bild": "sterne"
+        },
+        {
+          "text": "Bethlehems Hirtenvolk",
+          "bild": "schaf"
+        },
+        {
+          "text": "gar große Freud:",
+          "bild": "herz"
+        },
+        {
+          "text": "Nun soll es werden Friede auf Erden,",
+          "bild": "herz"
+        },
+        {
+          "text": "den Menschen allen ein Wohlgefallen:",
+          "bild": "herz"
+        },
+        {
+          "text": "Ehre sei Gott!",
+          "bild": "stern",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "hirten_ende": {
+      "art": "strophe",
+      "farbe": "#ef6c00",
+      "wort": "HIRTEN",
+      "melodie": [
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2,
+            2
+          ],
+          [
+            5,
+            2,
+            3
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2,
+            2
+          ],
+          [
+            5,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2,
+            2
+          ],
+          [
+            5,
+            2,
+            3
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2,
+            2
+          ],
+          [
+            5,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            -3,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            -3,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            6
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Kommet, ihr Hirten, ihr",
+          "bild": "schaf"
+        },
+        {
+          "text": "Männer und Fraun,",
+          "bild": "schaf"
+        },
+        {
+          "text": "kommet, das liebliche",
+          "bild": "stern"
+        },
+        {
+          "text": "Kindlein zu schaun.",
+          "bild": "stern"
+        },
+        {
+          "text": "Christus, der Herr, ist heute geboren,",
+          "bild": "stern"
+        },
+        {
+          "text": "den Gott zum Heiland euch hat erkoren.",
+          "bild": "sterne"
+        },
+        {
+          "text": "Fürchtet euch nicht!",
+          "bild": "herz",
+          "effekt": "glitzer"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bruno Bär. Weißt du, wer die Hirten sind? Sie passen auf die Schafe auf. Sing mit mir das Hirtenlied!"
+    },
+    "hirten",
+    {
+      "sprich": "Die Hirten gehen nach Bethlehem, zum Stall."
+    },
+    "bethlehem",
+    {
+      "sprich": "Und die Engel bringen eine frohe Botschaft: Frieden auf der Erde!"
+    },
+    "frieden",
+    {
+      "sprich": "Und noch einmal die erste Strophe."
+    },
+    "hirten_ende"
+  ],
+  "tschuess": "Frohe Weihnachten und Frieden für alle! Brumm, brumm, tschüss!",
+  "vorschau_bilder": [
+    "schaf",
+    "stern",
+    "sterne"
+  ],
+  "beschreibung": "Kommet, ihr Hirten – das bekannte Weihnachtslied zum Mitsingen mit Text, gesungen von Bruno Bär. Mit Schäfchen, Sternen und Kerzen für die Weihnachtszeit. Für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Kommet ihr Hirten",
+    "Weihnachtslieder für Kinder",
+    "Weihnachtslied Kinder",
+    "Weihnachtslieder zum Mitsingen",
+    "Krippenlied"
+  ],
+  "tags": [
+    "Weihnachtslied",
+    "Hirten",
+    "Schafe",
+    "Volkslied",
+    "Bär"
+  ],
+  "aussprache": {
+    "Bethlehems": "Bettle-hems",
+    "Bethlehem": "Bettle-hem"
+  }
+}
