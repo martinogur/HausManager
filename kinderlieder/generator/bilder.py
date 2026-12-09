@@ -2276,3 +2276,41 @@ def _pinguin(z, f, t):
 for _n, _fz in (("schlittschuh", _schlittschuh), ("pinguin", _pinguin)):
     ZEICHNER[_n] = _fz
     ANIMIERT.add(_n)
+
+
+def _schaufel(z, f, t):
+    """Rote Kinderschaufel mit Schnee, die auf und ab schaufelt."""
+    w = -30 + math.sin(t * 4) * 12
+    c, si = math.cos(math.radians(w)), math.sin(math.radians(w))
+
+    def R(x, y):
+        x, y = x - 50, y - 50
+        return (50 + x * c - y * si, 50 + x * si + y * c)
+    z.ell(50, 86, 38, 6, (227, 242, 253, 255), outline=None)
+    z.linie([R(50, 12), R(50, 58)], (141, 110, 99, 255), 3.0)
+    z.poly([R(44, 10), R(56, 10), R(56, 15), R(44, 15)], (229, 57, 53, 255))
+    z.poly([R(36, 56), R(64, 56), R(66, 80), R(50, 88), R(34, 80)], (229, 57, 53, 255))
+    z.ell(*R(50, 70), 11, 6, WEISS, outline=None)
+
+
+def _schneeburg(z, f, t):
+    """Kleine Burg aus Schneeblöcken mit Tor und einem bunten Fähnchen, das flattert."""
+    eis, rand = (236, 244, 252, 255), (144, 180, 210, 255)
+    z.ell(50, 86, 44, 7, (227, 242, 253, 255), outline=None)
+    z.rrect(20, 44, 80, 86, 2, eis, outline=rand)
+    for x in (20, 34, 48, 62):
+        z.rrect(x, 36, x + 9, 46, 1.5, eis, outline=rand)
+    for y in (58, 72):
+        z.linie([(20, y), (80, y)], rand, 0.8)
+    z.ell(50, 86, 9, 14, (96, 125, 139, 255), outline=rand)
+    z.linie([(66, 36), (66, 14)], (109, 76, 65, 255), 1.4)
+    fl = math.sin(t * 6) * 3
+    z.poly([(66, 14), (82, 18 + fl), (66, 24)], (229, 57, 53, 255), outline=None)
+    for k in range(3):
+        a = t * 3 + k * 2
+        z.stern(14 + k * 34, 22 + 3 * math.sin(a), 2.5, (144, 202, 249, 255))
+
+
+for _n, _fz in (("schaufel", _schaufel), ("schneeburg", _schneeburg)):
+    ZEICHNER[_n] = _fz
+    ANIMIERT.add(_n)

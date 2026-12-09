@@ -108,7 +108,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Morgengymnastik mit Hopsi** (Hopsi): strecken, gähnen, recken, Zehen berühren
 - [x] **Das Wackel-Lied** (Bruno): Kopf, Schultern, Bauch und Po wackeln
 - [x] **Eislaufen im Wohnzimmer** (Hopsi, Dezember): gleiten auf Socken, Arme ausbreiten, Kreis drehen, vorsichtig bremsen
-- [ ] **Wir bauen eine Schneeburg** (Bruno, Dezember): Schnee schaufeln, klopfen, Mauer hoch, Tür bauen, reinkrabbeln
+- [x] **Wir bauen eine Schneeburg** (Bruno, Dezember): Schnee schaufeln, klopfen, Mauer hoch, Tür bauen, reinkrabbeln
 - [ ] **Fünf kleine Finger** (Bella): Fingerspiel, jeder Finger winkt, zählen bis fünf
 - [ ] **Tanzen und Stopp!** (alle drei): tanzen, bei „Stopp“ ganz still stehen wie eine Statue
 - [ ] **Langsam wie die Schnecke, schnell wie der Hase** (Hopsi): Tempo-Spiel, langsam und schnell bewegen
@@ -166,7 +166,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wie viele Geschenke?** (Zählen; `anzahl`)
 - [x] **Was ist grün?** (Frosch, Tannenbaum, Blatt, Apfel; Farben)
 - [x] **Wer macht Quak, Summ und Piep?** (Frosch, Biene, Vogel, Ente; Geräusch raten)
-- [ ] **Was ist eckig?** (Buch, Fenster, Geschenk, Schachtel; Formen)
+- [x] **Was ist eckig?** (Buch, Fenster, Geschenk, Schachtel; Formen)
 - [ ] **Was essen wir zum Frühstück?** (Ei, Apfel, Banane, Honig; Hinweis-Rätsel)
 - [ ] **Was braucht man im Regen?** (Jacke, Stiefel, Regen, Pfütze; Schattenbild)
 - [ ] **Wie viele Fische?** (Zählen; `anzahl`)
@@ -176,6 +176,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Was fährt auf Schienen, was fliegt?** (Zug, Flugzeug, Auto, Schiff; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-09: Lied 47 „Wir bauen eine Schneeburg“ (Bruno; schaufeln, klopfen, krabbeln, jubeln; Melodie F, Celesta); Short 44 „Was ist eckig?“ (Bella, Formen; Dinge in Farbe gezeigt, weil die Schattenbilder alle gleich viereckig aussahen)
 - 2026-12-09: Lied 46 „Wie bleiben Tiere warm?“ (gesungen von Bella statt Bruno, weil Bruno das Lied davor sang; ohne Winterschlaf, der schon in Lied 37 vorkam; Melodie C, Spieluhr); Short 43 „Wer macht Quak, Summ und Piep?“ (Hopsi; Ente durch Fisch ersetzt, weil Ente und Frosch beide „quak“ machen)
 - 2026-12-09: Lied 45 „Kommet, ihr Hirten“ (Bruno, 3/4, Oberstimme aus den LilyPond-Noten der Wikipedia, alle 3 Strophen nach Riedel; Schlussnote „Fraun/nicht“ über die Viertelpause gehalten); Short 42 „Was ist grün?“ (Bella, Farben)
 - 2026-12-08: Lied 44 „Eislaufen im Wohnzimmer“ (Hopsi; gleiten, drehen, Pinguin, bremsen; Hinweis „nur mit einem Erwachsenen“; Melodie D, Xylophon); Short 41 „Wie viele Geschenke?“ (Bruno, Zählen)
