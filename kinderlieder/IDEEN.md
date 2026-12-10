@@ -38,7 +38,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Süßer die Glocken nie klingen** (Bella, Advent) – Text Friedrich Wilhelm Kritzinger (†1890), Melodie volkstümlich (Thüringen, gedruckt 1860)
 - [x] **Morgen, Kinder, wird's was geben** (Hopsi, vor Weihnachten) – Text nach Karl Friedrich Splittegarb (†1802), Melodie Carl Gottlieb Hering (†1853) – nur Strophen ohne Spielzeugwaffen verwenden, vorher prüfen
 - [x] **Kommet, ihr Hirten** (Bruno, Weihnachten) – Text Carl Riedel (†1888), Melodie böhmisch (Olmütz 1847)
-- [ ] **O du fröhliche** (Bella, Weihnachten) – Text Johannes Daniel Falk (†1826), Melodie sizilianisches Volkslied
+- [x] **O du fröhliche** (Bella, Weihnachten) – Text Johannes Daniel Falk (†1826), Melodie sizilianisches Volkslied
 - [ ] **Stille Nacht, heilige Nacht** (Bruno, ruhig, 24.12.) – Text Joseph Mohr (†1848), Melodie Franz Xaver Gruber (†1863)
 - [ ] **Alle meine Entchen** (Bella) – volkstümlich
 - [ ] **Bruder Jakob** (Bruno) – volkstümlich
@@ -167,7 +167,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was ist grün?** (Frosch, Tannenbaum, Blatt, Apfel; Farben)
 - [x] **Wer macht Quak, Summ und Piep?** (Frosch, Biene, Vogel, Ente; Geräusch raten)
 - [x] **Was ist eckig?** (Buch, Fenster, Geschenk, Schachtel; Formen)
-- [ ] **Was essen wir zum Frühstück?** (Ei, Apfel, Banane, Honig; Hinweis-Rätsel)
+- [x] **Was essen wir zum Frühstück?** (Ei, Apfel, Banane, Honig; Hinweis-Rätsel)
 - [ ] **Was braucht man im Regen?** (Jacke, Stiefel, Regen, Pfütze; Schattenbild)
 - [ ] **Wie viele Fische?** (Zählen; `anzahl`)
 - [ ] **Was ist orange?** (Möhre, Fisch, Seestern, Ball; Farben)
@@ -176,6 +176,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Was fährt auf Schienen, was fliegt?** (Zug, Flugzeug, Auto, Schiff; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-10: Lied 48 „O du fröhliche“ (Bella, Melodie „O sanctissima“ aus den LilyPond-Noten der Wikipedia, nach Es transponiert; alle 3 Strophen der heutigen Fassung Falk/Holzschuher; punktierte Zweiton-Silben wie „Welt“ gleichmäßig aufgeteilt); Short 45 „Was essen wir zum Frühstück?“ (Hopsi, Hinweis-Rätsel)
 - 2026-12-09: Lied 47 „Wir bauen eine Schneeburg“ (Bruno; schaufeln, klopfen, krabbeln, jubeln; Melodie F, Celesta); Short 44 „Was ist eckig?“ (Bella, Formen; Dinge in Farbe gezeigt, weil die Schattenbilder alle gleich viereckig aussahen)
 - 2026-12-09: Lied 46 „Wie bleiben Tiere warm?“ (gesungen von Bella statt Bruno, weil Bruno das Lied davor sang; ohne Winterschlaf, der schon in Lied 37 vorkam; Melodie C, Spieluhr); Short 43 „Wer macht Quak, Summ und Piep?“ (Hopsi; Ente durch Fisch ersetzt, weil Ente und Frosch beide „quak“ machen)
 - 2026-12-09: Lied 45 „Kommet, ihr Hirten“ (Bruno, 3/4, Oberstimme aus den LilyPond-Noten der Wikipedia, alle 3 Strophen nach Riedel; Schlussnote „Fraun/nicht“ über die Viertelpause gehalten); Short 42 „Was ist grün?“ (Bella, Farben)

@@ -1,0 +1,702 @@
+{
+  "titel": "O du fröhliche – Weihnachtslied mit Bella Biene",
+  "kurztitel": "O du fröhliche",
+  "herkunft": "Text: Johannes Daniel Falk (†1826, Strophe 1, 1816) und Heinrich Holzschuher (†1847, Strophen 2 und 3, 1826); Melodie: „O sanctissima“, gedruckt 1792",
+  "figur": {
+    "typ": "biene",
+    "name": "Bella"
+  },
+  "tempo": 100,
+  "tonart": "Es",
+  "instrument": "glockenspiel",
+  "begleitung": "klavier",
+  "akzent": "#f9a825",
+  "winter": true,
+  "zwischenspiele": false,
+  "veroeffentlichen_um": "07:30",
+  "aussprache": {
+    "Heere": "Hehre"
+  },
+  "teile": {
+    "froehlich": {
+      "art": "strophe",
+      "farbe": "#f9a825",
+      "wort": "FRÖHLICH",
+      "melodie": [
+        [
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            2
+          ]
+        ],
+        [
+          [
+            6,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            4,
+            8
+          ]
+        ],
+        [
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            4,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            4,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            4,
+            5
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            7,
+            4,
+            6
+          ],
+          [
+            5,
+            4,
+            4
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            8
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "O du fröhliche,",
+          "bild": "stern"
+        },
+        {
+          "text": "o du selige,",
+          "bild": "stern"
+        },
+        {
+          "text": "gnadenbringende",
+          "bild": "kerze"
+        },
+        {
+          "text": "Weihnachtszeit!",
+          "bild": "tannenbaum",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Welt ging verloren,",
+          "bild": "sterne"
+        },
+        {
+          "text": "Christ ist geboren:",
+          "bild": "stern"
+        },
+        {
+          "text": "Freue, freue dich, o",
+          "bild": "glocke"
+        },
+        {
+          "text": "Christenheit!",
+          "bild": "glocke",
+          "effekt": "klingel"
+        }
+      ]
+    },
+    "weihnachten": {
+      "art": "strophe",
+      "farbe": "#c62828",
+      "wort": "WEIHNACHTEN",
+      "melodie": [
+        [
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            2
+          ]
+        ],
+        [
+          [
+            6,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            4,
+            8
+          ]
+        ],
+        [
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            4,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            4,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            4,
+            5
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            7,
+            4,
+            6
+          ],
+          [
+            5,
+            4,
+            4
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            8
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "O du fröhliche,",
+          "bild": "kerze"
+        },
+        {
+          "text": "o du selige,",
+          "bild": "kerze"
+        },
+        {
+          "text": "gnadenbringende",
+          "bild": "tannenbaum"
+        },
+        {
+          "text": "Weihnachtszeit!",
+          "bild": "tannenbaum",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Christ ist erschienen,",
+          "bild": "stern"
+        },
+        {
+          "text": "uns zu versühnen:",
+          "bild": "herz"
+        },
+        {
+          "text": "Freue, freue dich, o",
+          "bild": "glocke"
+        },
+        {
+          "text": "Christenheit!",
+          "bild": "glocke",
+          "effekt": "klingel"
+        }
+      ]
+    },
+    "jubel": {
+      "art": "strophe",
+      "farbe": "#1565c0",
+      "wort": "JUBEL",
+      "melodie": [
+        [
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            2
+          ]
+        ],
+        [
+          [
+            6,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            4,
+            8
+          ]
+        ],
+        [
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            4,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            4,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            4,
+            5
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            7,
+            4,
+            6
+          ],
+          [
+            5,
+            4,
+            4
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            8
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "O du fröhliche,",
+          "bild": "sterne"
+        },
+        {
+          "text": "o du selige,",
+          "bild": "sterne"
+        },
+        {
+          "text": "gnadenbringende",
+          "bild": "kerze"
+        },
+        {
+          "text": "Weihnachtszeit!",
+          "bild": "tannenbaum",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Himmlische Heere",
+          "bild": "sterne"
+        },
+        {
+          "text": "jauchzen dir Ehre:",
+          "bild": "herz"
+        },
+        {
+          "text": "Freue, freue dich, o",
+          "bild": "glocke"
+        },
+        {
+          "text": "Christenheit!",
+          "bild": "glocke",
+          "effekt": "klingel"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bella Biene! Bald ist Weihnachten. Die Kerzen leuchten und die Glocken klingen. Sing mit mir!"
+    },
+    "froehlich",
+    {
+      "sprich": "Und jetzt die zweite Strophe."
+    },
+    "weihnachten",
+    {
+      "sprich": "Und die letzte Strophe, ganz fröhlich!"
+    },
+    "jubel"
+  ],
+  "tschuess": "Frohe Weihnachten! Summ, summ, tschüss!",
+  "vorschau_bilder": [
+    "tannenbaum",
+    "kerze",
+    "stern"
+  ],
+  "beschreibung": "O du fröhliche – das bekannte Weihnachtslied zum Mitsingen mit Text, gesungen von Bella Biene. Mit Kerzen, Sternen und Tannenbaum für Heiligabend und die ganze Weihnachtszeit. Für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "O du fröhliche",
+    "Weihnachtslieder für Kinder",
+    "Weihnachtslied Kinder",
+    "Weihnachtslieder zum Mitsingen",
+    "Heiligabend Lieder"
+  ],
+  "tags": [
+    "Weihnachtslied",
+    "Heiligabend",
+    "Volkslied",
+    "Kerzen",
+    "Biene"
+  ]
+}
