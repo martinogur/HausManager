@@ -1,0 +1,22 @@
+{
+  "titel": "Was braucht man im Regen? Rate mal mit Bruno Bär 🐻 Ratespiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "IM REGEN?",
+  "akzent": "#1e88e5",
+  "palette": 1,
+  "tempo": 110,
+  "tonart": "D",
+  "instrument": "pizzicato",
+  "start": "Oh, es regnet! Was brauchen wir draußen? Rate mal!",
+  "fragen": ["Und was noch?", "Was brauchen wir auch?", "Und das letzte?"],
+  "dinge": [
+    {"bild": "regenschirm", "wort": "SCHIRM", "antwort": "Ein Regenschirm! Da bleibt man trocken!", "farbe": "#e53935"},
+    {"bild": "jacke", "wort": "JACKE", "antwort": "Eine Regenjacke! Schön warm und trocken!", "farbe": "#fbc02d"},
+    {"bild": "stiefel", "wort": "GUMMISTIEFEL", "antwort": "Gummistiefel! Ab in die Pfütze!", "farbe": "#c62828"},
+    {"bild": "muetze", "wort": "MÜTZE", "antwort": "Eine Mütze! Für den Kopf!", "farbe": "#1565c0"}
+  ],
+  "ende": "Springst du auch gern in Pfützen?",
+  "beschreibung": "Regenschirm, Regenjacke, Gummistiefel oder Mütze? Rate mit Bruno Bär, was man im Regen braucht! 3, 2, 1 – und los! Ein Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Ratespiel Kinder", "Regen Kinder", "Wetter Kinder", "Rate mal Kinder"],
+  "tags": ["Ratespiel für Kinder", "Regen", "Wetter", "Kleidung", "Liederwiese"]
+}

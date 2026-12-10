@@ -2314,3 +2314,70 @@ def _schneeburg(z, f, t):
 for _n, _fz in (("schaufel", _schaufel), ("schneeburg", _schneeburg)):
     ZEICHNER[_n] = _fz
     ANIMIERT.add(_n)
+
+
+def _gesicht(z, t, art):
+    """Rundes Gesicht mit einem Gefühl: froh, traurig, wuetend, muede."""
+    farbe = {"froh": (255, 213, 79, 255), "traurig": (144, 202, 249, 255),
+             "wuetend": (239, 83, 80, 255), "muede": (179, 157, 219, 255)}[art]
+    dy = math.sin(t * 3) * 1.5 if art == "froh" else 0
+    z.ell(50, 52 + dy, 34, 34, farbe)
+    if art == "froh":
+        for x in (38, 62):
+            z.linie([(x - 6, 44 + dy), (x, 38 + dy), (x + 6, 44 + dy)], LINIE, 2.0)
+        z.poly([(32, 58 + dy), (68, 58 + dy), (60, 72 + dy), (40, 72 + dy)], (183, 28, 28, 255))
+        z.ell(50, 69 + dy, 7, 3, (240, 98, 146, 255), outline=None)
+        for x in (28, 72):
+            z.ell(x, 58 + dy, 5, 3, (255, 138, 128, 255), outline=None)
+    elif art == "traurig":
+        for x in (38, 62):
+            z.ell(x, 46, 3.5, 4.5, LINIE, outline=None)
+            innen = 1 if x < 50 else -1
+            z.linie([(x - 7 * innen, 39), (x + 7 * innen, 33)], LINIE, 1.5)
+        z.linie([(38, 72), (44, 66), (56, 66), (62, 72)], LINIE, 2.0)
+        tr = (t * 0.8) % 1.0
+        z.ell(36, 54 + tr * 14, 2.5, 3.5, (30, 136, 229, 255), outline=None)
+    elif art == "wuetend":
+        for x in (38, 62):
+            z.ell(x, 48, 3.5, 4, LINIE, outline=None)
+        z.linie([(30, 36), (44, 42)], LINIE, 2.2)
+        z.linie([(70, 36), (56, 42)], LINIE, 2.2)
+        z.linie([(38, 70), (62, 70)], LINIE, 2.2)
+        dampf = (t * 1.2) % 1.0
+        for x in (18, 82):
+            z.ell(x, 30 - dampf * 10, 4 + dampf * 3, 3 + dampf * 2, (238, 238, 238, int(220 * (1 - dampf))), outline=None)
+    else:  # muede
+        for x in (38, 62):
+            z.linie([(x - 7, 46), (x, 49), (x + 7, 46)], LINIE, 2.0)
+        offen = 4 + 4 * abs(math.sin(t * 1.2))
+        z.ell(50, 68, 6, offen, (121, 85, 72, 255))
+        ph = (t * 0.6) % 1.0
+        g = schrift(int(9 * (0.6 + ph * 0.7) * z.u))
+        z.d.text(z.P(76 + ph * 8, 26 - ph * 14), "z", font=g, fill=(255, 255, 255, int(255 * (1 - ph))), anchor="mm",
+                 stroke_width=max(1, int(0.6 * z.u)), stroke_fill=(57, 73, 171, int(255 * (1 - ph))))
+
+
+for _art in ("froh", "traurig", "wuetend", "muede"):
+    ZEICHNER["gefuehl_" + _art] = (lambda a: (lambda z, f, t: _gesicht(z, t, a)))(_art)
+    ANIMIERT.add("gefuehl_" + _art)
+
+
+def _regenschirm(z, f, t):
+    """Bunter Regenschirm im Regen; Tropfen perlen ab."""
+    w = math.sin(t * 2) * 5
+    pts = [(50 + 38 * math.cos(math.radians(180 + a)), 46 + 30 * math.sin(math.radians(180 + a))) for a in range(0, 181, 10)]
+    z.poly(pts + [(88, 46), (12, 46)], (229, 57, 53, 255))
+    for k, x in enumerate((25, 50, 75)):
+        z.poly([(x - 12.5, 46), (x, 18 if k == 1 else 24), (x + 12.5, 46)], (255, 202, 40, 255) if k % 2 == 0 else (30, 136, 229, 255), outline=None)
+    z.linie([(50, 46), (50 + w * 0.3, 80)], (93, 64, 55, 255), 2.0)
+    z.linie([(50 + w * 0.3, 80), (44 + w * 0.3, 86), (38 + w * 0.3, 80)], (93, 64, 55, 255), 2.0)
+    rng = random.Random(5)
+    for k in range(8):
+        x = rng.uniform(8, 92)
+        y = (rng.uniform(0, 100) + t * 60) % 100
+        if y < 16 or (abs(x - 50) > 40 and y < 90) or y > 50:
+            z.ell(x, y, 1.2, 2.6, (100, 181, 246, 255), outline=None)
+
+
+ZEICHNER["regenschirm"] = _regenschirm
+ANIMIERT.add("regenschirm")

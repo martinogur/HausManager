@@ -76,7 +76,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [ ] **Hallo, neues Jahr!** (alle drei, um den 30. Dezember): Uhr, zählen von 5 bis 1, Wünsche fürs neue Jahr (ohne Feuerwerk)
 - [x] **Bella räumt auf**: Aufräumlied, Spielzeug in die Kiste, Bücher ins Regal, Teddy aufs Bett
 - [x] **Brunos Wetterlied** (als „Bellas Wetterlied“, ohne Gewitter, weil Bruno heute schon singt): Sonne, Regen, Wind, Schnee, Gewitter, und was man dann anzieht
-- [ ] **Hopsis Gefühle**: fröhlich, traurig, wütend, müde, erschrocken, und was dann hilft
+- [x] **Hopsis Gefühle**: fröhlich, traurig, wütend, müde, erschrocken, und was dann hilft
 - [x] **Das Ampel-Lied mit Bella**: Rot = stehen, Grün = gehen, links und rechts schauen (Fußgängerampel hat kein Gelb)
 - [x] **Bitte und Danke**: Höflichkeitslied (Bella, mit Bitte schön und Entschuldigung)
 - [ ] **Groß und klein, laut und leise**: Gegensätze-Lied
@@ -168,7 +168,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wer macht Quak, Summ und Piep?** (Frosch, Biene, Vogel, Ente; Geräusch raten)
 - [x] **Was ist eckig?** (Buch, Fenster, Geschenk, Schachtel; Formen)
 - [x] **Was essen wir zum Frühstück?** (Ei, Apfel, Banane, Honig; Hinweis-Rätsel)
-- [ ] **Was braucht man im Regen?** (Jacke, Stiefel, Regen, Pfütze; Schattenbild)
+- [x] **Was braucht man im Regen?** (Jacke, Stiefel, Regen, Pfütze; Schattenbild)
 - [ ] **Wie viele Fische?** (Zählen; `anzahl`)
 - [ ] **Was ist orange?** (Möhre, Fisch, Seestern, Ball; Farben)
 - [ ] **Wer wohnt auf dem Bauernhof?** (Kuh, Schaf, Hund, Ente; Hinweis-Rätsel)
@@ -176,6 +176,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Was fährt auf Schienen, was fliegt?** (Zug, Flugzeug, Auto, Schiff; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-10: Lied 49 „Hopsis Gefühle“ (fröhlich, traurig, wütend, müde und was hilft; „Heiligabend“ und „Hallo, neues Jahr!“ bleiben offen bis kurz vor dem Termin; Melodie A, Klavier); Short 46 „Was braucht man im Regen?“ (Bruno, Schattenbild; Schirm, Jacke, Gummistiefel, Mütze)
 - 2026-12-10: Lied 48 „O du fröhliche“ (Bella, Melodie „O sanctissima“ aus den LilyPond-Noten der Wikipedia, nach Es transponiert; alle 3 Strophen der heutigen Fassung Falk/Holzschuher; punktierte Zweiton-Silben wie „Welt“ gleichmäßig aufgeteilt); Short 45 „Was essen wir zum Frühstück?“ (Hopsi, Hinweis-Rätsel)
 - 2026-12-09: Lied 47 „Wir bauen eine Schneeburg“ (Bruno; schaufeln, klopfen, krabbeln, jubeln; Melodie F, Celesta); Short 44 „Was ist eckig?“ (Bella, Formen; Dinge in Farbe gezeigt, weil die Schattenbilder alle gleich viereckig aussahen)
 - 2026-12-09: Lied 46 „Wie bleiben Tiere warm?“ (gesungen von Bella statt Bruno, weil Bruno das Lied davor sang; ohne Winterschlaf, der schon in Lied 37 vorkam; Melodie C, Spieluhr); Short 43 „Wer macht Quak, Summ und Piep?“ (Hopsi; Ente durch Fisch ersetzt, weil Ente und Frosch beide „quak“ machen)
