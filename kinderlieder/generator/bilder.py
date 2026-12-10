@@ -2381,3 +2381,34 @@ def _regenschirm(z, f, t):
 
 ZEICHNER["regenschirm"] = _regenschirm
 ANIMIERT.add("regenschirm")
+
+
+def _finger_hand(z, t, n):
+    """Kinderhand, die n Finger zeigt (1 = Daumen, 2 = + Zeigefinger … 5 = alle); winkt leicht."""
+    w = math.sin(t * 4) * 6
+    c, si = math.cos(math.radians(w)), math.sin(math.radians(w))
+
+    def R(x, y):
+        x, y = x - 50, y - 80
+        return (50 + x * c - y * si, 80 + x * si + y * c)
+
+    def fl(fx, fy, rx, ry, ww):
+        z.poly([R(x, y) for x, y in ellipse_poly(fx, fy, rx, ry, ww)], HAUT, outline=HAUT_LINIE)
+    lang = [(39, 34, 5.5, 15, -8), (51, 30, 5.5, 17, 0), (63, 34, 5.5, 15, 8), (73, 42, 5, 12, 18)]
+    for i, (fx, fy, rx, ry, ww) in enumerate(lang):
+        if i + 2 <= n:
+            fl(fx, fy, rx, ry, ww)
+    fl(54, 64, 22, 19, 0)
+    for i, (fx, fy, rx, ry, ww) in enumerate(lang):
+        if i + 2 > n:  # eingeklappter Finger: Knöchel oben auf der Handfläche
+            fl(fx, 50, rx, 5, 0)
+    if n >= 1:
+        fl(28, 58, 6, 13, -55)
+    g = schrift(int(14 * z.u))
+    z.d.text(z.P(22, 24), str(n), font=g, fill=(255, 255, 255, 255), anchor="mm",
+             stroke_width=max(1, int(1.0 * z.u)), stroke_fill=(94, 53, 177, 255))
+
+
+for _k in range(1, 6):
+    ZEICHNER["finger%d" % _k] = (lambda k: (lambda z, f, t: _finger_hand(z, t, k)))(_k)
+    ANIMIERT.add("finger%d" % _k)

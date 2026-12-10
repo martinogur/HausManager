@@ -109,7 +109,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Das Wackel-Lied** (Bruno): Kopf, Schultern, Bauch und Po wackeln
 - [x] **Eislaufen im Wohnzimmer** (Hopsi, Dezember): gleiten auf Socken, Arme ausbreiten, Kreis drehen, vorsichtig bremsen
 - [x] **Wir bauen eine Schneeburg** (Bruno, Dezember): Schnee schaufeln, klopfen, Mauer hoch, Tür bauen, reinkrabbeln
-- [ ] **Fünf kleine Finger** (Bella): Fingerspiel, jeder Finger winkt, zählen bis fünf
+- [x] **Fünf kleine Finger** (Bella): Fingerspiel, jeder Finger winkt, zählen bis fünf
 - [ ] **Tanzen und Stopp!** (alle drei): tanzen, bei „Stopp“ ganz still stehen wie eine Statue
 - [ ] **Langsam wie die Schnecke, schnell wie der Hase** (Hopsi): Tempo-Spiel, langsam und schnell bewegen
 - [ ] **Arme hoch, Arme runter** (Bella): oben und unten, vorne und hinten, rechts und links
@@ -169,13 +169,14 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was ist eckig?** (Buch, Fenster, Geschenk, Schachtel; Formen)
 - [x] **Was essen wir zum Frühstück?** (Ei, Apfel, Banane, Honig; Hinweis-Rätsel)
 - [x] **Was braucht man im Regen?** (Jacke, Stiefel, Regen, Pfütze; Schattenbild)
-- [ ] **Wie viele Fische?** (Zählen; `anzahl`)
+- [x] **Wie viele Fische?** (Zählen; `anzahl`)
 - [ ] **Was ist orange?** (Möhre, Fisch, Seestern, Ball; Farben)
 - [ ] **Wer wohnt auf dem Bauernhof?** (Kuh, Schaf, Hund, Ente; Hinweis-Rätsel)
 - [ ] **Was ist im Wald?** (Igel, Blatt, Tannenbaum, Vogel; Schattenbild)
 - [ ] **Was fährt auf Schienen, was fliegt?** (Zug, Flugzeug, Auto, Schiff; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-10: Lied 50 „Fünf kleine Finger“ (Bella; eigenes Fingerspiel, kein bekannter Fingerreim; Melodie B, Marimba); Short 47 „Wie viele Fische?“ (Hopsi, Zählen)
 - 2026-12-10: Lied 49 „Hopsis Gefühle“ (fröhlich, traurig, wütend, müde und was hilft; „Heiligabend“ und „Hallo, neues Jahr!“ bleiben offen bis kurz vor dem Termin; Melodie A, Klavier); Short 46 „Was braucht man im Regen?“ (Bruno, Schattenbild; Schirm, Jacke, Gummistiefel, Mütze)
 - 2026-12-10: Lied 48 „O du fröhliche“ (Bella, Melodie „O sanctissima“ aus den LilyPond-Noten der Wikipedia, nach Es transponiert; alle 3 Strophen der heutigen Fassung Falk/Holzschuher; punktierte Zweiton-Silben wie „Welt“ gleichmäßig aufgeteilt); Short 45 „Was essen wir zum Frühstück?“ (Hopsi, Hinweis-Rätsel)
 - 2026-12-09: Lied 47 „Wir bauen eine Schneeburg“ (Bruno; schaufeln, klopfen, krabbeln, jubeln; Melodie F, Celesta); Short 44 „Was ist eckig?“ (Bella, Formen; Dinge in Farbe gezeigt, weil die Schattenbilder alle gleich viereckig aussahen)
