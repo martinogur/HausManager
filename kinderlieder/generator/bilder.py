@@ -2412,3 +2412,46 @@ def _finger_hand(z, t, n):
 for _k in range(1, 6):
     ZEICHNER["finger%d" % _k] = (lambda k: (lambda z, f, t: _finger_hand(z, t, k)))(_k)
     ANIMIERT.add("finger%d" % _k)
+
+
+def _wasser_flaeche(z, t, y=62):
+    pts = [(0, 100)]
+    for i in range(41):
+        x = i * 2.5
+        pts.append((x, y + 2 * math.sin(x * 0.2 + t * 3)))
+    pts.append((100, 100))
+    z.poly(pts, (129, 212, 250, 255), outline=None)
+
+
+def _entchen_see(z, f, t):
+    """Drei kleine Entchen schwimmen hintereinander auf dem See."""
+    _wasser_flaeche(z, t)
+    gelb, rand = (255, 214, 0, 255), (230, 160, 0, 255)
+    for k, (x, s) in enumerate(((26, 1.0), (52, 0.85), (74, 0.75))):
+        dy = math.sin(t * 3 + k) * 1.5
+        y = 58 + dy
+        z.ell(x, y, 12 * s, 7 * s, gelb, outline=rand)
+        z.poly([(x + 10 * s, y - 2 * s), (x + 16 * s, y - 8 * s), (x + 14 * s, y + 1 * s)], gelb, outline=rand)
+        z.ell(x - 8 * s, y - 9 * s, 6.5 * s, 6 * s, gelb, outline=rand)
+        z.poly([(x - 14 * s, y - 10 * s), (x - 19 * s, y - 8 * s), (x - 14 * s, y - 6 * s)], (255, 112, 67, 255), outline=None)
+        z.ell(x - 10 * s, y - 11 * s, 1.2 * s, 1.4 * s, LINIE, outline=None)
+
+
+def _entchen_kopfueber(z, f, t):
+    """Entchen gründelt: Köpfchen im Wasser, Schwänzchen in die Höh – wackelt mit dem Schwanz."""
+    gelb, rand = (255, 214, 0, 255), (230, 160, 0, 255)
+    w = math.sin(t * 6) * 8
+    z.ell(50, 54, 15, 19, gelb, outline=rand, winkel=10)
+    z.poly([(48, 36), (54 + w * 0.3, 18), (58, 38)], gelb, outline=rand)
+    for x in (44, 56):
+        z.linie([(x, 42), (x - 2 + w * 0.2, 30)], (255, 112, 67, 255), 1.6)
+        z.ell(x - 2 + w * 0.2, 29, 3.5, 2, (255, 112, 67, 255), outline=None)
+    _wasser_flaeche(z, t, 64)
+    for k in range(3):
+        ph = (t * 0.9 + k / 3) % 1.0
+        z.ell(30 + k * 20, 78 - ph * 10, 2 + ph, 2 + ph, (225, 245, 254, int(230 * (1 - ph))), outline=None)
+
+
+for _n, _fz in (("entchen_see", _entchen_see), ("entchen_kopfueber", _entchen_kopfueber)):
+    ZEICHNER[_n] = _fz
+    ANIMIERT.add(_n)
