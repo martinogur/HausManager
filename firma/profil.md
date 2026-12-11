@@ -27,7 +27,7 @@
 - Hauptstadt / Region: Gütersloh & Umgebung (Kreis Gütersloh)
 - Randorte (ca. 25 km, z. B. Spenge, Bad Rothenfelde): nur, wenn dort mehrere Aufträge zusammenkommen (Inhaber 01.12.2026)
 - Anfahrtskosten werden in Kundentexten nie genannt (Inhaber 01.12.2026)
-- Umkreis: ca. 25 km – Gütersloh, Rheda-Wiedenbrück, Harsewinkel, Verl, Herzebrock-Clarholz, Steinhagen, Halle, Schloß Holte-Stukenbrock, Bielefeld-Süd (Inhaber 02.12.2026: so lassen)
+- Umkreis: ca. 25 km – Gütersloh, Rheda-Wiedenbrück, Harsewinkel, Verl, Herzebrock-Clarholz, Steinhagen, Halle, Schloß Holte-Stukenbrock, Bielefeld-Süd, Rietberg (Inhaber 02.12.2026: so lassen; Rietberg bestätigt 11.12.2026)
 - Wichtige Stadtteile / Nachbarorte: [OFFEN]
 
 ## Leistungen (laut Webseite)
