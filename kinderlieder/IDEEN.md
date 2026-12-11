@@ -79,7 +79,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Hopsis Gefühle**: fröhlich, traurig, wütend, müde, erschrocken, und was dann hilft
 - [x] **Das Ampel-Lied mit Bella**: Rot = stehen, Grün = gehen, links und rechts schauen (Fußgängerampel hat kein Gelb)
 - [x] **Bitte und Danke**: Höflichkeitslied (Bella, mit Bitte schön und Entschuldigung)
-- [ ] **Groß und klein, laut und leise**: Gegensätze-Lied
+- [x] **Groß und klein, laut und leise**: Gegensätze-Lied
 - [ ] **Die Wochentage mit Bella**: Montag bis Sonntag, jeden Tag ein anderes Erlebnis
 - [ ] **Obst und Gemüse**: gesund essen, Apfel, Birne, Gurke, Tomate, Brokkoli
 - [ ] **Fahrzeuge auf der Liederwiese**: Auto, Bus, Zug, Traktor, Feuerwehr, Flugzeug, mit Geräuschen
@@ -171,11 +171,12 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was braucht man im Regen?** (Jacke, Stiefel, Regen, Pfütze; Schattenbild)
 - [x] **Wie viele Fische?** (Zählen; `anzahl`)
 - [x] **Was ist orange?** (Möhre, Fisch, Seestern, Ball; Farben)
-- [ ] **Wer wohnt auf dem Bauernhof?** (Kuh, Schaf, Hund, Ente; Hinweis-Rätsel)
+- [x] **Wer wohnt auf dem Bauernhof?** (Kuh, Schaf, Hund, Ente; Hinweis-Rätsel)
 - [ ] **Was ist im Wald?** (Igel, Blatt, Tannenbaum, Vogel; Schattenbild)
 - [ ] **Was fährt auf Schienen, was fliegt?** (Zug, Flugzeug, Auto, Schiff; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-11: Lied 52 „Groß und klein – das Gegensätze-Lied“ (Hopsi; groß/klein, oben/unten, schnell/langsam, hell/dunkel – „laut/leise“ weggelassen, weil schon in Lied 32; Melodie E, Pizzicato); Short 49 „Wer wohnt auf dem Bauernhof?“ (Hopsi, Hinweis-Rätsel)
 - 2026-12-11: Lied 51 „Alle meine Entchen“ (gesungen von Bruno statt Bella; nur die traditionelle Strophe, dreimal mit Mitmach-Runde – Zusatzstrophen mit ungeklärter Herkunft weggelassen; Melodie aus den LilyPond-Noten der Wikipedia, nach F transponiert; „Stille Nacht“ übersprungen, bis kurz vor Heiligabend); Short 48 „Was ist orange?“ (Bella, Farben; Ball durch Katze ersetzt, weil der Ball bunt ist)
 - 2026-12-10: Lied 50 „Fünf kleine Finger“ (Bella; eigenes Fingerspiel, kein bekannter Fingerreim; Melodie B, Marimba); Short 47 „Wie viele Fische?“ (Hopsi, Zählen)
 - 2026-12-10: Lied 49 „Hopsis Gefühle“ (fröhlich, traurig, wütend, müde und was hilft; „Heiligabend“ und „Hallo, neues Jahr!“ bleiben offen bis kurz vor dem Termin; Melodie A, Klavier); Short 46 „Was braucht man im Regen?“ (Bruno, Schattenbild; Schirm, Jacke, Gummistiefel, Mütze)

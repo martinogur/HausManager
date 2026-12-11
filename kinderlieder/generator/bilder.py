@@ -2455,3 +2455,26 @@ def _entchen_kopfueber(z, f, t):
 for _n, _fz in (("entchen_see", _entchen_see), ("entchen_kopfueber", _entchen_kopfueber)):
     ZEICHNER[_n] = _fz
     ANIMIERT.add(_n)
+
+
+def _schnecke(z, f, t):
+    """Langsame Schnecke mit Spiralhaus, die ganz gemächlich kriecht."""
+    dx = (t * 2) % 8 - 4
+    z.ell(50, 84, 40, 4, (200, 230, 201, 255), outline=None)
+    koerper = (255, 204, 128, 255)
+    z.poly([(18 + dx, 80), (82 + dx, 80), (84 + dx, 72), (30 + dx, 70), (22 + dx, 58), (14 + dx, 62)], koerper)
+    for x, dy in ((16, -14), (24, -16)):
+        z.linie([(x + 4 + dx, 60), (x + dx, 60 + dy)], (230, 160, 80, 255), 1.4)
+        z.ell(x + dx, 60 + dy, 2.2, 2.2, (93, 64, 55, 255), outline=None)
+    z.ell(20 + dx, 64, 1.6, 1.6, LINIE, outline=None)
+    z.ell(56 + dx, 54, 22, 20, (161, 136, 127, 255))
+    pts = []
+    for i in range(60):
+        a = i * 0.32
+        r = 18 - i * 0.28
+        pts.append((56 + dx + r * math.cos(a), 54 + r * math.sin(a)))
+    z.linie(pts, (109, 76, 65, 255), 1.4)
+
+
+ZEICHNER["schnecke"] = _schnecke
+ANIMIERT.add("schnecke")
