@@ -44,4 +44,6 @@ Die Kosten für einen beauftragten Winterdienst können in der Regel als Betrieb
 - jeden Einsatz dokumentieren lassen (Datum, Uhrzeit, Maßnahme)
 - regelmäßig kontrollieren, ob alles erledigt wird
 
+Neben Schnee und Glätte gehört auch der Schutz vor Frostschäden zur Wintervorbereitung – mehr dazu im Beitrag [Frostschutz im Mehrfamilienhaus](ratgeber-frostschutz-mehrfamilienhaus.html).
+
 **Hausmeister Helden** übernimmt den Winterdienst in Gütersloh und Umgebung von November bis März – mit Einsatzdokumentation. [Jetzt Saisonangebot anfragen](index.html#kontakt).
