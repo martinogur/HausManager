@@ -110,7 +110,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Eislaufen im Wohnzimmer** (Hopsi, Dezember): gleiten auf Socken, Arme ausbreiten, Kreis drehen, vorsichtig bremsen
 - [x] **Wir bauen eine Schneeburg** (Bruno, Dezember): Schnee schaufeln, klopfen, Mauer hoch, Tür bauen, reinkrabbeln
 - [x] **Fünf kleine Finger** (Bella): Fingerspiel, jeder Finger winkt, zählen bis fünf
-- [ ] **Tanzen und Stopp!** (alle drei): tanzen, bei „Stopp“ ganz still stehen wie eine Statue
+- [x] **Tanzen und Stopp!** (alle drei): tanzen, bei „Stopp“ ganz still stehen wie eine Statue
 - [ ] **Langsam wie die Schnecke, schnell wie der Hase** (Hopsi): Tempo-Spiel, langsam und schnell bewegen
 - [ ] **Arme hoch, Arme runter** (Bella): oben und unten, vorne und hinten, rechts und links
 - [ ] **Tiere bewegen sich** (Hopsi): watscheln wie die Ente, hüpfen wie der Frosch, schleichen wie die Katze
@@ -172,10 +172,11 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wie viele Fische?** (Zählen; `anzahl`)
 - [x] **Was ist orange?** (Möhre, Fisch, Seestern, Ball; Farben)
 - [x] **Wer wohnt auf dem Bauernhof?** (Kuh, Schaf, Hund, Ente; Hinweis-Rätsel)
-- [ ] **Was ist im Wald?** (Igel, Blatt, Tannenbaum, Vogel; Schattenbild)
+- [x] **Was ist im Wald?** (Igel, Blatt, Tannenbaum, Vogel; Schattenbild)
 - [ ] **Was fährt auf Schienen, was fliegt?** (Zug, Flugzeug, Auto, Schiff; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-11: Lied 53 „Tanzen und Stopp!“ (Bella singt, Hopsi und Bruno tanzen im Bild mit; Stopp-Pausen als Sprechteile; Melodie C, Glockenspiel); Short 50 „Was ist im Wald?“ (Bruno, Schattenbild). Außerdem behoben: Die Gefühls-Gesichter aus Lied 49 hatten die Hilfsfunktion `_gesicht` überschrieben, dadurch konnten die Formen-Bilder (Kreis, Dreieck, Viereck, Formen, Stern) seit dem 10.12. nicht mehr gezeichnet werden
 - 2026-12-11: Lied 52 „Groß und klein – das Gegensätze-Lied“ (Hopsi; groß/klein, oben/unten, schnell/langsam, hell/dunkel – „laut/leise“ weggelassen, weil schon in Lied 32; Melodie E, Pizzicato); Short 49 „Wer wohnt auf dem Bauernhof?“ (Hopsi, Hinweis-Rätsel)
 - 2026-12-11: Lied 51 „Alle meine Entchen“ (gesungen von Bruno statt Bella; nur die traditionelle Strophe, dreimal mit Mitmach-Runde – Zusatzstrophen mit ungeklärter Herkunft weggelassen; Melodie aus den LilyPond-Noten der Wikipedia, nach F transponiert; „Stille Nacht“ übersprungen, bis kurz vor Heiligabend); Short 48 „Was ist orange?“ (Bella, Farben; Ball durch Katze ersetzt, weil der Ball bunt ist)
 - 2026-12-10: Lied 50 „Fünf kleine Finger“ (Bella; eigenes Fingerspiel, kein bekannter Fingerreim; Melodie B, Marimba); Short 47 „Wie viele Fische?“ (Hopsi, Zählen)

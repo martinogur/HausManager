@@ -2316,7 +2316,7 @@ for _n, _fz in (("schaufel", _schaufel), ("schneeburg", _schneeburg)):
     ANIMIERT.add(_n)
 
 
-def _gesicht(z, t, art):
+def _gefuehl_gesicht(z, t, art):
     """Rundes Gesicht mit einem Gefühl: froh, traurig, wuetend, muede."""
     farbe = {"froh": (255, 213, 79, 255), "traurig": (144, 202, 249, 255),
              "wuetend": (239, 83, 80, 255), "muede": (179, 157, 219, 255)}[art]
@@ -2358,7 +2358,7 @@ def _gesicht(z, t, art):
 
 
 for _art in ("froh", "traurig", "wuetend", "muede"):
-    ZEICHNER["gefuehl_" + _art] = (lambda a: (lambda z, f, t: _gesicht(z, t, a)))(_art)
+    ZEICHNER["gefuehl_" + _art] = (lambda a: (lambda z, f, t: _gefuehl_gesicht(z, t, a)))(_art)
     ANIMIERT.add("gefuehl_" + _art)
 
 
