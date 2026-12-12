@@ -1,0 +1,65 @@
+{
+  "titel": "Bella räumt auf – Aufräumlied für Kinder mit Bella Biene",
+  "kurztitel": "Bella räumt auf",
+  "figur": {"typ": "biene", "name": "Bella"},
+  "melodie": "E",
+  "tempo": 108,
+  "tonart": "B",
+  "instrument": "marimba",
+  "begleitung": "gitarre",
+  "akzent": "#ab47bc",
+  "veroeffentlichen_um": "17:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "schachtel", "zeilen": [
+      "Aufgeräumt, das ist doch fein,",
+      {"text": "alles hat sein Plätzchen klein!", "effekt": "plopp"},
+      "Eins, zwei, drei, das geht im Nu,",
+      {"text": "Bella räumt – und du dazu!", "effekt": "glitzer"}
+    ]},
+    "spielzeug": {"art": "strophe", "farbe": "#1e88e5", "wort": "SPIELZEUG", "zeilen": [
+      {"text": "Bälle, Klötze, Auto, Zug,", "bild": "ball", "effekt": "boing"},
+      {"text": "in die Kiste – ist genug?", "bild": "auto"},
+      {"text": "Hopp, hinein, und Deckel zu,", "bild": "schachtel", "effekt": "tick"},
+      {"text": "jetzt hat das Spielzeug seine Ruh!", "bild": "schachtel"}
+    ]},
+    "buecher": {"art": "strophe", "farbe": "#43a047", "wort": "BÜCHER", "zeilen": [
+      {"text": "Bücher liegen kreuz und quer,", "bild": "buch"},
+      {"text": "ins Regal, das ist nicht schwer!", "bild": "buch", "effekt": "wusch"},
+      {"text": "Eins, zwei, drei, schön Seit an Seit,", "zahlen": true, "zaehlobjekt": "buch"},
+      {"text": "für die nächste Lesezeit!", "bild": "buch", "effekt": "glitzer"}
+    ]},
+    "kuscheltier": {"art": "strophe", "farbe": "#fb8c00", "wort": "KUSCHELTIER", "zeilen": [
+      {"text": "Und das Schäfchen, weich und klein,", "bild": "kuscheltier"},
+      {"text": "soll aufs Bett, da schläft es fein.", "bild": "bett"},
+      {"text": "Kissen glatt und Decke drauf,", "bild": "bett"},
+      {"text": "morgen wacht es wieder auf!", "bild": "kuscheltier", "effekt": "plopp"}
+    ]},
+    "fertig": {"art": "strophe", "farbe": "#e91e63", "wort": "FERTIG!", "zeilen": [
+      {"text": "Schau mal, alles ist jetzt da,", "bild": "herz"},
+      {"text": "aufgeräumt – hurra, hurra!", "bild": "herz", "effekt": "tada"},
+      {"text": "Platz zum Spielen gibt es hier,", "bild": "ball"},
+      {"text": "komm, wir tanzen, du und wir!", "bild": "herz", "effekt": "glitzer"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Bella Biene! Oh je, hier ist ja eine Unordnung! Hilfst du mir beim Aufräumen?"},
+    "refrain",
+    {"sprich": "Zuerst das Spielzeug. Alles in die Kiste!"},
+    "spielzeug",
+    "refrain",
+    {"sprich": "Und die Bücher? Die kommen ins Regal!"},
+    "buecher",
+    "refrain",
+    {"sprich": "Wo schläft mein Kuscheltier? Auf dem Bett!"},
+    "kuscheltier",
+    "refrain",
+    {"sprich": "Fertig! Schau mal, wie schön!"},
+    "fertig",
+    "refrain"
+  ],
+  "tschuess": "Spielzeug in die Kiste, Bücher ins Regal, Kuscheltier aufs Bett. Danke fürs Helfen! Summ, summ, tschüss!",
+  "vorschau_bilder": ["ball", "buch", "kuscheltier"],
+  "beschreibung": "Oh je, so eine Unordnung! Bella Biene räumt auf – und alle helfen mit: Spielzeug in die Kiste, Bücher ins Regal, das Kuscheltier aufs Bett. Ein fröhliches Aufräumlied, mit dem Aufräumen Spaß macht, für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Aufräumlied Kinder", "Aufräumen Lied", "Kinderlied aufräumen", "Lernlied Kleinkinder", "Kinderlieder zum Mitsingen"],
+  "tags": ["Kinderlied", "Aufräumen", "Lernlied", "Alltag", "Biene"]
+}

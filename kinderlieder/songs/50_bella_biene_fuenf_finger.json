@@ -1,0 +1,211 @@
+{
+  "titel": "Fünf kleine Finger – Fingerspiel zum Mitmachen und Zählen mit Bella Biene",
+  "kurztitel": "Fünf kleine Finger",
+  "figur": {
+    "typ": "biene",
+    "name": "Bella"
+  },
+  "melodie": "B",
+  "tempo": 104,
+  "tonart": "F",
+  "instrument": "marimba",
+  "begleitung": "klavier",
+  "akzent": "#5e35b1",
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "finger5",
+      "zeilen": [
+        "Fünf Finger an meiner Hand",
+        {
+          "text": "winken, winken, allerhand!",
+          "effekt": "wusch"
+        },
+        {
+          "text": "Eins, zwei, drei, vier, fünf, juchhe,",
+          "effekt": [
+            {
+              "typ": "plopp",
+              "wort": "eins"
+            },
+            {
+              "typ": "plopp",
+              "wort": "zwei"
+            },
+            {
+              "typ": "plopp",
+              "wort": "drei"
+            },
+            {
+              "typ": "plopp",
+              "wort": "vier"
+            },
+            {
+              "typ": "plopp",
+              "wort": "fünf"
+            }
+          ]
+        },
+        {
+          "text": "alle Finger winken: He!",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "daumen": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "EINS",
+      "zeilen": [
+        {
+          "text": "Erst der Daumen, dick und klein,",
+          "bild": "finger1"
+        },
+        {
+          "text": "streckt sich hoch: Das ist ja fein!",
+          "bild": "finger1",
+          "effekt": "boing"
+        },
+        {
+          "text": "Daumen hoch, ganz super toll!",
+          "bild": "finger1",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Eins! – das war schon wundervoll!",
+          "bild": "finger1",
+          "effekt": "plopp"
+        }
+      ]
+    },
+    "zeiger": {
+      "art": "strophe",
+      "farbe": "#fb8c00",
+      "wort": "ZWEI",
+      "zeilen": [
+        {
+          "text": "Jetzt der Zeiger, schau, er zeigt",
+          "bild": "finger2"
+        },
+        {
+          "text": "dorthin, wo die Sonne steigt!",
+          "bild": "sonne",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Zwei! Er tippt auf deine Nas,",
+          "bild": "finger2",
+          "effekt": "plopp"
+        },
+        {
+          "text": "tipp, tipp, tipp – das macht uns Spaß!",
+          "bild": "finger2",
+          "effekt": {
+            "typ": "plopp",
+            "wort": "tipp",
+            "alle": true
+          }
+        }
+      ]
+    },
+    "drei_vier": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "DREI UND VIER",
+      "zeilen": [
+        {
+          "text": "Und der Lange in der Mitt",
+          "bild": "finger3"
+        },
+        {
+          "text": "tanzt ein kleines Tänzchen mit!",
+          "bild": "finger3",
+          "effekt": "boing"
+        },
+        {
+          "text": "Drei! Und dann der Ringfinger:",
+          "bild": "finger3",
+          "effekt": "plopp"
+        },
+        {
+          "text": "Vier! Er winkt dir hin und her.",
+          "bild": "finger4",
+          "effekt": "wusch"
+        }
+      ]
+    },
+    "kleiner": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "FÜNF",
+      "zeilen": [
+        {
+          "text": "Und der Kleinste, ganz zum Schluss,",
+          "bild": "finger4"
+        },
+        {
+          "text": "gibt dir einen Fingerkuss!",
+          "bild": "herz",
+          "effekt": "plopp"
+        },
+        {
+          "text": "Fünf! Jetzt alle, hoch die Hand,",
+          "bild": "finger5",
+          "effekt": "boing"
+        },
+        {
+          "text": "Hallo! Winke übers Land!",
+          "bild": "finger5",
+          "effekt": "tada"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bella Biene! Zeig mir mal deine Hand. Wie viele Finger hast du? Wir zählen zusammen!"
+    },
+    "refrain",
+    {
+      "sprich": "Zuerst der Daumen. Daumen hoch!"
+    },
+    "daumen",
+    {
+      "sprich": "Jetzt kommt der Zeigefinger dazu. Das sind zwei!"
+    },
+    "zeiger",
+    "refrain",
+    {
+      "sprich": "Und jetzt der Lange in der Mitte und der Ringfinger!"
+    },
+    "drei_vier",
+    {
+      "sprich": "Und zum Schluss der kleine Finger!"
+    },
+    "kleiner",
+    "refrain"
+  ],
+  "tschuess": "Eins, zwei, drei, vier, fünf. Fünf Finger winken dir zu! Summ, summ, tschüss!",
+  "vorschau_bilder": [
+    "finger5",
+    "finger2",
+    "finger1"
+  ],
+  "beschreibung": "Fünf kleine Finger zum Mitmachen und Zählen! Bella Biene zeigt jeden Finger: Daumen hoch, der Zeigefinger tippt auf die Nase, der Lange tanzt, der Ringfinger winkt und der Kleine gibt einen Fingerkuss. Ein Fingerspiel für Kinder ab 2 Jahren, für Kita und zu Hause.",
+  "suchbegriffe": [
+    "Fingerspiel Kinder",
+    "Fingerspiele Kleinkinder",
+    "Zählen bis 5",
+    "Mitmachlied Kinder",
+    "Fingerspiel Kita"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Fingerspiel",
+    "Mitmachlied",
+    "Zählen",
+    "Biene"
+  ],
+  "sonne_wiegen": true
+}

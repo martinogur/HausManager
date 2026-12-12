@@ -1,0 +1,502 @@
+{
+  "titel": "Alle meine Entchen – Kinderlied zum Mitsingen mit Bruno Bär",
+  "kurztitel": "Alle meine Entchen",
+  "herkunft": "Text und Melodie: volkstümlich (Melodie um 1750 belegt, Text 19. Jahrhundert)",
+  "figur": {
+    "typ": "baer",
+    "name": "Bruno"
+  },
+  "takt": 2,
+  "tempo": 104,
+  "tonart": "F",
+  "instrument": "xylophon",
+  "begleitung": "gitarre",
+  "akzent": "#ef6c00",
+  "zwischenspiele": false,
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "07:30",
+  "teile": {
+    "eins": {
+      "art": "strophe",
+      "farbe": "#ef6c00",
+      "wort": "ENTCHEN",
+      "melodie": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Alle meine Entchen",
+          "bild": "entchen_see"
+        },
+        {
+          "text": "schwimmen auf dem See,",
+          "bild": "entchen_see"
+        },
+        {
+          "text": "schwimmen auf dem See,",
+          "bild": "entchen_see"
+        },
+        {
+          "text": "Köpfchen in das Wasser,",
+          "bild": "entchen_kopfueber",
+          "effekt": "platsch"
+        },
+        {
+          "text": "Schwänzchen in die Höh.",
+          "bild": "entchen_kopfueber",
+          "effekt": "quak"
+        }
+      ]
+    },
+    "zwei": {
+      "art": "strophe",
+      "farbe": "#29b6f6",
+      "wort": "MITMACHEN",
+      "melodie": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Alle meine Entchen",
+          "bild": "entchen_see"
+        },
+        {
+          "text": "schwimmen auf dem See,",
+          "bild": "entchen_see"
+        },
+        {
+          "text": "schwimmen auf dem See,",
+          "bild": "entchen_see"
+        },
+        {
+          "text": "Köpfchen in das Wasser,",
+          "bild": "entchen_kopfueber",
+          "effekt": "platsch"
+        },
+        {
+          "text": "Schwänzchen in die Höh.",
+          "bild": "entchen_kopfueber",
+          "effekt": "quak"
+        }
+      ]
+    },
+    "drei": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "NOCH EINMAL",
+      "melodie": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Alle meine Entchen",
+          "bild": "entchen_see"
+        },
+        {
+          "text": "schwimmen auf dem See,",
+          "bild": "entchen_see"
+        },
+        {
+          "text": "schwimmen auf dem See,",
+          "bild": "entchen_see"
+        },
+        {
+          "text": "Köpfchen in das Wasser,",
+          "bild": "entchen_kopfueber",
+          "effekt": "platsch"
+        },
+        {
+          "text": "Schwänzchen in die Höh.",
+          "bild": "entchen_kopfueber",
+          "effekt": "quak"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bruno Bär! Schau mal, auf dem See schwimmen kleine Entchen. Sing mit mir!"
+    },
+    "eins",
+    {
+      "sprich": "Und jetzt machen wir mit! Bei Köpfchen in das Wasser: Kopf nach unten. Und bei Schwänzchen in die Höh: Po nach oben!"
+    },
+    "zwei",
+    {
+      "sprich": "Toll! Noch einmal, alle zusammen!"
+    },
+    "drei"
+  ],
+  "tschuess": "Quak, quak! Die Entchen sagen tschüss. Brumm, brumm, tschüss!",
+  "vorschau_bilder": [
+    "entchen_see",
+    "entchen_kopfueber",
+    "ente"
+  ],
+  "beschreibung": "Alle meine Entchen schwimmen auf dem See – das bekannte Kinderlied zum Mitsingen mit Text, gesungen von Bruno Bär. Mit Mitmach-Runde: Köpfchen in das Wasser, Schwänzchen in die Höh! Für Kinder ab 1 Jahr.",
+  "suchbegriffe": [
+    "Alle meine Entchen",
+    "Alle meine Entchen Kinderlied",
+    "Kinderlieder zum Mitsingen",
+    "Kinderlieder für Kleinkinder",
+    "Volkslieder Kinder"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Volkslied",
+    "Enten",
+    "Mitsingen",
+    "Bär"
+  ]
+}

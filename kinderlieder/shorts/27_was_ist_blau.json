@@ -1,0 +1,22 @@
+{
+  "titel": "Was ist blau? Farben lernen mit Bella Biene 🐝 Ratespiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "WAS IST BLAU?",
+  "akzent": "#1e88e5",
+  "palette": 1,
+  "tempo": 112,
+  "tonart": "F",
+  "instrument": "celesta",
+  "start": "Heute ist alles blau! Was versteckt sich hier? Rate mal!",
+  "fragen": ["Und was ist auch blau?", "Was ist das? Auch blau!", "Und das letzte blaue Ding?"],
+  "dinge": [
+    {"bild": "fisch", "wort": "FISCH", "antwort": "Ein blauer Fisch! Blubb, blubb!", "farbe": "#1e88e5"},
+    {"bild": "hose", "wort": "HOSE", "antwort": "Eine blaue Hose! Bein für Bein!", "farbe": "#1565c0"},
+    {"bild": "himmel", "wort": "HIMMEL", "antwort": "Der Himmel! Schön blau!", "farbe": "#42a5f5"},
+    {"bild": "handtuch", "wort": "HANDTUCH", "antwort": "Ein blaues Handtuch! Schön abtrocknen!", "farbe": "#1e88e5"}
+  ],
+  "ende": "Was ist bei dir zu Hause blau?",
+  "beschreibung": "Fisch, Hose, Himmel oder Handtuch – alles ist blau! Rate mit Bella Biene, was sich im Schatten versteckt. Ein Farben-Ratespiel für Kinder ab 2 Jahren. 3, 2, 1 – und los!",
+  "suchbegriffe": ["Farben lernen Kinder", "Farbe blau Kinder", "Rate mal Kinder", "Farben Ratespiel"],
+  "tags": ["Ratespiel für Kinder", "Farben lernen", "Blau", "Kinder Quiz", "Liederwiese"]
+}

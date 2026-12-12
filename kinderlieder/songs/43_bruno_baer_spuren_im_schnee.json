@@ -1,0 +1,64 @@
+{
+  "titel": "Spuren im Schnee – Lernlied über Tierspuren mit Bruno Bär",
+  "kurztitel": "Spuren im Schnee",
+  "figur": {"typ": "baer", "name": "Bruno"},
+  "melodie": "E",
+  "tempo": 104,
+  "tonart": "A",
+  "instrument": "pizzicato",
+  "begleitung": "klavier",
+  "akzent": "#0097a7",
+  "winter": true,
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "katzenspur", "zeilen": [
+      "Spuren, Spuren, hier im Wald,",
+      {"text": "wer war hier? Wir sehn es bald!", "effekt": "wusch"},
+      "Bruno schaut ganz nah und dicht:",
+      {"text": "Wer war das? Ich weiß es nicht!", "effekt": "boing"}
+    ]},
+    "hase": {"art": "strophe", "farbe": "#8d6e63", "wort": "HASENSPUR", "zeilen": [
+      {"text": "Lange Füße, vorne zwei,", "bild": "hasenspur"},
+      {"text": "kleine Pfoten noch dabei.", "bild": "hasenspur"},
+      {"text": "Hoppel, hoppel, hin und her –", "bild": "hasenspur", "effekt": "boing"},
+      {"text": "das war Hopsi, bitte sehr!", "bild": "figur:hase", "effekt": "tada"}
+    ]},
+    "vogel": {"art": "strophe", "farbe": "#1e88e5", "wort": "VOGELSPUR", "zeilen": [
+      {"text": "Dünne Striche, fein und klein,", "bild": "vogelspur"},
+      {"text": "Zehen drei – wer mag das sein?", "bild": "vogelspur"},
+      {"text": "Piep, piep, piep, vom Baum herab", "bild": "vogelspur", "effekt": "piep"},
+      {"text": "flog ein Vogel, schwupp und ab!", "bild": "vogel", "effekt": "tada"}
+    ]},
+    "katze": {"art": "strophe", "farbe": "#fb8c00", "wort": "KATZENSPUR", "zeilen": [
+      {"text": "Runde Pfötchen, eins, zwei, drei,", "bild": "katzenspur"},
+      {"text": "leise, leise schlich's vorbei.", "bild": "katzenspur"},
+      {"text": "Und dann ruft es laut: Miau!", "bild": "katzenspur", "effekt": "plopp"},
+      {"text": "Eine Katze, schlau, so schlau!", "bild": "figur:katze", "effekt": "tada"}
+    ]},
+    "baer": {"art": "strophe", "farbe": "#6d4c41", "wort": "BÄRENSPUR", "zeilen": [
+      {"text": "Und die Tatze, groß und rund,", "bild": "tatze"},
+      {"text": "Zehen fünf und kugelrund!", "bild": "tatze", "effekt": "stampf"},
+      {"text": "Wer war das? Na, rate mal:", "bild": "tatze"},
+      {"text": "Ich, der Bruno – ganz normal!", "bild": "figur:baer", "effekt": "tada"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Bruno Bär! Schau mal, frischer Schnee. Und da sind Spuren! Wer war hier? Komm, wir sind Spuren-Detektive!"},
+    "refrain",
+    {"sprich": "Hier: vorne zwei lange Füße, hinten zwei kleine. Wer hüpft denn so?"},
+    "hase",
+    {"sprich": "Und diese Spur ist ganz dünn, wie kleine Sterne."},
+    "vogel",
+    "refrain",
+    {"sprich": "Hier sind runde Pfötchen, schön in einer Reihe."},
+    "katze",
+    {"sprich": "Und diese Spur ist riesengroß! Wer war das bloß?"},
+    "baer",
+    "refrain"
+  ],
+  "tschuess": "Hase, Vogel, Katze und Bär. Du bist ein toller Spuren-Detektiv! Brumm, brumm, tschüss!",
+  "vorschau_bilder": ["hasenspur", "vogelspur", "tatze"],
+  "beschreibung": "Spuren im Schnee! Bruno Bär ist Spuren-Detektiv: Wer ist hier gehüpft, geflogen oder geschlichen? Hase, Vogel, Katze – und wem gehört die große Tatze? Ein Lernlied über Tierspuren im Winter für Kita und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Tierspuren Kinder", "Spuren im Schnee Kinder", "Winterlied Kinder", "Lernlied Kinder", "Tiere im Winter Kinder"],
+  "tags": ["Kinderlied", "Lernlied", "Tierspuren", "Winter", "Tiere", "Bär"]
+}

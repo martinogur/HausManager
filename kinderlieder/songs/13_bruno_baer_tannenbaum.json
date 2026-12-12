@@ -1,0 +1,74 @@
+{
+  "titel": "O Tannenbaum – Weihnachtslied mit Bruno Bär",
+  "kurztitel": "O Tannenbaum",
+  "herkunft": "Text: Ernst Anschütz (†1861), Erstdruck 1824; Melodie: Volksweise",
+  "figur": {"typ": "baer", "name": "Bruno"},
+  "melodie": "D",
+  "takt": 3,
+  "auftakt": 1,
+  "tempo": 84,
+  "tonart": "F",
+  "instrument": "floete",
+  "begleitung": "gitarre",
+  "akzent": "#2e7d32",
+  "winter": true,
+  "zwischenspiele": false,
+  "veroeffentlichen_um": "07:30",
+  "teile": {
+    "treu": {"art": "refrain", "bild": "tannenbaum", "melodie": [[[-3, 1], [0, 1.5], [0, 0.5], [0, 2], [1, 2], [2, 1.5], [2, 0.5], [2, 3]], [[2, 1], [1, 1], [2, 1], [3, 2], [-1, 2], [1, 2], [0, 3]]], "zeilen": [
+      {"text": "O Tannenbaum, o Tannenbaum!", "bild": "tannenbaum"},
+      {"text": "Wie treu sind deine Blätter;", "bild": "tannenbaum", "effekt": "glitzer"}
+    ]},
+    "sommer": {"art": "strophe", "farbe": "#f9a825", "wort": "SOMMER UND WINTER", "melodie": [[[4, 1], [4, 1], [2, 1], [5, 3], [4, 1], [4, 1], [3, 1], [3, 3]], [[3, 1], [3, 1], [1, 1], [4, 3], [3, 1], [3, 1], [2, 1], [2, 3]]], "zeilen": [
+      {"text": "du grünst nicht nur zur Sommerzeit,", "bild": "sonne"},
+      {"text": "nein, auch im Winter, wenn es schneit.", "bild": "schneeflocke"}
+    ]},
+    "treu_ende": {"art": "refrain", "bild": "tannenbaum", "melodie": [[[-3, 1], [0, 1.5], [0, 0.5], [0, 2], [1, 2], [2, 1.5], [2, 0.5], [2, 3]], [[2, 1], [1, 1], [2, 1], [3, 2], [-1, 2], [1, 2], [0, 3]]], "zeilen": [
+      {"text": "O Tannenbaum, o Tannenbaum,", "bild": "tannenbaum"},
+      {"text": "wie treu sind deine Blätter.", "bild": "tannenbaum"}
+    ]},
+    "gefallen": {"art": "refrain", "bild": "tannenbaum", "melodie": [[[-3, 1], [0, 1.5], [0, 0.5], [0, 2], [1, 2], [2, 1.5], [2, 0.5], [2, 3]], [[2, 1], [1, 1], [2, 1], [3, 2], [-1, 2], [1, 2], [0, 3]]], "zeilen": [
+      {"text": "O Tannenbaum, o Tannenbaum,", "bild": "tannenbaum"},
+      {"text": "du kannst mir sehr gefallen;", "bild": "tannenbaum", "effekt": "glitzer"}
+    ]},
+    "weihnacht": {"art": "strophe", "farbe": "#c62828", "wort": "WEIHNACHTEN", "melodie": [[[4, 1], [4, 1], [2, 1], [5, 3], [4, 1], [4, 1], [3, 1], [3, 3]], [[3, 1], [3, 1], [1, 1], [4, 3], [3, 1], [3, 1], [2, 1], [2, 3]]], "zeilen": [
+      {"text": "wie oft hat nicht zur Weihnachtszeit", "bild": "kerze"},
+      {"text": "ein Baum von dir mich hoch erfreut.", "bild": "geschenk"}
+    ]},
+    "gefallen_ende": {"art": "refrain", "bild": "tannenbaum", "melodie": [[[-3, 1], [0, 1.5], [0, 0.5], [0, 2], [1, 2], [2, 1.5], [2, 0.5], [2, 3]], [[2, 1], [1, 1], [2, 1], [3, 2], [-1, 2], [1, 2], [0, 3]]], "zeilen": [
+      {"text": "O Tannenbaum, o Tannenbaum,", "bild": "tannenbaum"},
+      {"text": "du kannst mir sehr gefallen.", "bild": "tannenbaum"}
+    ]},
+    "lehren": {"art": "refrain", "bild": "tannenbaum", "melodie": [[[-3, 1], [0, 1.5], [0, 0.5], [0, 2], [1, 2], [2, 1.5], [2, 0.5], [2, 3]], [[2, 1], [1, 1], [2, 1], [3, 2], [-1, 2], [1, 2], [0, 3]]], "zeilen": [
+      {"text": "O Tannenbaum, o Tannenbaum,", "bild": "tannenbaum"},
+      {"text": "dein Kleid will mir was lehren:", "bild": "tannenbaum"}
+    ]},
+    "hoffnung": {"art": "strophe", "farbe": "#1565c0", "wort": "HOFFNUNG", "melodie": [[[4, 1], [4, 1], [2, 1], [5, 3], [4, 1], [4, 1], [3, 1], [3, 3]], [[3, 1], [3, 1], [1, 1], [4, 3], [3, 1], [3, 1], [2, 1], [2, 3]]], "zeilen": [
+      {"text": "die Hoffnung und Beständigkeit", "bild": "stern", "farbe": "#fbc02d"},
+      {"text": "gibt Trost und Kraft zu jeder Zeit!", "bild": "herz", "effekt": "glitzer"}
+    ]},
+    "lehren_ende": {"art": "refrain", "bild": "tannenbaum", "melodie": [[[-3, 1], [0, 1.5], [0, 0.5], [0, 2], [1, 2], [2, 1.5], [2, 0.5], [2, 3]], [[2, 1], [1, 1], [2, 1], [3, 2], [-1, 2], [1, 2], [0, 3]]], "zeilen": [
+      {"text": "O Tannenbaum, o Tannenbaum,", "bild": "tannenbaum"},
+      {"text": "dein Kleid will mir was lehren.", "bild": "tannenbaum", "effekt": "glitzer"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Bruno Bär! Schau mal, unser Tannenbaum! Er ist im Sommer und im Winter grün. Singst du mit?"},
+    "treu",
+    "sommer",
+    "treu_ende",
+    {"sprich": "Und jetzt schmücken wir ihn: mit Kugeln, Lichtern und einem Stern ganz oben!"},
+    "gefallen",
+    "weihnacht",
+    "gefallen_ende",
+    {"sprich": "Der Tannenbaum ist immer grün. Wie schön!"},
+    "lehren",
+    "hoffnung",
+    "lehren_ende"
+  ],
+  "tschuess": "O Tannenbaum! Frohe Weihnachten wünscht dir Bruno Bär! Tschüss!",
+  "vorschau_bilder": ["tannenbaum", "kerze", "geschenk"],
+  "beschreibung": "O Tannenbaum – das bekannte Weihnachtslied zum Mitsingen mit Text! Bruno Bär singt alle drei Strophen nach dem Originaltext von 1824, mit geschmücktem Tannenbaum, Kerzen und Geschenken. Das traditionelle Kinderlied für die Advents- und Weihnachtszeit, für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["O Tannenbaum", "O Tannenbaum Kinderlied", "O Tannenbaum Text", "Weihnachtslieder für Kinder", "Weihnachtslied zum Mitsingen"],
+  "tags": ["Kinderlied", "Weihnachtslied", "Tannenbaum", "Weihnachten", "Advent", "Bär"]
+}

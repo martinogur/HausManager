@@ -1,0 +1,59 @@
+{
+  "titel": "Was ist orange? Farben lernen mit Bella Biene 🐝 Ratespiel für Kinder",
+  "figur": {
+    "typ": "biene"
+  },
+  "banner": "WAS IST ORANGE?",
+  "akzent": "#ef6c00",
+  "palette": 1,
+  "tempo": 112,
+  "tonart": "D",
+  "instrument": "glockenspiel",
+  "start": "Heute ist alles orange! Was versteckt sich hier? Rate mal!",
+  "fragen": [
+    "Und was ist auch orange?",
+    "Was ist das? Auch orange!",
+    "Und das letzte orange Ding?"
+  ],
+  "dinge": [
+    {
+      "bild": "moehre",
+      "wort": "MÖHRE",
+      "antwort": "Eine Möhre! Knack, knack!",
+      "farbe": "#ef6c00"
+    },
+    {
+      "bild": "fisch",
+      "wort": "FISCH",
+      "antwort": "Ein oranger Fisch! Blubb, blubb!",
+      "farbe": "#fb8c00"
+    },
+    {
+      "bild": "seestern",
+      "wort": "SEESTERN",
+      "antwort": "Ein Seestern! Aus dem Meer!",
+      "farbe": "#ff7043"
+    },
+    {
+      "bild": "figur:katze",
+      "wort": "KATZE",
+      "antwort": "Eine orange Katze! Miau!",
+      "farbe": "#f57c00"
+    }
+  ],
+  "ende": "Was ist bei dir zu Hause orange?",
+  "beschreibung": "Möhre, Fisch, Seestern oder Katze – alles ist orange! Rate mit Bella Biene, was sich im Schatten versteckt. Ein Farben-Ratespiel für Kinder ab 2 Jahren. 3, 2, 1 – und los!",
+  "suchbegriffe": [
+    "Farben lernen Kinder",
+    "Farbe orange Kinder",
+    "Rate mal Kinder",
+    "Farben Ratespiel"
+  ],
+  "tags": [
+    "Ratespiel für Kinder",
+    "Farben lernen",
+    "Orange",
+    "Kinder Quiz",
+    "Liederwiese"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "titel": "Kling, Glöckchen, klingelingeling – Weihnachtslied mit Bella Biene",
+  "kurztitel": "Kling, Glöckchen, klingelingeling",
+  "herkunft": "Text: Karl Enslin (†1875); Melodie: volkstümlich, Komponist unbekannt",
+  "figur": {"typ": "biene", "name": "Bella"},
+  "melodie": "B",
+  "tempo": 84,
+  "tonart": "F",
+  "instrument": "glockenspiel",
+  "begleitung": "klavier",
+  "akzent": "#c62828",
+  "winter": true,
+  "zwischenspiele": false,
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "glocke", "melodie": [[[4, 2], [2, 1], [3, 1], [4, 0.5], [5, 0.5], [4, 0.5], [5, 0.5], [4, 2], [3, 2], [1, 1], [4, 1], [2, 4]]], "zeilen": [
+      {"text": "Kling, Glöckchen, klingelingeling, kling, Glöckchen, kling!", "effekt": "klingel"}
+    ]},
+    "einlassen": {"art": "strophe", "farbe": "#1e88e5", "wort": "EINLASSEN", "melodie": [[[1, 1], [1, 1], [2, 1], [0, 1], [2, 2], [1, 2], [3, 1], [3, 1], [4, 1], [1, 1], [3, 2], [2, 2]], [[1, 1], [1, 1], [2, 1], [3.5, 1], [4, 2], [1, 2], [2, 1], [5, 1], [4, 1], [3.5, 1], [5, 2], [4, 2]]], "zeilen": [
+      {"text": "Lasst mich ein, ihr Kinder, ist so kalt der Winter,", "bild": "tuer"},
+      {"text": "öffnet mir die Türen, lasst mich nicht erfrieren!", "bild": "schneeflocke"}
+    ]},
+    "gaben": {"art": "strophe", "farbe": "#e53935", "wort": "GABEN", "melodie": [[[1, 1], [1, 1], [2, 1], [0, 1], [2, 2], [1, 2], [3, 1], [3, 1], [4, 1], [1, 1], [3, 2], [2, 2]], [[1, 1], [1, 1], [2, 1], [3.5, 1], [4, 2], [1, 2], [2, 1], [5, 1], [4, 1], [3.5, 1], [5, 2], [4, 2]]], "zeilen": [
+      {"text": "Mädchen, hört, und Bübchen, macht mir auf das Stübchen!", "bild": "tuer"},
+      {"text": "Bring euch viele Gaben, sollt euch dran erlaben.", "bild": "geschenk", "effekt": "glitzer"}
+    ]},
+    "kerzen": {"art": "strophe", "farbe": "#ff8f00", "wort": "KERZEN", "melodie": [[[1, 1], [1, 1], [2, 1], [0, 1], [2, 2], [1, 2], [3, 1], [3, 1], [4, 1], [1, 1], [3, 2], [2, 2]], [[1, 1], [1, 1], [2, 1], [3.5, 1], [4, 2], [1, 2], [2, 1], [5, 1], [4, 1], [3.5, 1], [5, 2], [4, 2]]], "zeilen": [
+      {"text": "Hell erglühn die Kerzen, öffnet mir die Herzen!", "bild": "kerze"},
+      {"text": "Will drin wohnen fröhlich, frommes Kind, wie selig.", "bild": "herz", "effekt": "glitzer"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Bella Biene! Hörst du das? Kling, kling! Das Glöckchen klingt. Singst du mit?"},
+    "refrain",
+    "einlassen",
+    "refrain",
+    {"sprich": "Wer klingelt denn da an der Tür? Machen wir auf?"},
+    "refrain",
+    "gaben",
+    "refrain",
+    {"sprich": "Schau mal, die Kerze leuchtet so schön hell!"},
+    "refrain",
+    "kerzen",
+    "refrain"
+  ],
+  "tschuess": "Kling, Glöckchen! Eine schöne Adventszeit wünscht dir Bella Biene! Summ, summ, tschüss!",
+  "vorschau_bilder": ["glocke", "kerze", "geschenk"],
+  "beschreibung": "Kling, Glöckchen, klingelingeling – das bekannte Weihnachtslied zum Mitsingen mit Text! Bella Biene singt alle drei Strophen mit Glöckchen, Kerzen und Geschenken. Das traditionelle Kinderlied für die Advents- und Weihnachtszeit, für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Kling Glöckchen klingelingeling", "Kling Glöckchen Kinderlied", "Kling Glöckchen Text", "Weihnachtslieder für Kinder", "Weihnachtslied Kita"],
+  "tags": ["Kinderlied", "Weihnachtslied", "Advent", "Weihnachten", "Glöckchen", "Biene"]
+}

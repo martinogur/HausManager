@@ -1,0 +1,66 @@
+{
+  "titel": "Hopsi zieht sich an – Anziehlied für Kinder mit Hopsi Hase",
+  "kurztitel": "Hopsi zieht sich an",
+  "figur": {"typ": "hase", "name": "Hopsi"},
+  "melodie": "B",
+  "tempo": 112,
+  "tonart": "D",
+  "instrument": "xylophon",
+  "begleitung": "klavier",
+  "akzent": "#7cb342",
+  "winter": true,
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "jacke", "zeilen": [
+      "Stück für Stück und eins, zwei, drei,",
+      {"text": "Hopsi zieht sich an – juchhei!", "effekt": "boing"},
+      "Erst das eine, dann das andre,",
+      {"text": "und dann geht's hinaus zum Wandern!", "effekt": "glitzer"}
+    ]},
+    "hose": {"art": "strophe", "farbe": "#1e88e5", "wort": "HEMD UND HOSE", "zeilen": [
+      {"text": "Erst das Unterhemd, ganz warm,", "bild": "unterhemd"},
+      {"text": "Kopf hindurch und jeden Arm.", "bild": "unterhemd", "effekt": "wusch"},
+      {"text": "Dann die Hose, Bein für Bein,", "bild": "hose"},
+      {"text": "hops – und schon bin ich hinein!", "bild": "hose", "effekt": "boing"}
+    ]},
+    "pulli": {"art": "strophe", "farbe": "#43a047", "wort": "PULLI UND SOCKEN", "zeilen": [
+      {"text": "Jetzt der Pulli, kuschelweich,", "bild": "pulli"},
+      {"text": "Kopf heraus – da bin ich gleich!", "bild": "pulli", "effekt": "plopp"},
+      {"text": "Socken an, erst links, dann rechts,", "bild": "socken"},
+      {"text": "eins und zwei – jetzt geht's, jetzt geht's!", "zahlen": true, "zaehlobjekt": "socken"}
+    ]},
+    "draussen": {"art": "strophe", "farbe": "#fb8c00", "wort": "SCHUHE UND JACKE", "zeilen": [
+      {"text": "Schuhe an und zugemacht,", "bild": "stiefel"},
+      {"text": "Klett, Klett, ratsch – das ist vollbracht!", "bild": "stiefel", "effekt": "schrubb"},
+      {"text": "Dann die Jacke, Reißverschluss,", "bild": "jacke"},
+      {"text": "zieh nach oben – zipp! Und Schluss!", "bild": "jacke", "effekt": "wusch"}
+    ]},
+    "muetze": {"art": "strophe", "farbe": "#e53935", "wort": "MÜTZE UND SCHAL", "zeilen": [
+      {"text": "Mütze auf den Kopf, ganz fein,", "bild": "muetze"},
+      {"text": "Schal um den Hals, so soll es sein!", "bild": "schal"},
+      {"text": "Hopsi ist jetzt angezogen,", "bild": "jacke", "effekt": "tada"},
+      {"text": "hüpft hinaus im hohen Bogen!", "bild": "schneeflocke", "effekt": "boing"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Hopsi Hase! Ich möchte draußen im Schnee spielen. Aber zuerst muss ich mich anziehen. Hilfst du mir?"},
+    "refrain",
+    {"sprich": "Was ziehen wir zuerst an? Das Unterhemd und die Hose!"},
+    "hose",
+    "refrain",
+    {"sprich": "Und was kommt jetzt? Der Pulli und die Socken!"},
+    "pulli",
+    "refrain",
+    {"sprich": "Jetzt gehen wir gleich raus. Was brauchen wir? Schuhe und Jacke!"},
+    "draussen",
+    "refrain",
+    {"sprich": "Und ganz zum Schluss? Mütze und Schal!"},
+    "muetze",
+    "refrain"
+  ],
+  "tschuess": "Unterhemd, Hose, Pulli, Socken, Schuhe, Jacke, Mütze und Schal. Jetzt bin ich fertig! Hopp, hopp, tschüss!",
+  "vorschau_bilder": ["pulli", "hose", "jacke"],
+  "beschreibung": "Hopsi Hase will draußen im Schnee spielen – aber erst muss er sich anziehen! Unterhemd, Hose, Pulli, Socken, Schuhe, Jacke, Mütze und Schal: Stück für Stück in der richtigen Reihenfolge. Ein fröhliches Anziehlied, mit dem Kinder ab 2 Jahren Kleidung und Reihenfolgen lernen.",
+  "suchbegriffe": ["Anziehlied Kinder", "Anziehen lernen Kinder", "Kleidung lernen Kinder", "Kinderlied anziehen", "Lernlied Kleinkinder"],
+  "tags": ["Kinderlied", "Anziehen", "Kleidung", "Winter", "Lernlied", "Hase"]
+}

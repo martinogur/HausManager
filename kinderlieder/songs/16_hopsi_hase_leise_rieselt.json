@@ -1,0 +1,610 @@
+{
+  "titel": "Leise rieselt der Schnee – Adventslied mit Hopsi Hase",
+  "kurztitel": "Leise rieselt der Schnee",
+  "herkunft": "Text: Eduard Ebel (†1905), veröffentlicht 1895; Melodie: Volksweise, Ebel zugeschrieben",
+  "figur": {
+    "typ": "hase",
+    "name": "Hopsi"
+  },
+  "melodie": "C",
+  "takt": "6/8",
+  "tempo": 92,
+  "tonart": "G",
+  "instrument": "celesta",
+  "begleitung": "gitarre",
+  "akzent": "#1e88e5",
+  "winter": true,
+  "zwischenspiele": false,
+  "veroeffentlichen_um": "07:30",
+  "teile": {
+    "schnee": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "SCHNEE",
+      "melodie": [
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -3,
+            6
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0.5,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            1,
+            1.5
+          ],
+          [
+            -2,
+            0.5
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Leise rieselt der Schnee,",
+          "bild": "schneeflocke"
+        },
+        {
+          "text": "still und starr liegt der See,",
+          "bild": "see"
+        },
+        {
+          "text": "weihnachtlich glänzet der Wald:",
+          "bild": "tannenbaum",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Freue dich, Christkind kommt bald.",
+          "bild": "stern"
+        }
+      ]
+    },
+    "herzen": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "WARM UMS HERZ",
+      "melodie": [
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -3,
+            6
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0.5,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            1,
+            1.5
+          ],
+          [
+            -2,
+            0.5
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "In den Herzen ist's warm,",
+          "bild": "herz"
+        },
+        {
+          "text": "still schweigt Kummer und Harm,",
+          "bild": "kerze"
+        },
+        {
+          "text": "Sorge des Lebens verhallt:",
+          "bild": "kerze"
+        },
+        {
+          "text": "Freue dich, Christkind kommt bald.",
+          "bild": "stern"
+        }
+      ]
+    },
+    "nacht": {
+      "art": "strophe",
+      "farbe": "#5e35b1",
+      "wort": "WEIHNACHTEN",
+      "melodie": [
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -3,
+            6
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0.5,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            1,
+            1.5
+          ],
+          [
+            -2,
+            0.5
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Bald ist heilige Nacht;",
+          "bild": "mond"
+        },
+        {
+          "text": "Chor der Engel erwacht;",
+          "bild": "sterne",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "horch nur, wie lieblich es schallt:",
+          "bild": "glocke",
+          "effekt": "klingel"
+        },
+        {
+          "text": "Freue dich, Christkind kommt bald.",
+          "bild": "stern"
+        }
+      ]
+    },
+    "schnee_ende": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "SCHNEE",
+      "melodie": [
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -3,
+            6
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0.5,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            1,
+            1.5
+          ],
+          [
+            -2,
+            0.5
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Leise rieselt der Schnee,",
+          "bild": "schneeflocke"
+        },
+        {
+          "text": "still und starr liegt der See,",
+          "bild": "see"
+        },
+        {
+          "text": "weihnachtlich glänzet der Wald:",
+          "bild": "tannenbaum",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Freue dich, Christkind kommt bald.",
+          "bild": "stern",
+          "effekt": "glitzer"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Hopsi Hase! Schau mal, es schneit ganz leise. Und der See ist zugefroren. Singst du mit mir?"
+    },
+    "schnee",
+    "herzen",
+    {
+      "sprich": "Bald ist Weihnachten! Hörst du, wie schön es klingt?"
+    },
+    "nacht",
+    {
+      "sprich": "Das war schön! Singen wir die erste Strophe noch einmal zusammen?"
+    },
+    "schnee_ende"
+  ],
+  "tschuess": "Leise rieselt der Schnee! Eine schöne Adventszeit wünscht dir Hopsi Hase. Hopp, hopp, tschüss!",
+  "vorschau_bilder": [
+    "schneeflocke",
+    "see",
+    "tannenbaum"
+  ],
+  "beschreibung": "Leise rieselt der Schnee – das bekannte Adventslied zum Mitsingen mit Text, gesungen von Hopsi Hase. Mit Schneeflocken, zugefrorenem See und funkelnden Sternen. Für Kinder ab 2 Jahren, für Kita, Kindergarten und gemütliche Adventsabende zu Hause.",
+  "suchbegriffe": [
+    "Leise rieselt der Schnee",
+    "Leise rieselt der Schnee Kinderlied",
+    "Adventslieder für Kinder",
+    "Weihnachtslieder für Kinder",
+    "Weihnachtslieder zum Mitsingen"
+  ],
+  "tags": [
+    "Adventslied",
+    "Weihnachtslied",
+    "Winterlied",
+    "Schnee",
+    "Hase"
+  ]
+}

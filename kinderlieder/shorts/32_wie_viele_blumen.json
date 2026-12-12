@@ -1,0 +1,20 @@
+{
+  "titel": "Wie viele Blumen? Zählen bis 5 mit Bruno Bär 🐻 Zählspiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "WIE VIELE?",
+  "akzent": "#e91e63",
+  "palette": 0,
+  "tempo": 108,
+  "tonart": "D",
+  "instrument": "celesta",
+  "dinge": [
+    {"bild": "blume", "anzahl": 4, "frage": "Wie viele rote Blumen sind das? Zähl mit!", "wort": "VIER", "antwort": "Vier rote Blumen! Eins, zwei, drei, vier!", "farbe": "#e53935"},
+    {"bild": "blume", "anzahl": 2, "frage": "Und wie viele gelbe Blumen?", "wort": "ZWEI", "antwort": "Zwei gelbe Blumen! Schön!", "farbe": "#fbc02d"},
+    {"bild": "blume", "anzahl": 5, "frage": "Wie viele blaue Blumen siehst du?", "wort": "FÜNF", "antwort": "Fünf blaue Blumen! Super gezählt!", "farbe": "#1e88e5"},
+    {"bild": "blume", "anzahl": 3, "frage": "Und die lila Blumen? Wie viele?", "wort": "DREI", "antwort": "Drei lila Blumen! Eins, zwei, drei!", "farbe": "#8e24aa"}
+  ],
+  "ende": "Toll gezählt! Welche Farbe magst du am liebsten?",
+  "beschreibung": "Wie viele rote, gelbe, blaue und lila Blumen siehst du? Zähl mit Bruno Bär bis fünf! 3, 2, 1 – und los! Ein Zählspiel mit Farben für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Zählen lernen Kinder", "Zählen bis 5", "Zahlen lernen Kleinkinder", "Zählspiel für Kinder"],
+  "tags": ["Ratespiel für Kinder", "Zahlen lernen", "Blumen", "Farben", "Liederwiese"]
+}

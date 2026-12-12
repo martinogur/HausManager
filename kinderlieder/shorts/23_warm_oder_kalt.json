@@ -1,0 +1,21 @@
+{
+  "titel": "Warm oder kalt? Rate mal mit Bella Biene 🐝 Ratespiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "WARM ODER KALT?",
+  "akzent": "#e64a19",
+  "palette": 0,
+  "tempo": 112,
+  "tonart": "D",
+  "instrument": "glockenspiel",
+  "start": "Brrr oder puh? Was ist warm und was ist kalt? Rate mal!",
+  "dinge": [
+    {"bild": "sonne", "frage": "Was ist das? Ist es warm oder kalt?", "wort": "WARM", "antwort": "Die Sonne! Die ist schön warm!", "farbe": "#ff8f00"},
+    {"bild": "schneemann", "frage": "Und das hier? Warm oder kalt?", "wort": "KALT", "antwort": "Der Schneemann! Brrr, der ist kalt!", "farbe": "#1e88e5"},
+    {"bild": "ofen", "frage": "Und was ist das? Warm oder kalt?", "wort": "WARM", "antwort": "Der Ofen! Ganz heiß – nicht anfassen!", "farbe": "#e53935"},
+    {"bild": "schneeflocke", "frage": "Und das letzte? Warm oder kalt?", "wort": "KALT", "antwort": "Eine Schneeflocke! Eiskalt!", "farbe": "#039be5"}
+  ],
+  "ende": "Magst du lieber warm oder kalt?",
+  "beschreibung": "Sonne, Schneemann, Ofen oder Schneeflocke – was ist warm und was ist kalt? Rate mit Bella Biene! Ein Ratespiel über Gegensätze für Kinder ab 2 Jahren. 3, 2, 1 – und los!",
+  "suchbegriffe": ["Ratespiel Kinder", "Gegensätze Kinder", "warm und kalt Kinder", "Rate mal Kinder"],
+  "tags": ["Ratespiel für Kinder", "Gegensätze", "Winter", "Kinder Quiz", "Liederwiese"]
+}

@@ -1,0 +1,1301 @@
+{
+  "titel": "Weißt du, wie viel Sternlein stehen – Schlaflied mit Bella Biene",
+  "kurztitel": "Weißt du, wie viel Sternlein stehen",
+  "herkunft": "Text: Wilhelm Hey (†1854), 1837; Melodie: Volksweise (belegt seit 1818)",
+  "figur": {
+    "typ": "biene",
+    "name": "Bella"
+  },
+  "takt": 3,
+  "auftakt": 2,
+  "tempo": 84,
+  "tonart": "G",
+  "instrument": "musikbox",
+  "begleitung": "gitarre",
+  "akzent": "#3949ab",
+  "zwischenspiele": false,
+  "ende_nacht": true,
+  "vorschau_nacht": true,
+  "veroeffentlichen_um": "07:30",
+  "teile": {
+    "sterne": {
+      "art": "strophe",
+      "nacht": true,
+      "farbe": "#3949ab",
+      "wort": "STERNE",
+      "melodie": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            2,
+            4
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            2,
+            4
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Weißt du, wie viel Sternlein stehen",
+          "bild": "sterne",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "an dem blauen Himmelszelt?",
+          "bild": "himmel"
+        },
+        {
+          "text": "Weißt du, wie viel Wolken gehen",
+          "bild": "himmel"
+        },
+        {
+          "text": "weithin über alle Welt?",
+          "bild": "mond"
+        },
+        {
+          "text": "Gott der Herr hat sie gezählet,",
+          "bild": "sterne"
+        },
+        {
+          "text": "dass ihm auch nicht eines fehlet",
+          "bild": "sterne",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "an der ganzen großen Zahl,",
+          "bild": "sterne"
+        },
+        {
+          "text": "an der ganzen großen Zahl.",
+          "bild": "sterne"
+        }
+      ]
+    },
+    "tiere": {
+      "art": "strophe",
+      "farbe": "#00897b",
+      "wort": "MÜCKEN UND FISCHE",
+      "melodie": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            2,
+            4
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            2,
+            4
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Weißt du, wie viel Mücklein spielen",
+          "bild": "blume"
+        },
+        {
+          "text": "in der heißen Sonnenglut,",
+          "bild": "blume"
+        },
+        {
+          "text": "wie viel Fischlein auch sich kühlen",
+          "bild": "fisch",
+          "effekt": "blubb"
+        },
+        {
+          "text": "in der hellen Wasserflut?",
+          "bild": "meer"
+        },
+        {
+          "text": "Gott der Herr rief sie mit Namen,",
+          "bild": "herz"
+        },
+        {
+          "text": "dass sie all ins Leben kamen,",
+          "bild": "blume"
+        },
+        {
+          "text": "dass sie nun so fröhlich sind,",
+          "bild": "herz"
+        },
+        {
+          "text": "dass sie nun so fröhlich sind.",
+          "bild": "herz",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "kinder": {
+      "art": "strophe",
+      "farbe": "#fb8c00",
+      "wort": "GUTEN MORGEN",
+      "melodie": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            2,
+            4
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            2,
+            4
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Weißt du, wie viel Kinder frühe",
+          "bild": "wecker"
+        },
+        {
+          "text": "stehn aus ihren Bettlein auf,",
+          "bild": "bett"
+        },
+        {
+          "text": "dass sie ohne Sorg und Mühe",
+          "bild": "herz"
+        },
+        {
+          "text": "fröhlich sind im Tageslauf?",
+          "bild": "ball"
+        },
+        {
+          "text": "Gott im Himmel hat an allen",
+          "bild": "herz"
+        },
+        {
+          "text": "seine Lust, sein Wohlgefallen,",
+          "bild": "herz"
+        },
+        {
+          "text": "kennt auch dich und hat dich lieb,",
+          "bild": "herz"
+        },
+        {
+          "text": "kennt auch dich und hat dich lieb.",
+          "bild": "herz",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "sterne_ende": {
+      "art": "strophe",
+      "nacht": true,
+      "farbe": "#3949ab",
+      "wort": "STERNE",
+      "melodie": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            2,
+            4
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            2,
+            4
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Weißt du, wie viel Sternlein stehen",
+          "bild": "sterne",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "an dem blauen Himmelszelt?",
+          "bild": "himmel"
+        },
+        {
+          "text": "Weißt du, wie viel Wolken gehen",
+          "bild": "himmel"
+        },
+        {
+          "text": "weithin über alle Welt?",
+          "bild": "mond"
+        },
+        {
+          "text": "Gott der Herr hat sie gezählet,",
+          "bild": "sterne"
+        },
+        {
+          "text": "dass ihm auch nicht eines fehlet",
+          "bild": "sterne",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "an der ganzen großen Zahl,",
+          "bild": "sterne"
+        },
+        {
+          "text": "an der ganzen großen Zahl.",
+          "bild": "sterne"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bella Biene. Schau mal, der Himmel ist voller Sterne. Kennst du das Lied? Sing leise mit mir!",
+      "nacht": true
+    },
+    "sterne",
+    {
+      "sprich": "Am Tag spielen die Mücken in der Sonne, und die Fische schwimmen im Wasser."
+    },
+    "tiere",
+    {
+      "sprich": "Und am Morgen stehen alle Kinder wieder auf. Du auch!"
+    },
+    "kinder",
+    {
+      "sprich": "Jetzt wird es wieder Nacht. Singen wir die erste Strophe noch einmal, ganz leise?",
+      "nacht": true
+    },
+    "sterne_ende"
+  ],
+  "tschuess": "So viele Sterne! Gute Nacht und schlaf gut. Summ, summ.",
+  "vorschau_bilder": [
+    "sterne",
+    "mond",
+    "himmel"
+  ],
+  "beschreibung": "Weißt du, wie viel Sternlein stehen – das bekannte Schlaflied zum Mitsingen mit Text, ganz ruhig gesungen von Bella Biene. Mit Sternenhimmel, Mond und Wolken – zum Einschlafen und Kuscheln. Für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Weißt du wie viel Sternlein stehen",
+    "Schlaflied für Kinder",
+    "Gute Nacht Lied",
+    "Einschlaflied",
+    "Wiegenlied"
+  ],
+  "tags": [
+    "Schlaflied",
+    "Gute-Nacht-Lied",
+    "Wiegenlied",
+    "Volkslied",
+    "Biene"
+  ],
+  "anfang_nacht": true
+}

@@ -1,0 +1,67 @@
+{
+  "titel": "Was ist eckig? Formen raten mit Bella Biene 🐝 Ratespiel für Kinder",
+  "figur": {
+    "typ": "biene"
+  },
+  "banner": "WAS IST ECKIG?",
+  "akzent": "#5e35b1",
+  "palette": 2,
+  "tempo": 108,
+  "tonart": "E",
+  "instrument": "celesta",
+  "start": "Heute suchen wir Dinge mit Ecken! Was versteckt sich hier? Rate mal!",
+  "fragen": [
+    "Und was ist auch eckig?",
+    "Was ist das? Auch mit Ecken!",
+    "Und das letzte eckige Ding?"
+  ],
+  "dinge": [
+    {
+      "bild": "buch",
+      "wort": "BUCH",
+      "antwort": "Ein Buch! Vier Ecken – zähl mal!",
+      "farbe": "#43a047",
+      "hinweis_bild": "buch",
+      "hinweis_farbe": "#43a047"
+    },
+    {
+      "bild": "fenster",
+      "wort": "FENSTER",
+      "antwort": "Ein Fenster! Viereckig!",
+      "farbe": "#1e88e5",
+      "hinweis_bild": "fenster",
+      "hinweis_farbe": "#1e88e5"
+    },
+    {
+      "bild": "geschenk",
+      "wort": "GESCHENK",
+      "antwort": "Ein Geschenk! Ein eckiges Paket!",
+      "farbe": "#e53935",
+      "hinweis_bild": "geschenk",
+      "hinweis_farbe": "#e53935"
+    },
+    {
+      "bild": "schachtel",
+      "wort": "SCHACHTEL",
+      "antwort": "Eine Schachtel! Lauter Ecken!",
+      "farbe": "#8d6e63",
+      "hinweis_bild": "schachtel",
+      "hinweis_farbe": "#8d6e63"
+    }
+  ],
+  "ende": "Was ist bei dir zu Hause eckig?",
+  "beschreibung": "Buch, Fenster, Geschenk oder Schachtel – alles hat Ecken! Rate mit Bella Biene, was das ist. Ein Formen-Ratespiel für Kinder ab 2 Jahren. 3, 2, 1 – und los!",
+  "suchbegriffe": [
+    "Formen lernen Kinder",
+    "eckig rund Kinder",
+    "Rate mal Kinder",
+    "Formen Ratespiel"
+  ],
+  "tags": [
+    "Ratespiel für Kinder",
+    "Formen",
+    "Viereck",
+    "Kinder Quiz",
+    "Liederwiese"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "titel": "Was essen wir zum Frühstück? Rätsel mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "FRÜHSTÜCK!",
+  "akzent": "#ff8f00",
+  "palette": 0,
+  "tempo": 106,
+  "tonart": "G",
+  "instrument": "marimba",
+  "start": "Guten Morgen! Was gibt es zum Frühstück? Ich gebe dir einen Tipp!",
+  "dinge": [
+    {"bild": "ei", "frage": "Es ist weiß und hat eine Schale. Was ist das?", "wort": "EI", "antwort": "Ein Ei! Vom Huhn!", "farbe": "#8d6e63"},
+    {"bild": "honig", "frage": "Es ist gelb, klebrig und süß. Bruno mag es sehr!", "wort": "HONIG", "antwort": "Honig! Mmh, lecker aufs Brot!", "farbe": "#ffb300"},
+    {"bild": "banane", "frage": "Sie ist krumm und gelb. Was ist das?", "wort": "BANANE", "antwort": "Eine Banane! Schälen und essen!", "farbe": "#fbc02d"},
+    {"bild": "apfel", "frage": "Er ist rund und knackig. Was ist das?", "wort": "APFEL", "antwort": "Ein Apfel! Knack, knack!", "farbe": "#e53935"}
+  ],
+  "ende": "Was isst du am liebsten zum Frühstück?",
+  "beschreibung": "Ei, Honig, Banane oder Apfel? Hopsi Hase gibt dir einen Tipp – und du rätst, was es zum Frühstück gibt! 3, 2, 1 – und los! Ein Rätsel-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Rätsel für Kinder", "Frühstück Kinder", "Ratespiel Kinder", "Rate mal Kinder"],
+  "tags": ["Ratespiel für Kinder", "Rätsel", "Frühstück", "Essen", "Liederwiese"]
+}

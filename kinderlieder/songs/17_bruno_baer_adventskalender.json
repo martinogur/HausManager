@@ -1,0 +1,65 @@
+{
+  "titel": "Brunos Adventskalender – Zählen von 1 bis 4 mit Bruno Bär",
+  "kurztitel": "Brunos Adventskalender",
+  "figur": {"typ": "baer", "name": "Bruno"},
+  "melodie": "E",
+  "tempo": 104,
+  "tonart": "C",
+  "instrument": "glockenspiel",
+  "begleitung": "gitarre",
+  "akzent": "#d81b60",
+  "winter": true,
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "tuer", "zeilen": [
+      "Türchen, Türchen, klein und fein,",
+      {"text": "was mag heute drinnen sein?", "effekt": "plopp"},
+      {"text": "Klopf, klopf, klopf – und auf damit,", "effekt": "tick"},
+      {"text": "Bruno zählt, und du zählst mit!", "effekt": "glitzer"}
+    ]},
+    "eins": {"art": "strophe", "farbe": "#f9a825", "wort": "1 STERN", "zeilen": [
+      {"text": "Hinter Türchen Nummer eins", "bild": "tuer"},
+      {"text": "liegt ein Stern – und der ist deins!", "bild": "stern", "effekt": "glitzer"},
+      {"text": "Funkel, funkel, schau mal her,", "bild": "stern"},
+      {"text": "einen Stern mag ich so sehr!", "bild": "herz"}
+    ]},
+    "zwei": {"art": "strophe", "farbe": "#ff8f00", "wort": "2 GLOCKEN", "zeilen": [
+      {"text": "Hinter Türchen Nummer zwei", "bild": "tuer"},
+      {"text": "sind zwei Glocken mit dabei.", "bild": "glocke", "effekt": "klingel"},
+      {"text": "Eins, zwei – kling, kling, klingeling,", "zahlen": true, "zaehlobjekt": "glocke"},
+      {"text": "hör mal, wie ich mit dir sing!", "bild": "glocke"}
+    ]},
+    "drei": {"art": "strophe", "farbe": "#6d4c41", "wort": "3 PLÄTZCHEN", "zeilen": [
+      {"text": "Hinter Türchen Nummer drei", "bild": "tuer"},
+      {"text": "liegen Plätzchen: eins, zwei, drei!", "zahlen": true, "zaehlobjekt": "plaetzchen"},
+      {"text": "Knusper, knusper, knabber, knack,", "bild": "plaetzchen", "effekt": "plopp"},
+      {"text": "ach, wie gut das Plätzchen schmeckt!", "bild": "plaetzchen"}
+    ]},
+    "vier": {"art": "strophe", "farbe": "#c62828", "wort": "4 KERZEN", "zeilen": [
+      {"text": "Hinter Türchen Nummer vier", "bild": "tuer"},
+      {"text": "sind vier Kerzen, schau mal hier!", "bild": "kerze"},
+      {"text": "Eins, zwei, drei, vier, hell und klar,", "zahlen": true, "zaehlobjekt": "kerze"},
+      {"text": "Weihnachten ist bald schon da!", "bild": "tannenbaum", "effekt": "glitzer"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Bruno Bär! Schau mal, mein Adventskalender! Jeden Tag darf ich ein Türchen aufmachen. Machst du mit?"},
+    "refrain",
+    "eins",
+    "refrain",
+    {"sprich": "Was ist wohl hinter der Zwei? Hörst du das? Kling, kling!"},
+    "zwei",
+    "refrain",
+    {"sprich": "Mmh, das riecht so lecker! Was ist hinter der Drei?"},
+    "drei",
+    "refrain",
+    {"sprich": "Und jetzt die Vier! Zählst du mit mir?"},
+    "vier",
+    "refrain"
+  ],
+  "tschuess": "Ein Stern, zwei Glocken, drei Plätzchen und vier Kerzen. Bald ist Weihnachten! Brumm, brumm, tschüss!",
+  "vorschau_bilder": ["glocke", "plaetzchen", "kerze"],
+  "beschreibung": "Bruno Bär öffnet seinen Adventskalender – und alle zählen mit! Hinter Türchen eins ist ein Stern, hinter zwei zwei Glocken, hinter drei drei Plätzchen und hinter vier vier Kerzen. Ein fröhliches Zähl- und Adventslied zum Mitsingen für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Adventslied für Kinder", "Adventskalender Lied", "Zählen lernen Kinder", "Kinderlieder Advent", "Zahlenlied Kinder"],
+  "tags": ["Kinderlied", "Advent", "Adventskalender", "Zählen", "Bär", "Weihnachten"]
+}

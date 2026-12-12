@@ -1,0 +1,21 @@
+{
+  "titel": "Was ist gelb? Farben-Rätsel mit Bella Biene 🐝 Ratespiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "WAS IST GELB?",
+  "akzent": "#f9a825",
+  "palette": 0,
+  "tempo": 116,
+  "tonart": "D",
+  "instrument": "marimba",
+  "start": "Heute suchen wir gelbe Sachen! Rate mal!",
+  "dinge": [
+    {"bild": "banane", "frage": "Es ist gelb und krumm. Was ist das?", "wort": "BANANE", "antwort": "Die Banane! Gelb und lecker!", "farbe": "#f9b800"},
+    {"bild": "kueken", "frage": "Es ist gelb und macht piep. Wer ist das?", "geraeusch": "piep", "wort": "KÜKEN", "antwort": "Das Küken! Piep, piep!", "farbe": "#fbc02d"},
+    {"bild": "sonne", "frage": "Es ist gelb und schön warm. Was ist das?", "wort": "SONNE", "antwort": "Die Sonne! Sie scheint so hell!", "farbe": "#ffb300"},
+    {"bild": "stern", "frage": "Es ist gelb und funkelt. Was ist das?", "wort": "STERN", "antwort": "Ein Stern! Funkel, funkel!", "farbe": "#f9a825"}
+  ],
+  "ende": "Und wer ist auch gelb? Ich, Bella Biene! Summ, summ!",
+  "beschreibung": "Banane, Küken, Sonne oder Stern? Bella Biene sucht gelbe Sachen – rate mit! Ein Farben-Ratespiel mit Hinweisen für Kinder ab 2 Jahren. 3, 2, 1 – und los!",
+  "suchbegriffe": ["Farben lernen Kinder", "Farbe gelb Kinder", "Rate mal Kinder", "Farben Ratespiel"],
+  "tags": ["Ratespiel für Kinder", "Farben lernen", "Gelb", "Kinder Quiz", "Liederwiese"]
+}
