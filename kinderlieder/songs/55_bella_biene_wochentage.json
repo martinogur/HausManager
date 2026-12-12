@@ -1,0 +1,180 @@
+{
+  "titel": "Die Wochentage mit Bella – Lernlied: Montag bis Sonntag für Kinder",
+  "kurztitel": "Die Wochentage mit Bella",
+  "figur": {
+    "typ": "biene",
+    "name": "Bella"
+  },
+  "melodie": "D",
+  "tempo": 106,
+  "tonart": "E",
+  "instrument": "floete",
+  "begleitung": "gitarre",
+  "akzent": "#8e24aa",
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "sterne",
+      "zeilen": [
+        "Eine Woche, sieben Tag,",
+        {
+          "text": "Bella sagt, was sie gern mag!",
+          "effekt": "glitzer"
+        },
+        "Zähl mit mir, ich zeig es dir,",
+        {
+          "text": "sing mit mir, das wünsch ich mir!",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "mo_di": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "MO + DI",
+      "zeilen": [
+        {
+          "text": "Montag male ich ein Bild",
+          "bild": "regenbogen"
+        },
+        {
+          "text": "mit viel Farbe, bunt und wild!",
+          "bild": "regenbogen",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Dienstag geh ich in den Wald,",
+          "bild": "tannenbaum"
+        },
+        {
+          "text": "sammle Blätter, es ist kalt.",
+          "bild": "blatt",
+          "effekt": "wusch"
+        }
+      ]
+    },
+    "mi_do": {
+      "art": "strophe",
+      "farbe": "#fb8c00",
+      "wort": "MI + DO",
+      "zeilen": [
+        {
+          "text": "Mittwoch backen wir ganz fein",
+          "bild": "ofen"
+        },
+        {
+          "text": "Kekse, rund und herzig klein.",
+          "bild": "keks_herz",
+          "effekt": "plopp"
+        },
+        {
+          "text": "Donnerstag ist Turnen dran,",
+          "bild": "ball",
+          "effekt": "boing"
+        },
+        {
+          "text": "hüpf und spring, so gut ich kann!",
+          "bild": "ball",
+          "effekt": "boing"
+        }
+      ]
+    },
+    "fr_sa": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "FR + SA",
+      "zeilen": [
+        {
+          "text": "Freitag kommen Freunde her,",
+          "bild": "figur:hase"
+        },
+        {
+          "text": "spielen macht uns Spaß so sehr!",
+          "bild": "figur:baer",
+          "effekt": "tada"
+        },
+        {
+          "text": "Samstag fahr ich mit dem Zug,",
+          "bild": "zug",
+          "effekt": "wusch"
+        },
+        {
+          "text": "tschu, tschu, weit – und nie genug!",
+          "bild": "zug"
+        }
+      ]
+    },
+    "so": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "SONNTAG",
+      "zeilen": [
+        {
+          "text": "Sonntag ist der Ruhetag,",
+          "bild": "kuscheltier"
+        },
+        {
+          "text": "kuscheln, was ich gerne mag!",
+          "bild": "kuscheltier",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Und dann fängt es wieder an:",
+          "bild": "sonne"
+        },
+        {
+          "text": "Montag ist als Erster dran!",
+          "bild": "regenbogen",
+          "effekt": "tada"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bella Biene! Weißt du, wie die Tage heißen? Eine Woche hat sieben Tage. Komm, wir lernen sie!"
+    },
+    "refrain",
+    {
+      "sprich": "Der erste Tag ist Montag. Dann kommt Dienstag."
+    },
+    "mo_di",
+    {
+      "sprich": "Und jetzt Mittwoch und Donnerstag."
+    },
+    "mi_do",
+    "refrain",
+    {
+      "sprich": "Freitag und Samstag. Bald ist Wochenende!"
+    },
+    "fr_sa",
+    {
+      "sprich": "Und der letzte Tag ist Sonntag."
+    },
+    "so",
+    "refrain"
+  ],
+  "tschuess": "Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag. Super! Summ, summ, tschüss!",
+  "vorschau_bilder": [
+    "regenbogen",
+    "zug",
+    "kuscheltier"
+  ],
+  "beschreibung": "Montag, Dienstag, Mittwoch … Bella Biene singt die sieben Wochentage – und an jedem Tag passiert etwas anderes: malen, in den Wald gehen, backen, turnen, Freunde treffen, Zug fahren und kuscheln. Ein Lernlied über die Wochentage für Kita und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Wochentage lernen Kinder",
+    "Wochentage Lied",
+    "Lernlied Kinder",
+    "Montag Dienstag Mittwoch Kinder",
+    "Kinderlied lernen"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Lernlied",
+    "Wochentage",
+    "Zeit",
+    "Biene"
+  ]
+}

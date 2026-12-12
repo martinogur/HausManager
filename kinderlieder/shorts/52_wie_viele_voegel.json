@@ -1,0 +1,20 @@
+{
+  "titel": "Wie viele Vögel? Zählen bis 5 mit Hopsi Hase 🐰 Zählspiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "WIE VIELE?",
+  "akzent": "#039be5",
+  "palette": 0,
+  "tempo": 108,
+  "tonart": "G",
+  "instrument": "celesta",
+  "dinge": [
+    {"bild": "vogel", "anzahl": 2, "frage": "Wie viele Vögel sitzen da? Zähl mit!", "wort": "ZWEI", "antwort": "Zwei Vögel! Piep, piep!", "farbe": "#039be5"},
+    {"bild": "amsel", "anzahl": 4, "frage": "Und wie viele Amseln?", "wort": "VIER", "antwort": "Vier Amseln! Eins, zwei, drei, vier!", "farbe": "#455a64"},
+    {"bild": "meise", "anzahl": 1, "frage": "Wie viele Meisen siehst du?", "wort": "EINS", "antwort": "Eine Meise! Ganz allein.", "farbe": "#1e88e5"},
+    {"bild": "spatz", "anzahl": 5, "frage": "Oh, so viele Spatzen! Wie viele?", "wort": "FÜNF", "antwort": "Fünf Spatzen! Super gezählt!", "farbe": "#8d6e63"}
+  ],
+  "ende": "Welchen Vogel hast du schon gesehen?",
+  "beschreibung": "Wie viele Vögel, Amseln, Meisen und Spatzen siehst du? Zähl mit Hopsi Hase bis fünf! 3, 2, 1 – und los! Ein Zählspiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Zählen lernen Kinder", "Zählen bis 5", "Vögel Kinder", "Zählspiel für Kinder"],
+  "tags": ["Ratespiel für Kinder", "Zahlen lernen", "Vögel", "Winter", "Liederwiese"]
+}

@@ -80,7 +80,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Das Ampel-Lied mit Bella**: Rot = stehen, Grün = gehen, links und rechts schauen (Fußgängerampel hat kein Gelb)
 - [x] **Bitte und Danke**: Höflichkeitslied (Bella, mit Bitte schön und Entschuldigung)
 - [x] **Groß und klein, laut und leise**: Gegensätze-Lied
-- [ ] **Die Wochentage mit Bella**: Montag bis Sonntag, jeden Tag ein anderes Erlebnis
+- [x] **Die Wochentage mit Bella**: Montag bis Sonntag, jeden Tag ein anderes Erlebnis
 - [ ] **Obst und Gemüse**: gesund essen, Apfel, Birne, Gurke, Tomate, Brokkoli
 - [ ] **Fahrzeuge auf der Liederwiese**: Auto, Bus, Zug, Traktor, Feuerwehr, Flugzeug, mit Geräuschen
 - [ ] **Hopsi zählt Finger**: zählen bis 5 an einer Hand, dann bis 10
@@ -174,8 +174,12 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wer wohnt auf dem Bauernhof?** (Kuh, Schaf, Hund, Ente; Hinweis-Rätsel)
 - [x] **Was ist im Wald?** (Igel, Blatt, Tannenbaum, Vogel; Schattenbild)
 - [x] **Was fährt auf Schienen, was fliegt?** (Zug, Flugzeug, Auto, Schiff; Hinweis-Rätsel)
+- [x] **Wie viele Vögel?** (Zählen; Vogel, Amsel, Meise, Spatz – am 12.12. ergänzt, weil die Liste leer war)
+- [ ] **Was ist lila?** (Traube, Pflaume, Blume, Kreis; Farben)
+- [ ] **Was gehört in die Küche?** (Schüssel, Ofen, Teller, Ei; Schattenbild)
 
 ## Erledigt
+- 2026-12-12: Lied 55 „Die Wochentage mit Bella“ (Montag bis Sonntag, jeden Tag ein Erlebnis; Melodie D, Flöte); Short 52 „Wie viele Vögel?“ (Hopsi, Zählen). Short-Liste war leer: drei neue Ideen ergänzt (Ideen-Agent füllt morgen auf)
 - 2026-12-12: Lied 54 „Bruder Jakob“ (gesungen von Hopsi, der Bruno weckt; Melodie Rameau/„Frère Jacques“ aus den LilyPond-Noten der Wikipedia, nach F transponiert; einzige traditionelle Strophe viermal); Short 51 „Was fährt, was fliegt, was schwimmt?“ (Bella, Hinweis-Rätsel). Sammelvideo der Woche gestartet
 - 2026-12-11: Lied 53 „Tanzen und Stopp!“ (Bella singt, Hopsi und Bruno tanzen im Bild mit; Stopp-Pausen als Sprechteile; Melodie C, Glockenspiel); Short 50 „Was ist im Wald?“ (Bruno, Schattenbild). Außerdem behoben: Die Gefühls-Gesichter aus Lied 49 hatten die Hilfsfunktion `_gesicht` überschrieben, dadurch konnten die Formen-Bilder (Kreis, Dreieck, Viereck, Formen, Stern) seit dem 10.12. nicht mehr gezeichnet werden
 - 2026-12-11: Lied 52 „Groß und klein – das Gegensätze-Lied“ (Hopsi; groß/klein, oben/unten, schnell/langsam, hell/dunkel – „laut/leise“ weggelassen, weil schon in Lied 32; Melodie E, Pizzicato); Short 49 „Wer wohnt auf dem Bauernhof?“ (Hopsi, Hinweis-Rätsel)
