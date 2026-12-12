@@ -41,7 +41,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **O du fröhliche** (Bella, Weihnachten) – Text Johannes Daniel Falk (†1826), Melodie sizilianisches Volkslied
 - [ ] **Stille Nacht, heilige Nacht** (Bruno, ruhig, 24.12.) – *erst ab ca. 20.12. dran (bis dahin überspringen)* – Text Joseph Mohr (†1848), Melodie Franz Xaver Gruber (†1863)
 - [x] **Alle meine Entchen** (Bella) – volkstümlich
-- [ ] **Bruder Jakob** (Bruno) – volkstümlich
+- [x] **Bruder Jakob** (Bruno) – volkstümlich
 - [ ] **Summ, summ, summ, Bienchen summ herum** (Bella) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
 - [ ] **Häschen in der Grube** (Hopsi) – Text Friedrich Fröbel (†1852), Melodie volkstümlich
 - [ ] **Guten Abend, gut' Nacht** (Bruno) – Melodie Johannes Brahms (†1897), Text volkstümlich (Des Knaben Wunderhorn)
@@ -173,9 +173,10 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was ist orange?** (Möhre, Fisch, Seestern, Ball; Farben)
 - [x] **Wer wohnt auf dem Bauernhof?** (Kuh, Schaf, Hund, Ente; Hinweis-Rätsel)
 - [x] **Was ist im Wald?** (Igel, Blatt, Tannenbaum, Vogel; Schattenbild)
-- [ ] **Was fährt auf Schienen, was fliegt?** (Zug, Flugzeug, Auto, Schiff; Hinweis-Rätsel)
+- [x] **Was fährt auf Schienen, was fliegt?** (Zug, Flugzeug, Auto, Schiff; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-12: Lied 54 „Bruder Jakob“ (gesungen von Hopsi, der Bruno weckt; Melodie Rameau/„Frère Jacques“ aus den LilyPond-Noten der Wikipedia, nach F transponiert; einzige traditionelle Strophe viermal); Short 51 „Was fährt, was fliegt, was schwimmt?“ (Bella, Hinweis-Rätsel). Sammelvideo der Woche gestartet
 - 2026-12-11: Lied 53 „Tanzen und Stopp!“ (Bella singt, Hopsi und Bruno tanzen im Bild mit; Stopp-Pausen als Sprechteile; Melodie C, Glockenspiel); Short 50 „Was ist im Wald?“ (Bruno, Schattenbild). Außerdem behoben: Die Gefühls-Gesichter aus Lied 49 hatten die Hilfsfunktion `_gesicht` überschrieben, dadurch konnten die Formen-Bilder (Kreis, Dreieck, Viereck, Formen, Stern) seit dem 10.12. nicht mehr gezeichnet werden
 - 2026-12-11: Lied 52 „Groß und klein – das Gegensätze-Lied“ (Hopsi; groß/klein, oben/unten, schnell/langsam, hell/dunkel – „laut/leise“ weggelassen, weil schon in Lied 32; Melodie E, Pizzicato); Short 49 „Wer wohnt auf dem Bauernhof?“ (Hopsi, Hinweis-Rätsel)
 - 2026-12-11: Lied 51 „Alle meine Entchen“ (gesungen von Bruno statt Bella; nur die traditionelle Strophe, dreimal mit Mitmach-Runde – Zusatzstrophen mit ungeklärter Herkunft weggelassen; Melodie aus den LilyPond-Noten der Wikipedia, nach F transponiert; „Stille Nacht“ übersprungen, bis kurz vor Heiligabend); Short 48 „Was ist orange?“ (Bella, Farben; Ball durch Katze ersetzt, weil der Ball bunt ist)
