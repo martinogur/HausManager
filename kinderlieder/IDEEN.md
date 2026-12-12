@@ -111,8 +111,8 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wir bauen eine Schneeburg** (Bruno, Dezember): Schnee schaufeln, klopfen, Mauer hoch, Tür bauen, reinkrabbeln
 - [x] **Fünf kleine Finger** (Bella): Fingerspiel, jeder Finger winkt, zählen bis fünf
 - [x] **Tanzen und Stopp!** (alle drei): tanzen, bei „Stopp“ ganz still stehen wie eine Statue
-- [ ] **Langsam wie die Schnecke, schnell wie der Hase** (Hopsi): Tempo-Spiel, langsam und schnell bewegen
-- [ ] **Arme hoch, Arme runter** (Bella): oben und unten, vorne und hinten, rechts und links
+- [ ] **Langsam wie die Schnecke, schnell wie der Hase** (Hopsi): Tempo-Spiel, langsam und schnell bewegen – *am 12.12. übersprungen: „schnell und langsam“ mit Schnecke kam schon in Lied 52 (11.12.) vor; frühestens ab 19.12.*
+- [x] **Arme hoch, Arme runter** (Bella): oben und unten, vorne und hinten, rechts und links
 - [ ] **Tiere bewegen sich** (Hopsi): watscheln wie die Ente, hüpfen wie der Frosch, schleichen wie die Katze
 - [ ] **Wir fahren Auto** (Bruno): lenken, hupen, bremsen, um die Kurve
 - [ ] **Wir sind Flugzeuge** (Bella): Arme ausbreiten, fliegen, landen, Kurve fliegen
@@ -175,10 +175,11 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was ist im Wald?** (Igel, Blatt, Tannenbaum, Vogel; Schattenbild)
 - [x] **Was fährt auf Schienen, was fliegt?** (Zug, Flugzeug, Auto, Schiff; Hinweis-Rätsel)
 - [x] **Wie viele Vögel?** (Zählen; Vogel, Amsel, Meise, Spatz – am 12.12. ergänzt, weil die Liste leer war)
-- [ ] **Was ist lila?** (Traube, Pflaume, Blume, Kreis; Farben)
+- [x] **Was ist lila?** (Traube, Pflaume, Blume, Kreis; Farben)
 - [ ] **Was gehört in die Küche?** (Schüssel, Ofen, Teller, Ei; Schattenbild)
 
 ## Erledigt
+- 2026-12-12: Lied 56 „Arme hoch, Arme runter“ (gesungen von Bruno statt Bella; hoch/runter, vorne/hinten klatschen, links/rechts, rundherum; Melodie F, Klavier); Short 53 „Was ist lila?“ (Bella, Farben)
 - 2026-12-12: Lied 55 „Die Wochentage mit Bella“ (Montag bis Sonntag, jeden Tag ein Erlebnis; Melodie D, Flöte); Short 52 „Wie viele Vögel?“ (Hopsi, Zählen). Short-Liste war leer: drei neue Ideen ergänzt (Ideen-Agent füllt morgen auf)
 - 2026-12-12: Lied 54 „Bruder Jakob“ (gesungen von Hopsi, der Bruno weckt; Melodie Rameau/„Frère Jacques“ aus den LilyPond-Noten der Wikipedia, nach F transponiert; einzige traditionelle Strophe viermal); Short 51 „Was fährt, was fliegt, was schwimmt?“ (Bella, Hinweis-Rätsel). Sammelvideo der Woche gestartet
 - 2026-12-11: Lied 53 „Tanzen und Stopp!“ (Bella singt, Hopsi und Bruno tanzen im Bild mit; Stopp-Pausen als Sprechteile; Melodie C, Glockenspiel); Short 50 „Was ist im Wald?“ (Bruno, Schattenbild). Außerdem behoben: Die Gefühls-Gesichter aus Lied 49 hatten die Hilfsfunktion `_gesicht` überschrieben, dadurch konnten die Formen-Bilder (Kreis, Dreieck, Viereck, Formen, Stern) seit dem 10.12. nicht mehr gezeichnet werden

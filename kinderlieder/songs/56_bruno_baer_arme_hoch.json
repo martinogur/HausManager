@@ -1,0 +1,64 @@
+{
+  "titel": "Arme hoch, Arme runter – Bewegungslied zum Mitmachen mit Bruno Bär",
+  "kurztitel": "Arme hoch, Arme runter",
+  "figur": {"typ": "baer", "name": "Bruno"},
+  "melodie": "F",
+  "tempo": 110,
+  "tonart": "B",
+  "instrument": "klavier",
+  "begleitung": "gitarre",
+  "akzent": "#c62828",
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "figur:baer", "zeilen": [
+      {"text": "Hoch und runter, hin und her,", "effekt": "boing"},
+      "Mitmachen ist gar nicht schwer!",
+      {"text": "Links und rechts und rundherum,", "effekt": "wusch"},
+      {"text": "Bruno tanzt mit: brumm, brumm, brumm!", "effekt": {"typ": "stampf", "wort": "brumm", "alle": true}}
+    ]},
+    "hoch": {"art": "strophe", "farbe": "#1e88e5", "wort": "HOCH UND RUNTER", "zeilen": [
+      {"text": "Arme hoch zum Himmel, schau,", "bild": "himmel", "effekt": "boing"},
+      {"text": "greif die Wolken, weiß und blau!", "bild": "himmel", "effekt": "glitzer"},
+      {"text": "Arme runter, bis zum Fuß,", "bild": "socken", "effekt": "wusch"},
+      {"text": "und die Zehen sagen: Gruß!", "bild": "socken", "effekt": "plopp"}
+    ]},
+    "vorne": {"art": "strophe", "farbe": "#e53935", "wort": "VORNE UND HINTEN", "zeilen": [
+      {"text": "Hände vorne, klatsch, klatsch, klatsch,", "bild": "klatschen", "effekt": {"typ": "klatsch", "wort": "klatsch", "alle": true}},
+      {"text": "Hände hinten, patsch, patsch, patsch!", "bild": "klatschen", "effekt": {"typ": "patsch", "wort": "patsch", "alle": true}},
+      {"text": "Vorne, hinten, vorne, oh,", "bild": "klatschen", "effekt": "boing"},
+      {"text": "hinten klatschen geht auch so!", "bild": "klatschen", "effekt": "tada"}
+    ]},
+    "links": {"art": "strophe", "farbe": "#43a047", "wort": "LINKS UND RECHTS", "zeilen": [
+      {"text": "Rechte Hand, die winkt dir zu,", "bild": "finger5", "effekt": "wusch"},
+      {"text": "linke Hand winkt auch – juhu!", "bild": "finger5", "effekt": "glitzer"},
+      {"text": "Rechts ein Schritt und links ein Schritt,", "bild": "stiefel", "effekt": [{"typ": "stampf", "wort": "rechts"}, {"typ": "stampf", "wort": "links"}]},
+      {"text": "alle Kinder machen mit!", "bild": "herz", "effekt": "tada"}
+    ]},
+    "rund": {"art": "strophe", "farbe": "#8e24aa", "wort": "RUNDHERUM", "zeilen": [
+      {"text": "Arme kreisen, rund und rund,", "bild": "wind", "effekt": "wusch"},
+      {"text": "wie ein Windrad, kunterbunt!", "bild": "regenbogen", "effekt": "glitzer"},
+      {"text": "Dreh dich einmal ganz herum,", "bild": "kreis", "effekt": "wusch"},
+      {"text": "und dann hinsetzen – ganz stumm.", "bild": "figur:baer", "effekt": "plopp"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Bruno Bär! Steh auf und mach mit! Wir bewegen unsere Arme: hoch, runter, vorne, hinten, links und rechts!"},
+    "refrain",
+    {"sprich": "Zuerst die Arme ganz hoch. Und dann ganz runter!"},
+    "hoch",
+    {"sprich": "Jetzt klatschen wir vorne. Und hinten!"},
+    "vorne",
+    "refrain",
+    {"sprich": "Und jetzt winken: rechts und links!"},
+    "links",
+    {"sprich": "Und zum Schluss: Arme kreisen und einmal drehen!"},
+    "rund",
+    "refrain"
+  ],
+  "tschuess": "Hoch, runter, vorne, hinten, links, rechts und rundherum. Super gemacht! Brumm, brumm, tschüss!",
+  "vorschau_bilder": ["himmel", "klatschen", "finger5"],
+  "beschreibung": "Arme hoch, Arme runter! Bruno Bär macht vor: hoch zum Himmel, runter zu den Zehen, vorne und hinten klatschen, rechts und links winken und zum Schluss rundherum – und alle machen mit! Ein Bewegungslied für Kita und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Bewegungslied Kinder", "Mitmachlied Kinder", "Bewegungslieder Kita", "links rechts Kinder", "Kinderlied Bewegung"],
+  "tags": ["Kinderlied", "Bewegungslied", "Mitmachlied", "Richtungen", "Bär"]
+}
