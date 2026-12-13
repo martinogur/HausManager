@@ -81,7 +81,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Bitte und Danke**: Höflichkeitslied (Bella, mit Bitte schön und Entschuldigung)
 - [x] **Groß und klein, laut und leise**: Gegensätze-Lied
 - [x] **Die Wochentage mit Bella**: Montag bis Sonntag, jeden Tag ein anderes Erlebnis
-- [ ] **Obst und Gemüse**: gesund essen, Apfel, Birne, Gurke, Tomate, Brokkoli
+- [x] **Obst und Gemüse**: gesund essen, Apfel, Birne, Gurke, Tomate, Brokkoli
 - [ ] **Fahrzeuge auf der Liederwiese**: Auto, Bus, Zug, Traktor, Feuerwehr, Flugzeug, mit Geräuschen
 - [ ] **Hopsi zählt Finger**: zählen bis 5 an einer Hand, dann bis 10
 - [ ] **Bruno geht baden**: Badewanne, Quietscheente, Haare waschen, Schaum
@@ -177,8 +177,10 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wie viele Vögel?** (Zählen; Vogel, Amsel, Meise, Spatz – am 12.12. ergänzt, weil die Liste leer war)
 - [x] **Was ist lila?** (Traube, Pflaume, Blume, Kreis; Farben)
 - [x] **Was gehört in die Küche?** (Schüssel, Ofen, Teller, Ei; Schattenbild)
+- [x] **Wie viele Schneeflocken?** (Zählen; am 13.12. ergänzt, weil die Liste leer war)
 
 ## Erledigt
+- 2026-12-13: Lied 58 „Obst und Gemüse“ (Hopsi; Apfel, Banane, Möhre, Gurke, Tomate, Brokkoli, bunt essen und Wasser trinken; Melodie A, Marimba); Short 55 „Wie viele Schneeflocken?“ (Bruno, Zählen)
 - 2026-12-13: Lied 57 „Summ, summ, summ“ (Bella, 2/4, Melodie aus den LilyPond-Noten der Wikipedia (Fassung 1843), nach E transponiert; alle 5 Strophen nach Hoffmann von Fallersleben; „Summ, summ, summ!“ über die Pause gehalten); Short 54 „Was gehört in die Küche?“ (Hopsi, Schattenbild)
 - 2026-12-12: Lied 56 „Arme hoch, Arme runter“ (gesungen von Bruno statt Bella; hoch/runter, vorne/hinten klatschen, links/rechts, rundherum; Melodie F, Klavier); Short 53 „Was ist lila?“ (Bella, Farben)
 - 2026-12-12: Lied 55 „Die Wochentage mit Bella“ (Montag bis Sonntag, jeden Tag ein Erlebnis; Melodie D, Flöte); Short 52 „Wie viele Vögel?“ (Hopsi, Zählen). Short-Liste war leer: drei neue Ideen ergänzt (Ideen-Agent füllt morgen auf)

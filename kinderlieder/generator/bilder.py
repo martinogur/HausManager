@@ -2478,3 +2478,49 @@ def _schnecke(z, f, t):
 
 ZEICHNER["schnecke"] = _schnecke
 ANIMIERT.add("schnecke")
+
+
+def _tomate(z, f, t):
+    """Runde rote Tomate mit grünem Stielansatz, glänzt."""
+    dy = math.sin(t * 2.5) * 1.5
+    z.ell(50, 56 + dy, 30, 26, (229, 57, 53, 255))
+    z.ell(38, 46 + dy, 6, 4, (255, 255, 255, 170), outline=None, winkel=-30)
+    for a in range(0, 360, 72):
+        r = math.radians(a - 90)
+        z.ell(50 + 7 * math.cos(r), 32 + dy + 4 * math.sin(r), 6, 2.5, (67, 160, 71, 255), winkel=a - 90)
+    z.linie([(50, 32 + dy), (52, 24 + dy)], (46, 125, 50, 255), 2.0)
+
+
+def _gurke(z, f, t):
+    """Lange grüne Gurke mit Pünktchen und eine Scheibe daneben."""
+    w = math.sin(t * 2) * 4 - 20
+    c, si = math.cos(math.radians(w)), math.sin(math.radians(w))
+
+    def R(x, y):
+        x, y = x - 46, y - 50
+        return (46 + x * c - y * si, 50 + x * si + y * c)
+    z.poly([R(x, y) for x, y in ellipse_poly(46, 50, 32, 11, 0)], (56, 142, 60, 255), outline=LINIE)
+    for k in range(7):
+        x, y = R(24 + k * 7, 47 + (k % 2) * 6)
+        z.ell(x, y, 1.1, 1.1, (165, 214, 167, 255), outline=None)
+    z.ell(76, 76, 11, 11, (56, 142, 60, 255))
+    z.ell(76, 76, 9, 9, (220, 237, 200, 255), outline=None)
+    for a in range(0, 360, 60):
+        r = math.radians(a)
+        z.ell(76 + 4 * math.cos(r), 76 + 4 * math.sin(r), 1, 1.4, (174, 213, 129, 255), outline=None)
+
+
+def _brokkoli(z, f, t):
+    """Brokkoli wie ein kleiner grüner Baum."""
+    dy = math.sin(t * 2.5) * 1.5
+    z.poly([(42, 86), (58, 86), (56, 56 + dy), (44, 56 + dy)], (156, 204, 101, 255))
+    for x, y, r in ((50, 36, 14), (34, 46, 12), (66, 46, 12), (42, 52, 11), (58, 52, 11), (50, 24, 9)):
+        z.ell(x, y + dy, r, r, (46, 125, 50, 255))
+    rng = random.Random(3)
+    for _ in range(18):
+        z.ell(rng.uniform(26, 74), rng.uniform(22, 58) + dy, 1.6, 1.6, (102, 187, 106, 255), outline=None)
+
+
+for _n, _fz in (("tomate", _tomate), ("gurke", _gurke), ("brokkoli", _brokkoli)):
+    ZEICHNER[_n] = _fz
+    ANIMIERT.add(_n)
