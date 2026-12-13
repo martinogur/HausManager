@@ -1,0 +1,63 @@
+{
+  "titel": "Wie die Tiere – Bewegungslied zum Mitmachen mit Bruno Bär",
+  "kurztitel": "Wie die Tiere",
+  "figur": {"typ": "baer", "name": "Bruno"},
+  "melodie": "E",
+  "tempo": 108,
+  "tonart": "A",
+  "instrument": "xylophon",
+  "begleitung": "gitarre",
+  "akzent": "#00897b",
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "figur:baer", "zeilen": [
+      "Alle Tiere, groß und klein,",
+      {"text": "wollen heut ganz lustig sein!", "effekt": "glitzer"},
+      "Mach es nach – wie geht das Tier?",
+      {"text": "Komm und mach es nach mit mir!", "effekt": "tada"}
+    ]},
+    "ente": {"art": "strophe", "farbe": "#fbc02d", "wort": "ENTE", "zeilen": [
+      {"text": "Wie die Ente, watschel, watsch,", "bild": "ente"},
+      {"text": "mit den Füßen – platsch, platsch, platsch!", "bild": "ente", "effekt": {"typ": "platsch", "wort": "platsch"}},
+      {"text": "Hin und her und quak, quak, quak,", "bild": "ente", "effekt": "quak"},
+      {"text": "watscheln wir den ganzen Tag!", "bild": "ente", "effekt": "boing"}
+    ]},
+    "frosch": {"art": "strophe", "farbe": "#43a047", "wort": "FROSCH", "zeilen": [
+      {"text": "Wie der Frosch, ganz tief gebückt,", "bild": "frosch"},
+      {"text": "dann ein Sprung – das ist geglückt!", "bild": "frosch", "effekt": "boing"},
+      {"text": "Hüpf, hüpf, hüpf, quak, quak, juchhe,", "bild": "frosch", "effekt": "quak"},
+      {"text": "in den Teich – platsch, in den See!", "bild": "frosch", "effekt": {"typ": "platsch", "wort": "platsch"}}
+    ]},
+    "katze": {"art": "strophe", "farbe": "#fb8c00", "wort": "KATZE", "zeilen": [
+      {"text": "Wie die Katze, leis und sacht,", "bild": "figur:katze"},
+      {"text": "schleichen wir – ganz still, gib acht!", "bild": "katzenspur"},
+      {"text": "Auf den Pfoten, tapp, tapp, tapp,", "bild": "katzenspur", "effekt": {"typ": "patsch", "wort": "tapp", "alle": true}},
+      {"text": "Katzenbuckel – hoch, dann schlapp!", "bild": "figur:katze", "effekt": "boing"}
+    ]},
+    "baer": {"art": "strophe", "farbe": "#6d4c41", "wort": "BÄR", "zeilen": [
+      {"text": "Wie der Bär, so schwer und groß,", "bild": "tatze", "effekt": "stampf"},
+      {"text": "stampfen wir – jetzt geht es los!", "bild": "tatze", "effekt": "stampf"},
+      {"text": "Brumm, brumm, brumm und stampf, stampf, stampf,", "bild": "figur:baer", "effekt": {"typ": "stampf", "wort": "stampf", "alle": true}},
+      {"text": "Bruno tanzt den Bärentanz!", "bild": "figur:baer", "effekt": "tada"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Bruno Bär! Heute bewegen wir uns wie die Tiere. Steh auf und mach mit!"},
+    "refrain",
+    {"sprich": "Zuerst watscheln wir wie eine Ente!"},
+    "ente",
+    {"sprich": "Und jetzt hüpfen wir wie ein Frosch! Ganz tief runter, und hopp!"},
+    "frosch",
+    "refrain",
+    {"sprich": "Psst, jetzt schleichen wir ganz leise wie eine Katze."},
+    "katze",
+    {"sprich": "Und zum Schluss stampfen wir wie ein Bär. Wie ich!"},
+    "baer",
+    "refrain"
+  ],
+  "tschuess": "Ente, Frosch, Katze und Bär. Du kannst dich bewegen wie alle Tiere! Brumm, brumm, tschüss!",
+  "vorschau_bilder": ["ente", "frosch", "figur:katze"],
+  "beschreibung": "Wie die Tiere! Bruno Bär watschelt wie die Ente, hüpft wie der Frosch, schleicht wie die Katze und stampft wie ein Bär – und alle machen mit! Ein Bewegungslied zum Mitmachen für Kita und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Bewegungslied Kinder", "Tiere nachmachen Kinder", "Mitmachlied Kinder", "Bewegungslieder Kita", "Tierlied Kinder"],
+  "tags": ["Kinderlied", "Bewegungslied", "Mitmachlied", "Tiere", "Bär"]
+}

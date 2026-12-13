@@ -113,7 +113,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Tanzen und Stopp!** (alle drei): tanzen, bei „Stopp“ ganz still stehen wie eine Statue
 - [ ] **Langsam wie die Schnecke, schnell wie der Hase** (Hopsi): Tempo-Spiel, langsam und schnell bewegen – *am 12.12. übersprungen: „schnell und langsam“ mit Schnecke kam schon in Lied 52 (11.12.) vor; frühestens ab 19.12.*
 - [x] **Arme hoch, Arme runter** (Bella): oben und unten, vorne und hinten, rechts und links
-- [ ] **Tiere bewegen sich** (Hopsi): watscheln wie die Ente, hüpfen wie der Frosch, schleichen wie die Katze
+- [x] **Tiere bewegen sich** (Hopsi): watscheln wie die Ente, hüpfen wie der Frosch, schleichen wie die Katze
 - [ ] **Wir fahren Auto** (Bruno): lenken, hupen, bremsen, um die Kurve
 - [ ] **Wir sind Flugzeuge** (Bella): Arme ausbreiten, fliegen, landen, Kurve fliegen
 - [ ] **Hüpf so oft wie die Zahl** (Hopsi): Zahl sehen, so oft hüpfen (1 bis 5)
@@ -178,8 +178,10 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was ist lila?** (Traube, Pflaume, Blume, Kreis; Farben)
 - [x] **Was gehört in die Küche?** (Schüssel, Ofen, Teller, Ei; Schattenbild)
 - [x] **Wie viele Schneeflocken?** (Zählen; am 13.12. ergänzt, weil die Liste leer war)
+- [x] **Welches Gemüse ist das?** (Möhre, Tomate, Gurke, Brokkoli; Schattenbild – am 13.12. ergänzt)
 
 ## Erledigt
+- 2026-12-13: Lied 59 „Wie die Tiere“ (Idee „Tiere bewegen sich“, gesungen von Bruno statt Hopsi; Ente, Frosch, Katze, Bär; „Langsam wie die Schnecke“ weiter bis 19.12. zurückgestellt; Melodie E, Xylophon); Short 56 „Welches Gemüse ist das?“ (Bella, Schattenbild)
 - 2026-12-13: Lied 58 „Obst und Gemüse“ (Hopsi; Apfel, Banane, Möhre, Gurke, Tomate, Brokkoli, bunt essen und Wasser trinken; Melodie A, Marimba); Short 55 „Wie viele Schneeflocken?“ (Bruno, Zählen)
 - 2026-12-13: Lied 57 „Summ, summ, summ“ (Bella, 2/4, Melodie aus den LilyPond-Noten der Wikipedia (Fassung 1843), nach E transponiert; alle 5 Strophen nach Hoffmann von Fallersleben; „Summ, summ, summ!“ über die Pause gehalten); Short 54 „Was gehört in die Küche?“ (Hopsi, Schattenbild)
 - 2026-12-12: Lied 56 „Arme hoch, Arme runter“ (gesungen von Bruno statt Bella; hoch/runter, vorne/hinten klatschen, links/rechts, rundherum; Melodie F, Klavier); Short 53 „Was ist lila?“ (Bella, Farben)
