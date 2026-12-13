@@ -42,7 +42,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [ ] **Stille Nacht, heilige Nacht** (Bruno, ruhig, 24.12.) – *erst ab ca. 20.12. dran (bis dahin überspringen)* – Text Joseph Mohr (†1848), Melodie Franz Xaver Gruber (†1863)
 - [x] **Alle meine Entchen** (Bella) – volkstümlich
 - [x] **Bruder Jakob** (Bruno) – volkstümlich
-- [ ] **Summ, summ, summ, Bienchen summ herum** (Bella) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
+- [x] **Summ, summ, summ, Bienchen summ herum** (Bella) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
 - [ ] **Häschen in der Grube** (Hopsi) – Text Friedrich Fröbel (†1852), Melodie volkstümlich
 - [ ] **Guten Abend, gut' Nacht** (Bruno) – Melodie Johannes Brahms (†1897), Text volkstümlich (Des Knaben Wunderhorn)
 - [ ] **Grün, grün, grün sind alle meine Kleider** (Bella, Farben) – volkstümlich
@@ -176,9 +176,10 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was fährt auf Schienen, was fliegt?** (Zug, Flugzeug, Auto, Schiff; Hinweis-Rätsel)
 - [x] **Wie viele Vögel?** (Zählen; Vogel, Amsel, Meise, Spatz – am 12.12. ergänzt, weil die Liste leer war)
 - [x] **Was ist lila?** (Traube, Pflaume, Blume, Kreis; Farben)
-- [ ] **Was gehört in die Küche?** (Schüssel, Ofen, Teller, Ei; Schattenbild)
+- [x] **Was gehört in die Küche?** (Schüssel, Ofen, Teller, Ei; Schattenbild)
 
 ## Erledigt
+- 2026-12-13: Lied 57 „Summ, summ, summ“ (Bella, 2/4, Melodie aus den LilyPond-Noten der Wikipedia (Fassung 1843), nach E transponiert; alle 5 Strophen nach Hoffmann von Fallersleben; „Summ, summ, summ!“ über die Pause gehalten); Short 54 „Was gehört in die Küche?“ (Hopsi, Schattenbild)
 - 2026-12-12: Lied 56 „Arme hoch, Arme runter“ (gesungen von Bruno statt Bella; hoch/runter, vorne/hinten klatschen, links/rechts, rundherum; Melodie F, Klavier); Short 53 „Was ist lila?“ (Bella, Farben)
 - 2026-12-12: Lied 55 „Die Wochentage mit Bella“ (Montag bis Sonntag, jeden Tag ein Erlebnis; Melodie D, Flöte); Short 52 „Wie viele Vögel?“ (Hopsi, Zählen). Short-Liste war leer: drei neue Ideen ergänzt (Ideen-Agent füllt morgen auf)
 - 2026-12-12: Lied 54 „Bruder Jakob“ (gesungen von Hopsi, der Bruno weckt; Melodie Rameau/„Frère Jacques“ aus den LilyPond-Noten der Wikipedia, nach F transponiert; einzige traditionelle Strophe viermal); Short 51 „Was fährt, was fliegt, was schwimmt?“ (Bella, Hinweis-Rätsel). Sammelvideo der Woche gestartet
