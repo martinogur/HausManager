@@ -3,18 +3,19 @@
 Jeder Agent nimmt jeden Morgen die **erste offene Idee** (`[ ]`) aus der Liste seiner Spur, setzt sie danach auf `[x]` und trägt
 Datum und Dateiname ein. Du kannst die Liste jederzeit umsortieren, ergänzen oder Ideen streichen.
 
-## Abwechslung (Ideen-Agent, Stand 2026-12-06)
+## Abwechslung (Ideen-Agent, Stand 2026-12-13)
 
-Auswertung der Lieder 16–38 und Shorts 13–35 (letzte 7 Tage, inkl. Zusatzläufe):
-- **Figuren:** Lieder Hopsi 8×, Bruno 8×, Bella 7× – ausgeglichen. Shorts: Hopsi 9×, Bruno 8×, Bella 6× → bei Shorts öfter Bella.
-- **Begleitung:** Gitarre 15× von 23 → wieder öfter Klavier (oder Pizzicato/Ukulele) als Begleitung wählen.
-- **Instrumente:** gut verteilt; Pizzicato erst 1×, Flöte bei Shorts erst 1× → gern öfter.
-- **Tonart:** G 6× → öfter B, E oder A.
-- **Themen:** 10 von 23 Liedern Winter/Advent – passt zur Jahreszeit; ab dem 27.12. wieder mehr ganzjährige Themen.
-- **Short-Formate:** Schattenbild/„Was ist das?“ am häufigsten (≈9×), Zählen 4×, Geräusch 4×, Farben 3×, Formen 2×,
-  Hinweis-Rätsel 2× → die neuen Shorts wechseln strikt die Formate (Spuren, Zählen, Farben, Geräusch, Formen, Rätsel).
-- **Ablauf:** Wenn die erste offene Idee dieselbe Figur wie das Lied davor hätte, singt eine andere Figur (wie bei
-  Lied 37) oder die Idee wird einmal übersprungen (wie „Klatsch mit Bella“).
+Auswertung der Lieder 39–59 und Shorts 36–56 (letzte 7 Tage):
+- **Figuren:** Lieder Bella 8×, Hopsi 7×, Bruno 6× – ausgeglichen. Shorts ebenso (8/7/6).
+- **Tonart:** F 6× von 21 → seltener F, öfter G, Es oder B.
+- **Begleitung:** Gitarre 11×, Klavier 10× – ausgeglichen.
+- **Instrumente/Melodien:** gut verteilt; Pizzicato und Spieluhr seltener (je 2×).
+- **Themen:** viel Winter/Weihnachten – passt zur Jahreszeit; ab dem 27.12. mehr ganzjährige Themen (Uhr, ABC, Körper, Freunde).
+- **Klassiker:** „Alle meine Entchen“ und „Bruder Jakob“ haben nur eine traditionelle Strophe – Videos dadurch kurz (1–2 Minuten); das ist für Kleinkinder in Ordnung.
+- **Short-Formate:** Schattenbild/Farben/Formen 8×, Zählen 5×, Hinweis-Rätsel/Geräusch 5×, Hinweis-Bild 3× – ausgeglichen.
+  Die Short-Liste war zweimal leer (12. und 13.12.) – jetzt wieder 14 Ideen.
+- **Gelernt:** Die erste offene Idee wird übersprungen, wenn dieselbe Figur gerade gesungen hat oder das Thema
+  in den letzten 7 Tagen schon vorkam – in dem Fall singt eine andere Figur oder die Idee bekommt einen Vermerk.
 
 ## Klassiker (Klassiker-Agent, gemeinfrei)
 
@@ -39,6 +40,8 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Morgen, Kinder, wird's was geben** (Hopsi, vor Weihnachten) – Text nach Karl Friedrich Splittegarb (†1802), Melodie Carl Gottlieb Hering (†1853) – nur Strophen ohne Spielzeugwaffen verwenden, vorher prüfen
 - [x] **Kommet, ihr Hirten** (Bruno, Weihnachten) – Text Carl Riedel (†1888), Melodie böhmisch (Olmütz 1847)
 - [x] **O du fröhliche** (Bella, Weihnachten) – Text Johannes Daniel Falk (†1826), Melodie sizilianisches Volkslied
+- [ ] **Am Weihnachtsbaum die Lichter brennen** (Hopsi, Advent) – Text Hermann Kletke (†1886), 1841; Melodie volkstümlich (vor 1866)
+- [ ] **Fröhliche Weihnacht überall** (Bella, kurz vor Weihnachten) – Text meist Hoffmann von Fallersleben (†1874) zugeschrieben, Melodie aus England (19. Jh.); in Deutschland 1884/85 belegt
 - [ ] **Stille Nacht, heilige Nacht** (Bruno, ruhig, 24.12.) – *erst ab ca. 20.12. dran (bis dahin überspringen)* – Text Joseph Mohr (†1848), Melodie Franz Xaver Gruber (†1863)
 - [x] **Alle meine Entchen** (Bella) – volkstümlich
 - [x] **Bruder Jakob** (Bruno) – volkstümlich
@@ -82,6 +85,10 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Groß und klein, laut und leise**: Gegensätze-Lied
 - [x] **Die Wochentage mit Bella**: Montag bis Sonntag, jeden Tag ein anderes Erlebnis
 - [x] **Obst und Gemüse**: gesund essen, Apfel, Birne, Gurke, Tomate, Brokkoli
+- [ ] **Tick, tack – die Uhr** (Bella, Januar): morgens, mittags, abends, nachts – was machen wir wann?
+- [ ] **Wir vertragen uns wieder** (Bruno): Streit, Entschuldigung sagen, Hand geben, wieder zusammen spielen
+- [ ] **A, B, C mit Bella** (Bella): erste Buchstaben mit Bildern (A wie Apfel, B wie Ball, C … ), eigenes ABC-Lied
+- [ ] **Sterne zählen** (Bruno, ruhig, Gute Nacht): 1 bis 10 Sterne am Himmel, Augen zu
 - [ ] **Fahrzeuge auf der Liederwiese**: Auto, Bus, Zug, Traktor, Feuerwehr, Flugzeug, mit Geräuschen
 - [ ] **Hopsi zählt Finger**: zählen bis 5 an einer Hand, dann bis 10
 - [ ] **Bruno geht baden**: Badewanne, Quietscheente, Haare waschen, Schaum
@@ -114,6 +121,11 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Langsam wie die Schnecke, schnell wie der Hase** (Hopsi): Tempo-Spiel, langsam und schnell bewegen – *am 12.12. übersprungen: „schnell und langsam“ mit Schnecke kam schon in Lied 52 (11.12.) vor; frühestens ab 19.12.*
 - [x] **Arme hoch, Arme runter** (Bella): oben und unten, vorne und hinten, rechts und links
 - [x] **Tiere bewegen sich** (Hopsi): watscheln wie die Ente, hüpfen wie der Frosch, schleichen wie die Katze
+- [ ] **Wir backen Pizza** (Hopsi): Teig kneten, ausrollen, belegen, in den Ofen schieben (Pizza-Bild vorhanden)
+- [ ] **Der Roboter-Tanz** (Bruno): eckig bewegen, piep, Arme steif, langsam und schnell, dann wieder Kind sein
+- [ ] **Seifenblasen** (Bella): pusten, fangen, auf die Nase, platzen lassen
+- [ ] **Wir spielen Orchester** (Hopsi): Trommel schlagen, Flöte spielen, Klavier tippen, Glocke läuten – mit den Instrumenten-Bildern
+- [ ] **Kinder-Yoga mit Bruno** (Bruno, ruhig): Baum, Katze, Hund, Schmetterling – Haltungen nachmachen
 - [ ] **Wir fahren Auto** (Bruno): lenken, hupen, bremsen, um die Kurve
 - [ ] **Wir sind Flugzeuge** (Bella): Arme ausbreiten, fliegen, landen, Kurve fliegen
 - [ ] **Hüpf so oft wie die Zahl** (Hopsi): Zahl sehen, so oft hüpfen (1 bis 5)
@@ -179,6 +191,21 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was gehört in die Küche?** (Schüssel, Ofen, Teller, Ei; Schattenbild)
 - [x] **Wie viele Schneeflocken?** (Zählen; am 13.12. ergänzt, weil die Liste leer war)
 - [x] **Welches Gemüse ist das?** (Möhre, Tomate, Gurke, Brokkoli; Schattenbild – am 13.12. ergänzt)
+
+- [ ] **Was hält im Winter warm?** (Mütze, Schal, Socken, Jacke; Schattenbild)
+- [ ] **Wie viele Herzen?** (Zählen; `anzahl`, verschiedene Farben)
+- [ ] **Wer hält Winterschlaf?** (Bär, Igel, Frosch, Biene im Stock; Hinweis-Rätsel)
+- [ ] **Was ist braun?** (Tatze, Igel, Schachtel, Vogelhaus; Farben)
+- [ ] **Geräusche am Wasser** (Ente quak, Fisch blubb, Frosch quak→Platsch, Pfütze platsch; Geräusch raten)
+- [ ] **Rund oder eckig?** (Ball, Buch, Apfel, Geschenk; Formen)
+- [ ] **Wie viele Finger?** (Hand mit 1–5 Fingern, `finger1`…`finger5`; Zählen mit Hinweis-Bild)
+- [ ] **Was ist im Kleiderschrank?** (Hose, Pulli, Socken, Unterhemd; Schattenbild)
+- [ ] **Was ist bunt?** (Regenbogen, Schmetterling, Ball, Blume; Farben)
+- [ ] **Wie viele Igel?** (Zählen; `anzahl`)
+- [ ] **Spitz oder rund?** (Stern, Tannenbaum, Ball, Apfel; Formen)
+- [ ] **Welches Obst ist das?** (Apfel, Banane, Erdbeere, Traube; Schattenbild)
+- [ ] **Wie viele Muscheln?** (Zählen; `anzahl`)
+- [ ] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 
 ## Erledigt
 - 2026-12-13: Lied 59 „Wie die Tiere“ (Idee „Tiere bewegen sich“, gesungen von Bruno statt Hopsi; Ente, Frosch, Katze, Bär; „Langsam wie die Schnecke“ weiter bis 19.12. zurückgestellt; Melodie E, Xylophon); Short 56 „Welches Gemüse ist das?“ (Bella, Schattenbild)
