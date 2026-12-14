@@ -1,0 +1,297 @@
+{
+  "zeitraum": "Zusatz-Storys Mo 28.12.2026 - So 03.01.2027 (KW53), je 3 (zusaetzlich zu den 10 Mac-Storys)",
+  "hinweis": "Entwurf instagram-manager 14.12.2026. 1080x1920 mit Story-Rand; Antworten per DM, Sticker optional (platz_unten). Erreichbarkeit laut Inhaber: wie gewohnt Mo-Sa 7-20 Uhr, keine Betriebsferien, kein Notdienst.",
+  "posts": [
+    {
+      "id": "28-1-umfrage-vorsatz",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Antworte per DM",
+          "titel": "Dein Vermieter-*Vorsatz* 2027?",
+          "text": "A Weniger Papierkram · B Öfter hinschauen · C Mehr abgeben",
+          "schrift": 112,
+          "platz_unten": 380
+        }
+      ]
+    },
+    {
+      "id": "28-2-feed-hinweis",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Neu im Feed",
+          "titel": "5 Vorsätze für *2027*",
+          "text": "Für Vermieter, die bis Februar halten."
+        }
+      ]
+    },
+    {
+      "id": "28-3-dm-rundgang",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Antworte per DM",
+          "titel": "Wie oft gehst du ums *Haus*?",
+          "text": "A Jeden Monat · B Ein paarmal im Jahr · C Wenn was ist",
+          "schrift": 112,
+          "platz_unten": 380
+        }
+      ]
+    },
+    {
+      "id": "29-1-umfrage-draussen",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Antworte per DM",
+          "titel": "Lieber *drinnen* oder draußen arbeiten?",
+          "text": "A Drinnen · B Draußen · C Beides gern",
+          "schrift": 112,
+          "platz_unten": 380
+        }
+      ]
+    },
+    {
+      "id": "29-2-reel-hinweis",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Neu im Feed",
+          "titel": "Neustart *2027*?",
+          "text": "3 Fragen: Passt der Job als Allrounder (m/w/d) zu dir?"
+        }
+      ]
+    },
+    {
+      "id": "29-3-teilen-job",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Story teilen",
+          "titel": "Kennst du *wen*?",
+          "text": "Allrounder (m/w/d) in Gütersloh & Umgebung: 15–⁠20 €/h, Gleitzeit. Schreib „Job“ per WhatsApp.",
+          "platz_unten": 380
+        }
+      ]
+    },
+    {
+      "id": "30-1-quiz-dachrinne",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Quiz",
+          "titel": "Dachrinne bei Glätte *prüfen*?",
+          "text": "Antworte per DM: A Leiter holen · B Vom Boden aus schauen",
+          "schrift": 112,
+          "platz_unten": 380
+        }
+      ]
+    },
+    {
+      "id": "30-2-feed-hinweis",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Neu im Feed",
+          "titel": "Einmal *rund* ums Haus",
+          "text": "Jahreswechsel-Check: 5 Stellen in 15 Minuten."
+        }
+      ]
+    },
+    {
+      "id": "30-3-aufloesung-boden",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Auflösung",
+          "titel": "B: Vom *Boden* aus",
+          "text": "Bei Glätte nicht auf die Leiter. Was du siehst, notieren und vom Fachbetrieb prüfen lassen."
+        }
+      ]
+    },
+    {
+      "id": "31-1-tonnen-weg",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Heute Abend",
+          "titel": "Tonnen *weg* von der Hauswand",
+          "text": "Nicht an Fenster, Hauswand oder Carport. Deckel zu.",
+          "schrift": 112
+        }
+      ]
+    },
+    {
+      "id": "31-2-feed-hinweis",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Neu im Feed",
+          "titel": "Silvester *sicher* ums Haus",
+          "text": "5 Punkte für heute Abend und den Neujahrsmorgen."
+        }
+      ]
+    },
+    {
+      "id": "31-3-guten-rutsch",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "31. Dezember",
+          "titel": "Guten *Rutsch*, Gütersloh!",
+          "text": "Bei Feuer oder Gefahr: 112. Für alles andere wie gewohnt Mo–⁠Sa 7–⁠20 Uhr.",
+          "schrift": 120
+        }
+      ]
+    },
+    {
+      "id": "01-1-reste-kalt",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Neujahrsmorgen",
+          "titel": "Erst *schauen*, dann kehren",
+          "text": "Glas und Stäbe zuerst. Blindgänger nicht anfassen, mit Wasser übergießen.",
+          "schrift": 112
+        }
+      ]
+    },
+    {
+      "id": "01-2-reel-hinweis",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Neu im Feed",
+          "titel": "Frohes *neues* Jahr",
+          "text": "Ein kurzer Gruß aus Gütersloh an alle Nachbarorte."
+        }
+      ]
+    },
+    {
+      "id": "01-3-umfrage-nacht",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Antworte per DM",
+          "titel": "Wie sieht's *vor* deiner Tür aus?",
+          "text": "A Alles sauber · B Ein paar Reste · C Schlachtfeld",
+          "schrift": 112,
+          "platz_unten": 380
+        }
+      ]
+    },
+    {
+      "id": "02-1-reste-verstecke",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Silvester-Reste",
+          "titel": "Hier liegt noch *was*",
+          "text": "Lichtschacht, Hecke, Beet, Dachrinne (nur vom Boden aus schauen) und unter Autos am Straßenrand.",
+          "schrift": 112
+        }
+      ]
+    },
+    {
+      "id": "02-2-reel-hinweis",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Neu im Feed",
+          "titel": "3 Stellen, die *glatt* werden",
+          "text": "Januar-Frost: Fallrohr, Stufen und der Weg zur Tonne."
+        }
+      ]
+    },
+    {
+      "id": "02-3-umfrage-streugut",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Antworte per DM",
+          "titel": "Wie voll ist dein *Streugut*?",
+          "text": "A Noch voll · B Halb leer · C Leer",
+          "schrift": 112,
+          "platz_unten": 380
+        }
+      ]
+    },
+    {
+      "id": "03-1-countdown-probe",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Probereinigung",
+          "titel": "Noch *4 Wochen*",
+          "text": "Kostenlos, 1 Treppenhaus je Auftraggeber. Anfrage bis 31.01.2027."
+        }
+      ]
+    },
+    {
+      "id": "03-2-feed-hinweis",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Neu im Feed",
+          "titel": "Probe in *3 Schritten*",
+          "text": "Schreiben, reinigen, entscheiden. Plus Preis-Beispiel fürs Treppenhaus."
+        }
+      ]
+    },
+    {
+      "id": "03-3-kontakt-probe",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Jetzt anfragen",
+          "titel": "Schreib *„Probe“*",
+          "text": "WhatsApp 05241 3389748. Für Verwaltungen, WEGs und private Vermieter.",
+          "platz_unten": 380
+        }
+      ]
+    }
+  ]
+}
