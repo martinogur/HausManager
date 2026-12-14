@@ -85,7 +85,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Groß und klein, laut und leise**: Gegensätze-Lied
 - [x] **Die Wochentage mit Bella**: Montag bis Sonntag, jeden Tag ein anderes Erlebnis
 - [x] **Obst und Gemüse**: gesund essen, Apfel, Birne, Gurke, Tomate, Brokkoli
-- [ ] **Tick, tack – die Uhr** (Bella, Januar): morgens, mittags, abends, nachts – was machen wir wann?
+- [x] **Tick, tack – die Uhr** (Bella, Januar): morgens, mittags, abends, nachts – was machen wir wann?
 - [ ] **Wir vertragen uns wieder** (Bruno): Streit, Entschuldigung sagen, Hand geben, wieder zusammen spielen
 - [ ] **A, B, C mit Bella** (Bella): erste Buchstaben mit Bildern (A wie Apfel, B wie Ball, C … ), eigenes ABC-Lied
 - [ ] **Sterne zählen** (Bruno, ruhig, Gute Nacht): 1 bis 10 Sterne am Himmel, Augen zu
@@ -192,7 +192,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wie viele Schneeflocken?** (Zählen; am 13.12. ergänzt, weil die Liste leer war)
 - [x] **Welches Gemüse ist das?** (Möhre, Tomate, Gurke, Brokkoli; Schattenbild – am 13.12. ergänzt)
 
-- [ ] **Was hält im Winter warm?** (Mütze, Schal, Socken, Jacke; Schattenbild)
+- [x] **Was hält im Winter warm?** (Mütze, Schal, Socken, Jacke; Schattenbild)
 - [x] **Wie viele Herzen?** (Zählen; `anzahl`, verschiedene Farben)
 - [ ] **Wer hält Winterschlaf?** (Bär, Igel, Frosch, Biene im Stock; Hinweis-Rätsel)
 - [ ] **Was ist braun?** (Tatze, Igel, Schachtel, Vogelhaus; Farben)
@@ -208,6 +208,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-14: Lied 61 „Tick, tack – die Uhr“ (Bella; morgens, mittags, abends, nachts – Tagesablauf; „Heiligabend“ und „Hallo, neues Jahr!“ bleiben bis zu ihrem Datum offen; Melodie B, Musikbox); Short 58 „Was hält im Winter warm?“ (Bruno, Schattenbild)
 - 2026-12-14: Lied 60 „Am Weihnachtsbaum die Lichter brennen“ (Hopsi, 3/4 mit Auftakt; Melodie aus den LilyPond-Noten der Wikipedia, nach D transponiert; Strophen 1, 2, 3 und 6 nach Kletke 1841, gesungene Fassung „Weihnachtsbaume/stehen/wollt ihr“; neues Bild `engel`); Short 57 „Wie viele Herzen?“ (Hopsi, Zählen – „Was hält im Winter warm?“ bleibt offen, weil Short 56 schon ein Schattenbild war)
 - 2026-12-13: Lied 59 „Wie die Tiere“ (Idee „Tiere bewegen sich“, gesungen von Bruno statt Hopsi; Ente, Frosch, Katze, Bär; „Langsam wie die Schnecke“ weiter bis 19.12. zurückgestellt; Melodie E, Xylophon); Short 56 „Welches Gemüse ist das?“ (Bella, Schattenbild)
 - 2026-12-13: Lied 58 „Obst und Gemüse“ (Hopsi; Apfel, Banane, Möhre, Gurke, Tomate, Brokkoli, bunt essen und Wasser trinken; Melodie A, Marimba); Short 55 „Wie viele Schneeflocken?“ (Bruno, Zählen)

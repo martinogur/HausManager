@@ -1,0 +1,22 @@
+{
+  "titel": "Was hält im Winter warm? Rate mal mit Bruno Bär 🐻 Ratespiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "SCHÖN WARM",
+  "akzent": "#c62828",
+  "palette": 3,
+  "tempo": 102,
+  "tonart": "D",
+  "instrument": "marimba",
+  "start": "Brrr, ist das kalt! Was hält uns warm? Rate mal!",
+  "fragen": ["Und was ist das?", "Was versteckt sich hier?", "Und das letzte?"],
+  "dinge": [
+    {"bild": "muetze", "wort": "MÜTZE", "antwort": "Eine Mütze! Für warme Ohren!", "farbe": "#c62828"},
+    {"bild": "schal", "wort": "SCHAL", "antwort": "Ein Schal! Für einen warmen Hals!", "farbe": "#1e88e5"},
+    {"bild": "socken", "wort": "SOCKEN", "antwort": "Socken! Für warme Füße!", "farbe": "#8e24aa"},
+    {"bild": "jacke", "wort": "JACKE", "antwort": "Eine Jacke! Jetzt ist uns schön warm!", "farbe": "#ef6c00"}
+  ],
+  "ende": "Was ziehst du an, wenn es draußen kalt ist?",
+  "beschreibung": "Mütze, Schal, Socken oder Jacke? Rate mit Bruno Bär, was sich im Schatten versteckt und uns im Winter warm hält! 3, 2, 1 – und los! Ein Winter-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Winterkleidung Kinder", "Ratespiel Kinder", "Rate mal Kinder", "Winter Kinder"],
+  "tags": ["Ratespiel für Kinder", "Winter", "Kleidung", "Kinder Quiz", "Liederwiese"]
+}
