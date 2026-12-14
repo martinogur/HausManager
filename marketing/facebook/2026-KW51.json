@@ -1,0 +1,44 @@
+{
+  "woche": "KW 51/2026 – Facebook (Mo 14.12. - So 20.12.)",
+  "hinweis": "Entwurf facebook-manager 14.12.2026 – NICHT veröffentlicht. Facebook-Fassung (Ansprache Sie) der Instagram-Grafiken aus marketing/instagram/fuer-mac/2026-KW51/beitraege.json (01-feiertags-aushang, 02-leerstand-feiertage-reel) und 2026-KW52/beitraege.json (02-frost-mythen-reel, 04-frohe-weihnachten-reel). Inhalte unverändert, nur du -> Sie, Reel -> Karussell 1080x1350, Frostschutz-Fakten zusätzlich mit webseite/public/ratgeber-frostschutz-mehrfamilienhaus.html abgeglichen. Kein Beitrag mit Preisen, kein Kontrollpreis, keine Anfahrt, kein Notdienst, keine Antwortzeit-Zusage für die Feiertage. Rendern: python3 marketing/instagram/grafik.py marketing/facebook/2026-KW51.json",
+  "posts": [
+    {
+      "id": "01-frostschutz-ratgeber",
+      "format": "karussell",
+      "folien": [
+        {"art": "titel", "kicker": "Für Vermieter & Eigentümer", "titel": "Frostschutz über die *Feiertage*", "text": "Mieter verreist, Wohnung leer? 4 Dinge, damit nach Silvester nichts eingefroren ist.", "schrift": 112},
+        {"art": "punkt", "nr": "1", "titel": "Heizung *nie ganz* aus", "text": "Mindestens Frostschutz, besser etwas mehr. Innentüren offen lassen, kurz stoßlüften statt Fenster kippen."},
+        {"art": "punkt", "nr": "2", "titel": "Wasser *absperren*", "text": "Bei längerem Leerstand Leitungen absperren und entleeren lassen – im Zweifel Installateur fragen."},
+        {"art": "punkt", "nr": "3", "titel": "Jemand *schaut* nach", "text": "Regelmäßig: Heizung läuft? Fenster zu? Feuchte Stellen? Jede Kontrolle mit Datum und Foto festhalten."},
+        {"art": "punkt", "nr": "4", "titel": "*Versicherung* lesen", "text": "Viele Policen stellen bei Leerstand Pflichten. Was gilt in Ihrem Vertrag?"},
+        {"art": "mythos", "mythos": "Im Keller friert schon nichts ein.", "fakt": "Gerade ungeheizte Räume sind kritisch: Keller, Garage, Dachboden. Fenster bei Frost zu, Leitungen dämmen."},
+        {"art": "mythos", "mythos": "Eingefrorene Leitung? Mit dem Brenner auftauen.", "fakt": "Nie mit offener Flamme: Brandgefahr, und das Rohr kann platzen. Haupthahn zu und Fachbetrieb rufen."},
+        {"art": "cta", "titel": "Wir *schauen* nach", "text": "Bei laufendem Auftrag sind zusätzliche Kontrollen kostenlos – mit Fotoprotokoll. Ganze Checkliste: Ratgeber auf haus-meister-helden.de"}
+      ]
+    },
+    {
+      "id": "02-feiertags-aushang",
+      "format": "karussell",
+      "folien": [
+        {"art": "titel", "kicker": "Für Vermieter & Verwaltungen", "titel": "Der *Aushang* für die Feiertage", "text": "5 Punkte, die vor Weihnachten ins Treppenhaus gehören."},
+        {"art": "punkt", "nr": "1", "titel": "*Notfall*-Nummern", "text": "Wen rufen Mieter bei Heizungsausfall oder Wasserschaden an, wenn das Büro zu ist?"},
+        {"art": "punkt", "nr": "2", "titel": "*Müll*-Termine", "text": "Rund um Feiertage verschieben sich Abfuhrtermine oft. Abfallkalender der Stadt prüfen und aushängen."},
+        {"art": "punkt", "nr": "3", "titel": "Wer *räumt*?", "text": "Schnee und Glätte machen keine Feiertagspause. Klar regeln, wer räumt und streut."},
+        {"art": "punkt", "nr": "4", "titel": "Fluchtweg *frei*", "text": "Kartons, Geschenkpakete und Schuhe gehören in die Wohnung, nicht auf Treppe und Flur."},
+        {"art": "punkt", "nr": "5", "titel": "Freundlich an die *Ruhe* erinnern", "text": "Die Ruhezeiten aus Ihrer Hausordnung kurz wiederholen. Freundlich formuliert wirkt es am besten."},
+        {"art": "cta", "titel": "Feiertage *entspannt*?", "text": "Treppenhaus, Winterdienst, Mülltonnen – wir übernehmen das."}
+      ]
+    },
+    {
+      "id": "03-weihnachtsgruss",
+      "format": "karussell",
+      "folien": [
+        {"art": "titel", "kicker": "4. Advent", "titel": "Frohe *Weihnachten*, Gütersloh", "text": "Und an Verl, Rheda-Wiedenbrück, Harsewinkel, Steinhagen und alle Nachbarn."},
+        {"art": "punkt", "titel": "*Danke*", "text": "an alle, die über die Feiertage arbeiten: Pflege, Rettungsdienst, Feuerwehr, Stadtwerke, Polizei."},
+        {"art": "punkt", "titel": "Und wenn *was* ist?", "text": "Auch über die Feiertage wie gewohnt für Sie da: Mo–⁠Sa 7–⁠20 Uhr, Tel./WhatsApp 05241 3389748."},
+        {"art": "punkt", "titel": "Bei Gefahr: *112*", "text": "Wasser, Feuer, Gas: Erst den Notruf wählen, dann alles andere."},
+        {"art": "cta", "titel": "Schöne *Feiertage*!", "text": "Rufen Sie an oder schreiben Sie uns – wie gewohnt Mo–⁠Sa 7–⁠20 Uhr."}
+      ]
+    }
+  ]
+}
