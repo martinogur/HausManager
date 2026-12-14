@@ -28,6 +28,8 @@ def main(tag: str, ziel: Path) -> None:
             zellen = [z.strip() for z in zeile.strip("|").split("|")]
             zeit = next((z.strip("*") for z in zellen if re.fullmatch(r"\**\d{1,2}:\d{2}\**", z)), "")
             for pfad in re.findall(r"`([^`]+)`", zeile):
+                if "…" in pfad or "..." in pfad:  # z. B. grafiken/beitraege/x/folie-01…07.png → ganzer Ordner
+                    pfad = pfad.rsplit("/", 1)[0]
                 quelle = ordner / pfad if "/" in pfad else ordner / "grafiken/storys" / pfad
                 if quelle.is_dir():
                     for i, f in enumerate(sorted(quelle.glob("folie-*.png")), 1):
