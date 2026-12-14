@@ -1,0 +1,242 @@
+{
+  "titel": "Wir backen Pizza – Mitmachlied mit Hopsi Hase: kneten, rollen, belegen",
+  "kurztitel": "Wir backen Pizza",
+  "figur": {
+    "typ": "hase",
+    "name": "Hopsi"
+  },
+  "melodie": "C",
+  "tempo": 112,
+  "tonart": "F",
+  "instrument": "pizzicato",
+  "begleitung": "gitarre",
+  "akzent": "#ef6c00",
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "pizza",
+      "zeilen": [
+        {
+          "text": "Pizza, Pizza, backen wir,",
+          "bild": "pizza"
+        },
+        {
+          "text": "Hände hoch und klatsch mit mir!",
+          "bild": "klatschen",
+          "effekt": {
+            "typ": "klatsch",
+            "wort": "klatsch"
+          }
+        },
+        {
+          "text": "Kneten, rollen, eins, zwei, drei,",
+          "bild": "teig"
+        },
+        {
+          "text": "du und ich sind mit dabei!",
+          "bild": "pizza",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "kneten": {
+      "art": "strophe",
+      "farbe": "#8d6e63",
+      "wort": "KNETEN",
+      "zeilen": [
+        {
+          "text": "Mehl und Wasser, rühr, rühr, rühr,",
+          "bild": "mehl"
+        },
+        {
+          "text": "knete fest, das zeig ich dir!",
+          "bild": "teig",
+          "effekt": "patsch"
+        },
+        {
+          "text": "Fäuste drücken, eins und zwei,",
+          "bild": "teig",
+          "effekt": [
+            {
+              "typ": "patsch",
+              "wort": "eins"
+            },
+            {
+              "typ": "patsch",
+              "wort": "zwei"
+            }
+          ]
+        },
+        {
+          "text": "Teig wird weich, juchhei, juchhei!",
+          "bild": "teig",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "rollen": {
+      "art": "strophe",
+      "farbe": "#f9a825",
+      "wort": "ROLLEN",
+      "zeilen": [
+        {
+          "text": "Mit dem Nudelholz, roll, roll,",
+          "bild": "teig",
+          "effekt": "wusch"
+        },
+        {
+          "text": "vor und rück, das wird ganz toll!",
+          "bild": "teig",
+          "effekt": "wusch"
+        },
+        {
+          "text": "Wirf den Teig ganz hoch hinauf,",
+          "bild": "teig",
+          "effekt": "boing"
+        },
+        {
+          "text": "dreh dich rum und fang ihn auf!",
+          "bild": "teig",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "belegen": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "BELEGEN",
+      "zeilen": [
+        {
+          "text": "Rote Soße, streich, streich, streich,",
+          "bild": "tomate",
+          "effekt": "schrubb"
+        },
+        {
+          "text": "Käse drauf, so gelb und weich.",
+          "bild": "pizza"
+        },
+        {
+          "text": "Tipp, tipp, tipp, Tomaten drauf,",
+          "bild": "tomate",
+          "effekt": {
+            "typ": "plopp",
+            "wort": "tipp",
+            "alle": true
+          }
+        },
+        {
+          "text": "tipp mit Fingern, hör nicht auf!",
+          "bild": "tomate",
+          "effekt": "plopp"
+        }
+      ]
+    },
+    "ofen": {
+      "art": "strophe",
+      "farbe": "#6d4c41",
+      "wort": "IN DEN OFEN",
+      "zeilen": [
+        {
+          "text": "Ab in unsern Ofen rein,",
+          "bild": "ofen",
+          "effekt": "wusch"
+        },
+        {
+          "text": "Arme vor, schieb, schieb, so fein!",
+          "bild": "ofen"
+        },
+        {
+          "text": "Warten, warten, tick, tack, tick,",
+          "bild": "wecker",
+          "effekt": {
+            "typ": "tick",
+            "wort": "tick",
+            "alle": true
+          }
+        },
+        {
+          "text": "stampf mit mir ein kleines Stück!",
+          "bild": "wecker",
+          "effekt": "stampf"
+        }
+      ]
+    },
+    "essen": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "LECKER!",
+      "zeilen": [
+        {
+          "text": "Ding! Die Pizza ist bereit,",
+          "bild": "pizza",
+          "effekt": "klingel"
+        },
+        {
+          "text": "reib den Bauch, jetzt ist es Zeit!",
+          "bild": "teller"
+        },
+        {
+          "text": "Teilen wir mit allen hier,",
+          "bild": "figur:baer"
+        },
+        {
+          "text": "lecker, lecker, danke dir!",
+          "bild": "herz",
+          "effekt": "tada"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Hopsi Hase! Heute backen wir zusammen eine Pizza. Steh auf und mach mit!"
+    },
+    "refrain",
+    {
+      "sprich": "Zuerst machen wir den Teig. Mach Fäuste und knete mit!"
+    },
+    "kneten",
+    {
+      "sprich": "Jetzt rollen wir den Teig aus. Arme vor und zurück!"
+    },
+    "rollen",
+    "refrain",
+    {
+      "sprich": "Jetzt kommt was drauf! Tipp mit den Fingern!"
+    },
+    "belegen",
+    {
+      "sprich": "Den heißen Ofen machen die Großen auf. Wir schieben mit den Armen und warten."
+    },
+    "ofen",
+    {
+      "sprich": "Riechst du das? Die Pizza ist fertig!"
+    },
+    "essen",
+    "refrain"
+  ],
+  "tschuess": "Kneten, rollen, belegen, backen. Super gemacht! Guten Appetit! Hopp, hopp, tschüss!",
+  "vorschau_bilder": [
+    "pizza",
+    "teig",
+    "tomate"
+  ],
+  "beschreibung": "Wir backen Pizza! Hopsi Hase knetet, rollt, wirft den Teig hoch, belegt mit Tomaten und schiebt die Pizza in den Ofen – und du machst mit: klatschen, kneten, tippen, stampfen und den Bauch reiben. Ein Mitmach- und Bewegungslied für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Mitmachlied Kinder",
+    "Bewegungslied Kinder",
+    "Pizza Lied Kinder",
+    "Kinderlied zum Mitmachen",
+    "Backen Kinderlied"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Mitmachlied",
+    "Bewegungslied",
+    "Pizza",
+    "Backen",
+    "Hase"
+  ]
+}

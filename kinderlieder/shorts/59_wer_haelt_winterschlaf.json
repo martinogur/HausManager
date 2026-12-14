@@ -1,0 +1,21 @@
+{
+  "titel": "Wer schläft im Winter? Rätsel mit Bella Biene 🐝 Ratespiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "WINTERSCHLAF",
+  "akzent": "#5e35b1",
+  "palette": 4,
+  "tempo": 98,
+  "tonart": "G",
+  "instrument": "celesta",
+  "start": "Psst! Im Winter ist es kalt. Manche Tiere schlafen dann ganz lange. Wer ist das?",
+  "dinge": [
+    {"bild": "hoehle", "frage": "Es ist groß, hat ein braunes Fell und schläft in einer Höhle. Wer ist das?", "wort": "BÄR", "antwort": "Ein Bär! Er schläft in seiner Höhle.", "farbe": "#6d4c41"},
+    {"bild": "igel", "frage": "Es hat viele Stacheln und schläft unter den Blättern. Wer ist das?", "wort": "IGEL", "antwort": "Ein Igel! Er rollt sich im Laub ein.", "farbe": "#8d6e63"},
+    {"bild": "frosch", "frage": "Es ist grün, sagt quak und schläft unten im Teich. Wer ist das?", "wort": "FROSCH", "antwort": "Ein Frosch! Er schläft im Schlamm am Teich.", "farbe": "#43a047"},
+    {"bild": "figur:biene", "frage": "Es summt und kuschelt sich mit vielen Freunden im Stock zusammen. Wer ist das?", "wort": "BIENE", "antwort": "Die Bienen! Sie kuscheln sich eng zusammen, dann ist es warm.", "farbe": "#f9a825"}
+  ],
+  "ende": "Und wo schläfst du am liebsten?",
+  "beschreibung": "Bär, Igel, Frosch oder Biene? Bella Biene gibt dir einen Tipp – und du rätst, welches Tier im Winter lange schläft oder sich warm einkuschelt! 3, 2, 1 – und los! Ein Winter-Tierrätsel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Winterschlaf Kinder", "Tiere im Winter Kinder", "Rätsel für Kinder", "Rate mal Kinder"],
+  "tags": ["Ratespiel für Kinder", "Winterschlaf", "Tiere", "Winter", "Liederwiese"]
+}

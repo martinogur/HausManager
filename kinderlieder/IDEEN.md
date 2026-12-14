@@ -121,7 +121,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Langsam wie die Schnecke, schnell wie der Hase** (Hopsi): Tempo-Spiel, langsam und schnell bewegen – *am 12.12. übersprungen: „schnell und langsam“ mit Schnecke kam schon in Lied 52 (11.12.) vor; frühestens ab 19.12.*
 - [x] **Arme hoch, Arme runter** (Bella): oben und unten, vorne und hinten, rechts und links
 - [x] **Tiere bewegen sich** (Hopsi): watscheln wie die Ente, hüpfen wie der Frosch, schleichen wie die Katze
-- [ ] **Wir backen Pizza** (Hopsi): Teig kneten, ausrollen, belegen, in den Ofen schieben (Pizza-Bild vorhanden)
+- [x] **Wir backen Pizza** (Hopsi): Teig kneten, ausrollen, belegen, in den Ofen schieben (Pizza-Bild vorhanden)
 - [ ] **Der Roboter-Tanz** (Bruno): eckig bewegen, piep, Arme steif, langsam und schnell, dann wieder Kind sein
 - [ ] **Seifenblasen** (Bella): pusten, fangen, auf die Nase, platzen lassen
 - [ ] **Wir spielen Orchester** (Hopsi): Trommel schlagen, Flöte spielen, Klavier tippen, Glocke läuten – mit den Instrumenten-Bildern
@@ -194,7 +194,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 
 - [x] **Was hält im Winter warm?** (Mütze, Schal, Socken, Jacke; Schattenbild)
 - [x] **Wie viele Herzen?** (Zählen; `anzahl`, verschiedene Farben)
-- [ ] **Wer hält Winterschlaf?** (Bär, Igel, Frosch, Biene im Stock; Hinweis-Rätsel)
+- [x] **Wer hält Winterschlaf?** (Bär, Igel, Frosch, Biene im Stock; Hinweis-Rätsel)
 - [ ] **Was ist braun?** (Tatze, Igel, Schachtel, Vogelhaus; Farben)
 - [ ] **Geräusche am Wasser** (Ente quak, Fisch blubb, Frosch quak→Platsch, Pfütze platsch; Geräusch raten)
 - [ ] **Rund oder eckig?** (Ball, Buch, Apfel, Geschenk; Formen)
@@ -208,6 +208,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-14: Lied 62 „Wir backen Pizza“ (Hopsi; kneten, ausrollen, Teig hochwerfen und drehen, mit Fingern belegen, in den Ofen schieben, stampfen, Bauch reiben; „Langsam wie die Schnecke“ weiter bis 19.12. zurückgestellt; Melodie C, Pizzicato); Short 59 „Wer schläft im Winter?“ (Bella, Hinweis-Rätsel)
 - 2026-12-14: Lied 61 „Tick, tack – die Uhr“ (Bella; morgens, mittags, abends, nachts – Tagesablauf; „Heiligabend“ und „Hallo, neues Jahr!“ bleiben bis zu ihrem Datum offen; Melodie B, Musikbox); Short 58 „Was hält im Winter warm?“ (Bruno, Schattenbild)
 - 2026-12-14: Lied 60 „Am Weihnachtsbaum die Lichter brennen“ (Hopsi, 3/4 mit Auftakt; Melodie aus den LilyPond-Noten der Wikipedia, nach D transponiert; Strophen 1, 2, 3 und 6 nach Kletke 1841, gesungene Fassung „Weihnachtsbaume/stehen/wollt ihr“; neues Bild `engel`); Short 57 „Wie viele Herzen?“ (Hopsi, Zählen – „Was hält im Winter warm?“ bleibt offen, weil Short 56 schon ein Schattenbild war)
 - 2026-12-13: Lied 59 „Wie die Tiere“ (Idee „Tiere bewegen sich“, gesungen von Bruno statt Hopsi; Ente, Frosch, Katze, Bär; „Langsam wie die Schnecke“ weiter bis 19.12. zurückgestellt; Melodie E, Xylophon); Short 56 „Welches Gemüse ist das?“ (Bella, Schattenbild)
