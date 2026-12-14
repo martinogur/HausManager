@@ -1,0 +1,764 @@
+{
+  "titel": "Am Weihnachtsbaum die Lichter brennen – Weihnachtslied mit Hopsi Hase",
+  "kurztitel": "Am Weihnachtsbaum",
+  "herkunft": "Text: Hermann Kletke (†1886), „Weihnachtsspruch“, 1841 (Strophen 1, 2, 3 und 6, gesungene Fassung „Weihnachtsbaume“/„stehen“/„wollt ihr“); Melodie: volkstümlich (um 1830, „Schön ist die Jugend“ / „Es blühen Rosen“)",
+  "figur": {
+    "typ": "hase",
+    "name": "Hopsi"
+  },
+  "takt": 3,
+  "auftakt": 3,
+  "tempo": 92,
+  "tonart": "D",
+  "instrument": "glockenspiel",
+  "begleitung": "klavier",
+  "akzent": "#f9a825",
+  "winter": true,
+  "zwischenspiele": false,
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "07:30",
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Hopsi Hase! Schau mal, unser Weihnachtsbaum leuchtet mit vielen Lichtern. Singst du mit?"
+    },
+    "lichter",
+    {
+      "sprich": "Alle Kinder freuen sich und lachen. Lachst du auch mit?"
+    },
+    "kinder",
+    {
+      "sprich": "Psst! Jetzt kommen ganz leise zwei Engel herein."
+    },
+    "engel",
+    {
+      "sprich": "Die Engel bringen allen einen Segen, den Großen und den Kleinen."
+    },
+    "segen"
+  ],
+  "tschuess": "Frohe Weihnachten wünscht dir Hopsi Hase! Tschüss!",
+  "vorschau_bilder": [
+    "tannenbaum",
+    "kerze",
+    "engel"
+  ],
+  "beschreibung": "Am Weihnachtsbaum die Lichter brennen – das alte Weihnachtslied zum Mitsingen mit Text! Hopsi Hase singt den Originaltext von Hermann Kletke (1841) auf die traditionelle Volksweise, mit leuchtendem Tannenbaum, Kerzen und zwei Weihnachtsengeln. Für Kinder ab 2 Jahren in der Advents- und Weihnachtszeit.",
+  "suchbegriffe": [
+    "Am Weihnachtsbaum die Lichter brennen",
+    "Am Weihnachtsbaum die Lichter brennen Kinderlied",
+    "Weihnachtslieder für Kinder",
+    "Weihnachtslied zum Mitsingen",
+    "Alte Weihnachtslieder"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Weihnachtslied",
+    "Weihnachtsbaum",
+    "Weihnachten",
+    "Advent",
+    "Hase"
+  ],
+  "teile": {
+    "lichter": {
+      "art": "strophe",
+      "farbe": "#f9a825",
+      "wort": "LICHTER",
+      "melodie": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Am Weihnachtsbaume die Lichter brennen,",
+          "bild": "tannenbaum",
+          "effekt": {
+            "typ": "glitzer",
+            "wort": "Lichter"
+          }
+        },
+        {
+          "text": "wie glänzt er festlich, lieb und mild,",
+          "bild": "kerze"
+        },
+        {
+          "text": "als spräch er: Wollt ihr in mir erkennen",
+          "bild": "tannenbaum"
+        },
+        {
+          "text": "getreuer Hoffnung stilles Bild.",
+          "bild": "stern",
+          "farbe": "#fbc02d",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "kinder": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "FREUDE",
+      "melodie": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Die Kinder stehen mit hellen Blicken,",
+          "bild": "figur:baer"
+        },
+        {
+          "text": "das Auge lacht, es lacht das Herz;",
+          "bild": "herz",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "o fröhlich, seliges Entzücken!",
+          "bild": "gefuehl_froh"
+        },
+        {
+          "text": "Die Alten schauen himmelwärts.",
+          "bild": "sterne"
+        }
+      ]
+    },
+    "engel": {
+      "art": "strophe",
+      "farbe": "#5c6bc0",
+      "wort": "ZWEI ENGEL",
+      "melodie": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Zwei Engel sind hereingetreten,",
+          "bild": "engel",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "kein Auge hat sie kommen sehn,",
+          "bild": "tuer"
+        },
+        {
+          "text": "sie gehn zum Weihnachtstisch und beten",
+          "bild": "kerze"
+        },
+        {
+          "text": "und wenden wieder sich und gehn.",
+          "bild": "engel"
+        }
+      ]
+    },
+    "segen": {
+      "art": "strophe",
+      "farbe": "#2e7d32",
+      "wort": "SEGEN",
+      "melodie": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Kein Ohr hat ihren Spruch vernommen,",
+          "bild": "engel"
+        },
+        {
+          "text": "unsichtbar jedes Menschen Blick,",
+          "bild": "sterne"
+        },
+        {
+          "text": "sind sie gegangen, wie gekommen,",
+          "bild": "tuer"
+        },
+        {
+          "text": "doch Gottes Segen blieb zurück!",
+          "bild": "herz",
+          "effekt": "glitzer"
+        }
+      ]
+    }
+  }
+}

@@ -2524,3 +2524,23 @@ def _brokkoli(z, f, t):
 for _n, _fz in (("tomate", _tomate), ("gurke", _gurke), ("brokkoli", _brokkoli)):
     ZEICHNER[_n] = _fz
     ANIMIERT.add(_n)
+
+
+def _engel(z, f, t):
+    """Freundlicher Weihnachtsengel mit Heiligenschein und sanft schlagenden Flügeln."""
+    schlag = 3 * math.sin(t * 3)
+    gold = (255, 213, 79, 255)
+    for sx in (-1, 1):
+        z.ell(50 + sx * 22, 52 - schlag * 0.4, 15, 22 + schlag, (255, 255, 255, 255),
+              outline=(144, 202, 249, 255), winkel=sx * 25)
+    z.poly([(50, 42), (30, 88), (70, 88)], (255, 249, 196, 255), outline=(249, 168, 37, 255))
+    z.ell(50, 88, 20, 3, (255, 249, 196, 255), outline=(249, 168, 37, 255))
+    z.ell(50, 30, 13, 13, (255, 224, 178, 255))
+    z.ell(50, 21, 13, 6, (255, 202, 40, 255), outline=None)
+    _gesicht(z, 50, 30, 0.75)
+    z.ell(50, 12, 11, 3, (0, 0, 0, 0), outline=gold)
+    z.ell(50, 64, 3, 3, gold, outline=None)
+
+
+ZEICHNER.update({"engel": _engel})
+HINTERGRUND.update({"engel": (232, 234, 246, 255)})

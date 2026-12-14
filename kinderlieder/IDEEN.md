@@ -40,7 +40,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Morgen, Kinder, wird's was geben** (Hopsi, vor Weihnachten) – Text nach Karl Friedrich Splittegarb (†1802), Melodie Carl Gottlieb Hering (†1853) – nur Strophen ohne Spielzeugwaffen verwenden, vorher prüfen
 - [x] **Kommet, ihr Hirten** (Bruno, Weihnachten) – Text Carl Riedel (†1888), Melodie böhmisch (Olmütz 1847)
 - [x] **O du fröhliche** (Bella, Weihnachten) – Text Johannes Daniel Falk (†1826), Melodie sizilianisches Volkslied
-- [ ] **Am Weihnachtsbaum die Lichter brennen** (Hopsi, Advent) – Text Hermann Kletke (†1886), 1841; Melodie volkstümlich (vor 1866)
+- [x] **Am Weihnachtsbaum die Lichter brennen** (Hopsi, Advent) – Text Hermann Kletke (†1886), 1841; Melodie volkstümlich (vor 1866)
 - [ ] **Fröhliche Weihnacht überall** (Bella, kurz vor Weihnachten) – Text meist Hoffmann von Fallersleben (†1874) zugeschrieben, Melodie aus England (19. Jh.); in Deutschland 1884/85 belegt
 - [ ] **Stille Nacht, heilige Nacht** (Bruno, ruhig, 24.12.) – *erst ab ca. 20.12. dran (bis dahin überspringen)* – Text Joseph Mohr (†1848), Melodie Franz Xaver Gruber (†1863)
 - [x] **Alle meine Entchen** (Bella) – volkstümlich
@@ -193,7 +193,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Welches Gemüse ist das?** (Möhre, Tomate, Gurke, Brokkoli; Schattenbild – am 13.12. ergänzt)
 
 - [ ] **Was hält im Winter warm?** (Mütze, Schal, Socken, Jacke; Schattenbild)
-- [ ] **Wie viele Herzen?** (Zählen; `anzahl`, verschiedene Farben)
+- [x] **Wie viele Herzen?** (Zählen; `anzahl`, verschiedene Farben)
 - [ ] **Wer hält Winterschlaf?** (Bär, Igel, Frosch, Biene im Stock; Hinweis-Rätsel)
 - [ ] **Was ist braun?** (Tatze, Igel, Schachtel, Vogelhaus; Farben)
 - [ ] **Geräusche am Wasser** (Ente quak, Fisch blubb, Frosch quak→Platsch, Pfütze platsch; Geräusch raten)
@@ -208,6 +208,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-14: Lied 60 „Am Weihnachtsbaum die Lichter brennen“ (Hopsi, 3/4 mit Auftakt; Melodie aus den LilyPond-Noten der Wikipedia, nach D transponiert; Strophen 1, 2, 3 und 6 nach Kletke 1841, gesungene Fassung „Weihnachtsbaume/stehen/wollt ihr“; neues Bild `engel`); Short 57 „Wie viele Herzen?“ (Hopsi, Zählen – „Was hält im Winter warm?“ bleibt offen, weil Short 56 schon ein Schattenbild war)
 - 2026-12-13: Lied 59 „Wie die Tiere“ (Idee „Tiere bewegen sich“, gesungen von Bruno statt Hopsi; Ente, Frosch, Katze, Bär; „Langsam wie die Schnecke“ weiter bis 19.12. zurückgestellt; Melodie E, Xylophon); Short 56 „Welches Gemüse ist das?“ (Bella, Schattenbild)
 - 2026-12-13: Lied 58 „Obst und Gemüse“ (Hopsi; Apfel, Banane, Möhre, Gurke, Tomate, Brokkoli, bunt essen und Wasser trinken; Melodie A, Marimba); Short 55 „Wie viele Schneeflocken?“ (Bruno, Zählen)
 - 2026-12-13: Lied 57 „Summ, summ, summ“ (Bella, 2/4, Melodie aus den LilyPond-Noten der Wikipedia (Fassung 1843), nach E transponiert; alle 5 Strophen nach Hoffmann von Fallersleben; „Summ, summ, summ!“ über die Pause gehalten); Short 54 „Was gehört in die Küche?“ (Hopsi, Schattenbild)
