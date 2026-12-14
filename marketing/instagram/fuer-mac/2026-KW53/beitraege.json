@@ -1,0 +1,301 @@
+{
+  "zeitraum": "Zweiter Feed-Beitrag pro Tag, Mo 28.12.2026 - So 03.01.2027 (KW53, Jahreswechsel), Vorschlag 12:00 Uhr (Mac-Beitrag bleibt 18:00 bzw. Sa/So 10:00)",
+  "hinweis": "Entwurf instagram-manager 14.12.2026. Nur Grafiken, keine Fotos, keine Kundenstimmen, keine erfundenen Zahlen, keine erfundenen Vorschriften. Einziger Preis-Beitrag: 07 (Treppenhaus-Beispiel netto + brutto aus preisliste.json). Kein Kontrollpreis, keine Anfahrtskosten. Erreichbarkeit laut Inhaber: auch über die Feiertage wie gewohnt Mo-Sa 7-20 Uhr, kein Notdienst.",
+  "posts": [
+    {
+      "id": "01-vorsaetze-vermieter-2027",
+      "format": "karussell",
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Für Vermieter",
+          "titel": "5 Vorsätze für *2027*",
+          "text": "Die halten sogar bis Februar. Zum Speichern."
+        },
+        {
+          "art": "punkt",
+          "nr": "1",
+          "titel": "Einmal im Monat *hinschauen*",
+          "text": "Ein fester Rundgang ums Haus. Kleine Mängel fallen früh auf, bevor sie teuer werden."
+        },
+        {
+          "art": "punkt",
+          "nr": "2",
+          "titel": "Mängel *gleich* notieren",
+          "text": "Mit Datum und Foto. Dann weißt du später, was wann gemeldet und erledigt wurde."
+        },
+        {
+          "art": "punkt",
+          "nr": "3",
+          "titel": "Zuständigkeiten *klären*",
+          "text": "Wer räumt, wer reinigt, wer stellt die Tonnen raus? Schriftlich festhalten, auch die Vertretung."
+        },
+        {
+          "art": "punkt",
+          "nr": "4",
+          "titel": "Erreichbar *bleiben*",
+          "text": "Eine Nummer für die Mieter, die auch wirklich jemand abnimmt. Aushang im Hausflur aktuell halten."
+        },
+        {
+          "art": "punkt",
+          "nr": "5",
+          "titel": "Abgeben, was *nervt*",
+          "text": "Treppenhaus, Winterdienst, Garten, Mülltonnen: Was dich jede Woche Zeit kostet, kannst du abgeben."
+        },
+        {
+          "art": "cta",
+          "titel": "2027 *entspannter*?",
+          "text": "Gebäudekontrolle mit Fotoprotokoll bei jedem Auftrag inklusive. Besichtigung kostenlos."
+        }
+      ]
+    },
+    {
+      "id": "02-job-check-2027-reel",
+      "format": "reel",
+      "story_rand": true,
+      "sekunden_pro_folie": 3.5,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Jobs in Gütersloh",
+          "titel": "Neustart *2027*?",
+          "text": "3 Fragen: Passt der Job als Allrounder (m/w/d) zu dir?"
+        },
+        {
+          "art": "punkt",
+          "nr": "1",
+          "titel": "Gern *draußen*?",
+          "text": "Wege, Garten, Mülltonnen, im Winter räumen und streuen."
+        },
+        {
+          "art": "punkt",
+          "nr": "2",
+          "titel": "Gern *selbst* planen?",
+          "text": "Gleitzeit nach Absprache. Bereitschaft gibt es nur im Winterdienst."
+        },
+        {
+          "art": "punkt",
+          "nr": "3",
+          "titel": "Minijob, Teilzeit, *Vollzeit*?",
+          "text": "Stunden nach Absprache. 15–⁠20 € pro Stunde, je nach Erfahrung.",
+          "schrift": 96
+        },
+        {
+          "art": "cta",
+          "titel": "3× ja? *Schreib* uns",
+          "text": "Kein Anschreiben nötig. Schreib „Job“ per WhatsApp. Einarbeitung durch den Inhaber."
+        }
+      ]
+    },
+    {
+      "id": "03-jahreswechsel-check-gebaeude",
+      "format": "karussell",
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Jahreswechsel-Check",
+          "titel": "Einmal *rund* ums Haus",
+          "text": "5 Stellen, die du zwischen den Jahren in 15 Minuten anschauen kannst."
+        },
+        {
+          "art": "punkt",
+          "nr": "1",
+          "titel": "Dach & *Rinne*",
+          "text": "Nur vom Boden aus schauen: fehlen Ziegel, hängt die Rinne durch? Bei Glätte nicht auf die Leiter."
+        },
+        {
+          "art": "punkt",
+          "nr": "2",
+          "titel": "Keller & *Lichtschacht*",
+          "text": "Riecht es muffig, sind Wände feucht? Liegt Laub im Lichtschacht? Fenster bei Frost zu."
+        },
+        {
+          "art": "punkt",
+          "nr": "3",
+          "titel": "Licht & *Klingel*",
+          "text": "Treppenhauslicht, Außenleuchte, Klingel und Briefkästen: Funktioniert alles?"
+        },
+        {
+          "art": "punkt",
+          "nr": "4",
+          "titel": "Türen *schließen*",
+          "text": "Haustür und Kellertür fallen von allein ins Schloss? Klemmt nichts, zieht es nicht?"
+        },
+        {
+          "art": "punkt",
+          "nr": "5",
+          "titel": "Heizung *melden*",
+          "text": "Kalte Heizkörper oder Geräusche? Notieren und dem Fachbetrieb melden, nicht selbst schrauben."
+        },
+        {
+          "art": "cta",
+          "titel": "Check *abgeben*?",
+          "text": "Bei jedem Auftrag inklusive: Gebäudekontrolle mit Fotoprotokoll."
+        }
+      ]
+    },
+    {
+      "id": "04-silvester-sicher-ums-haus",
+      "format": "karussell",
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "31. Dezember",
+          "titel": "Silvester *sicher* ums Haus",
+          "text": "Für heute Abend und den Neujahrsmorgen. Teil es mit deiner Hausgemeinschaft."
+        },
+        {
+          "art": "punkt",
+          "nr": "1",
+          "titel": "Tonnen *weg* von der Wand",
+          "text": "Nicht direkt an Hauswand, Fenster oder Carport stellen. Deckel zu."
+        },
+        {
+          "art": "punkt",
+          "nr": "2",
+          "titel": "Türen *zu*",
+          "text": "Haus- und Kellertür geschlossen halten. Kellerfenster und Dachluken auch."
+        },
+        {
+          "art": "punkt",
+          "nr": "3",
+          "titel": "Kein Böller im *Flur*",
+          "text": "Treppenhaus und Hauseingang sind keine Abschussrampe. Fluchtweg frei lassen."
+        },
+        {
+          "art": "punkt",
+          "nr": "4",
+          "titel": "Nach *Mitternacht*",
+          "text": "Kurzer Blick ums Haus: Raucht oder glimmt etwas in Tonne, Hecke oder Balkon? Bei Feuer: 112."
+        },
+        {
+          "art": "punkt",
+          "nr": "5",
+          "titel": "Neujahrs*morgen*",
+          "text": "Reste erst kalt einsammeln. Blindgänger nicht anfassen, mit Wasser übergießen. Glas zuerst."
+        },
+        {
+          "art": "cta",
+          "titel": "Guten *Rutsch*!",
+          "text": "Auch über die Feiertage wie gewohnt für dich da: Mo–⁠Sa 7–⁠20 Uhr."
+        }
+      ]
+    },
+    {
+      "id": "05-neujahr-reel",
+      "format": "reel",
+      "story_rand": true,
+      "sekunden_pro_folie": 3.5,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "1. Januar 2027",
+          "titel": "Frohes *neues* Jahr, Gütersloh",
+          "text": "Und an Rietberg, Verl, Rheda-Wiedenbrück, Harsewinkel und alle Nachbarn."
+        },
+        {
+          "art": "punkt",
+          "titel": "*Danke*",
+          "text": "an alle, die heute Nacht gearbeitet haben: Feuerwehr, Rettungsdienst, Polizei, Pflege."
+        },
+        {
+          "art": "punkt",
+          "titel": "Was wir *2027* vorhaben",
+          "text": "Sauber, pünktlich, ehrlich: Treppenhaus, Winterdienst, Garten, Mülltonnen, kleine Reparaturen."
+        },
+        {
+          "art": "punkt",
+          "titel": "Wie gewohnt *da*",
+          "text": "Mo–⁠Sa 7–⁠20 Uhr, Tel./WhatsApp 05241 3389748."
+        },
+        {
+          "art": "cta",
+          "titel": "Auf ein *gutes* 2027",
+          "text": "Dein Team von Hausmeister Helden aus Gütersloh."
+        }
+      ]
+    },
+    {
+      "id": "06-januar-frost-reel",
+      "format": "reel",
+      "story_rand": true,
+      "sekunden_pro_folie": 4,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Januar-Frost",
+          "titel": "3 Stellen, die *glatt* werden",
+          "text": "Nicht nur der Hauseingang. Rund ums Haus mitdenken."
+        },
+        {
+          "art": "punkt",
+          "nr": "1",
+          "titel": "Unter dem *Fallrohr*",
+          "text": "Tagsüber taut es, nachts friert das Wasser auf dem Weg. Dort zuerst streuen."
+        },
+        {
+          "art": "punkt",
+          "nr": "2",
+          "titel": "Stufen & *Rampe*",
+          "text": "Außenstufen, Kellerabgang, Rampe: Kanten zuerst räumen und abstumpfend streuen."
+        },
+        {
+          "art": "punkt",
+          "nr": "3",
+          "titel": "Weg zur *Tonne*",
+          "text": "Müllplatz, Fahrradkeller, Hinterausgang: Auch diese Wege werden morgens genutzt."
+        },
+        {
+          "art": "cta",
+          "titel": "Lieber *ausschlafen*?",
+          "text": "Winterdienst werktags bis 7 Uhr geräumt und gestreut, mit Einsatzprotokoll."
+        }
+      ]
+    },
+    {
+      "id": "07-probereinigung-noch-4-wochen",
+      "format": "karussell",
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Verwaltungen, WEGs & Vermieter",
+          "titel": "Noch *4 Wochen*",
+          "text": "Kostenlose Probereinigung: Anfrage bis 31.01.2027. 1 Treppenhaus je Auftraggeber."
+        },
+        {
+          "art": "punkt",
+          "nr": "1",
+          "titel": "Du *schreibst*",
+          "text": "Ort, Etagen, Aufzug, Zugang. Per WhatsApp reicht."
+        },
+        {
+          "art": "punkt",
+          "nr": "2",
+          "titel": "Wir *reinigen*",
+          "text": "Ein Treppenhaus zur Probe, mit Gebäudekontrolle und Fotoprotokoll."
+        },
+        {
+          "art": "punkt",
+          "nr": "3",
+          "titel": "Du *entscheidest*",
+          "text": "Ohne Verpflichtung. Passt es, bekommst du ein Angebot nach Aufwand."
+        },
+        {
+          "art": "liste",
+          "titel": "Was kostet es *danach*?",
+          "punkte": [
+            "Beispiel: 1 Treppenhaus, 3 Etagen, wöchentlich",
+            "36,00 € netto je Reinigung (42,84 € inkl. MwSt.)",
+            "≈ 156 € netto im Monat (≈ 185,64 € inkl. MwSt.)",
+            "Kontrolle mit Fotoprotokoll inklusive"
+          ]
+        },
+        {
+          "art": "cta",
+          "titel": "Schreib *„Probe“*",
+          "text": "Anfrage bis 31.01.2027 · Gütersloh und ca. 25 km Umkreis."
+        }
+      ]
+    }
+  ]
+}
