@@ -1,0 +1,22 @@
+{
+  "titel": "Was ist braun? Farben lernen mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "WAS IST BRAUN?",
+  "akzent": "#6d4c41",
+  "palette": 0,
+  "tempo": 104,
+  "tonart": "B",
+  "instrument": "xylophon",
+  "start": "Heute ist alles braun! Was versteckt sich hier? Rate mal!",
+  "fragen": ["Und was ist auch braun?", "Was ist das? Auch braun!", "Und das letzte braune Ding?"],
+  "dinge": [
+    {"bild": "tatze", "wort": "TATZE", "antwort": "Eine braune Bärentatze! Tapp, tapp!", "farbe": "#6d4c41"},
+    {"bild": "igel", "wort": "IGEL", "antwort": "Ein brauner Igel! Mit vielen Stacheln!", "farbe": "#795548"},
+    {"bild": "schachtel", "wort": "SCHACHTEL", "antwort": "Eine braune Schachtel! Was ist da wohl drin?", "farbe": "#8d6e63"},
+    {"bild": "hund", "wort": "HUND", "antwort": "Ein brauner Hund! Wau, wau!", "farbe": "#5d4037"}
+  ],
+  "ende": "Was ist bei dir zu Hause braun?",
+  "beschreibung": "Tatze, Igel, Schachtel oder Hund – alles ist braun! Rate mit Hopsi Hase, was sich im Schatten versteckt. Ein Farben-Ratespiel für Kinder ab 2 Jahren. 3, 2, 1 – und los!",
+  "suchbegriffe": ["Farben lernen Kinder", "Farbe braun Kinder", "Rate mal Kinder", "Farben Ratespiel"],
+  "tags": ["Ratespiel für Kinder", "Farben lernen", "Braun", "Kinder Quiz", "Liederwiese"]
+}

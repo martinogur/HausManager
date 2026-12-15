@@ -41,7 +41,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Kommet, ihr Hirten** (Bruno, Weihnachten) – Text Carl Riedel (†1888), Melodie böhmisch (Olmütz 1847)
 - [x] **O du fröhliche** (Bella, Weihnachten) – Text Johannes Daniel Falk (†1826), Melodie sizilianisches Volkslied
 - [x] **Am Weihnachtsbaum die Lichter brennen** (Hopsi, Advent) – Text Hermann Kletke (†1886), 1841; Melodie volkstümlich (vor 1866)
-- [ ] **Fröhliche Weihnacht überall** (Bella, kurz vor Weihnachten) – Text meist Hoffmann von Fallersleben (†1874) zugeschrieben, Melodie aus England (19. Jh.); in Deutschland 1884/85 belegt
+- [x] **Fröhliche Weihnacht überall** (Bella, kurz vor Weihnachten) – laut Wikipedia: Original „Merry, merry Christmas“ von Rebecca S. Cook (New York 1870), deutscher Text anonym (1880, nicht von Hoffmann von Fallersleben nachweisbar)
 - [ ] **Stille Nacht, heilige Nacht** (Bruno, ruhig, 24.12.) – *erst ab ca. 20.12. dran (bis dahin überspringen)* – Text Joseph Mohr (†1848), Melodie Franz Xaver Gruber (†1863)
 - [x] **Alle meine Entchen** (Bella) – volkstümlich
 - [x] **Bruder Jakob** (Bruno) – volkstümlich
@@ -195,7 +195,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was hält im Winter warm?** (Mütze, Schal, Socken, Jacke; Schattenbild)
 - [x] **Wie viele Herzen?** (Zählen; `anzahl`, verschiedene Farben)
 - [x] **Wer hält Winterschlaf?** (Bär, Igel, Frosch, Biene im Stock; Hinweis-Rätsel)
-- [ ] **Was ist braun?** (Tatze, Igel, Schachtel, Vogelhaus; Farben)
+- [x] **Was ist braun?** (Tatze, Igel, Schachtel, Vogelhaus; Farben)
 - [ ] **Geräusche am Wasser** (Ente quak, Fisch blubb, Frosch quak→Platsch, Pfütze platsch; Geräusch raten)
 - [ ] **Rund oder eckig?** (Ball, Buch, Apfel, Geschenk; Formen)
 - [ ] **Wie viele Finger?** (Hand mit 1–5 Fingern, `finger1`…`finger5`; Zählen mit Hinweis-Bild)
@@ -208,6 +208,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-15: Lied 63 „Fröhliche Weihnacht überall“ (Bella; Melodie aus der CC0-MIDI-Datei des Wikipedia-Artikels, da dort keine LilyPond-Noten stehen; Refrain und alle 3 Strophen, Strophe 1 als „stimmet ein“; Melisma auf „Fröh-“ nach der Betonung; Aussprache „fro-herr“); Short 60 „Was ist braun?“ (Hopsi, Farben; Hund statt Vogelhaus, weil dessen Dach rot ist)
 - 2026-12-14: Lied 62 „Wir backen Pizza“ (Hopsi; kneten, ausrollen, Teig hochwerfen und drehen, mit Fingern belegen, in den Ofen schieben, stampfen, Bauch reiben; „Langsam wie die Schnecke“ weiter bis 19.12. zurückgestellt; Melodie C, Pizzicato); Short 59 „Wer schläft im Winter?“ (Bella, Hinweis-Rätsel)
 - 2026-12-14: Lied 61 „Tick, tack – die Uhr“ (Bella; morgens, mittags, abends, nachts – Tagesablauf; „Heiligabend“ und „Hallo, neues Jahr!“ bleiben bis zu ihrem Datum offen; Melodie B, Musikbox); Short 58 „Was hält im Winter warm?“ (Bruno, Schattenbild)
 - 2026-12-14: Lied 60 „Am Weihnachtsbaum die Lichter brennen“ (Hopsi, 3/4 mit Auftakt; Melodie aus den LilyPond-Noten der Wikipedia, nach D transponiert; Strophen 1, 2, 3 und 6 nach Kletke 1841, gesungene Fassung „Weihnachtsbaume/stehen/wollt ihr“; neues Bild `engel`); Short 57 „Wie viele Herzen?“ (Hopsi, Zählen – „Was hält im Winter warm?“ bleibt offen, weil Short 56 schon ein Schattenbild war)

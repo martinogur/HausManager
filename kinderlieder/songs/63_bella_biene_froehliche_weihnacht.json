@@ -1,0 +1,1412 @@
+{
+  "titel": "Fröhliche Weihnacht überall – Weihnachtslied mit Bella Biene",
+  "kurztitel": "Fröhliche Weihnacht überall",
+  "herkunft": "Melodie und Originaltext: Rebecca S. Cook („Merry, merry Christmas“, New York 1870); deutscher Text: anonym, gedruckt 1880 (Caroline Wichern, „Alte und neue Weihnachtslieder“, „aus dem Englischen“); Melodie nach der gemeinfreien (CC0) MIDI-Datei des Wikipedia-Artikels; Strophe 1 in der Fassung „stimmet ein“",
+  "figur": {
+    "typ": "biene",
+    "name": "Bella"
+  },
+  "auftakt": 4,
+  "tempo": 120,
+  "tonart": "Es",
+  "instrument": "floete",
+  "begleitung": "klavier",
+  "akzent": "#c62828",
+  "winter": true,
+  "sonne_wiegen": true,
+  "zwischenspiele": false,
+  "veroeffentlichen_um": "07:30",
+  "aussprache": {
+    "froher": "fro-herr"
+  },
+  "teile": {
+    "refrain1": {
+      "art": "refrain",
+      "bild": "tannenbaum",
+      "melodie": [
+        [
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -3,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -3,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Fröhliche Weihnacht überall!",
+          "bild": "tannenbaum",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Tönet durch die Lüfte froher Schall.",
+          "bild": "glocke",
+          "effekt": "klingel"
+        },
+        {
+          "text": "Weihnachtston, Weihnachtsbaum,",
+          "bild": "tannenbaum"
+        },
+        {
+          "text": "Weihnachtsduft in jedem Raum!",
+          "bild": "plaetzchen",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Fröhliche Weihnacht überall!",
+          "bild": "geschenk"
+        },
+        {
+          "text": "Tönet durch die Lüfte froher Schall.",
+          "bild": "glocke",
+          "effekt": "klingel"
+        }
+      ]
+    },
+    "refrain2": {
+      "art": "refrain",
+      "bild": "tannenbaum",
+      "melodie": [
+        [
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -3,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -3,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Fröhliche Weihnacht überall!",
+          "bild": "tannenbaum",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Tönet durch die Lüfte froher Schall.",
+          "bild": "glocke",
+          "effekt": "klingel"
+        },
+        {
+          "text": "Weihnachtston, Weihnachtsbaum,",
+          "bild": "tannenbaum"
+        },
+        {
+          "text": "Weihnachtsduft in jedem Raum!",
+          "bild": "plaetzchen",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Fröhliche Weihnacht überall!",
+          "bild": "geschenk"
+        },
+        {
+          "text": "Tönet durch die Lüfte froher Schall.",
+          "bild": "glocke",
+          "effekt": "klingel"
+        }
+      ]
+    },
+    "refrain3": {
+      "art": "refrain",
+      "bild": "tannenbaum",
+      "melodie": [
+        [
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -3,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -3,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Fröhliche Weihnacht überall!",
+          "bild": "tannenbaum",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Tönet durch die Lüfte froher Schall.",
+          "bild": "glocke",
+          "effekt": "klingel"
+        },
+        {
+          "text": "Weihnachtston, Weihnachtsbaum,",
+          "bild": "tannenbaum"
+        },
+        {
+          "text": "Weihnachtsduft in jedem Raum!",
+          "bild": "plaetzchen",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Fröhliche Weihnacht überall!",
+          "bild": "geschenk"
+        },
+        {
+          "text": "Tönet durch die Lüfte froher Schall.",
+          "bild": "glocke",
+          "effekt": "klingel"
+        }
+      ]
+    },
+    "refrain4": {
+      "art": "refrain",
+      "bild": "tannenbaum",
+      "melodie": [
+        [
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -3,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -3,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Fröhliche Weihnacht überall!",
+          "bild": "tannenbaum",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Tönet durch die Lüfte froher Schall.",
+          "bild": "glocke",
+          "effekt": "klingel"
+        },
+        {
+          "text": "Weihnachtston, Weihnachtsbaum,",
+          "bild": "tannenbaum"
+        },
+        {
+          "text": "Weihnachtsduft in jedem Raum!",
+          "bild": "plaetzchen",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Fröhliche Weihnacht überall!",
+          "bild": "geschenk"
+        },
+        {
+          "text": "Tönet durch die Lüfte froher Schall.",
+          "bild": "glocke",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "jubel": {
+      "art": "strophe",
+      "farbe": "#f9a825",
+      "wort": "JUBEL",
+      "melodie": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            -3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            8
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Darum alle stimmet ein",
+          "bild": "klatschen"
+        },
+        {
+          "text": "in den Jubelton,",
+          "bild": "glocke",
+          "effekt": "klingel"
+        },
+        {
+          "text": "denn es kommt das Licht der Welt",
+          "bild": "stern",
+          "effekt": "glitzer",
+          "farbe": "#fbc02d"
+        },
+        {
+          "text": "von des Vaters Thron.",
+          "bild": "sterne"
+        }
+      ]
+    },
+    "licht": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "LICHT",
+      "melodie": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            6,
+            4
+          ]
+        ],
+        [
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            -3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            8
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Licht auf dunklem Wege,",
+          "bild": "kerze"
+        },
+        {
+          "text": "unser Licht bist du;",
+          "bild": "stern",
+          "effekt": "glitzer",
+          "farbe": "#fbc02d"
+        },
+        {
+          "text": "denn du führst, die dir vertraun,",
+          "bild": "engel"
+        },
+        {
+          "text": "ein zur selgen Ruh.",
+          "bild": "mond"
+        }
+      ]
+    },
+    "teilen": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "FÜREINANDER",
+      "melodie": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            6,
+            4
+          ]
+        ],
+        [
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            -3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            8
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Was wir andern taten,",
+          "bild": "geschenk"
+        },
+        {
+          "text": "sei getan für dich,",
+          "bild": "herz",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "dass bekennen jeder muss:",
+          "bild": "engel"
+        },
+        {
+          "text": "Christkind kam für mich.",
+          "bild": "stern",
+          "effekt": "glitzer",
+          "farbe": "#fbc02d"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bella Biene! Bald ist Weihnachten. Hörst du die Glocken? Komm, wir singen zusammen!"
+    },
+    "refrain1",
+    {
+      "sprich": "Und jetzt klatschen alle mit!"
+    },
+    "jubel",
+    "refrain2",
+    {
+      "sprich": "Die Kerzen leuchten im Dunkeln. Wie schön!"
+    },
+    "licht",
+    "refrain3",
+    {
+      "sprich": "An Weihnachten machen wir einander eine Freude."
+    },
+    "teilen",
+    "refrain4"
+  ],
+  "tschuess": "Fröhliche Weihnacht überall! Summ, summ, tschüss!",
+  "vorschau_bilder": [
+    "tannenbaum",
+    "glocke",
+    "geschenk"
+  ],
+  "beschreibung": "Fröhliche Weihnacht überall – das beliebte Weihnachtslied zum Mitsingen mit Text! Bella Biene singt den Refrain und alle drei Strophen nach der alten Fassung von 1880, mit Tannenbaum, Glocken, Plätzchen und Kerzen. Für Kinder ab 2 Jahren in der Advents- und Weihnachtszeit.",
+  "suchbegriffe": [
+    "Fröhliche Weihnacht überall",
+    "Fröhliche Weihnacht überall Kinderlied",
+    "Fröhliche Weihnacht überall Text",
+    "Weihnachtslieder für Kinder",
+    "Weihnachtslied zum Mitsingen"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Weihnachtslied",
+    "Weihnachten",
+    "Advent",
+    "Tannenbaum",
+    "Biene"
+  ]
+}
