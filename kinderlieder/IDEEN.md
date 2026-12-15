@@ -86,7 +86,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Die Wochentage mit Bella**: Montag bis Sonntag, jeden Tag ein anderes Erlebnis
 - [x] **Obst und Gemüse**: gesund essen, Apfel, Birne, Gurke, Tomate, Brokkoli
 - [x] **Tick, tack – die Uhr** (Bella, Januar): morgens, mittags, abends, nachts – was machen wir wann?
-- [ ] **Wir vertragen uns wieder** (Bruno): Streit, Entschuldigung sagen, Hand geben, wieder zusammen spielen
+- [x] **Wir vertragen uns wieder** (Bruno): Streit, Entschuldigung sagen, Hand geben, wieder zusammen spielen
 - [ ] **A, B, C mit Bella** (Bella): erste Buchstaben mit Bildern (A wie Apfel, B wie Ball, C … ), eigenes ABC-Lied
 - [ ] **Sterne zählen** (Bruno, ruhig, Gute Nacht): 1 bis 10 Sterne am Himmel, Augen zu
 - [ ] **Fahrzeuge auf der Liederwiese**: Auto, Bus, Zug, Traktor, Feuerwehr, Flugzeug, mit Geräuschen
@@ -196,7 +196,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wie viele Herzen?** (Zählen; `anzahl`, verschiedene Farben)
 - [x] **Wer hält Winterschlaf?** (Bär, Igel, Frosch, Biene im Stock; Hinweis-Rätsel)
 - [x] **Was ist braun?** (Tatze, Igel, Schachtel, Vogelhaus; Farben)
-- [ ] **Geräusche am Wasser** (Ente quak, Fisch blubb, Frosch quak→Platsch, Pfütze platsch; Geräusch raten)
+- [x] **Geräusche am Wasser** (Ente quak, Fisch blubb, Frosch quak→Platsch, Pfütze platsch; Geräusch raten)
 - [ ] **Rund oder eckig?** (Ball, Buch, Apfel, Geschenk; Formen)
 - [ ] **Wie viele Finger?** (Hand mit 1–5 Fingern, `finger1`…`finger5`; Zählen mit Hinweis-Bild)
 - [ ] **Was ist im Kleiderschrank?** (Hose, Pulli, Socken, Unterhemd; Schattenbild)
@@ -208,6 +208,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-15: Lied 64 „Wir vertragen uns wieder“ (Bruno; Streit um den Ball mit Hopsi, tief durchatmen, „Es tut mir leid“, Hand geben, abwechselnd spielen; Melodie F, Celesta); Short 61 „Was klingt am Wasser?“ (Bruno, Geräusch raten: Ente, Fisch, Frosch, Schiff statt Pfütze)
 - 2026-12-15: Lied 63 „Fröhliche Weihnacht überall“ (Bella; Melodie aus der CC0-MIDI-Datei des Wikipedia-Artikels, da dort keine LilyPond-Noten stehen; Refrain und alle 3 Strophen, Strophe 1 als „stimmet ein“; Melisma auf „Fröh-“ nach der Betonung; Aussprache „fro-herr“); Short 60 „Was ist braun?“ (Hopsi, Farben; Hund statt Vogelhaus, weil dessen Dach rot ist)
 - 2026-12-14: Lied 62 „Wir backen Pizza“ (Hopsi; kneten, ausrollen, Teig hochwerfen und drehen, mit Fingern belegen, in den Ofen schieben, stampfen, Bauch reiben; „Langsam wie die Schnecke“ weiter bis 19.12. zurückgestellt; Melodie C, Pizzicato); Short 59 „Wer schläft im Winter?“ (Bella, Hinweis-Rätsel)
 - 2026-12-14: Lied 61 „Tick, tack – die Uhr“ (Bella; morgens, mittags, abends, nachts – Tagesablauf; „Heiligabend“ und „Hallo, neues Jahr!“ bleiben bis zu ihrem Datum offen; Melodie B, Musikbox); Short 58 „Was hält im Winter warm?“ (Bruno, Schattenbild)
