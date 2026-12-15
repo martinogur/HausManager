@@ -1,0 +1,22 @@
+{
+  "titel": "Rund oder eckig? Formen raten mit Bella Biene 🐝 Ratespiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "RUND ODER ECKIG?",
+  "akzent": "#00897b",
+  "palette": 1,
+  "tempo": 106,
+  "tonart": "A",
+  "instrument": "glockenspiel",
+  "start": "Rund oder eckig? Was versteckt sich hier? Rate mal!",
+  "fragen": ["Und das hier? Rund oder eckig?", "Was ist das? Rund oder eckig?", "Und das letzte?"],
+  "dinge": [
+    {"bild": "ball", "wort": "RUND", "antwort": "Ein Ball! Der ist rund und rollt!", "farbe": "#e53935"},
+    {"bild": "buch", "wort": "ECKIG", "antwort": "Ein Buch! Das ist eckig. Vier Ecken!", "farbe": "#1e88e5"},
+    {"bild": "apfel", "wort": "RUND", "antwort": "Ein Apfel! Der ist rund!", "farbe": "#43a047"},
+    {"bild": "geschenk", "wort": "ECKIG", "antwort": "Ein Geschenk! Eckig wie ein Würfel!", "farbe": "#8e24aa"}
+  ],
+  "ende": "Was ist bei dir rund, und was ist eckig?",
+  "beschreibung": "Ball, Buch, Apfel oder Geschenk – rund oder eckig? Rate mit Bella Biene, was sich im Schatten versteckt! 3, 2, 1 – und los! Ein Formen-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Formen lernen Kinder", "rund und eckig Kinder", "Rate mal Kinder", "Formen Ratespiel"],
+  "tags": ["Ratespiel für Kinder", "Formen lernen", "Rund", "Eckig", "Liederwiese"]
+}

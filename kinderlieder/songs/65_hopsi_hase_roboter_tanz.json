@@ -1,0 +1,214 @@
+{
+  "titel": "Der Roboter-Tanz – Mitmachlied mit Hopsi Hase: steif, eckig, piep!",
+  "kurztitel": "Der Roboter-Tanz",
+  "figur": {
+    "typ": "hase",
+    "name": "Hopsi"
+  },
+  "melodie": "D",
+  "tempo": 108,
+  "tonart": "C",
+  "instrument": "xylophon",
+  "begleitung": "klavier",
+  "akzent": "#546e7a",
+  "winter": true,
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "roboter",
+      "zeilen": [
+        {
+          "text": "Piep, piep, piep, der Roboter",
+          "bild": "roboter",
+          "effekt": {
+            "typ": "piep",
+            "wort": "piep",
+            "alle": true
+          }
+        },
+        {
+          "text": "tanzt ganz eckig hin und her!",
+          "bild": "roboter",
+          "effekt": "wusch"
+        },
+        {
+          "text": "Arme steif und Beine auch",
+          "bild": "roboter"
+        },
+        {
+          "text": "und ein Licht auf seinem Bauch!",
+          "bild": "roboter",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "arme": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "ARME",
+      "zeilen": [
+        {
+          "text": "Arm nach oben, zack, zack, zack,",
+          "bild": "roboter",
+          "effekt": {
+            "typ": "tick",
+            "wort": "zack",
+            "alle": true
+          }
+        },
+        {
+          "text": "Arm nach unten, klick und klack!",
+          "bild": "roboter",
+          "effekt": "tick"
+        },
+        {
+          "text": "Kopf nach links und rechts, piep, piep,",
+          "bild": "roboter",
+          "effekt": {
+            "typ": "piep",
+            "wort": "piep",
+            "alle": true
+          }
+        },
+        {
+          "text": "Roboter, ich hab dich lieb!",
+          "bild": "herz",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "gehen": {
+      "art": "strophe",
+      "farbe": "#6d4c41",
+      "wort": "STAMPF!",
+      "zeilen": [
+        {
+          "text": "Steife Beine, stampf, stampf, stampf,",
+          "bild": "roboter",
+          "effekt": {
+            "typ": "stampf",
+            "wort": "stampf",
+            "alle": true
+          }
+        },
+        {
+          "text": "geht der Roboter – Volldampf!",
+          "bild": "roboter"
+        },
+        {
+          "text": "Um die Ecke, Knick und Dreh,",
+          "bild": "roboter",
+          "effekt": "wusch"
+        },
+        {
+          "text": "halt! Jetzt bleib ich stehn, juchhe!",
+          "bild": "roboter",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "knoepfe": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "KNÖPFE",
+      "zeilen": [
+        {
+          "text": "Drück den Knopf auf deiner Nase:",
+          "bild": "roboter"
+        },
+        {
+          "text": "piep! Ein Roboter-Hase!",
+          "bild": "figur:hase",
+          "effekt": {
+            "typ": "piep",
+            "wort": "piep"
+          }
+        },
+        {
+          "text": "Bauch gedrückt, die Lichter an,",
+          "bild": "roboter",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "schau mal, was ich blinken kann!",
+          "bild": "sterne",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "kind": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "WIEDER KIND",
+      "zeilen": [
+        {
+          "text": "Batterie ist leer, oh nein,",
+          "bild": "roboter"
+        },
+        {
+          "text": "Roboter schläft langsam ein.",
+          "bild": "bett",
+          "effekt": "gaehn"
+        },
+        {
+          "text": "Schüttel dich, jetzt bin ich frei,",
+          "bild": "figur:hase",
+          "effekt": "boing"
+        },
+        {
+          "text": "wieder Kind! Hurra, juchhei!",
+          "bild": "figur:hase",
+          "effekt": "tada"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Hopsi Hase! Heute sind wir Roboter. Steh auf, mach die Arme ganz steif und mach mit!"
+    },
+    "refrain",
+    {
+      "sprich": "Roboter bewegen sich ganz eckig. Arme hoch, Arme runter!"
+    },
+    "arme",
+    {
+      "sprich": "Und jetzt laufen wir mit steifen Beinen. Stampf mit!"
+    },
+    "gehen",
+    "refrain",
+    {
+      "sprich": "Roboter haben Knöpfe. Wo sind deine Knöpfe?"
+    },
+    "knoepfe",
+    {
+      "sprich": "Oh, die Batterie wird leer. Und dann? Schüttel dich ganz locker!"
+    },
+    "kind",
+    "refrain"
+  ],
+  "tschuess": "Piep, piep! Du warst ein toller Roboter! Hopp, hopp, tschüss!",
+  "vorschau_bilder": [
+    "roboter",
+    "figur:hase",
+    "herz"
+  ],
+  "beschreibung": "Piep, piep, piep! Beim Roboter-Tanz bewegen sich alle ganz steif und eckig: Arme hoch und runter, Kopf nach links und rechts, stampfen, Knöpfe drücken – und zum Schluss locker schütteln und wieder Kind sein. Ein Mitmach- und Bewegungslied mit Hopsi Hase für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Roboter Tanz Kinder",
+    "Mitmachlied Kinder",
+    "Bewegungslied Kinder",
+    "Roboter Lied Kinder",
+    "Kinderlied zum Mitmachen"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Mitmachlied",
+    "Bewegungslied",
+    "Roboter",
+    "Tanzen",
+    "Hase"
+  ]
+}

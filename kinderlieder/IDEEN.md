@@ -122,7 +122,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Arme hoch, Arme runter** (Bella): oben und unten, vorne und hinten, rechts und links
 - [x] **Tiere bewegen sich** (Hopsi): watscheln wie die Ente, hüpfen wie der Frosch, schleichen wie die Katze
 - [x] **Wir backen Pizza** (Hopsi): Teig kneten, ausrollen, belegen, in den Ofen schieben (Pizza-Bild vorhanden)
-- [ ] **Der Roboter-Tanz** (Bruno): eckig bewegen, piep, Arme steif, langsam und schnell, dann wieder Kind sein
+- [x] **Der Roboter-Tanz** (Bruno): eckig bewegen, piep, Arme steif, langsam und schnell, dann wieder Kind sein
 - [ ] **Seifenblasen** (Bella): pusten, fangen, auf die Nase, platzen lassen
 - [ ] **Wir spielen Orchester** (Hopsi): Trommel schlagen, Flöte spielen, Klavier tippen, Glocke läuten – mit den Instrumenten-Bildern
 - [ ] **Kinder-Yoga mit Bruno** (Bruno, ruhig): Baum, Katze, Hund, Schmetterling – Haltungen nachmachen
@@ -197,7 +197,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wer hält Winterschlaf?** (Bär, Igel, Frosch, Biene im Stock; Hinweis-Rätsel)
 - [x] **Was ist braun?** (Tatze, Igel, Schachtel, Vogelhaus; Farben)
 - [x] **Geräusche am Wasser** (Ente quak, Fisch blubb, Frosch quak→Platsch, Pfütze platsch; Geräusch raten)
-- [ ] **Rund oder eckig?** (Ball, Buch, Apfel, Geschenk; Formen)
+- [x] **Rund oder eckig?** (Ball, Buch, Apfel, Geschenk; Formen)
 - [ ] **Wie viele Finger?** (Hand mit 1–5 Fingern, `finger1`…`finger5`; Zählen mit Hinweis-Bild)
 - [ ] **Was ist im Kleiderschrank?** (Hose, Pulli, Socken, Unterhemd; Schattenbild)
 - [ ] **Was ist bunt?** (Regenbogen, Schmetterling, Ball, Blume; Farben)
@@ -208,6 +208,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-15: Lied 65 „Der Roboter-Tanz“ (gesungen von Hopsi statt Bruno, weil Bruno das letzte Lied sang; ohne „langsam und schnell“, weil das erst am 11.12. dran war; Arme zack, Kopf links/rechts, stampfen, Knöpfe drücken, Batterie leer, locker schütteln; neues Bild `roboter`; Melodie D, Xylophon); Short 62 „Rund oder eckig?“ (Bella, Formen)
 - 2026-12-15: Lied 64 „Wir vertragen uns wieder“ (Bruno; Streit um den Ball mit Hopsi, tief durchatmen, „Es tut mir leid“, Hand geben, abwechselnd spielen; Melodie F, Celesta); Short 61 „Was klingt am Wasser?“ (Bruno, Geräusch raten: Ente, Fisch, Frosch, Schiff statt Pfütze)
 - 2026-12-15: Lied 63 „Fröhliche Weihnacht überall“ (Bella; Melodie aus der CC0-MIDI-Datei des Wikipedia-Artikels, da dort keine LilyPond-Noten stehen; Refrain und alle 3 Strophen, Strophe 1 als „stimmet ein“; Melisma auf „Fröh-“ nach der Betonung; Aussprache „fro-herr“); Short 60 „Was ist braun?“ (Hopsi, Farben; Hund statt Vogelhaus, weil dessen Dach rot ist)
 - 2026-12-14: Lied 62 „Wir backen Pizza“ (Hopsi; kneten, ausrollen, Teig hochwerfen und drehen, mit Fingern belegen, in den Ofen schieben, stampfen, Bauch reiben; „Langsam wie die Schnecke“ weiter bis 19.12. zurückgestellt; Melodie C, Pizzicato); Short 59 „Wer schläft im Winter?“ (Bella, Hinweis-Rätsel)

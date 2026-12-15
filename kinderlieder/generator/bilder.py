@@ -2544,3 +2544,34 @@ def _engel(z, f, t):
 
 ZEICHNER.update({"engel": _engel})
 HINTERGRUND.update({"engel": (232, 234, 246, 255)})
+
+
+def _roboter(z, f, t):
+    """Freundlicher Spielzeug-Roboter, der eckig mit den Armen winkt; Antennenlicht blinkt."""
+    metall = (144, 164, 174, 255)
+    dunkel = (84, 110, 122, 255)
+    arm = 8 * math.sin(t * 4)
+    for sx in (-1, 1):
+        a = arm * sx
+        z.rrect(50 + sx * 26 - 5, 50 - a, 50 + sx * 26 + 5, 72 - a, 2, dunkel)
+        z.ell(50 + sx * 26, 74 - a, 5, 4, metall)
+    z.rrect(30, 46, 70, 80, 4, metall)
+    z.rrect(38, 54, 62, 70, 2, (236, 239, 241, 255))
+    for k, c in enumerate([(229, 57, 53, 255), (253, 216, 53, 255), (67, 160, 71, 255)]):
+        z.ell(43 + k * 7, 62, 2.6, 2.6, c, outline=None)
+    for sx in (-1, 1):
+        z.rrect(50 + sx * 10 - 4, 80, 50 + sx * 10 + 4, 90, 1, dunkel)
+    z.rrect(34, 16, 66, 44, 5, metall)
+    z.linie([(50, 16), (50, 8)], LINIE, 1)
+    an = 0.5 + 0.5 * math.sin(t * 6)
+    z.ell(50, 7, 3.5, 3.5, mischen((255, 205, 210, 255), (229, 57, 53, 255), an))
+    for sx in (-1, 1):
+        z.ell(50 + sx * 7, 28, 4, 4, (255, 255, 255, 255))
+        z.ell(50 + sx * 7, 28.5, 2, 2, (33, 150, 243, 255), outline=None)
+    z.rrect(42, 36, 58, 40, 1, (255, 255, 255, 255))
+    for k in range(1, 4):
+        z.linie([(42 + k * 4, 36), (42 + k * 4, 40)], LINIE, 1)
+
+
+ZEICHNER.update({"roboter": _roboter})
+HINTERGRUND.update({"roboter": (224, 242, 241, 255)})
