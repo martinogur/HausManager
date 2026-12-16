@@ -2383,7 +2383,7 @@ ZEICHNER["regenschirm"] = _regenschirm
 ANIMIERT.add("regenschirm")
 
 
-def _finger_hand(z, t, n):
+def _finger_hand(z, t, n, zahl=True):
     """Kinderhand, die n Finger zeigt (1 = Daumen, 2 = + Zeigefinger … 5 = alle); winkt leicht."""
     w = math.sin(t * 4) * 6
     c, si = math.cos(math.radians(w)), math.sin(math.radians(w))
@@ -2404,6 +2404,8 @@ def _finger_hand(z, t, n):
             fl(fx, 50, rx, 5, 0)
     if n >= 1:
         fl(28, 58, 6, 13, -55)
+    if not zahl:  # Variante ohne Zahl (z. B. für Zähl-Rätsel, damit das Schattenbild nichts verrät)
+        return
     g = schrift(int(14 * z.u))
     z.d.text(z.P(22, 24), str(n), font=g, fill=(255, 255, 255, 255), anchor="mm",
              stroke_width=max(1, int(1.0 * z.u)), stroke_fill=(94, 53, 177, 255))
@@ -2412,6 +2414,8 @@ def _finger_hand(z, t, n):
 for _k in range(1, 6):
     ZEICHNER["finger%d" % _k] = (lambda k: (lambda z, f, t: _finger_hand(z, t, k)))(_k)
     ANIMIERT.add("finger%d" % _k)
+    ZEICHNER["hand%d" % _k] = (lambda k: (lambda z, f, t: _finger_hand(z, t, k, zahl=False)))(_k)
+    ANIMIERT.add("hand%d" % _k)
 
 
 def _wasser_flaeche(z, t, y=62):

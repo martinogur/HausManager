@@ -46,7 +46,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Alle meine Entchen** (Bella) – volkstümlich
 - [x] **Bruder Jakob** (Bruno) – volkstümlich
 - [x] **Summ, summ, summ, Bienchen summ herum** (Bella) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
-- [ ] **Häschen in der Grube** (Hopsi) – Text Friedrich Fröbel (†1852), Melodie volkstümlich
+- [x] **Häschen in der Grube** (Hopsi) – Text Friedrich Fröbel (†1852), Melodie volkstümlich
 - [ ] **Guten Abend, gut' Nacht** (Bruno) – Melodie Johannes Brahms (†1897), Text volkstümlich (Des Knaben Wunderhorn)
 - [ ] **Grün, grün, grün sind alle meine Kleider** (Bella, Farben) – volkstümlich
 - [ ] **Hopp, hopp, hopp, Pferdchen lauf Galopp** (Hopsi) – Text Karl Hahn (Lebensdaten vor Verwendung prüfen), Melodie Carl Gottlieb Hering (†1853)
@@ -198,7 +198,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was ist braun?** (Tatze, Igel, Schachtel, Vogelhaus; Farben)
 - [x] **Geräusche am Wasser** (Ente quak, Fisch blubb, Frosch quak→Platsch, Pfütze platsch; Geräusch raten)
 - [x] **Rund oder eckig?** (Ball, Buch, Apfel, Geschenk; Formen)
-- [ ] **Wie viele Finger?** (Hand mit 1–5 Fingern, `finger1`…`finger5`; Zählen mit Hinweis-Bild)
+- [x] **Wie viele Finger?** (Hand mit 1–5 Fingern, `finger1`…`finger5`; Zählen mit Hinweis-Bild)
 - [ ] **Was ist im Kleiderschrank?** (Hose, Pulli, Socken, Unterhemd; Schattenbild)
 - [ ] **Was ist bunt?** (Regenbogen, Schmetterling, Ball, Blume; Farben)
 - [ ] **Wie viele Igel?** (Zählen; `anzahl`)
@@ -208,6 +208,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-16: Lied 66 „Häschen in der Grube“ (gesungen von Bella, weil Hopsi das letzte Lied sang – Hopsi ist das Häschen; 2/4, Melodie aus den LilyPond-Noten der Wikipedia, nach F transponiert; nur Fröbels 1. Strophe, weil die 2. vom Hund mit scharfem Zahn handelt; dreimal mit Mitmach-Ansagen; „Stille Nacht“ weiter bis ca. 20.12. zurückgestellt); Short 63 „Wie viele Finger?“ (Hopsi, Zählen; neue Bilder `hand1` … `hand5` ohne Zahl, damit das Schattenbild nichts verrät)
 - 2026-12-15: Lied 65 „Der Roboter-Tanz“ (gesungen von Hopsi statt Bruno, weil Bruno das letzte Lied sang; ohne „langsam und schnell“, weil das erst am 11.12. dran war; Arme zack, Kopf links/rechts, stampfen, Knöpfe drücken, Batterie leer, locker schütteln; neues Bild `roboter`; Melodie D, Xylophon); Short 62 „Rund oder eckig?“ (Bella, Formen)
 - 2026-12-15: Lied 64 „Wir vertragen uns wieder“ (Bruno; Streit um den Ball mit Hopsi, tief durchatmen, „Es tut mir leid“, Hand geben, abwechselnd spielen; Melodie F, Celesta); Short 61 „Was klingt am Wasser?“ (Bruno, Geräusch raten: Ente, Fisch, Frosch, Schiff statt Pfütze)
 - 2026-12-15: Lied 63 „Fröhliche Weihnacht überall“ (Bella; Melodie aus der CC0-MIDI-Datei des Wikipedia-Artikels, da dort keine LilyPond-Noten stehen; Refrain und alle 3 Strophen, Strophe 1 als „stimmet ein“; Melisma auf „Fröh-“ nach der Betonung; Aussprache „fro-herr“); Short 60 „Was ist braun?“ (Hopsi, Farben; Hund statt Vogelhaus, weil dessen Dach rot ist)

@@ -1,0 +1,22 @@
+{
+  "titel": "Wie viele Finger? Zählen bis 5 mit Hopsi Hase 🐰 Zählspiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "WIE VIELE FINGER?",
+  "akzent": "#5e35b1",
+  "palette": 4,
+  "tempo": 104,
+  "tonart": "G",
+  "instrument": "pizzicato",
+  "start": "Schau auf die Hand! Wie viele Finger zeigt sie? Zähl mit!",
+  "fragen": ["Und jetzt? Wie viele Finger?", "Zähl noch mal! Wie viele?", "Und die letzte Hand?"],
+  "dinge": [
+    {"bild": "hand3", "wort": "DREI", "antwort": "Drei Finger! Eins, zwei, drei!", "farbe": "#5e35b1"},
+    {"bild": "hand1", "wort": "EINS", "antwort": "Ein Finger! Der Daumen – super!", "farbe": "#e53935"},
+    {"bild": "hand5", "wort": "FÜNF", "antwort": "Fünf Finger! Die ganze Hand! Winke, winke!", "farbe": "#43a047"},
+    {"bild": "hand2", "wort": "ZWEI", "antwort": "Zwei Finger! Eins, zwei!", "farbe": "#fb8c00"}
+  ],
+  "ende": "Zeig mir deine Hand! Wie viele Finger hast du?",
+  "beschreibung": "Wie viele Finger zeigt die Hand? Zähl mit Hopsi Hase bis fünf – erst im Schatten, dann kommt die Auflösung! 3, 2, 1 – und los! Ein Zählspiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Zählen lernen Kinder", "Finger zählen Kinder", "Zählen bis 5", "Zählspiel für Kinder"],
+  "tags": ["Ratespiel für Kinder", "Zahlen lernen", "Finger", "Zählen", "Liederwiese"]
+}
