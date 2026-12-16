@@ -2579,3 +2579,25 @@ def _roboter(z, f, t):
 
 ZEICHNER.update({"roboter": _roboter})
 HINTERGRUND.update({"roboter": (224, 242, 241, 255)})
+
+
+def _seifenblasen(z, f, t):
+    """Pusteröhrchen mit Ring, aus dem große, bunt schillernde Seifenblasen aufsteigen."""
+    z.linie([(22, 90), (34, 66)], (255, 112, 67, 255), 3)
+    z.ell(36, 62, 6, 6, (0, 0, 0, 0), outline=(255, 112, 67, 255), breite=3)
+    rng = random.Random(7)
+    schimmer = [(244, 143, 177), (129, 212, 250), (255, 241, 118), (165, 214, 167)]
+    for k in range(5):
+        r = rng.uniform(7, 13)
+        ph = (t * rng.uniform(0.15, 0.3) + k / 5) % 1
+        x = 44 + ph * 30 + (k % 3 - 1) * 14 + math.sin(t * 2 + k) * 4
+        y = 60 - ph * 46
+        c = schimmer[k % 4]
+        rand = tuple(int(v * 0.8) for v in c) + (255,)
+        z.ell(x, y, r, r, c + (95,), outline=rand, breite=2)
+        z.ell(x - r * 0.35, y - r * 0.4, r * 0.28, r * 0.18, (255, 255, 255, 235), outline=None, winkel=-30)
+
+
+ZEICHNER.update({"seifenblasen": _seifenblasen})
+ANIMIERT.add("seifenblasen")
+HINTERGRUND.update({"seifenblasen": (232, 245, 253, 255)})

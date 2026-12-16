@@ -123,7 +123,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Tiere bewegen sich** (Hopsi): watscheln wie die Ente, hüpfen wie der Frosch, schleichen wie die Katze
 - [x] **Wir backen Pizza** (Hopsi): Teig kneten, ausrollen, belegen, in den Ofen schieben (Pizza-Bild vorhanden)
 - [x] **Der Roboter-Tanz** (Bruno): eckig bewegen, piep, Arme steif, langsam und schnell, dann wieder Kind sein
-- [ ] **Seifenblasen** (Bella): pusten, fangen, auf die Nase, platzen lassen
+- [x] **Seifenblasen** (Bella): pusten, fangen, auf die Nase, platzen lassen
 - [ ] **Wir spielen Orchester** (Hopsi): Trommel schlagen, Flöte spielen, Klavier tippen, Glocke läuten – mit den Instrumenten-Bildern
 - [ ] **Kinder-Yoga mit Bruno** (Bruno, ruhig): Baum, Katze, Hund, Schmetterling – Haltungen nachmachen
 - [ ] **Wir fahren Auto** (Bruno): lenken, hupen, bremsen, um die Kurve
@@ -201,13 +201,14 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wie viele Finger?** (Hand mit 1–5 Fingern, `finger1`…`finger5`; Zählen mit Hinweis-Bild)
 - [x] **Was ist im Kleiderschrank?** (Hose, Pulli, Socken, Unterhemd; Schattenbild)
 - [ ] **Was ist bunt?** (Regenbogen, Schmetterling, Ball, Blume; Farben)
-- [ ] **Wie viele Igel?** (Zählen; `anzahl`)
+- [x] **Wie viele Igel?** (Zählen; `anzahl`)
 - [ ] **Spitz oder rund?** (Stern, Tannenbaum, Ball, Apfel; Formen)
 - [ ] **Welches Obst ist das?** (Apfel, Banane, Erdbeere, Traube; Schattenbild)
 - [ ] **Wie viele Muscheln?** (Zählen; `anzahl`)
 - [ ] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-16: Lied 68 „Seifenblasen“ (Bella; pusten, fangen, hüpfen, Blase auf der Nase, drehen, klatschen, mit dem Finger plopp; neues Bild `seifenblasen`; „Langsam wie die Schnecke“ weiter bis 19.12. zurückgestellt; Melodie A, Flöte); Short 65 „Wie viele Igel?“ (Bella, Zählen – „Was ist bunt?“ bleibt offen, weil Short 64 schon ein Schattenbild war)
 - 2026-12-16: Lied 67 „A, B, C mit Bruno“ (gesungen von Bruno statt Bella, weil Bella das letzte Lied sang; A bis H mit Bildern, C wie Christbaum; Aussprache „ABC“ → „A-B-C“; Melodie E, Glockenspiel); Short 64 „Was ist im Kleiderschrank?“ (Bruno, Schattenbild; Stiefel statt Socken, weil Socken schon am 14.12. vorkamen)
 - 2026-12-16: Lied 66 „Häschen in der Grube“ (gesungen von Bella, weil Hopsi das letzte Lied sang – Hopsi ist das Häschen; 2/4, Melodie aus den LilyPond-Noten der Wikipedia, nach F transponiert; nur Fröbels 1. Strophe, weil die 2. vom Hund mit scharfem Zahn handelt; dreimal mit Mitmach-Ansagen; „Stille Nacht“ weiter bis ca. 20.12. zurückgestellt); Short 63 „Wie viele Finger?“ (Hopsi, Zählen; neue Bilder `hand1` … `hand5` ohne Zahl, damit das Schattenbild nichts verrät)
 - 2026-12-15: Lied 65 „Der Roboter-Tanz“ (gesungen von Hopsi statt Bruno, weil Bruno das letzte Lied sang; ohne „langsam und schnell“, weil das erst am 11.12. dran war; Arme zack, Kopf links/rechts, stampfen, Knöpfe drücken, Batterie leer, locker schütteln; neues Bild `roboter`; Melodie D, Xylophon); Short 62 „Rund oder eckig?“ (Bella, Formen)

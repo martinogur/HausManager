@@ -1,0 +1,20 @@
+{
+  "titel": "Wie viele Igel? Zählen bis 5 mit Bella Biene 🐝 Zählspiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "WIE VIELE?",
+  "akzent": "#8d6e63",
+  "palette": 1,
+  "tempo": 100,
+  "tonart": "C",
+  "instrument": "celesta",
+  "dinge": [
+    {"bild": "igel", "anzahl": 2, "frage": "Wie viele Igel schlafen im Laub? Zähl mit!", "wort": "ZWEI", "antwort": "Zwei Igel! Eins, zwei!", "farbe": "#8d6e63"},
+    {"bild": "igel", "anzahl": 4, "frage": "Und jetzt? Wie viele Igel?", "wort": "VIER", "antwort": "Vier Igel! Eins, zwei, drei, vier!", "farbe": "#ef6c00"},
+    {"bild": "igel", "anzahl": 1, "frage": "Psst! Wie viele sind es jetzt?", "wort": "EINS", "antwort": "Ein Igel! Ganz allein im Laub.", "farbe": "#6d4c41"},
+    {"bild": "igel", "anzahl": 5, "frage": "Oh, ganz viele! Zähl mal!", "wort": "FÜNF", "antwort": "Fünf Igel! Super gezählt!", "farbe": "#c62828"}
+  ],
+  "ende": "Hast du schon einmal einen Igel gesehen?",
+  "beschreibung": "Wie viele Igel schlafen im Laub? Zähl mit Bella Biene bis fünf! Ein Zählspiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Zählen lernen Kinder", "Zählen bis 5", "Igel Kinder", "Zählspiel für Kinder"],
+  "tags": ["Ratespiel für Kinder", "Zahlen lernen", "Igel", "Zählen", "Liederwiese"]
+}
