@@ -1,0 +1,197 @@
+{
+  "titel": "Fahrzeuge auf der Liederwiese – Lernlied mit Hopsi Hase: Auto, Zug, Feuerwehr, Flugzeug und Schiff",
+  "kurztitel": "Fahrzeuge auf der Liederwiese",
+  "figur": {
+    "typ": "hase",
+    "name": "Hopsi"
+  },
+  "melodie": "B",
+  "tempo": 110,
+  "tonart": "E",
+  "instrument": "pizzicato",
+  "begleitung": "klavier",
+  "akzent": "#1565c0",
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "auto",
+      "zeilen": [
+        {
+          "text": "Brumm und tut und tatütata,",
+          "bild": "feuerwehr",
+          "effekt": "tatue"
+        },
+        {
+          "text": "alle Fahrzeuge sind da!",
+          "bild": "auto",
+          "effekt": "tada"
+        },
+        {
+          "text": "Auf der Straße, Schiene, Meer",
+          "bild": "zug"
+        },
+        {
+          "text": "und am Himmel, bitte sehr!",
+          "bild": "flugzeug",
+          "effekt": "wusch"
+        }
+      ]
+    },
+    "auto": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "AUTO",
+      "zeilen": [
+        {
+          "text": "Mit dem Auto, brumm, brumm, brumm,",
+          "bild": "auto"
+        },
+        {
+          "text": "fahren wir ums Eck herum.",
+          "bild": "auto",
+          "effekt": "wusch"
+        },
+        {
+          "text": "Rote Ampel: Halt, wir stehn!",
+          "bild": "ampel_rot"
+        },
+        {
+          "text": "Grün! Jetzt kann es weitergehn!",
+          "bild": "ampel_gruen",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "zug": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "ZUG",
+      "zeilen": [
+        {
+          "text": "Tschu, tschu, tschu, der lange Zug",
+          "bild": "zug"
+        },
+        {
+          "text": "fährt auf Schienen, schnell genug!",
+          "bild": "zug",
+          "effekt": "wusch"
+        },
+        {
+          "text": "Steig mal ein, die Tür geht zu,",
+          "bild": "zug",
+          "effekt": {
+            "typ": "klingel",
+            "wort": "zu"
+          }
+        },
+        {
+          "text": "und schon fährt er los, tschu, tschu!",
+          "bild": "zug"
+        }
+      ]
+    },
+    "feuerwehr": {
+      "art": "strophe",
+      "farbe": "#c62828",
+      "wort": "FEUERWEHR",
+      "zeilen": [
+        {
+          "text": "Tatü, tata, die Feuerwehr,",
+          "bild": "feuerwehr",
+          "effekt": "tatue"
+        },
+        {
+          "text": "rote Autos, groß und schwer,",
+          "bild": "feuerwehr"
+        },
+        {
+          "text": "kommen schnell, wenn jemand ruft,",
+          "bild": "feuerwehr",
+          "effekt": "tatue"
+        },
+        {
+          "text": "Leiter hoch bis in die Luft!",
+          "bild": "feuerwehr",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "himmel_wasser": {
+      "art": "strophe",
+      "farbe": "#0288d1",
+      "wort": "LUFT + WASSER",
+      "zeilen": [
+        {
+          "text": "Hoch am Himmel fliegt, wusch, wusch,",
+          "bild": "flugzeug",
+          "effekt": {
+            "typ": "wusch",
+            "wort": "wusch",
+            "alle": true
+          }
+        },
+        {
+          "text": "das Flugzeug über Wald und Busch.",
+          "bild": "flugzeug"
+        },
+        {
+          "text": "Auf dem Wasser schwimmt das Schiff,",
+          "bild": "schiff"
+        },
+        {
+          "text": "tut, tut, tut, ein lauter Pfiff!",
+          "bild": "schiff",
+          "effekt": "klingel"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Hopsi Hase! Hörst du das? Brumm, tschu tschu, tatütata! Heute schauen wir uns Fahrzeuge an."
+    },
+    "refrain",
+    {
+      "sprich": "Das Auto fährt auf der Straße. Bei Rot halten wir an, bei Grün fahren wir los."
+    },
+    "auto",
+    {
+      "sprich": "Der Zug fährt auf Schienen."
+    },
+    "zug",
+    "refrain",
+    {
+      "sprich": "Die Feuerwehr hilft, wenn jemand Hilfe braucht. Sie hat eine lange Leiter!"
+    },
+    "feuerwehr",
+    {
+      "sprich": "Das Flugzeug fliegt in der Luft. Und das Schiff schwimmt auf dem Wasser."
+    },
+    "himmel_wasser",
+    "refrain"
+  ],
+  "tschuess": "Auto, Zug, Feuerwehr, Flugzeug und Schiff. Super! Hopp, hopp, tschüss!",
+  "vorschau_bilder": [
+    "feuerwehr",
+    "zug",
+    "flugzeug"
+  ],
+  "beschreibung": "Brumm, tschu tschu, tatütata! Hopsi Hase singt von Fahrzeugen: Das Auto fährt auf der Straße und hält bei Rot, der Zug fährt auf Schienen, die Feuerwehr hilft mit der langen Leiter, das Flugzeug fliegt am Himmel und das Schiff schwimmt auf dem Wasser. Ein Lernlied mit Geräuschen für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Fahrzeuge Lied Kinder",
+    "Fahrzeuge lernen Kinder",
+    "Feuerwehr Lied Kinder",
+    "Lernlied Kinder",
+    "Auto Zug Flugzeug Kinder"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Lernlied",
+    "Fahrzeuge",
+    "Feuerwehr",
+    "Zug",
+    "Hase"
+  ]
+}

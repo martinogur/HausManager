@@ -88,8 +88,8 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Tick, tack – die Uhr** (Bella, Januar): morgens, mittags, abends, nachts – was machen wir wann?
 - [x] **Wir vertragen uns wieder** (Bruno): Streit, Entschuldigung sagen, Hand geben, wieder zusammen spielen
 - [x] **A, B, C mit Bella** (Bella): erste Buchstaben mit Bildern (A wie Apfel, B wie Ball, C … ), eigenes ABC-Lied
-- [ ] **Sterne zählen** (Bruno, ruhig, Gute Nacht): 1 bis 10 Sterne am Himmel, Augen zu
-- [ ] **Fahrzeuge auf der Liederwiese**: Auto, Bus, Zug, Traktor, Feuerwehr, Flugzeug, mit Geräuschen
+- [ ] **Sterne zählen** (Bruno, ruhig, Gute Nacht): 1 bis 10 Sterne am Himmel, Augen zu – *am 17.12. übersprungen: Bruno sang am selben Morgen das Schlaflied „Guten Abend, gut’ Nacht“ (Lied 69); frühestens ab 24.12.*
+- [x] **Fahrzeuge auf der Liederwiese**: Auto, Bus, Zug, Traktor, Feuerwehr, Flugzeug, mit Geräuschen
 - [ ] **Hopsi zählt Finger**: zählen bis 5 an einer Hand, dann bis 10
 - [ ] **Bruno geht baden**: Badewanne, Quietscheente, Haare waschen, Schaum
 - [ ] **Mein Körper**: Augen, Ohren, Nase, Mund, Hände, Füße, was sie alles können
@@ -204,10 +204,11 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wie viele Igel?** (Zählen; `anzahl`)
 - [ ] **Spitz oder rund?** (Stern, Tannenbaum, Ball, Apfel; Formen)
 - [ ] **Welches Obst ist das?** (Apfel, Banane, Erdbeere, Traube; Schattenbild)
-- [ ] **Wie viele Muscheln?** (Zählen; `anzahl`)
+- [x] **Wie viele Muscheln?** (Zählen; `anzahl`)
 - [ ] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-17: Lied 70 „Fahrzeuge auf der Liederwiese“ (Hopsi; Auto mit Ampel, Zug, Feuerwehr, Flugzeug, Schiff – Bus und Traktor fehlen als Bilder; „Sterne zählen“ übersprungen, zu nah an Lied 69; Melodie B, Pizzicato); Short 67 „Wie viele Muscheln?“ (Bruno, Zählen – „Spitz oder rund?“ und „Welches Obst ist das?“ bleiben offen, weil Short 66 schon ein Schattenbild war)
 - 2026-12-17: Lied 69 „Guten Abend, gut’ Nacht“ (Bruno, Brahms’ Wiegenlied; 3/4 mit Auftakt, Melodie aus den LilyPond-Noten der Wikipedia, nach D transponiert, Spieluhr; Strophe 1 (Wunderhorn) und 2 (Georg Scherer †1909), dann Strophe 1 noch einmal leise; ganz in Nachtbildern; „Stille Nacht“ weiter bis ca. 20.12. zurückgestellt); Short 66 „Was ist bunt?“ (Hopsi, Farben)
 - 2026-12-16: Lied 68 „Seifenblasen“ (Bella; pusten, fangen, hüpfen, Blase auf der Nase, drehen, klatschen, mit dem Finger plopp; neues Bild `seifenblasen`; „Langsam wie die Schnecke“ weiter bis 19.12. zurückgestellt; Melodie A, Flöte); Short 65 „Wie viele Igel?“ (Bella, Zählen – „Was ist bunt?“ bleibt offen, weil Short 64 schon ein Schattenbild war)
 - 2026-12-16: Lied 67 „A, B, C mit Bruno“ (gesungen von Bruno statt Bella, weil Bella das letzte Lied sang; A bis H mit Bildern, C wie Christbaum; Aussprache „ABC“ → „A-B-C“; Melodie E, Glockenspiel); Short 64 „Was ist im Kleiderschrank?“ (Bruno, Schattenbild; Stiefel statt Socken, weil Socken schon am 14.12. vorkamen)
