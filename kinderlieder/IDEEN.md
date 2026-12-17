@@ -124,7 +124,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wir backen Pizza** (Hopsi): Teig kneten, ausrollen, belegen, in den Ofen schieben (Pizza-Bild vorhanden)
 - [x] **Der Roboter-Tanz** (Bruno): eckig bewegen, piep, Arme steif, langsam und schnell, dann wieder Kind sein
 - [x] **Seifenblasen** (Bella): pusten, fangen, auf die Nase, platzen lassen
-- [ ] **Wir spielen Orchester** (Hopsi): Trommel schlagen, Flöte spielen, Klavier tippen, Glocke läuten – mit den Instrumenten-Bildern
+- [x] **Wir spielen Orchester** (Hopsi): Trommel schlagen, Flöte spielen, Klavier tippen, Glocke läuten – mit den Instrumenten-Bildern
 - [ ] **Kinder-Yoga mit Bruno** (Bruno, ruhig): Baum, Katze, Hund, Schmetterling – Haltungen nachmachen
 - [ ] **Wir fahren Auto** (Bruno): lenken, hupen, bremsen, um die Kurve
 - [ ] **Wir sind Flugzeuge** (Bella): Arme ausbreiten, fliegen, landen, Kurve fliegen
@@ -202,12 +202,13 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was ist im Kleiderschrank?** (Hose, Pulli, Socken, Unterhemd; Schattenbild)
 - [x] **Was ist bunt?** (Regenbogen, Schmetterling, Ball, Blume; Farben)
 - [x] **Wie viele Igel?** (Zählen; `anzahl`)
-- [ ] **Spitz oder rund?** (Stern, Tannenbaum, Ball, Apfel; Formen)
+- [x] **Spitz oder rund?** (Stern, Tannenbaum, Ball, Apfel; Formen)
 - [ ] **Welches Obst ist das?** (Apfel, Banane, Erdbeere, Traube; Schattenbild)
 - [x] **Wie viele Muscheln?** (Zählen; `anzahl`)
 - [ ] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-17: Lied 71 „Wir spielen Orchester“ (gesungen von Bella statt Hopsi, weil Hopsi das letzte Lied sang; auf die Knie trommeln, Flöte, Klavier in der Luft, Glocke schwingen, klatschen – ohne „langsam/schnell“; „Langsam wie die Schnecke“ weiter bis 19.12. zurückgestellt; Melodie C, Klavier); Short 68 „Spitz oder rund?“ (Bella, Formen)
 - 2026-12-17: Lied 70 „Fahrzeuge auf der Liederwiese“ (Hopsi; Auto mit Ampel, Zug, Feuerwehr, Flugzeug, Schiff – Bus und Traktor fehlen als Bilder; „Sterne zählen“ übersprungen, zu nah an Lied 69; Melodie B, Pizzicato); Short 67 „Wie viele Muscheln?“ (Bruno, Zählen – „Spitz oder rund?“ und „Welches Obst ist das?“ bleiben offen, weil Short 66 schon ein Schattenbild war)
 - 2026-12-17: Lied 69 „Guten Abend, gut’ Nacht“ (Bruno, Brahms’ Wiegenlied; 3/4 mit Auftakt, Melodie aus den LilyPond-Noten der Wikipedia, nach D transponiert, Spieluhr; Strophe 1 (Wunderhorn) und 2 (Georg Scherer †1909), dann Strophe 1 noch einmal leise; ganz in Nachtbildern; „Stille Nacht“ weiter bis ca. 20.12. zurückgestellt); Short 66 „Was ist bunt?“ (Hopsi, Farben)
 - 2026-12-16: Lied 68 „Seifenblasen“ (Bella; pusten, fangen, hüpfen, Blase auf der Nase, drehen, klatschen, mit dem Finger plopp; neues Bild `seifenblasen`; „Langsam wie die Schnecke“ weiter bis 19.12. zurückgestellt; Melodie A, Flöte); Short 65 „Wie viele Igel?“ (Bella, Zählen – „Was ist bunt?“ bleibt offen, weil Short 64 schon ein Schattenbild war)
