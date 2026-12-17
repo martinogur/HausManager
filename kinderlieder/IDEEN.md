@@ -47,7 +47,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Bruder Jakob** (Bruno) – volkstümlich
 - [x] **Summ, summ, summ, Bienchen summ herum** (Bella) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
 - [x] **Häschen in der Grube** (Hopsi) – Text Friedrich Fröbel (†1852), Melodie volkstümlich
-- [ ] **Guten Abend, gut' Nacht** (Bruno) – Melodie Johannes Brahms (†1897), Text volkstümlich (Des Knaben Wunderhorn)
+- [x] **Guten Abend, gut' Nacht** (Bruno) – Melodie Johannes Brahms (†1897), Text volkstümlich (Des Knaben Wunderhorn)
 - [ ] **Grün, grün, grün sind alle meine Kleider** (Bella, Farben) – volkstümlich
 - [ ] **Hopp, hopp, hopp, Pferdchen lauf Galopp** (Hopsi) – Text Karl Hahn (Lebensdaten vor Verwendung prüfen), Melodie Carl Gottlieb Hering (†1853)
 - [ ] **Zeigt her eure Füße** (Hopsi) – volkstümlich
@@ -200,7 +200,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Rund oder eckig?** (Ball, Buch, Apfel, Geschenk; Formen)
 - [x] **Wie viele Finger?** (Hand mit 1–5 Fingern, `finger1`…`finger5`; Zählen mit Hinweis-Bild)
 - [x] **Was ist im Kleiderschrank?** (Hose, Pulli, Socken, Unterhemd; Schattenbild)
-- [ ] **Was ist bunt?** (Regenbogen, Schmetterling, Ball, Blume; Farben)
+- [x] **Was ist bunt?** (Regenbogen, Schmetterling, Ball, Blume; Farben)
 - [x] **Wie viele Igel?** (Zählen; `anzahl`)
 - [ ] **Spitz oder rund?** (Stern, Tannenbaum, Ball, Apfel; Formen)
 - [ ] **Welches Obst ist das?** (Apfel, Banane, Erdbeere, Traube; Schattenbild)
@@ -208,6 +208,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-17: Lied 69 „Guten Abend, gut’ Nacht“ (Bruno, Brahms’ Wiegenlied; 3/4 mit Auftakt, Melodie aus den LilyPond-Noten der Wikipedia, nach D transponiert, Spieluhr; Strophe 1 (Wunderhorn) und 2 (Georg Scherer †1909), dann Strophe 1 noch einmal leise; ganz in Nachtbildern; „Stille Nacht“ weiter bis ca. 20.12. zurückgestellt); Short 66 „Was ist bunt?“ (Hopsi, Farben)
 - 2026-12-16: Lied 68 „Seifenblasen“ (Bella; pusten, fangen, hüpfen, Blase auf der Nase, drehen, klatschen, mit dem Finger plopp; neues Bild `seifenblasen`; „Langsam wie die Schnecke“ weiter bis 19.12. zurückgestellt; Melodie A, Flöte); Short 65 „Wie viele Igel?“ (Bella, Zählen – „Was ist bunt?“ bleibt offen, weil Short 64 schon ein Schattenbild war)
 - 2026-12-16: Lied 67 „A, B, C mit Bruno“ (gesungen von Bruno statt Bella, weil Bella das letzte Lied sang; A bis H mit Bildern, C wie Christbaum; Aussprache „ABC“ → „A-B-C“; Melodie E, Glockenspiel); Short 64 „Was ist im Kleiderschrank?“ (Bruno, Schattenbild; Stiefel statt Socken, weil Socken schon am 14.12. vorkamen)
 - 2026-12-16: Lied 66 „Häschen in der Grube“ (gesungen von Bella, weil Hopsi das letzte Lied sang – Hopsi ist das Häschen; 2/4, Melodie aus den LilyPond-Noten der Wikipedia, nach F transponiert; nur Fröbels 1. Strophe, weil die 2. vom Hund mit scharfem Zahn handelt; dreimal mit Mitmach-Ansagen; „Stille Nacht“ weiter bis ca. 20.12. zurückgestellt); Short 63 „Wie viele Finger?“ (Hopsi, Zählen; neue Bilder `hand1` … `hand5` ohne Zahl, damit das Schattenbild nichts verrät)

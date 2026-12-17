@@ -1,0 +1,802 @@
+{
+  "titel": "Guten Abend, gut’ Nacht – Brahms’ Wiegenlied mit Bruno Bär zum Einschlafen",
+  "kurztitel": "Guten Abend, gut’ Nacht",
+  "herkunft": "Melodie: Johannes Brahms (†1897), Wiegenlied op. 49 Nr. 4, 1868 (Noten aus der Wikipedia); Text: Strophe 1 aus „Des Knaben Wunderhorn“ (1808, Clemens Brentano †1842), Strophe 2 Georg Scherer (†1909)",
+  "figur": {
+    "typ": "baer",
+    "name": "Bruno"
+  },
+  "takt": 3,
+  "auftakt": 2,
+  "tempo": 76,
+  "tonart": "D",
+  "instrument": "musikbox",
+  "begleitung": "klavier",
+  "akzent": "#3949ab",
+  "winter": true,
+  "anfang_nacht": true,
+  "ende_nacht": true,
+  "zwischenspiele": false,
+  "veroeffentlichen_um": "07:30",
+  "teile": {
+    "eins": {
+      "art": "strophe",
+      "farbe": "#3949ab",
+      "wort": "GUTE NACHT",
+      "melodie": [
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            6,
+            2,
+            5
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Guten Abend, gut’ Nacht,",
+          "bild": "mond"
+        },
+        {
+          "text": "mit Rosen bedacht,",
+          "bild": "blume",
+          "farbe": "#e57373"
+        },
+        {
+          "text": "mit Näglein besteckt,",
+          "bild": "blume",
+          "farbe": "#ba68c8"
+        },
+        {
+          "text": "schlupf unter die Deck’:",
+          "bild": "bett",
+          "effekt": "gaehn"
+        },
+        {
+          "text": "Morgen früh, wenn Gott will,",
+          "bild": "sonne"
+        },
+        {
+          "text": "wirst du wieder geweckt,",
+          "bild": "wecker"
+        },
+        {
+          "text": "morgen früh, wenn Gott will,",
+          "bild": "sonne"
+        },
+        {
+          "text": "wirst du wieder geweckt.",
+          "bild": "bett"
+        }
+      ],
+      "nacht": true
+    },
+    "zwei": {
+      "art": "strophe",
+      "farbe": "#5c6bc0",
+      "wort": "SCHLAF SÜSS",
+      "melodie": [
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            6,
+            2,
+            5
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Guten Abend, gut’ Nacht,",
+          "bild": "mond"
+        },
+        {
+          "text": "von Englein bewacht,",
+          "bild": "engel",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "die zeigen im Traum",
+          "bild": "sterne"
+        },
+        {
+          "text": "dir Christkindleins Baum.",
+          "bild": "tannenbaum",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Schlaf nun selig und süß,",
+          "bild": "bett"
+        },
+        {
+          "text": "schau im Traum’s Paradies,",
+          "bild": "sterne"
+        },
+        {
+          "text": "schlaf nun selig und süß,",
+          "bild": "kuscheltier"
+        },
+        {
+          "text": "schau im Traum’s Paradies.",
+          "bild": "mond"
+        }
+      ],
+      "nacht": true
+    },
+    "leise": {
+      "art": "strophe",
+      "farbe": "#283593",
+      "wort": "GANZ LEISE",
+      "melodie": [
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            6,
+            2,
+            5
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Guten Abend, gut’ Nacht,",
+          "bild": "mond"
+        },
+        {
+          "text": "mit Rosen bedacht,",
+          "bild": "blume",
+          "farbe": "#e57373"
+        },
+        {
+          "text": "mit Näglein besteckt,",
+          "bild": "blume",
+          "farbe": "#ba68c8"
+        },
+        {
+          "text": "schlupf unter die Deck’:",
+          "bild": "bett",
+          "effekt": "gaehn"
+        },
+        {
+          "text": "Morgen früh, wenn Gott will,",
+          "bild": "sonne"
+        },
+        {
+          "text": "wirst du wieder geweckt,",
+          "bild": "wecker"
+        },
+        {
+          "text": "morgen früh, wenn Gott will,",
+          "bild": "sonne"
+        },
+        {
+          "text": "wirst du wieder geweckt.",
+          "bild": "bett"
+        }
+      ],
+      "nacht": true
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bruno Bär. Es ist Abend, und alle werden müde. Kuschel dich ein. Ich singe dir ein Schlaflied.",
+      "nacht": true
+    },
+    "eins",
+    {
+      "sprich": "Die Sterne leuchten am Himmel.",
+      "nacht": true
+    },
+    "zwei",
+    {
+      "sprich": "Und jetzt noch einmal, ganz leise.",
+      "nacht": true
+    },
+    "leise"
+  ],
+  "tschuess": "Gute Nacht. Schlaf schön. Brumm, brumm.",
+  "vorschau_bilder": [
+    "mond",
+    "bett",
+    "sterne"
+  ],
+  "beschreibung": "Guten Abend, gut’ Nacht – das berühmte Wiegenlied von Johannes Brahms zum Einschlafen, mit Text zum Mitsingen. Bruno Bär singt beide Strophen ganz ruhig, mit Mond, Sternen und Kuscheldecke. Ein Schlaflied für Babys und Kinder.",
+  "suchbegriffe": [
+    "Guten Abend gut Nacht",
+    "Brahms Wiegenlied",
+    "Schlaflied Kinder",
+    "Wiegenlied Baby",
+    "Gute Nacht Lied"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Schlaflied",
+    "Wiegenlied",
+    "Brahms",
+    "Gute Nacht",
+    "Bär"
+  ]
+}
