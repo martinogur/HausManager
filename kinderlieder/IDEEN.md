@@ -90,8 +90,8 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **A, B, C mit Bella** (Bella): erste Buchstaben mit Bildern (A wie Apfel, B wie Ball, C … ), eigenes ABC-Lied
 - [ ] **Sterne zählen** (Bruno, ruhig, Gute Nacht): 1 bis 10 Sterne am Himmel, Augen zu – *am 17.12. übersprungen: Bruno sang am selben Morgen das Schlaflied „Guten Abend, gut’ Nacht“ (Lied 69); frühestens ab 24.12.*
 - [x] **Fahrzeuge auf der Liederwiese**: Auto, Bus, Zug, Traktor, Feuerwehr, Flugzeug, mit Geräuschen
-- [ ] **Hopsi zählt Finger**: zählen bis 5 an einer Hand, dann bis 10
-- [ ] **Bruno geht baden**: Badewanne, Quietscheente, Haare waschen, Schaum
+- [ ] **Hopsi zählt Finger**: zählen bis 5 an einer Hand, dann bis 10 – *am 18.12. übersprungen: Finger-Short 63 lief erst am 16.12.; frühestens ab 24.12.*
+- [x] **Bruno geht baden**: Badewanne, Quietscheente, Haare waschen, Schaum
 - [ ] **Mein Körper**: Augen, Ohren, Nase, Mund, Hände, Füße, was sie alles können
 - [ ] **Die Jahreszeiten**: Frühling, Sommer, Herbst, Winter
 - [ ] **Geburtstag auf der Liederwiese**: eigenes Geburtstagslied mit Kuchen und Kerzen zählen
@@ -203,11 +203,12 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was ist bunt?** (Regenbogen, Schmetterling, Ball, Blume; Farben)
 - [x] **Wie viele Igel?** (Zählen; `anzahl`)
 - [x] **Spitz oder rund?** (Stern, Tannenbaum, Ball, Apfel; Formen)
-- [ ] **Welches Obst ist das?** (Apfel, Banane, Erdbeere, Traube; Schattenbild)
+- [x] **Welches Obst ist das?** (Apfel, Banane, Erdbeere, Traube; Schattenbild)
 - [x] **Wie viele Muscheln?** (Zählen; `anzahl`)
 - [x] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-18: Lied 73 „Hopsi geht baden“ (Idee „Bruno geht baden“, gesungen von Hopsi, weil Bruno das letzte Lied sang; Wasser mit der Hand prüfen, Quietscheente, Haare waschen mit Augen zu, Schaum, Handtuch; Sicherheitshinweis „Ein Großer bleibt immer dabei“; „Sterne zählen“ und „Hopsi zählt Finger“ zurückgestellt; Melodie F, Celesta); Short 70 „Welches Obst ist das?“ (Bruno, Schattenbild; Pflaume statt Apfel). **Short-Liste jetzt leer** – Ideen-Agent bitte auffüllen
 - 2026-12-18: Lied 72 „Grün, grün, grün sind alle meine Kleider“ (gesungen von Bruno statt Bella, weil Bella das letzte Lied sang; Melodie aus den LilyPond-Noten der Wikipedia, nach F transponiert; alle 6 Strophen grün/rot/blau/schwarz/weiß/bunt mit farbigen Bildern; „Stille Nacht“ weiter bis ca. 20.12. zurückgestellt); Short 69 „Was fliegt im Winter?“ (Hopsi, Hinweis-Rätsel; Spatz statt Vogel, weil Vogel und Meise gleich aussehen – „Welches Obst ist das?“ bleibt offen, weil Short 68 schon ein Schattenbild war). **Short-Liste fast leer** (nur noch 1 Idee)
 - 2026-12-17: Lied 71 „Wir spielen Orchester“ (gesungen von Bella statt Hopsi, weil Hopsi das letzte Lied sang; auf die Knie trommeln, Flöte, Klavier in der Luft, Glocke schwingen, klatschen – ohne „langsam/schnell“; „Langsam wie die Schnecke“ weiter bis 19.12. zurückgestellt; Melodie C, Klavier); Short 68 „Spitz oder rund?“ (Bella, Formen)
 - 2026-12-17: Lied 70 „Fahrzeuge auf der Liederwiese“ (Hopsi; Auto mit Ampel, Zug, Feuerwehr, Flugzeug, Schiff – Bus und Traktor fehlen als Bilder; „Sterne zählen“ übersprungen, zu nah an Lied 69; Melodie B, Pizzicato); Short 67 „Wie viele Muscheln?“ (Bruno, Zählen – „Spitz oder rund?“ und „Welches Obst ist das?“ bleiben offen, weil Short 66 schon ein Schattenbild war)

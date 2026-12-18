@@ -1,0 +1,200 @@
+{
+  "titel": "Hopsi geht baden – Lernlied: Badewanne, Haare waschen, Schaum und Handtuch",
+  "kurztitel": "Hopsi geht baden",
+  "figur": {
+    "typ": "hase",
+    "name": "Hopsi"
+  },
+  "melodie": "F",
+  "tempo": 104,
+  "tonart": "Es",
+  "instrument": "celesta",
+  "begleitung": "gitarre",
+  "akzent": "#29b6f6",
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "seife",
+      "zeilen": [
+        {
+          "text": "Plitsch und platsch, die Wanne voll,",
+          "bild": "seife",
+          "effekt": {
+            "typ": "platsch",
+            "wort": "platsch"
+          }
+        },
+        {
+          "text": "baden finde ich so toll!",
+          "bild": "ente",
+          "effekt": "quak"
+        },
+        {
+          "text": "Wasser warm und Schaum ganz weich,",
+          "bild": "seifenblasen"
+        },
+        {
+          "text": "sauber bin ich dann sogleich!",
+          "bild": "handtuch",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "wasser": {
+      "art": "strophe",
+      "farbe": "#0288d1",
+      "wort": "WASSER",
+      "zeilen": [
+        {
+          "text": "Wasser läuft, schau, gluck, gluck, gluck,",
+          "bild": "wasserhahn",
+          "effekt": "blubb"
+        },
+        {
+          "text": "Hand rein: Ist es warm genug?",
+          "bild": "haende"
+        },
+        {
+          "text": "Quietscheente schwimmt mit mir,",
+          "bild": "ente"
+        },
+        {
+          "text": "quak, quak, quak, sie wohnt jetzt hier!",
+          "bild": "ente",
+          "effekt": {
+            "typ": "quak",
+            "wort": "quak",
+            "alle": true
+          }
+        }
+      ]
+    },
+    "haare": {
+      "art": "strophe",
+      "farbe": "#7e57c2",
+      "wort": "HAARE WASCHEN",
+      "zeilen": [
+        {
+          "text": "Haare waschen, Augen zu,",
+          "bild": "seife"
+        },
+        {
+          "text": "rubbel, rubbel, das kannst du!",
+          "bild": "seifenblasen",
+          "effekt": "schrubb"
+        },
+        {
+          "text": "Wasser drüber, plitsch und platsch,",
+          "bild": "wasserhahn",
+          "effekt": {
+            "typ": "platsch",
+            "wort": "platsch"
+          }
+        },
+        {
+          "text": "weg ist all der Schaumgematsch!",
+          "bild": "seifenblasen",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "schaum": {
+      "art": "strophe",
+      "farbe": "#ec407a",
+      "wort": "SCHAUM",
+      "zeilen": [
+        {
+          "text": "Aus dem Schaum mach ich 'nen Bart,",
+          "bild": "seifenblasen",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "weiß und weich und ganz apart!",
+          "bild": "seife"
+        },
+        {
+          "text": "Hände reiben, Füße auch,",
+          "bild": "haende",
+          "effekt": "schrubb"
+        },
+        {
+          "text": "und ein bisschen auf dem Bauch!",
+          "bild": "figur:hase",
+          "effekt": "schrubb"
+        }
+      ]
+    },
+    "handtuch": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "HANDTUCH",
+      "zeilen": [
+        {
+          "text": "Raus, das Handtuch, kuschelweich,",
+          "bild": "handtuch"
+        },
+        {
+          "text": "rubbel, rubbel, trocken gleich!",
+          "bild": "handtuch",
+          "effekt": "schrubb"
+        },
+        {
+          "text": "Schlafanzug und dann ins Bett,",
+          "bild": "bett"
+        },
+        {
+          "text": "sauber sein, das find ich nett!",
+          "bild": "herz",
+          "effekt": "tada"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Hopsi Hase! Heute ist Badetag. Ein Großer bleibt immer dabei, wenn ich bade. Komm mit!"
+    },
+    "refrain",
+    {
+      "sprich": "Zuerst prüfen wir mit der Hand: Ist das Wasser schön warm, nicht zu heiß?"
+    },
+    "wasser",
+    {
+      "sprich": "Jetzt die Haare waschen. Augen zu, dann brennt nichts!"
+    },
+    "haare",
+    "refrain",
+    {
+      "sprich": "Mit dem Schaum kann man spielen! Und dann waschen wir Hände, Füße und Bauch."
+    },
+    "schaum",
+    {
+      "sprich": "Fertig! Jetzt schön abtrocknen."
+    },
+    "handtuch",
+    "refrain"
+  ],
+  "tschuess": "Wasser, Haare, Schaum und Handtuch. Jetzt bin ich sauber! Hopp, hopp, tschüss!",
+  "vorschau_bilder": [
+    "ente",
+    "seife",
+    "handtuch"
+  ],
+  "beschreibung": "Plitsch, platsch – Badetag! Hopsi Hase singt, wie Baden geht: Wasser mit der Hand prüfen, mit der Quietscheente spielen, Haare waschen mit Augen zu, Schaum, Hände, Füße und Bauch waschen und mit dem Handtuch abtrocknen. Ein Lernlied für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Baden Lied Kinder",
+    "Badelied",
+    "Lernlied Kinder",
+    "Haare waschen Kinder",
+    "Kinderlied Baden"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Lernlied",
+    "Baden",
+    "Hygiene",
+    "Hase"
+  ]
+}
