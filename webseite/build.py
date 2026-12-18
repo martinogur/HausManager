@@ -128,6 +128,8 @@ LEISTUNGEN = [
         "faq": [("Wie oft wird gereinigt?", "Wöchentlich, 14-täglich oder monatlich – ganz nach Bedarf. Den günstigsten Preis je Reinigung haben Sie bei wöchentlicher Reinigung."),
                 ("Bringen Sie Reinigungsmittel mit?", "Ja, Material und Reinigungsmittel bringen wir mit."),
                 ("Was passiert, wenn etwas kaputt ist?", "Wir melden Ihnen Schäden mit Foto und beheben Kleinigkeiten auf Wunsch direkt mit.")],
+        "ratgeber": [("ratgeber-treppenhausreinigung-mehrfamilienhaus.html", "Treppenhausreinigung im Mehrfamilienhaus: Wie oft, wer macht's, wer zahlt?"),
+                     ("ratgeber-hausmeisterkosten-umlegen.html", "Hausmeisterkosten umlegen: Was Vermieter und Verwaltungen wissen sollten")],
     },
     {
         "slug": "winterdienst-guetersloh", "icon": "winter", "name": "Winterdienst",

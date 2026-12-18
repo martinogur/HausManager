@@ -37,7 +37,7 @@ Auch **Bereitschafts- oder Notdienstpauschalen** für den Hausmeister sind ein h
 
 Ein typischer Fehler: Dieselbe Arbeit taucht in der Abrechnung zweimal auf. Die BetrKV regelt deshalb ausdrücklich: Soweit Arbeiten vom Hauswart ausgeführt werden, dürfen die Kosten für diese Arbeitsleistungen nicht zusätzlich unter anderen Positionen angesetzt werden, etwa bei **Gebäudereinigung (Nr. 9)**, **Gartenpflege (Nr. 10)** oder **Straßenreinigung (Nr. 8)**.
 
-Für die Abrechnung heißt das: Entweder läuft die Treppenhausreinigung als „Hausmeister“ oder als „Gebäudereinigung“ – aber nicht beides. Viele Verwaltungen rechnen Reinigung, Gartenpflege und Winterdienst lieber getrennt unter den jeweiligen Nummern ab. Das macht die Abrechnung für Mieter nachvollziehbarer.
+Für die Abrechnung heißt das: Entweder läuft die Treppenhausreinigung als „Hausmeister“ oder als „Gebäudereinigung“ – aber nicht beides. Viele Verwaltungen rechnen Reinigung, Gartenpflege und Winterdienst lieber getrennt unter den jeweiligen Nummern ab. Das macht die Abrechnung für Mieter nachvollziehbarer. Wie oft gereinigt wird und wann Mieter selbst ran müssen, steht im Ratgeber [Treppenhausreinigung im Mehrfamilienhaus](ratgeber-treppenhausreinigung-mehrfamilienhaus.html).
 
 ## Gemischte Rechnungen richtig aufteilen
 
