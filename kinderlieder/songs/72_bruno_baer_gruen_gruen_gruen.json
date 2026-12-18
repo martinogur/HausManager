@@ -1,0 +1,1157 @@
+{
+  "titel": "Grün, grün, grün sind alle meine Kleider – Farbenlied mit Bruno Bär",
+  "kurztitel": "Grün, grün, grün sind alle meine Kleider",
+  "herkunft": "Text und Melodie: volkstümlich (19. Jahrhundert); Noten aus der Wikipedia; alle sechs Strophen",
+  "figur": {
+    "typ": "baer",
+    "name": "Bruno"
+  },
+  "tempo": 100,
+  "tonart": "F",
+  "instrument": "xylophon",
+  "begleitung": "gitarre",
+  "akzent": "#43a047",
+  "sonne_wiegen": true,
+  "zwischenspiele": false,
+  "veroeffentlichen_um": "07:30",
+  "teile": {
+    "gruen": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "GRÜN",
+      "melodie": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -3,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            -2,
+            2,
+            -1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Grün, grün, grün sind alle meine Kleider;",
+          "bild": "kreis",
+          "farbe": "#43a047"
+        },
+        {
+          "text": "grün, grün, grün ist alles, was ich hab.",
+          "bild": "frosch"
+        },
+        {
+          "text": "Darum lieb ich alles, was so grün ist,",
+          "bild": "gurke",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "weil mein Schatz ein Jäger ist.",
+          "bild": "tannenbaum"
+        }
+      ]
+    },
+    "rot": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "ROT",
+      "melodie": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -3,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            -2,
+            2,
+            -1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Rot, rot, rot sind alle meine Kleider;",
+          "bild": "kreis",
+          "farbe": "#e53935"
+        },
+        {
+          "text": "rot, rot, rot ist alles, was ich hab.",
+          "bild": "apfel",
+          "farbe": "#e53935"
+        },
+        {
+          "text": "Darum lieb ich alles, was so rot ist,",
+          "bild": "tomate",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "weil mein Schatz ein Reiter ist.",
+          "bild": "stiefel"
+        }
+      ]
+    },
+    "blau": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "BLAU",
+      "melodie": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -3,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -2,
+            2,
+            -1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Blau, blau, blau sind alle meine Kleider;",
+          "bild": "kreis",
+          "farbe": "#1e88e5"
+        },
+        {
+          "text": "blau, blau, blau ist alles, was ich hab.",
+          "bild": "fisch",
+          "farbe": "#1e88e5"
+        },
+        {
+          "text": "Darum lieb ich alles, was so blau ist,",
+          "bild": "meer",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "weil mein Schatz ein Matrose ist.",
+          "bild": "schiff"
+        }
+      ]
+    },
+    "schwarz": {
+      "art": "strophe",
+      "farbe": "#37474f",
+      "wort": "SCHWARZ",
+      "melodie": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -3,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Schwarz, schwarz, schwarz sind alle meine Kleider;",
+          "bild": "kreis",
+          "farbe": "#212121"
+        },
+        {
+          "text": "schwarz, schwarz, schwarz ist alles, was ich hab.",
+          "bild": "mond"
+        },
+        {
+          "text": "Darum lieb ich alles, was so schwarz ist,",
+          "bild": "sterne",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "weil mein Schatz ein Schornsteinfeger ist.",
+          "bild": "ofen"
+        }
+      ]
+    },
+    "weiss": {
+      "art": "strophe",
+      "farbe": "#78909c",
+      "wort": "WEISS",
+      "melodie": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -3,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            -2,
+            2,
+            -1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Weiß, weiß, weiß sind alle meine Kleider;",
+          "bild": "schneeflocke"
+        },
+        {
+          "text": "weiß, weiß, weiß ist alles, was ich hab.",
+          "bild": "schneemann"
+        },
+        {
+          "text": "Darum lieb ich alles, was so weiß ist,",
+          "bild": "ei",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "weil mein Schatz ein Müller ist.",
+          "bild": "mehl"
+        }
+      ]
+    },
+    "bunt": {
+      "art": "strophe",
+      "farbe": "#8e24aa",
+      "wort": "BUNT",
+      "melodie": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -3,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            -2,
+            2,
+            -1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Bunt, bunt, bunt sind alle meine Kleider;",
+          "bild": "regenbogen"
+        },
+        {
+          "text": "bunt, bunt, bunt ist alles, was ich hab.",
+          "bild": "schmetterling"
+        },
+        {
+          "text": "Darum lieb ich alles, was so bunt ist,",
+          "bild": "ball",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "weil mein Schatz ein Maler ist.",
+          "bild": "regenbogen"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bruno Bär! Heute singen wir ein Lied mit vielen Farben. Welche Farbe hast du an? Sing mit!"
+    },
+    "gruen",
+    "rot",
+    {
+      "sprich": "Grün und Rot! Und jetzt kommt Blau, wie das Meer."
+    },
+    "blau",
+    "schwarz",
+    {
+      "sprich": "Schwarz wie die Nacht. Und jetzt Weiß, wie der Schnee!"
+    },
+    "weiss",
+    {
+      "sprich": "Und zum Schluss alle Farben zusammen: bunt!"
+    },
+    "bunt"
+  ],
+  "tschuess": "Grün, rot, blau, schwarz, weiß und bunt. Super! Brumm, brumm, tschüss!",
+  "vorschau_bilder": [
+    "kreis",
+    "regenbogen",
+    "frosch"
+  ],
+  "beschreibung": "Grün, grün, grün sind alle meine Kleider – das bekannte Volkslied zum Mitsingen mit Text! Bruno Bär singt alle sechs Strophen: grün, rot, blau, schwarz, weiß und bunt, mit passenden Bildern zum Farbenlernen. Für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Grün grün grün sind alle meine Kleider",
+    "Farben lernen Kinder Lied",
+    "Kinderlieder zum Mitsingen",
+    "Volkslieder Kinder",
+    "Farbenlied"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Volkslied",
+    "Farben",
+    "Farben lernen",
+    "Bär"
+  ]
+}

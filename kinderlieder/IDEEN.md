@@ -48,7 +48,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Summ, summ, summ, Bienchen summ herum** (Bella) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
 - [x] **Häschen in der Grube** (Hopsi) – Text Friedrich Fröbel (†1852), Melodie volkstümlich
 - [x] **Guten Abend, gut' Nacht** (Bruno) – Melodie Johannes Brahms (†1897), Text volkstümlich (Des Knaben Wunderhorn)
-- [ ] **Grün, grün, grün sind alle meine Kleider** (Bella, Farben) – volkstümlich
+- [x] **Grün, grün, grün sind alle meine Kleider** (Bella, Farben) – volkstümlich
 - [ ] **Hopp, hopp, hopp, Pferdchen lauf Galopp** (Hopsi) – Text Karl Hahn (Lebensdaten vor Verwendung prüfen), Melodie Carl Gottlieb Hering (†1853)
 - [ ] **Zeigt her eure Füße** (Hopsi) – volkstümlich
 - [ ] **Auf der Mauer, auf der Lauer** (Hopsi) – volkstümlich
@@ -205,9 +205,10 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Spitz oder rund?** (Stern, Tannenbaum, Ball, Apfel; Formen)
 - [ ] **Welches Obst ist das?** (Apfel, Banane, Erdbeere, Traube; Schattenbild)
 - [x] **Wie viele Muscheln?** (Zählen; `anzahl`)
-- [ ] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
+- [x] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-18: Lied 72 „Grün, grün, grün sind alle meine Kleider“ (gesungen von Bruno statt Bella, weil Bella das letzte Lied sang; Melodie aus den LilyPond-Noten der Wikipedia, nach F transponiert; alle 6 Strophen grün/rot/blau/schwarz/weiß/bunt mit farbigen Bildern; „Stille Nacht“ weiter bis ca. 20.12. zurückgestellt); Short 69 „Was fliegt im Winter?“ (Hopsi, Hinweis-Rätsel; Spatz statt Vogel, weil Vogel und Meise gleich aussehen – „Welches Obst ist das?“ bleibt offen, weil Short 68 schon ein Schattenbild war). **Short-Liste fast leer** (nur noch 1 Idee)
 - 2026-12-17: Lied 71 „Wir spielen Orchester“ (gesungen von Bella statt Hopsi, weil Hopsi das letzte Lied sang; auf die Knie trommeln, Flöte, Klavier in der Luft, Glocke schwingen, klatschen – ohne „langsam/schnell“; „Langsam wie die Schnecke“ weiter bis 19.12. zurückgestellt; Melodie C, Klavier); Short 68 „Spitz oder rund?“ (Bella, Formen)
 - 2026-12-17: Lied 70 „Fahrzeuge auf der Liederwiese“ (Hopsi; Auto mit Ampel, Zug, Feuerwehr, Flugzeug, Schiff – Bus und Traktor fehlen als Bilder; „Sterne zählen“ übersprungen, zu nah an Lied 69; Melodie B, Pizzicato); Short 67 „Wie viele Muscheln?“ (Bruno, Zählen – „Spitz oder rund?“ und „Welches Obst ist das?“ bleiben offen, weil Short 66 schon ein Schattenbild war)
 - 2026-12-17: Lied 69 „Guten Abend, gut’ Nacht“ (Bruno, Brahms’ Wiegenlied; 3/4 mit Auftakt, Melodie aus den LilyPond-Noten der Wikipedia, nach D transponiert, Spieluhr; Strophe 1 (Wunderhorn) und 2 (Georg Scherer †1909), dann Strophe 1 noch einmal leise; ganz in Nachtbildern; „Stille Nacht“ weiter bis ca. 20.12. zurückgestellt); Short 66 „Was ist bunt?“ (Hopsi, Farben)
