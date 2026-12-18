@@ -1,0 +1,20 @@
+{
+  "titel": "Wie viele Kerzen? Zählen bis 5 mit Bella Biene 🐝 Zählspiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "WIE VIELE?",
+  "akzent": "#c62828",
+  "palette": 0,
+  "tempo": 100,
+  "tonart": "D",
+  "instrument": "glockenspiel",
+  "dinge": [
+    {"bild": "kerze", "anzahl": 1, "frage": "Advent, Advent! Wie viele Kerzen brennen? Zähl mit!", "wort": "EINS", "antwort": "Eine Kerze! Das ist der erste Advent.", "farbe": "#c62828"},
+    {"bild": "kerze", "anzahl": 3, "frage": "Und jetzt? Wie viele Kerzen?", "wort": "DREI", "antwort": "Drei Kerzen! Eins, zwei, drei!", "farbe": "#2e7d32"},
+    {"bild": "kerze", "anzahl": 2, "frage": "Zähl noch mal! Wie viele?", "wort": "ZWEI", "antwort": "Zwei Kerzen! Eins, zwei!", "farbe": "#f9a825"},
+    {"bild": "kerze", "anzahl": 4, "frage": "Und zum Schluss? Zähl mal!", "wort": "VIER", "antwort": "Vier Kerzen! Bald ist Weihnachten!", "farbe": "#8e24aa"}
+  ],
+  "ende": "Wie viele Kerzen brennen bei dir zu Hause?",
+  "beschreibung": "Advent, Advent! Wie viele Kerzen brennen? Zähl mit Bella Biene bis vier! Ein Zählspiel für die Adventszeit für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Zählen lernen Kinder", "Advent Kinder", "Kerzen zählen", "Zählspiel für Kinder"],
+  "tags": ["Ratespiel für Kinder", "Zahlen lernen", "Advent", "Zählen", "Liederwiese"]
+}

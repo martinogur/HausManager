@@ -125,7 +125,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Der Roboter-Tanz** (Bruno): eckig bewegen, piep, Arme steif, langsam und schnell, dann wieder Kind sein
 - [x] **Seifenblasen** (Bella): pusten, fangen, auf die Nase, platzen lassen
 - [x] **Wir spielen Orchester** (Hopsi): Trommel schlagen, Flöte spielen, Klavier tippen, Glocke läuten – mit den Instrumenten-Bildern
-- [ ] **Kinder-Yoga mit Bruno** (Bruno, ruhig): Baum, Katze, Hund, Schmetterling – Haltungen nachmachen
+- [x] **Kinder-Yoga mit Bruno** (Bruno, ruhig): Baum, Katze, Hund, Schmetterling – Haltungen nachmachen
 - [ ] **Wir fahren Auto** (Bruno): lenken, hupen, bremsen, um die Kurve
 - [ ] **Wir sind Flugzeuge** (Bella): Arme ausbreiten, fliegen, landen, Kurve fliegen
 - [ ] **Hüpf so oft wie die Zahl** (Hopsi): Zahl sehen, so oft hüpfen (1 bis 5)
@@ -204,10 +204,12 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wie viele Igel?** (Zählen; `anzahl`)
 - [x] **Spitz oder rund?** (Stern, Tannenbaum, Ball, Apfel; Formen)
 - [x] **Welches Obst ist das?** (Apfel, Banane, Erdbeere, Traube; Schattenbild)
+- [x] **Wie viele Kerzen?** (Zählen bis 4, Advent; `anzahl`) – vom Mitmach-Agenten am 18.12. ergänzt, weil die Liste leer war
 - [x] **Wie viele Muscheln?** (Zählen; `anzahl`)
 - [x] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-18: Lied 74 „Kinder-Yoga mit Bruno“ (ruhig; Baum, Katze, Hund, Schmetterling, ein- und ausatmen; „Langsam wie die Schnecke“ bis 19.12. zurückgestellt; Melodie D, Flöte, Tempo 88); Short 71 „Wie viele Kerzen?“ (Bella, Zählen – eigene Idee, Short-Liste war leer)
 - 2026-12-18: Lied 73 „Hopsi geht baden“ (Idee „Bruno geht baden“, gesungen von Hopsi, weil Bruno das letzte Lied sang; Wasser mit der Hand prüfen, Quietscheente, Haare waschen mit Augen zu, Schaum, Handtuch; Sicherheitshinweis „Ein Großer bleibt immer dabei“; „Sterne zählen“ und „Hopsi zählt Finger“ zurückgestellt; Melodie F, Celesta); Short 70 „Welches Obst ist das?“ (Bruno, Schattenbild; Pflaume statt Apfel). **Short-Liste jetzt leer** – Ideen-Agent bitte auffüllen
 - 2026-12-18: Lied 72 „Grün, grün, grün sind alle meine Kleider“ (gesungen von Bruno statt Bella, weil Bella das letzte Lied sang; Melodie aus den LilyPond-Noten der Wikipedia, nach F transponiert; alle 6 Strophen grün/rot/blau/schwarz/weiß/bunt mit farbigen Bildern; „Stille Nacht“ weiter bis ca. 20.12. zurückgestellt); Short 69 „Was fliegt im Winter?“ (Hopsi, Hinweis-Rätsel; Spatz statt Vogel, weil Vogel und Meise gleich aussehen – „Welches Obst ist das?“ bleibt offen, weil Short 68 schon ein Schattenbild war). **Short-Liste fast leer** (nur noch 1 Idee)
 - 2026-12-17: Lied 71 „Wir spielen Orchester“ (gesungen von Bella statt Hopsi, weil Hopsi das letzte Lied sang; auf die Knie trommeln, Flöte, Klavier in der Luft, Glocke schwingen, klatschen – ohne „langsam/schnell“; „Langsam wie die Schnecke“ weiter bis 19.12. zurückgestellt; Melodie C, Klavier); Short 68 „Spitz oder rund?“ (Bella, Formen)
