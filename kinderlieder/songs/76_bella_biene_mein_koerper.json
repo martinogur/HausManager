@@ -1,0 +1,168 @@
+{
+  "titel": "Mein Körper – Lernlied mit Bella Biene: Augen, Ohren, Nase, Mund, Hände und Füße",
+  "kurztitel": "Mein Körper",
+  "figur": {
+    "typ": "biene",
+    "name": "Bella"
+  },
+  "melodie": "E",
+  "tempo": 104,
+  "tonart": "G",
+  "instrument": "glockenspiel",
+  "begleitung": "klavier",
+  "akzent": "#ff7043",
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "gesicht_kind",
+      "zeilen": [
+        {
+          "text": "Das bin ich, von Kopf bis Fuß,",
+          "bild": "gesicht_kind"
+        },
+        {
+          "text": "Bella schickt dir einen Gruß!",
+          "bild": "figur:biene",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Zeig mir, was du alles hast,",
+          "bild": "gesicht_kind"
+        },
+        {
+          "text": "zeig mal, ohne Eil und Hast!",
+          "bild": "herz",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "augen_ohren": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "AUGEN + OHREN",
+      "zeilen": [
+        {
+          "text": "Mit den Augen kann ich sehn,",
+          "bild": "gesicht_augen"
+        },
+        {
+          "text": "blinzeln, zwinkern, das ist schön!",
+          "bild": "gesicht_augen",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Mit den Ohren hör ich zu,",
+          "bild": "gesicht_ohren"
+        },
+        {
+          "text": "klingeling und eine Kuh!",
+          "bild": "kuh",
+          "effekt": "klingel"
+        }
+      ]
+    },
+    "nase_mund": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "NASE + MUND",
+      "zeilen": [
+        {
+          "text": "Mit der Nase riech ich was:",
+          "bild": "gesicht_nase"
+        },
+        {
+          "text": "Plätzchen duften, so ein Spaß!",
+          "bild": "plaetzchen",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Mit dem Mund, da sing ich: La,",
+          "bild": "gesicht_mund"
+        },
+        {
+          "text": "lache, esse, hurra, hurra!",
+          "bild": "gefuehl_froh",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "haende_fuesse": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "HÄNDE + FÜSSE",
+      "zeilen": [
+        {
+          "text": "Mit den Händen klatsch ich, klatsch,",
+          "bild": "klatschen",
+          "effekt": {
+            "typ": "klatsch",
+            "wort": "klatsch",
+            "alle": true
+          }
+        },
+        {
+          "text": "winke, greife, patsche, patsch!",
+          "bild": "klatschen",
+          "effekt": "patsch"
+        },
+        {
+          "text": "Mit den Füßen stampf ich, stampf,",
+          "bild": "stiefel",
+          "effekt": {
+            "typ": "stampf",
+            "wort": "stampf",
+            "alle": true
+          }
+        },
+        {
+          "text": "hüpfe, renne, mit viel Dampf!",
+          "bild": "stiefel",
+          "effekt": "boing"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bella Biene! Weißt du, was du alles hast? Zeig mit dem Finger mit!"
+    },
+    "refrain",
+    {
+      "sprich": "Zeig auf deine Augen! Und jetzt auf deine Ohren!"
+    },
+    "augen_ohren",
+    {
+      "sprich": "Wo ist deine Nase? Und wo ist dein Mund?"
+    },
+    "nase_mund",
+    "refrain",
+    {
+      "sprich": "Und jetzt Hände hoch! Und schau mal nach unten: deine Füße!"
+    },
+    "haende_fuesse",
+    "refrain"
+  ],
+  "tschuess": "Augen, Ohren, Nase, Mund, Hände und Füße. Super gezeigt! Summ, summ, tschüss!",
+  "vorschau_bilder": [
+    "gesicht_augen",
+    "gesicht_nase",
+    "klatschen"
+  ],
+  "beschreibung": "Augen, Ohren, Nase, Mund, Hände und Füße! Bella Biene singt, was wir mit unserem Körper alles können: sehen, hören, riechen, singen, klatschen und stampfen. Zum Mitzeigen und Mitmachen. Ein Lernlied für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Körperteile lernen Kinder",
+    "Körperteile Lied",
+    "Lernlied Kinder",
+    "Augen Ohren Nase Mund",
+    "Kinderlied Körper"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Lernlied",
+    "Körper",
+    "Körperteile",
+    "Biene"
+  ]
+}

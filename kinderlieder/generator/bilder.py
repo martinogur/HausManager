@@ -2623,3 +2623,34 @@ def _pferd(z, f, t):
 ZEICHNER.update({"pferd": _pferd})
 ANIMIERT.add("pferd")
 HINTERGRUND.update({"pferd": (255, 243, 224, 255)})
+
+
+def _koerper_gesicht(z, t, teil=None):
+    """Kindergesicht; teil (augen/ohren/nase/mund) wird mit einem pulsierenden gelben Ring hervorgehoben."""
+    puls = 1 + 0.08 * math.sin(t * 5)
+    haar = (121, 85, 72, 255)
+    for sx in (-1, 1):
+        z.ell(50 + sx * 30, 54, 7, 10, HAUT, outline=HAUT_LINIE)
+        z.ell(50 + sx * 30, 54, 3.5, 5.5, (230, 170, 140, 255), outline=None)
+    z.ell(50, 52, 30, 32, HAUT, outline=HAUT_LINIE)
+    z.ell(50, 28, 28, 12, haar, outline=None)
+    z.poly([(24, 32), (30, 22), (40, 30)], haar, outline=None)
+    for sx in (-1, 1):
+        z.ell(50 + sx * 11, 48, 5, 6, (255, 255, 255, 255), outline=LINIE)
+        z.ell(50 + sx * 11, 49, 2.6, 3.2, (66, 133, 244, 255), outline=None)
+        z.ell(50 + sx * 11, 49, 1.2, 1.5, LINIE, outline=None)
+        z.ell(50 + sx * 18, 62, 4, 2.4, (255, 140, 160, 140), outline=None)
+    z.ell(50, 58, 3.5, 3, (230, 160, 130, 255), outline=HAUT_LINIE)
+    z.d.arc([z.P(41, 62), z.P(59, 74)], 20, 160, fill=(200, 60, 80, 255), width=z.lw + 2)
+    gelb = (255, 214, 0, 255)
+    ringe = {"augen": [(39, 48, 8, 9), (61, 48, 8, 9)], "ohren": [(20, 54, 10, 13), (80, 54, 10, 13)],
+             "nase": [(50, 58, 7, 7)], "mund": [(50, 69, 12, 7)]}
+    for (x, y, rx, ry) in ringe.get(teil, []):
+        z.d.ellipse([z.P(x - rx * puls, y - ry * puls), z.P(x + rx * puls, y + ry * puls)], outline=gelb,
+                    width=int(1.6 * z.u))
+
+
+ZEICHNER["gesicht_kind"] = lambda z, f, t: _koerper_gesicht(z, t)
+for _teil in ("augen", "ohren", "nase", "mund"):
+    ZEICHNER["gesicht_" + _teil] = (lambda teil: (lambda z, f, t: _koerper_gesicht(z, t, teil)))(_teil)
+    ANIMIERT.add("gesicht_" + _teil)

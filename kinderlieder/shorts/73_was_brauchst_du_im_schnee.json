@@ -1,0 +1,21 @@
+{
+  "titel": "Was brauchst du im Schnee? Rätsel mit Bruno Bär 🐻 Ratespiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "IM SCHNEE",
+  "akzent": "#0277bd",
+  "palette": 2,
+  "tempo": 104,
+  "tonart": "E",
+  "instrument": "celesta",
+  "start": "Es hat geschneit! Bruno will raus. Was braucht er? Ich gebe dir einen Tipp!",
+  "dinge": [
+    {"bild": "schlitten", "frage": "Damit saust du den Berg hinunter. Was ist das?", "wort": "SCHLITTEN", "antwort": "Ein Schlitten! Wusch, den Berg hinab!", "farbe": "#c62828", "geraeusch": "wusch"},
+    {"bild": "muetze", "frage": "Das setzt du auf den Kopf, damit die Ohren warm bleiben. Was ist das?", "wort": "MÜTZE", "antwort": "Eine Mütze! Schön warm!", "farbe": "#1e88e5"},
+    {"bild": "schaufel", "frage": "Damit schiebst du den Schnee weg. Was ist das?", "wort": "SCHAUFEL", "antwort": "Eine Schaufel! Schipp, schipp!", "farbe": "#ef6c00"},
+    {"bild": "schneemann", "frage": "Den baust du aus drei Schneekugeln, mit einer Möhre als Nase. Was ist das?", "wort": "SCHNEEMANN", "antwort": "Ein Schneemann! Hallo, Schneemann!", "farbe": "#5e35b1"}
+  ],
+  "ende": "Was machst du am liebsten im Schnee?",
+  "beschreibung": "Schlitten, Mütze, Schaufel oder Schneemann? Bruno Bär gibt dir einen Tipp – und du rätst, was man im Schnee braucht! 3, 2, 1 – und los! Ein Winter-Rätsel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Winter Kinder", "Rätsel für Kinder", "Ratespiel Kinder", "Schnee Kinder"],
+  "tags": ["Ratespiel für Kinder", "Winter", "Schnee", "Rätsel", "Liederwiese"]
+}

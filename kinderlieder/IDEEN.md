@@ -92,7 +92,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Fahrzeuge auf der Liederwiese**: Auto, Bus, Zug, Traktor, Feuerwehr, Flugzeug, mit Geräuschen
 - [ ] **Hopsi zählt Finger**: zählen bis 5 an einer Hand, dann bis 10 – *am 18.12. übersprungen: Finger-Short 63 lief erst am 16.12.; frühestens ab 24.12.*
 - [x] **Bruno geht baden**: Badewanne, Quietscheente, Haare waschen, Schaum
-- [ ] **Mein Körper**: Augen, Ohren, Nase, Mund, Hände, Füße, was sie alles können
+- [x] **Mein Körper**: Augen, Ohren, Nase, Mund, Hände, Füße, was sie alles können
 - [ ] **Die Jahreszeiten**: Frühling, Sommer, Herbst, Winter
 - [ ] **Geburtstag auf der Liederwiese**: eigenes Geburtstagslied mit Kuchen und Kerzen zählen
 - [ ] **Bella zählt Blumen**: 1 bis 10, jede Strophe eine neue Farbe
@@ -147,6 +147,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was schmeckt süß?** (Erdbeere, Banane, Plätzchen, Trauben)
 - [x] **Wie viele Kerzen?** (Zählen 1 bis 4, Adventskerzen; `anzahl`)
 - [x] **Was gehört zu Weihnachten?** (Tannenbaum, Glocke, Geschenk, Stern; Schattenbild) – vom Klassiker-Agenten am 19.12. ergänzt, Liste war leer
+- [x] **Was brauchst du im Schnee?** (Schlitten, Mütze, Schaufel, Schneemann; Hinweis-Rätsel) – vom Lernlied-Agenten am 19.12. ergänzt, Liste war leer
 - [x] **Rate mal! Weihnachten** (Tannenbaum, Glocke, Plätzchen, Nikolaus; Schattenbild)
 - [x] **Was ist gelb?** (Banane, Sonne, Küken, Biene; Farben)
 - [x] **Wer macht Muh, Mäh und Wau?** (Geräusch raten; Kuh, Hund, Ente, Schaf)
@@ -210,6 +211,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-19: Lied 76 „Mein Körper“ (Bella; Augen, Ohren, Nase, Mund, Hände, Füße zum Mitzeigen; eigener Text, nicht „Kopf und Schulter“; neue Bilder `gesicht_kind`, `gesicht_augen`, `gesicht_ohren`, `gesicht_nase`, `gesicht_mund`; „Sterne zählen“ und „Hopsi zählt Finger“ bis 24.12. zurückgestellt; Melodie E, Glockenspiel); Short 73 „Was brauchst du im Schnee?“ (Bruno, Hinweis-Rätsel, eigene Idee)
 - 2026-12-19: Lied 75 „Hopp, hopp, hopp, Pferdchen lauf Galopp“ (Hopsi; Kniereiter; Text Karl Hahn †1854, Melodie Carl Gottlieb Hering †1853, Noten aus der Wikipedia, 2/4, nach F transponiert; Strophe 1 (gesungene Fassung) + „Hopp, hopp, ho … Hafer“ (Böhme 1897) + Strophe 1; Hahns Originalstrophen 2/3 weggelassen wegen Peitschenhieben; neues Bild `pferd` (Steckenpferd); „Stille Nacht“ ab 20.12.); Short 72 „Was gehört zu Weihnachten?“ (Hopsi, Schattenbild, eigene Idee)
 - 2026-12-18: Lied 74 „Kinder-Yoga mit Bruno“ (ruhig; Baum, Katze, Hund, Schmetterling, ein- und ausatmen; „Langsam wie die Schnecke“ bis 19.12. zurückgestellt; Melodie D, Flöte, Tempo 88); Short 71 „Wie viele Kerzen?“ (Bella, Zählen – eigene Idee, Short-Liste war leer)
 - 2026-12-18: Lied 73 „Hopsi geht baden“ (Idee „Bruno geht baden“, gesungen von Hopsi, weil Bruno das letzte Lied sang; Wasser mit der Hand prüfen, Quietscheente, Haare waschen mit Augen zu, Schaum, Handtuch; Sicherheitshinweis „Ein Großer bleibt immer dabei“; „Sterne zählen“ und „Hopsi zählt Finger“ zurückgestellt; Melodie F, Celesta); Short 70 „Welches Obst ist das?“ (Bruno, Schattenbild; Pflaume statt Apfel). **Short-Liste jetzt leer** – Ideen-Agent bitte auffüllen
