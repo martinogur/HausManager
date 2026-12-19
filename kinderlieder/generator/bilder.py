@@ -2601,3 +2601,25 @@ def _seifenblasen(z, f, t):
 ZEICHNER.update({"seifenblasen": _seifenblasen})
 ANIMIERT.add("seifenblasen")
 HINTERGRUND.update({"seifenblasen": (232, 245, 253, 255)})
+
+
+def _pferd(z, f, t):
+    """Steckenpferd mit Mähne, das fröhlich auf und ab hüpft."""
+    dy = -abs(math.sin(t * 5)) * 5
+    braun, dunkel = (161, 110, 70, 255), (109, 76, 65, 255)
+    z.linie([(40, 92 + dy), (56, 46 + dy)], (141, 85, 60, 255), 4)
+    z.ell(38, 92 + dy, 6, 3, (229, 57, 53, 255))
+    z.poly([(50, 50 + dy), (54, 26 + dy), (66, 18 + dy), (82, 30 + dy), (84, 42 + dy), (74, 46 + dy),
+            (66, 40 + dy), (62, 54 + dy)], braun, outline=dunkel)
+    for k in range(5):
+        z.ell(52 - k * 1.5 + 2, 26 + k * 6 + dy, 5, 4, (255, 202, 40, 255), outline=(230, 160, 0, 255))
+    z.poly([(60, 22 + dy), (62, 12 + dy), (66, 19 + dy)], braun, outline=dunkel)
+    z.ell(70, 28 + dy, 2.4, 2.8, LINIE, outline=None)
+    z.ell(81, 40 + dy, 1.4, 1.4, LINIE, outline=None)
+    z.linie([(58, 44 + dy), (78, 36 + dy)], (229, 57, 53, 255), 2)
+    z.ell(66, 34 + dy, 2, 1.4, (255, 140, 160, 150), outline=None)
+
+
+ZEICHNER.update({"pferd": _pferd})
+ANIMIERT.add("pferd")
+HINTERGRUND.update({"pferd": (255, 243, 224, 255)})

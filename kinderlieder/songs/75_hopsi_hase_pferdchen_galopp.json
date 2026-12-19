@@ -1,0 +1,642 @@
+{
+  "titel": "Hopp, hopp, hopp, Pferdchen lauf Galopp – Kniereiter-Lied mit Hopsi Hase",
+  "kurztitel": "Hopp, hopp, hopp, Pferdchen lauf Galopp",
+  "herkunft": "Text: Karl Hahn (†1854), 1808, Strophe 1 in der gesungenen Fassung (Böhme 1897); Strophe 2 aus Franz Magnus Böhme, „Deutsches Kinderlied und Kinderspiel“ (1897); Melodie: Carl Gottlieb Hering (†1853), 1809; Noten aus der Wikipedia",
+  "figur": {
+    "typ": "hase",
+    "name": "Hopsi"
+  },
+  "takt": 2,
+  "tempo": 112,
+  "tonart": "F",
+  "instrument": "xylophon",
+  "begleitung": "klavier",
+  "akzent": "#a1887f",
+  "winter": true,
+  "sonne_wiegen": true,
+  "zwischenspiele": false,
+  "veroeffentlichen_um": "07:30",
+  "teile": {
+    "eins": {
+      "art": "strophe",
+      "farbe": "#a1887f",
+      "wort": "HOPP, HOPP!",
+      "melodie": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Hopp, hopp, hopp!",
+          "bild": "pferd",
+          "effekt": {
+            "typ": "boing",
+            "wort": "hopp",
+            "alle": true
+          }
+        },
+        {
+          "text": "Pferdchen, lauf Galopp!",
+          "bild": "pferd",
+          "effekt": "wusch"
+        },
+        {
+          "text": "Über Stock und über Steine,",
+          "bild": "pferd"
+        },
+        {
+          "text": "aber brich dir nicht die Beine!",
+          "bild": "pferd"
+        },
+        {
+          "text": "Hopp, hopp, hopp, hopp, hopp!",
+          "bild": "pferd",
+          "effekt": {
+            "typ": "boing",
+            "wort": "hopp",
+            "alle": true
+          }
+        },
+        {
+          "text": "Pferdchen, lauf Galopp!",
+          "bild": "pferd",
+          "effekt": "wusch"
+        }
+      ]
+    },
+    "hafer": {
+      "art": "strophe",
+      "farbe": "#f9a825",
+      "wort": "HAFER",
+      "melodie": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Hopp, hopp, ho,",
+          "bild": "pferd",
+          "effekt": {
+            "typ": "boing",
+            "wort": "hopp",
+            "alle": true
+          }
+        },
+        {
+          "text": "das Pferdchen frisst kein Stroh.",
+          "bild": "pferd"
+        },
+        {
+          "text": "Muss dem Pferdchen Hafer kaufen,",
+          "bild": "schuessel"
+        },
+        {
+          "text": "dass es kann im Trabe laufen.",
+          "bild": "pferd",
+          "effekt": "wusch"
+        },
+        {
+          "text": "Hopp, hopp, hopp, hopp, ho,",
+          "bild": "pferd",
+          "effekt": {
+            "typ": "boing",
+            "wort": "hopp",
+            "alle": true
+          }
+        },
+        {
+          "text": "das Pferdchen frisst kein Stroh.",
+          "bild": "pferd"
+        }
+      ]
+    },
+    "zwei": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "GALOPP!",
+      "melodie": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Hopp, hopp, hopp!",
+          "bild": "pferd",
+          "effekt": {
+            "typ": "boing",
+            "wort": "hopp",
+            "alle": true
+          }
+        },
+        {
+          "text": "Pferdchen, lauf Galopp!",
+          "bild": "pferd",
+          "effekt": "wusch"
+        },
+        {
+          "text": "Über Stock und über Steine,",
+          "bild": "pferd"
+        },
+        {
+          "text": "aber brich dir nicht die Beine!",
+          "bild": "pferd"
+        },
+        {
+          "text": "Hopp, hopp, hopp, hopp, hopp!",
+          "bild": "pferd",
+          "effekt": {
+            "typ": "boing",
+            "wort": "hopp",
+            "alle": true
+          }
+        },
+        {
+          "text": "Pferdchen, lauf Galopp!",
+          "bild": "pferd",
+          "effekt": "tada"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Hopsi Hase! Setz dich auf den Schoß von Mama oder Papa. Jetzt bist du ein Reiter, und wir reiten los!"
+    },
+    "eins",
+    {
+      "sprich": "Das Pferdchen hat Hunger! Was frisst es denn?"
+    },
+    "hafer",
+    {
+      "sprich": "Satt und froh! Noch einmal, hopp, hopp, hopp!"
+    },
+    "zwei"
+  ],
+  "tschuess": "Brr, Pferdchen, halt! Super geritten! Hopp, hopp, tschüss!",
+  "vorschau_bilder": [
+    "pferd",
+    "figur:hase",
+    "schuessel"
+  ],
+  "beschreibung": "Hopp, hopp, hopp, Pferdchen lauf Galopp – das bekannte Kniereiter-Lied zum Mitsingen mit Text! Hopsi Hase reitet auf dem Steckenpferd, und die Kleinen hüpfen auf Mamas oder Papas Knien mit. Text von Karl Hahn (1808), Melodie von Carl Gottlieb Hering. Für Kinder ab 1 Jahr.",
+  "suchbegriffe": [
+    "Hopp hopp hopp Pferdchen lauf Galopp",
+    "Kniereiter",
+    "Kniereiterlied",
+    "Kinderlieder zum Mitsingen",
+    "Volkslieder Kinder"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Volkslied",
+    "Kniereiter",
+    "Pferd",
+    "Hase"
+  ]
+}

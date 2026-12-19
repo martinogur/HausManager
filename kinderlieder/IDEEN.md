@@ -49,7 +49,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Häschen in der Grube** (Hopsi) – Text Friedrich Fröbel (†1852), Melodie volkstümlich
 - [x] **Guten Abend, gut' Nacht** (Bruno) – Melodie Johannes Brahms (†1897), Text volkstümlich (Des Knaben Wunderhorn)
 - [x] **Grün, grün, grün sind alle meine Kleider** (Bella, Farben) – volkstümlich
-- [ ] **Hopp, hopp, hopp, Pferdchen lauf Galopp** (Hopsi) – Text Karl Hahn (Lebensdaten vor Verwendung prüfen), Melodie Carl Gottlieb Hering (†1853)
+- [x] **Hopp, hopp, hopp, Pferdchen lauf Galopp** (Hopsi) – Text Karl Hahn (Lebensdaten vor Verwendung prüfen), Melodie Carl Gottlieb Hering (†1853)
 - [ ] **Zeigt her eure Füße** (Hopsi) – volkstümlich
 - [ ] **Auf der Mauer, auf der Lauer** (Hopsi) – volkstümlich
 - [ ] **Wer will fleißige Handwerker sehn** (Bruno) – volkstümlich
@@ -146,6 +146,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wer bin ich? Die Liederwiese-Freunde** (Bella, Bruno, Hopsi, Mimi Katze, Fritz Frosch)
 - [x] **Was schmeckt süß?** (Erdbeere, Banane, Plätzchen, Trauben)
 - [x] **Wie viele Kerzen?** (Zählen 1 bis 4, Adventskerzen; `anzahl`)
+- [x] **Was gehört zu Weihnachten?** (Tannenbaum, Glocke, Geschenk, Stern; Schattenbild) – vom Klassiker-Agenten am 19.12. ergänzt, Liste war leer
 - [x] **Rate mal! Weihnachten** (Tannenbaum, Glocke, Plätzchen, Nikolaus; Schattenbild)
 - [x] **Was ist gelb?** (Banane, Sonne, Küken, Biene; Farben)
 - [x] **Wer macht Muh, Mäh und Wau?** (Geräusch raten; Kuh, Hund, Ente, Schaf)
@@ -209,6 +210,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-19: Lied 75 „Hopp, hopp, hopp, Pferdchen lauf Galopp“ (Hopsi; Kniereiter; Text Karl Hahn †1854, Melodie Carl Gottlieb Hering †1853, Noten aus der Wikipedia, 2/4, nach F transponiert; Strophe 1 (gesungene Fassung) + „Hopp, hopp, ho … Hafer“ (Böhme 1897) + Strophe 1; Hahns Originalstrophen 2/3 weggelassen wegen Peitschenhieben; neues Bild `pferd` (Steckenpferd); „Stille Nacht“ ab 20.12.); Short 72 „Was gehört zu Weihnachten?“ (Hopsi, Schattenbild, eigene Idee)
 - 2026-12-18: Lied 74 „Kinder-Yoga mit Bruno“ (ruhig; Baum, Katze, Hund, Schmetterling, ein- und ausatmen; „Langsam wie die Schnecke“ bis 19.12. zurückgestellt; Melodie D, Flöte, Tempo 88); Short 71 „Wie viele Kerzen?“ (Bella, Zählen – eigene Idee, Short-Liste war leer)
 - 2026-12-18: Lied 73 „Hopsi geht baden“ (Idee „Bruno geht baden“, gesungen von Hopsi, weil Bruno das letzte Lied sang; Wasser mit der Hand prüfen, Quietscheente, Haare waschen mit Augen zu, Schaum, Handtuch; Sicherheitshinweis „Ein Großer bleibt immer dabei“; „Sterne zählen“ und „Hopsi zählt Finger“ zurückgestellt; Melodie F, Celesta); Short 70 „Welches Obst ist das?“ (Bruno, Schattenbild; Pflaume statt Apfel). **Short-Liste jetzt leer** – Ideen-Agent bitte auffüllen
 - 2026-12-18: Lied 72 „Grün, grün, grün sind alle meine Kleider“ (gesungen von Bruno statt Bella, weil Bella das letzte Lied sang; Melodie aus den LilyPond-Noten der Wikipedia, nach F transponiert; alle 6 Strophen grün/rot/blau/schwarz/weiß/bunt mit farbigen Bildern; „Stille Nacht“ weiter bis ca. 20.12. zurückgestellt); Short 69 „Was fliegt im Winter?“ (Hopsi, Hinweis-Rätsel; Spatz statt Vogel, weil Vogel und Meise gleich aussehen – „Welches Obst ist das?“ bleibt offen, weil Short 68 schon ein Schattenbild war). **Short-Liste fast leer** (nur noch 1 Idee)
