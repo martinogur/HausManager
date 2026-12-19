@@ -118,7 +118,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wir bauen eine Schneeburg** (Bruno, Dezember): Schnee schaufeln, klopfen, Mauer hoch, Tür bauen, reinkrabbeln
 - [x] **Fünf kleine Finger** (Bella): Fingerspiel, jeder Finger winkt, zählen bis fünf
 - [x] **Tanzen und Stopp!** (alle drei): tanzen, bei „Stopp“ ganz still stehen wie eine Statue
-- [ ] **Langsam wie die Schnecke, schnell wie der Hase** (Hopsi): Tempo-Spiel, langsam und schnell bewegen – *am 12.12. übersprungen: „schnell und langsam“ mit Schnecke kam schon in Lied 52 (11.12.) vor; frühestens ab 19.12.*
+- [x] **Langsam wie die Schnecke, schnell wie der Hase** (Hopsi): Tempo-Spiel, langsam und schnell bewegen – *am 12.12. übersprungen: „schnell und langsam“ mit Schnecke kam schon in Lied 52 (11.12.) vor; frühestens ab 19.12.*
 - [x] **Arme hoch, Arme runter** (Bella): oben und unten, vorne und hinten, rechts und links
 - [x] **Tiere bewegen sich** (Hopsi): watscheln wie die Ente, hüpfen wie der Frosch, schleichen wie die Katze
 - [x] **Wir backen Pizza** (Hopsi): Teig kneten, ausrollen, belegen, in den Ofen schieben (Pizza-Bild vorhanden)
@@ -148,6 +148,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wie viele Kerzen?** (Zählen 1 bis 4, Adventskerzen; `anzahl`)
 - [x] **Was gehört zu Weihnachten?** (Tannenbaum, Glocke, Geschenk, Stern; Schattenbild) – vom Klassiker-Agenten am 19.12. ergänzt, Liste war leer
 - [x] **Was brauchst du im Schnee?** (Schlitten, Mütze, Schaufel, Schneemann; Hinweis-Rätsel) – vom Lernlied-Agenten am 19.12. ergänzt, Liste war leer
+- [x] **Wie viele Sterne?** (Zählen; `anzahl`, bunte Sterne) – vom Mitmach-Agenten am 19.12. ergänzt, Liste war leer
 - [x] **Rate mal! Weihnachten** (Tannenbaum, Glocke, Plätzchen, Nikolaus; Schattenbild)
 - [x] **Was ist gelb?** (Banane, Sonne, Küken, Biene; Farben)
 - [x] **Wer macht Muh, Mäh und Wau?** (Geräusch raten; Kuh, Hund, Ente, Schaf)
@@ -211,6 +212,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-19: Lied 77 „Langsam wie die Schnecke“ (Hopsi; langsam kriechen mit Fühler-Fingern, schnell hüpfen, Maus trippelt, Bär stampft, Karussell, Stopp; Melodie A, Marimba); Short 74 „Wie viele Sterne?“ (Bella, Zählen, eigene Idee). Uploads laufen wieder (Zugang am 18./19.12. erneuert); liegengebliebene Läufe werden nach und nach neu gestartet
 - 2026-12-19: Lied 76 „Mein Körper“ (Bella; Augen, Ohren, Nase, Mund, Hände, Füße zum Mitzeigen; eigener Text, nicht „Kopf und Schulter“; neue Bilder `gesicht_kind`, `gesicht_augen`, `gesicht_ohren`, `gesicht_nase`, `gesicht_mund`; „Sterne zählen“ und „Hopsi zählt Finger“ bis 24.12. zurückgestellt; Melodie E, Glockenspiel); Short 73 „Was brauchst du im Schnee?“ (Bruno, Hinweis-Rätsel, eigene Idee)
 - 2026-12-19: Lied 75 „Hopp, hopp, hopp, Pferdchen lauf Galopp“ (Hopsi; Kniereiter; Text Karl Hahn †1854, Melodie Carl Gottlieb Hering †1853, Noten aus der Wikipedia, 2/4, nach F transponiert; Strophe 1 (gesungene Fassung) + „Hopp, hopp, ho … Hafer“ (Böhme 1897) + Strophe 1; Hahns Originalstrophen 2/3 weggelassen wegen Peitschenhieben; neues Bild `pferd` (Steckenpferd); „Stille Nacht“ ab 20.12.); Short 72 „Was gehört zu Weihnachten?“ (Hopsi, Schattenbild, eigene Idee)
 - 2026-12-18: Lied 74 „Kinder-Yoga mit Bruno“ (ruhig; Baum, Katze, Hund, Schmetterling, ein- und ausatmen; „Langsam wie die Schnecke“ bis 19.12. zurückgestellt; Melodie D, Flöte, Tempo 88); Short 71 „Wie viele Kerzen?“ (Bella, Zählen – eigene Idee, Short-Liste war leer)
