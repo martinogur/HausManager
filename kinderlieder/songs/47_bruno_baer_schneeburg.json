@@ -1,0 +1,220 @@
+{
+  "titel": "Wir bauen eine Schneeburg – Bewegungslied zum Mitmachen mit Bruno Bär",
+  "kurztitel": "Wir bauen eine Schneeburg",
+  "figur": {
+    "typ": "baer",
+    "name": "Bruno"
+  },
+  "melodie": "F",
+  "tempo": 108,
+  "tonart": "C",
+  "instrument": "celesta",
+  "begleitung": "gitarre",
+  "akzent": "#1565c0",
+  "winter": true,
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "schneeburg",
+      "zeilen": [
+        "Schnee, Schnee, Schnee, wir bauen heut",
+        {
+          "text": "eine Burg – das macht uns Freud!",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Schaufeln, klopfen, Stein auf Stein,",
+          "effekt": [
+            {
+              "typ": "patsch",
+              "wort": "klopfen"
+            }
+          ]
+        },
+        {
+          "text": "Burg aus Schnee, so groß und fein!",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "schaufeln": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "SCHAUFELN",
+      "zeilen": [
+        {
+          "text": "Schaufel nehmen, tief hinein,",
+          "bild": "schaufel",
+          "effekt": "wusch"
+        },
+        {
+          "text": "schaufeln, schaufeln, groß und klein!",
+          "bild": "schaufel",
+          "effekt": [
+            {
+              "typ": "wusch",
+              "wort": "schaufeln",
+              "alle": true
+            }
+          ]
+        },
+        {
+          "text": "Hau ruck! Hoch den Schnee, und dann",
+          "bild": "schneeflocke",
+          "effekt": {
+            "typ": "boing",
+            "wort": "ruck"
+          }
+        },
+        {
+          "text": "auf den Haufen – packt mit an!",
+          "bild": "schneeflocke",
+          "effekt": "plopp"
+        }
+      ]
+    },
+    "klopfen": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "KLOPFEN",
+      "zeilen": [
+        {
+          "text": "Klopf, klopf, klopf, die Mauer fest,",
+          "bild": "schneeburg",
+          "effekt": {
+            "typ": "patsch",
+            "wort": "klopf",
+            "alle": true
+          }
+        },
+        {
+          "text": "bis sie sich nicht wackeln lässt!",
+          "bild": "schneeburg"
+        },
+        {
+          "text": "Immer weiter, Stück für Stück,",
+          "bild": "schneeburg",
+          "effekt": "boing"
+        },
+        {
+          "text": "Arme hoch – das bringt uns Glück!",
+          "bild": "stern",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "tor": {
+      "art": "strophe",
+      "farbe": "#6d4c41",
+      "wort": "TOR",
+      "zeilen": [
+        {
+          "text": "Jetzt ein Tor, ganz rund und klein,",
+          "bild": "tuer"
+        },
+        {
+          "text": "Bruno passt da kaum hinein!",
+          "bild": "figur:baer",
+          "effekt": "boing"
+        },
+        {
+          "text": "Bücken, krabbeln, auf die Knie,",
+          "bild": "hose",
+          "effekt": "plopp"
+        },
+        {
+          "text": "eine Burg, so schön wie nie!",
+          "bild": "schneeburg",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "fahne": {
+      "art": "strophe",
+      "farbe": "#8e24aa",
+      "wort": "FERTIG!",
+      "zeilen": [
+        {
+          "text": "Oben drauf ein Fähnchen, schau,",
+          "bild": "schneeburg"
+        },
+        {
+          "text": "rot und gelb und grün und blau!",
+          "bild": "regenbogen",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Klatschen, jubeln, eins, zwei, drei,",
+          "bild": "klatschen",
+          "effekt": [
+            {
+              "typ": "klatsch",
+              "wort": "eins"
+            },
+            {
+              "typ": "klatsch",
+              "wort": "zwei"
+            },
+            {
+              "typ": "klatsch",
+              "wort": "drei"
+            }
+          ]
+        },
+        {
+          "text": "fertig ist die Burg – juchhei!",
+          "bild": "schneeburg",
+          "effekt": "tada"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bruno Bär! Schau, so viel Schnee! Wir bauen eine Schneeburg. Steh auf und mach mit!"
+    },
+    "refrain",
+    {
+      "sprich": "Zuerst schaufeln wir ganz viel Schnee. Schaufel, schaufel!"
+    },
+    "schaufeln",
+    "refrain",
+    {
+      "sprich": "Jetzt klopfen wir die Mauer fest. Klopf, klopf!"
+    },
+    "klopfen",
+    {
+      "sprich": "Und jetzt bauen wir ein Tor. Bücken und reinkrabbeln!"
+    },
+    "tor",
+    "refrain",
+    {
+      "sprich": "Und zum Schluss kommt ein Fähnchen obendrauf!"
+    },
+    "fahne",
+    "refrain"
+  ],
+  "tschuess": "Schaufeln, klopfen, krabbeln und jubeln. Unsere Schneeburg ist fertig! Brumm, brumm, tschüss!",
+  "vorschau_bilder": [
+    "schneeburg",
+    "schaufel",
+    "schneeflocke"
+  ],
+  "beschreibung": "Wir bauen eine Schneeburg! Bruno Bär schaufelt Schnee, klopft die Mauer fest, krabbelt durchs Tor und setzt ein buntes Fähnchen obendrauf – und alle machen mit! Ein fröhliches Winter-Bewegungslied für Kita und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Bewegungslied Kinder",
+    "Winterlied Bewegung",
+    "Mitmachlied Kinder",
+    "Schnee Lied Kinder",
+    "Bewegungslieder Kita"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Bewegungslied",
+    "Mitmachlied",
+    "Winter",
+    "Schnee",
+    "Bär"
+  ]
+}

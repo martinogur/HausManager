@@ -1,0 +1,65 @@
+{
+  "titel": "Leise wie die Maus, laut wie der Bär – Bewegungslied mit Bruno Bär",
+  "kurztitel": "Leise wie die Maus, laut wie der Bär",
+  "figur": {"typ": "baer", "name": "Bruno"},
+  "melodie": "B",
+  "tempo": 100,
+  "tonart": "G",
+  "instrument": "floete",
+  "begleitung": "gitarre",
+  "akzent": "#5c6bc0",
+  "winter": true,
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "maus", "zeilen": [
+      "Leise, leise wie die Maus,",
+      {"text": "schleichen wir ums ganze Haus.", "bild": "maus"},
+      {"text": "Laut, laut, laut wie Bruno Bär,", "bild": "tatze", "effekt": "boing"},
+      {"text": "stampfen wir jetzt hin und her!", "bild": "tatze", "effekt": "boing"}
+    ]},
+    "schleichen": {"art": "strophe", "farbe": "#78909c", "wort": "SCHLEICHEN", "zeilen": [
+      {"text": "Auf den Zehen, ganz, ganz sacht,", "bild": "maus"},
+      {"text": "dass die Katze nicht erwacht!", "bild": "katze"},
+      {"text": "Still, still, still, kein Mucks, kein Ton,", "bild": "maus", "effekt": "tick"},
+      {"text": "leise schleichen kannst du schon!", "bild": "herz", "effekt": "glitzer"}
+    ]},
+    "stampfen": {"art": "strophe", "farbe": "#6d4c41", "wort": "STAMPFEN", "zeilen": [
+      {"text": "Und jetzt stampfen, bumm, bumm, bumm,", "bild": "tatze", "effekt": "boing"},
+      {"text": "laut wie Bruno, rundherum!", "bild": "stiefel", "effekt": "boing"},
+      {"text": "Fester, fester, dass es kracht,", "bild": "tatze", "effekt": "boing"},
+      {"text": "ach, das hat jetzt Spaß gemacht!", "bild": "herz", "effekt": "tada"}
+    ]},
+    "rufen": {"art": "strophe", "farbe": "#e53935", "wort": "PSST UND HURRA!", "zeilen": [
+      {"text": "Flüster leise: Hallo, du!", "bild": "maus"},
+      {"text": "Die Maus hört ganz genau zu.", "bild": "maus"},
+      {"text": "Und jetzt ruf ganz laut: Hurra!", "bild": "tatze", "effekt": "tada"},
+      {"text": "Bruno Bär ist wieder da!", "bild": "herz", "effekt": "glitzer"}
+    ]},
+    "still": {"art": "strophe", "farbe": "#3949ab", "wort": "GANZ STILL", "zeilen": [
+      {"text": "Leise, laut und leise, laut,", "bild": "maus"},
+      {"text": "wer sich das wohl jetzt mal traut?", "bild": "tatze"},
+      {"text": "Eins, zwei, drei – und jetzt ganz still,", "zahlen": true, "zaehlobjekt": "maus"},
+      {"text": "weil die Maus jetzt schlafen will.", "bild": "bett", "effekt": "gaehn"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Bruno Bär! Kennst du die kleine Maus? Die ist ganz leise. Und ich bin ganz laut! Steh auf und mach mit!"},
+    "refrain",
+    {"sprich": "Psst! Jetzt sind wir leise wie die Maus. Auf Zehenspitzen!"},
+    "schleichen",
+    "refrain",
+    {"sprich": "Und jetzt sind wir laut wie ein Bär! Stampf mit mir!"},
+    "stampfen",
+    "refrain",
+    {"sprich": "Jetzt flüstern wir ganz leise. Und dann rufen wir ganz laut!"},
+    "rufen",
+    "refrain",
+    {"sprich": "Und zum Schluss sind wir ganz, ganz still."},
+    "still"
+  ],
+  "tschuess": "Leise wie die Maus und laut wie der Bär. Du kannst beides! Brumm, brumm, tschüss!",
+  "vorschau_bilder": ["maus", "tatze", "katze"],
+  "beschreibung": "Leise wie die Maus und laut wie der Bär! Bruno Bär schleicht auf Zehenspitzen, stampft laut, flüstert und ruft – und alle machen mit. Ein lustiges Bewegungslied über leise und laut für Kita und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Bewegungslied Kinder", "leise und laut Kinder", "Mitmachlied Kinder", "Bewegungslieder Kita", "Gegensätze Kinder"],
+  "tags": ["Kinderlied", "Bewegungslied", "Mitmachlied", "Gegensätze", "Bär"]
+}

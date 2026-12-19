@@ -1,0 +1,727 @@
+{
+  "titel": "Bruder Jakob – Kinderlied zum Mitsingen mit Hopsi Hase und Bruno Bär",
+  "kurztitel": "Bruder Jakob",
+  "herkunft": "Melodie: „Frère Jacques“, Kanon von Jean-Philippe Rameau (†1764); deutscher Text: volkstümlich",
+  "figur": {
+    "typ": "hase",
+    "name": "Hopsi"
+  },
+  "tempo": 100,
+  "tonart": "F",
+  "instrument": "musikbox",
+  "begleitung": "klavier",
+  "akzent": "#5d4037",
+  "zwischenspiele": false,
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "07:30",
+  "teile": {
+    "eins": {
+      "art": "strophe",
+      "farbe": "#5d4037",
+      "wort": "SCHLÄFST DU?",
+      "melodie": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            -3,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -3,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Bruder Jakob, Bruder Jakob,",
+          "bild": "figur:baer"
+        },
+        {
+          "text": "schläfst du noch? Schläfst du noch?",
+          "bild": "hoehle",
+          "effekt": "gaehn"
+        },
+        {
+          "text": "Hörst du nicht die Glocken? Hörst du nicht die Glocken?",
+          "bild": "glocke",
+          "effekt": "klingel"
+        },
+        {
+          "text": "Ding, dang, dong, ding, dang, dong.",
+          "bild": "glocke",
+          "effekt": {
+            "typ": "klingel",
+            "wort": "dong"
+          }
+        }
+      ]
+    },
+    "zwei": {
+      "art": "strophe",
+      "farbe": "#f9a825",
+      "wort": "GLOCKEN",
+      "melodie": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            -3,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -3,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Bruder Jakob, Bruder Jakob,",
+          "bild": "glocke"
+        },
+        {
+          "text": "schläfst du noch? Schläfst du noch?",
+          "bild": "wecker",
+          "effekt": "gaehn"
+        },
+        {
+          "text": "Hörst du nicht die Glocken? Hörst du nicht die Glocken?",
+          "bild": "glocke",
+          "effekt": "klingel"
+        },
+        {
+          "text": "Ding, dang, dong, ding, dang, dong.",
+          "bild": "glocke",
+          "effekt": {
+            "typ": "klingel",
+            "wort": "dong"
+          }
+        }
+      ]
+    },
+    "drei": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "LAUTER!",
+      "melodie": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            -3,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -3,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Bruder Jakob, Bruder Jakob,",
+          "bild": "figur:baer"
+        },
+        {
+          "text": "schläfst du noch? Schläfst du noch?",
+          "bild": "wecker",
+          "effekt": "gaehn"
+        },
+        {
+          "text": "Hörst du nicht die Glocken? Hörst du nicht die Glocken?",
+          "bild": "glocke",
+          "effekt": "klingel"
+        },
+        {
+          "text": "Ding, dang, dong, ding, dang, dong.",
+          "bild": "glocke",
+          "effekt": {
+            "typ": "klingel",
+            "wort": "dong"
+          }
+        }
+      ]
+    },
+    "vier": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "WACH!",
+      "melodie": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            -3,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -3,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Bruder Jakob, Bruder Jakob,",
+          "bild": "sonne"
+        },
+        {
+          "text": "schläfst du noch? Schläfst du noch?",
+          "bild": "figur:baer",
+          "effekt": "gaehn"
+        },
+        {
+          "text": "Hörst du nicht die Glocken? Hörst du nicht die Glocken?",
+          "bild": "glocke",
+          "effekt": "klingel"
+        },
+        {
+          "text": "Ding, dang, dong, ding, dang, dong.",
+          "bild": "herz",
+          "effekt": {
+            "typ": "klingel",
+            "wort": "dong"
+          }
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Hopsi Hase! Psst, Bruno schläft noch. Komm, wir wecken ihn mit einem Lied!"
+    },
+    "eins",
+    {
+      "sprich": "Er schläft immer noch! Läute mit: Ding, dang, dong! Schwing die Arme wie eine Glocke!"
+    },
+    "zwei",
+    {
+      "sprich": "Noch lauter!"
+    },
+    "drei",
+    {
+      "sprich": "Bruno ist wach! Guten Morgen, Bruno! Und jetzt alle zusammen!"
+    },
+    "vier"
+  ],
+  "tschuess": "Guten Morgen, Bruno! Ding, dang, dong. Hopp, hopp, tschüss!",
+  "vorschau_bilder": [
+    "glocke",
+    "figur:baer",
+    "wecker"
+  ],
+  "beschreibung": "Bruder Jakob, schläfst du noch? Das bekannte Kinderlied zum Mitsingen mit Text: Hopsi Hase weckt Bruno Bär mit Glocken – ding, dang, dong! Mit Mitmach-Runde zum Glockenläuten. Für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Bruder Jakob",
+    "Bruder Jakob Kinderlied",
+    "Kinderlieder zum Mitsingen",
+    "Kanon Kinder",
+    "Volkslieder Kinder"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Volkslied",
+    "Kanon",
+    "Glocken",
+    "Hase",
+    "Bär"
+  ]
+}

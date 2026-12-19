@@ -1,0 +1,61 @@
+{
+  "titel": "Wie viele Herzen? Zählen bis 5 mit Hopsi Hase 🐰 Zählspiel für Kinder",
+  "figur": {
+    "typ": "hase"
+  },
+  "banner": "WIE VIELE?",
+  "akzent": "#d81b60",
+  "palette": 2,
+  "tempo": 100,
+  "tonart": "F",
+  "instrument": "musikbox",
+  "dinge": [
+    {
+      "bild": "herz",
+      "anzahl": 3,
+      "frage": "Wie viele Herzen siehst du? Zähl mit!",
+      "wort": "DREI",
+      "antwort": "Drei Herzen! Eins, zwei, drei!",
+      "farbe": "#d81b60"
+    },
+    {
+      "bild": "herz",
+      "anzahl": 1,
+      "frage": "Und jetzt? Wie viele sind es?",
+      "wort": "EINS",
+      "antwort": "Ein Herz! Nur eins!",
+      "farbe": "#8e24aa"
+    },
+    {
+      "bild": "herz",
+      "anzahl": 5,
+      "frage": "Oh, ganz viele! Wie viele Herzen?",
+      "wort": "FÜNF",
+      "antwort": "Fünf Herzen! Eins, zwei, drei, vier, fünf!",
+      "farbe": "#e53935"
+    },
+    {
+      "bild": "herz",
+      "anzahl": 2,
+      "frage": "Und zum Schluss? Zähl mal!",
+      "wort": "ZWEI",
+      "antwort": "Zwei Herzen! Eins, zwei!",
+      "farbe": "#f4511e"
+    }
+  ],
+  "ende": "Wem schenkst du heute ein Herz?",
+  "beschreibung": "Wie viele Herzen siehst du? Zähl mit Hopsi Hase bis fünf! Ein fröhliches Zählspiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Zählen lernen Kinder",
+    "Zählen bis 5",
+    "Herzen zählen",
+    "Zählspiel für Kinder"
+  ],
+  "tags": [
+    "Ratespiel für Kinder",
+    "Zahlen lernen",
+    "Herz",
+    "Zählen",
+    "Liederwiese"
+  ]
+}

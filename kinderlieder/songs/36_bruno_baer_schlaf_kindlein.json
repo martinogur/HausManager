@@ -1,0 +1,709 @@
+{
+  "titel": "Schlaf, Kindlein, schlaf – Schlaflied mit Bruno Bär",
+  "kurztitel": "Schlaf, Kindlein, schlaf",
+  "herkunft": "Text: volkstümlich, Fassung aus „Des Knaben Wunderhorn“ (1808, Clemens Brentano †1842); Melodie: Johann Friedrich Reichardt (†1814) nach einer Volksweise",
+  "figur": {
+    "typ": "baer",
+    "name": "Bruno"
+  },
+  "takt": 2,
+  "tempo": 72,
+  "tonart": "F",
+  "instrument": "musikbox",
+  "begleitung": "gitarre",
+  "akzent": "#3949ab",
+  "zwischenspiele": false,
+  "anfang_nacht": true,
+  "ende_nacht": true,
+  "vorschau_nacht": true,
+  "veroeffentlichen_um": "07:30",
+  "teile": {
+    "schafe": {
+      "art": "strophe",
+      "nacht": true,
+      "farbe": "#3949ab",
+      "wort": "SCHÄFCHEN",
+      "melodie": [
+        [
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Schlaf, Kindlein, schlaf! Der",
+          "bild": "mond"
+        },
+        {
+          "text": "Vater hüt die Schaf, die",
+          "bild": "schaf"
+        },
+        {
+          "text": "Mutter schüttelt's Bäumelein, da",
+          "bild": "tannenbaum"
+        },
+        {
+          "text": "fällt herab ein Träumelein.",
+          "bild": "sterne"
+        },
+        {
+          "text": "Schlaf, Kindlein, schlaf!",
+          "bild": "mond",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "himmel": {
+      "art": "strophe",
+      "nacht": true,
+      "farbe": "#5e35b1",
+      "wort": "AM HIMMEL",
+      "melodie": [
+        [
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Schlaf, Kindlein, schlaf! Am",
+          "bild": "mond"
+        },
+        {
+          "text": "Himmel ziehn die Schaf, die",
+          "bild": "sterne"
+        },
+        {
+          "text": "Sternlein sind die Lämmerlein, der",
+          "bild": "sterne"
+        },
+        {
+          "text": "Mond, der ist das Schäferlein.",
+          "bild": "mond"
+        },
+        {
+          "text": "Schlaf, Kindlein, schlaf!",
+          "bild": "mond",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "geschenk": {
+      "art": "strophe",
+      "nacht": true,
+      "farbe": "#1e88e5",
+      "wort": "DEIN SCHÄFCHEN",
+      "melodie": [
+        [
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Schlaf, Kindlein, schlaf! So",
+          "bild": "mond"
+        },
+        {
+          "text": "schenk ich dir ein Schaf, mit",
+          "bild": "kuscheltier"
+        },
+        {
+          "text": "einer goldnen Schelle fein, das",
+          "bild": "glocke"
+        },
+        {
+          "text": "soll dein Spielgeselle sein.",
+          "bild": "kuscheltier"
+        },
+        {
+          "text": "Schlaf, Kindlein, schlaf!",
+          "bild": "mond",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "schafe_ende": {
+      "art": "strophe",
+      "nacht": true,
+      "farbe": "#3949ab",
+      "wort": "SCHÄFCHEN",
+      "melodie": [
+        [
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Schlaf, Kindlein, schlaf! Der",
+          "bild": "mond"
+        },
+        {
+          "text": "Vater hüt die Schaf, die",
+          "bild": "schaf"
+        },
+        {
+          "text": "Mutter schüttelt's Bäumelein, da",
+          "bild": "tannenbaum"
+        },
+        {
+          "text": "fällt herab ein Träumelein.",
+          "bild": "sterne"
+        },
+        {
+          "text": "Schlaf, Kindlein, schlaf!",
+          "bild": "mond",
+          "effekt": "glitzer"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bruno Bär. Uaah, ich bin schon müde. Kennst du das Schlaflied? Sing ganz leise mit mir.",
+      "nacht": true
+    },
+    "schafe",
+    "himmel",
+    {
+      "sprich": "Und dieses Schäfchen schenke ich dir. Ganz weich zum Kuscheln.",
+      "nacht": true
+    },
+    "geschenk",
+    {
+      "sprich": "Noch einmal ganz leise, dann schlafen wir.",
+      "nacht": true
+    },
+    "schafe_ende"
+  ],
+  "tschuess": "Schlaf gut, kleines Kind. Gute Nacht. Brumm, brumm.",
+  "vorschau_bilder": [
+    "mond",
+    "schaf",
+    "sterne"
+  ],
+  "beschreibung": "Schlaf, Kindlein, schlaf – das bekannte Wiegenlied zum Mitsingen mit Text, ganz ruhig gesungen von Bruno Bär. Mit Mond, Sternen und Schäfchen zum Einschlafen und Kuscheln. Für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Schlaf Kindlein schlaf",
+    "Schlaflied für Kinder",
+    "Wiegenlied",
+    "Gute Nacht Lied",
+    "Einschlaflied"
+  ],
+  "tags": [
+    "Schlaflied",
+    "Wiegenlied",
+    "Gute-Nacht-Lied",
+    "Volkslied",
+    "Bär"
+  ]
+}

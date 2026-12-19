@@ -1,0 +1,21 @@
+{
+  "titel": "Was fährt, was fliegt, was schwimmt? Rätsel mit Bella Biene 🐝 Ratespiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "FAHRZEUGE",
+  "akzent": "#3949ab",
+  "palette": 2,
+  "tempo": 110,
+  "tonart": "C",
+  "instrument": "marimba",
+  "start": "Ich gebe dir einen Tipp! Welches Fahrzeug ist das?",
+  "dinge": [
+    {"bild": "zug", "frage": "Es fährt auf Schienen und macht tschu-tschu. Was ist das?", "wort": "ZUG", "antwort": "Ein Zug! Tschu, tschu!", "farbe": "#e53935"},
+    {"bild": "flugzeug", "frage": "Es fliegt hoch am Himmel. Was ist das?", "wort": "FLUGZEUG", "antwort": "Ein Flugzeug! Wusch!", "farbe": "#1e88e5", "geraeusch": "wusch"},
+    {"bild": "schiff", "frage": "Es schwimmt auf dem Wasser. Was ist das?", "wort": "SCHIFF", "antwort": "Ein Schiff! Es schaukelt auf den Wellen.", "farbe": "#00897b"},
+    {"bild": "auto", "frage": "Es hat vier Räder und fährt auf der Straße. Was ist das?", "wort": "AUTO", "antwort": "Ein Auto! Brumm, brumm!", "farbe": "#fb8c00"}
+  ],
+  "ende": "Womit fährst du am liebsten?",
+  "beschreibung": "Zug, Flugzeug, Schiff oder Auto? Bella Biene gibt dir einen Tipp – und du rätst, welches Fahrzeug es ist! 3, 2, 1 – und los! Ein Fahrzeug-Rätsel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Fahrzeuge Kinder", "Rätsel für Kinder", "Ratespiel Kinder", "Rate mal Kinder"],
+  "tags": ["Ratespiel für Kinder", "Fahrzeuge", "Rätsel", "Kinder Quiz", "Liederwiese"]
+}

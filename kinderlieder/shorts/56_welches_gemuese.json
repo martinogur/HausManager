@@ -1,0 +1,22 @@
+{
+  "titel": "Welches Gemüse ist das? Rate mal mit Bella Biene 🐝 Ratespiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "GEMÜSE",
+  "akzent": "#2e7d32",
+  "palette": 1,
+  "tempo": 106,
+  "tonart": "E",
+  "instrument": "pizzicato",
+  "start": "Welches Gemüse versteckt sich hier? Rate mal!",
+  "fragen": ["Und was ist das?", "Welches Gemüse ist das?", "Und das letzte?"],
+  "dinge": [
+    {"bild": "moehre", "wort": "MÖHRE", "antwort": "Eine Möhre! Knack, knack!", "farbe": "#ef6c00"},
+    {"bild": "tomate", "wort": "TOMATE", "antwort": "Eine Tomate! Rot und rund!", "farbe": "#e53935"},
+    {"bild": "gurke", "wort": "GURKE", "antwort": "Eine Gurke! Lang und grün!", "farbe": "#43a047"},
+    {"bild": "brokkoli", "wort": "BROKKOLI", "antwort": "Brokkoli! Wie ein kleiner Baum!", "farbe": "#2e7d32"}
+  ],
+  "ende": "Welches Gemüse isst du am liebsten?",
+  "beschreibung": "Möhre, Tomate, Gurke oder Brokkoli? Rate mit Bella Biene, welches Gemüse sich im Schatten versteckt! 3, 2, 1 – und los! Ein Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Gemüse Kinder", "Ratespiel Kinder", "Rate mal Kinder", "Gemüse lernen Kinder"],
+  "tags": ["Ratespiel für Kinder", "Gemüse", "Gesund", "Kinder Quiz", "Liederwiese"]
+}

@@ -1,0 +1,20 @@
+{
+  "titel": "Wie viele Fische? Zählen bis 5 mit Hopsi Hase 🐰 Zählspiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "WIE VIELE?",
+  "akzent": "#0288d1",
+  "palette": 1,
+  "tempo": 108,
+  "tonart": "A",
+  "instrument": "xylophon",
+  "dinge": [
+    {"bild": "fisch", "anzahl": 3, "frage": "Wie viele orange Fische schwimmen da? Zähl mit!", "wort": "DREI", "antwort": "Drei Fische! Blubb, blubb, blubb!", "farbe": "#fb8c00"},
+    {"bild": "fisch", "anzahl": 5, "frage": "Und wie viele blaue Fische?", "wort": "FÜNF", "antwort": "Fünf blaue Fische! Super gezählt!", "farbe": "#1e88e5"},
+    {"bild": "fisch", "anzahl": 2, "frage": "Wie viele grüne Fische siehst du?", "wort": "ZWEI", "antwort": "Zwei grüne Fische! Eins, zwei!", "farbe": "#43a047"},
+    {"bild": "fisch", "anzahl": 4, "frage": "Und die roten Fische? Wie viele?", "wort": "VIER", "antwort": "Vier rote Fische! Eins, zwei, drei, vier!", "farbe": "#e53935"}
+  ],
+  "ende": "Welcher Fisch gefällt dir am besten?",
+  "beschreibung": "Wie viele orange, blaue, grüne und rote Fische siehst du? Zähl mit Hopsi Hase bis fünf! 3, 2, 1 – und los! Ein Zählspiel mit Farben für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Zählen lernen Kinder", "Zählen bis 5", "Fische Kinder", "Zählspiel für Kinder"],
+  "tags": ["Ratespiel für Kinder", "Zahlen lernen", "Fische", "Farben", "Liederwiese"]
+}

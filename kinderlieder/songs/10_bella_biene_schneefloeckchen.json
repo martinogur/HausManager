@@ -1,0 +1,56 @@
+{
+  "titel": "Schneeflöckchen, Weißröckchen – Winterlied mit Bella Biene",
+  "kurztitel": "Schneeflöckchen, Weißröckchen",
+  "herkunft": "Text: Hedwig Haberkern (†1901), heute übliche Fassung; Melodie: volkstümlich (seit 1915 belegt)",
+  "figur": {"typ": "biene", "name": "Bella"},
+  "melodie": "E",
+  "takt": 3,
+  "auftakt": 2,
+  "tempo": 100,
+  "tonart": "D",
+  "instrument": "musikbox",
+  "begleitung": "klavier",
+  "akzent": "#7e57c2",
+  "winter": true,
+  "teile": {
+    "schneefloeckchen": {"art": "strophe", "farbe": "#7e57c2", "wort": "SCHNEE", "melodie": [[[2, 2, 3], [4, 2], [4, 2], [5, 2], [1, 2], [1, 2]], [[1, 2, 2], [3, 2], [3, 2], [4, 2], [2, 4]], [[2, 2, 3], [4, 2], [4, 2], [7, 2], [6, 2], [5, 2]], [[4, 2, 3], [2, 2], [3, 2], [1, 2], [0, 4]]], "zeilen": [
+      {"text": "Schneeflöckchen, Weißröckchen,", "bild": "schneeflocke"},
+      {"text": "wann kommst du geschneit?", "bild": "schneeflocke", "effekt": "glitzer"},
+      {"text": "Du wohnst in den Wolken,", "bild": "himmel"},
+      {"text": "dein Weg ist so weit.", "bild": "schneeflocke"}
+    ]},
+    "fenster": {"art": "strophe", "farbe": "#1e88e5", "wort": "FENSTER", "melodie": [[[2, 2, 3], [4, 2], [4, 2], [5, 2], [1, 2], [1, 2]], [[1, 2, 2], [3, 2], [3, 2], [4, 2], [2, 4]], [[2, 2, 3], [4, 2], [4, 2], [7, 2], [6, 2], [5, 2]], [[4, 2, 3], [2, 2], [3, 2], [1, 2], [0, 4]]], "zeilen": [
+      {"text": "Komm, setz dich ans Fenster,", "bild": "fenster"},
+      {"text": "du lieblicher Stern,", "bild": "sterne", "effekt": "glitzer"},
+      {"text": "malst Blumen und Blätter,", "bild": "blume"},
+      {"text": "wir haben dich gern.", "bild": "herz"}
+    ]},
+    "zudecken": {"art": "strophe", "farbe": "#5e35b1", "wort": "ZUDECKEN", "melodie": [[[2, 2, 3], [4, 2], [4, 2], [5, 2], [1, 2], [1, 2]], [[1, 2, 2], [3, 2], [3, 2], [4, 2], [2, 4]], [[2, 2, 3], [4, 2], [4, 2], [7, 2], [6, 2], [5, 2]], [[4, 2, 3], [2, 2], [3, 2], [1, 2], [0, 4]]], "zeilen": [
+      {"text": "Schneeflöckchen, du deckst uns", "bild": "schneeflocke"},
+      {"text": "die Blümelein zu,", "bild": "blume"},
+      {"text": "dann schlafen sie sicher", "bild": "mond", "effekt": "gaehn"},
+      {"text": "in himmlischer Ruh.", "bild": "sterne"}
+    ]},
+    "schneemann": {"art": "strophe", "farbe": "#e53935", "wort": "SCHNEEMANN", "melodie": [[[2, 2, 3], [4, 2], [4, 2], [5, 2], [1, 2], [1, 2]], [[1, 2, 2], [3, 2], [3, 2], [4, 2], [2, 4]], [[2, 2, 3], [4, 2], [4, 2], [7, 2], [6, 2], [5, 2]], [[4, 2, 3], [2, 2], [3, 2], [1, 2], [0, 4]]], "zeilen": [
+      {"text": "Schneeflöckchen, Weißröckchen,", "bild": "schneeflocke"},
+      {"text": "komm zu uns ins Tal.", "bild": "himmel"},
+      {"text": "Dann bau'n wir den Schneemann", "bild": "schneemann"},
+      {"text": "und werfen den Ball.", "bild": "ball", "effekt": "boing"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Bella Biene! Summ, summ! Kennst du das Lied vom Schneeflöckchen? Sing mit mir!"},
+    "schneefloeckchen",
+    "fenster",
+    {"sprich": "Schau mal, der Schnee deckt die Blumen zu, wie eine warme Decke. Schlaft gut, ihr Blumen!"},
+    "zudecken",
+    "schneemann",
+    {"sprich": "Das war schön! Singen wir die erste Strophe noch einmal zusammen?"},
+    "schneefloeckchen"
+  ],
+  "tschuess": "Schneeflöckchen, Weißröckchen! Baust du heute auch einen Schneemann? Summ, summ, tschüss!",
+  "vorschau_bilder": ["schneeflocke", "schneemann", "sterne"],
+  "beschreibung": "Schneeflöckchen, Weißröckchen – das bekannte Winterlied zum Mitsingen mit Text! Bella Biene singt alle vier Strophen: vom Schneeflöckchen am Fenster, von den Blumen unter der Schneedecke und vom Schneemann. Das traditionelle Kinderlied für Winter und Advent, für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Schneeflöckchen Weißröckchen", "Schneeflöckchen Weißröckchen Kinderlied", "Schneeflöckchen Weißröckchen Text", "Winterlieder für Kinder", "Winterlied Kita"],
+  "tags": ["Kinderlied", "Winterlied", "Schnee", "Schneeflocke", "Weihnachtslieder für Kinder", "Biene"]
+}

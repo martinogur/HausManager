@@ -1,0 +1,20 @@
+{
+  "titel": "Wie viele Muscheln? Zählen bis 5 mit Bruno Bär 🐻 Zählspiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "WIE VIELE?",
+  "akzent": "#00838f",
+  "palette": 3,
+  "tempo": 102,
+  "tonart": "F",
+  "instrument": "marimba",
+  "dinge": [
+    {"bild": "muschel", "anzahl": 3, "frage": "Bruno sammelt Muscheln am Strand. Wie viele sind es? Zähl mit!", "wort": "DREI", "antwort": "Drei Muscheln! Eins, zwei, drei!", "farbe": "#00838f"},
+    {"bild": "muschel", "anzahl": 5, "frage": "Und jetzt? Wie viele Muscheln?", "wort": "FÜNF", "antwort": "Fünf Muscheln! Eins, zwei, drei, vier, fünf!", "farbe": "#ef6c00"},
+    {"bild": "muschel", "anzahl": 2, "frage": "Zähl noch mal! Wie viele?", "wort": "ZWEI", "antwort": "Zwei Muscheln! Eins, zwei!", "farbe": "#8e24aa"},
+    {"bild": "muschel", "anzahl": 4, "frage": "Und zum Schluss? Zähl mal!", "wort": "VIER", "antwort": "Vier Muscheln! Super gezählt!", "farbe": "#1e88e5"}
+  ],
+  "ende": "Hast du schon einmal Muscheln gesammelt?",
+  "beschreibung": "Wie viele Muscheln hat Bruno Bär am Strand gesammelt? Zähl mit bis fünf! Ein Zählspiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Zählen lernen Kinder", "Zählen bis 5", "Muscheln Kinder", "Zählspiel für Kinder"],
+  "tags": ["Ratespiel für Kinder", "Zahlen lernen", "Muscheln", "Zählen", "Liederwiese"]
+}

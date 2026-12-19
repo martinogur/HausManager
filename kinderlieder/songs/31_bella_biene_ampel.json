@@ -1,0 +1,65 @@
+{
+  "titel": "Das Ampel-Lied – Verkehrserziehung für Kinder mit Bella Biene",
+  "kurztitel": "Das Ampel-Lied",
+  "figur": {"typ": "biene", "name": "Bella"},
+  "melodie": "A",
+  "tempo": 108,
+  "tonart": "C",
+  "instrument": "marimba",
+  "begleitung": "klavier",
+  "akzent": "#43a047",
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "ampel", "zeilen": [
+      "Rot heißt: Stopp, wir bleiben stehn,",
+      {"text": "Grün heißt: Jetzt darf ich gehn!", "effekt": "plopp"},
+      "Links und rechts, ich schau genau,",
+      {"text": "denn ich bin ein Kind, ganz schlau!", "effekt": "glitzer"}
+    ]},
+    "rot": {"art": "strophe", "farbe": "#e53935", "wort": "ROT: STEHEN", "zeilen": [
+      {"text": "Leuchtet rot das Ampellicht,", "bild": "ampel_rot"},
+      {"text": "über die Straße geh ich nicht!", "bild": "ampel_rot", "effekt": "tick"},
+      {"text": "Füße still und Hand in Hand,", "bild": "herz"},
+      {"text": "warten wir am Straßenrand.", "bild": "ampel_rot"}
+    ]},
+    "gruen": {"art": "strophe", "farbe": "#43a047", "wort": "GRÜN: GEHEN", "zeilen": [
+      {"text": "Leuchtet grün das Männchen dann,", "bild": "ampel_gruen", "effekt": "glitzer"},
+      {"text": "fangen wir zu laufen an!", "bild": "ampel_gruen"},
+      {"text": "Nicht zu schnell und nicht gerannt,", "bild": "stiefel"},
+      {"text": "sicher bis zum andern Rand!", "bild": "ampel_gruen", "effekt": "tada"}
+    ]},
+    "schauen": {"art": "strophe", "farbe": "#1e88e5", "wort": "GUT SCHAUEN", "zeilen": [
+      {"text": "Links und rechts und links noch mal,", "bild": "auto"},
+      {"text": "schau mal, das ist ganz normal!", "bild": "auto"},
+      {"text": "Kommt kein Auto, dann geht's los,", "bild": "ampel_gruen"},
+      {"text": "Hand in Hand – das ist famos!", "bild": "herz", "effekt": "glitzer"}
+    ]},
+    "danke": {"art": "strophe", "farbe": "#8e24aa", "wort": "DANKE, AMPEL!", "zeilen": [
+      {"text": "Eins, zwei, drei, die Autos stehn,", "zahlen": true, "zaehlobjekt": "auto"},
+      {"text": "jetzt dürfen alle Kinder gehn!", "bild": "ampel_gruen"},
+      {"text": "Danke, Ampel, rot und grün,", "bild": "ampel", "effekt": "glitzer"},
+      {"text": "jetzt kann ich zum Spielplatz ziehn!", "bild": "ball", "effekt": "boing"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Bella Biene! Heute gehen wir zum Spielplatz. An der Straße steht eine Ampel. Weißt du, was die Farben bedeuten?"},
+    "refrain",
+    {"sprich": "Die Ampel ist rot! Was machen wir? Stehen bleiben!"},
+    "rot",
+    "refrain",
+    {"sprich": "Jetzt ist das Männchen grün. Wir dürfen gehen!"},
+    "gruen",
+    "refrain",
+    {"sprich": "Und ganz wichtig: Immer links und rechts schauen!"},
+    "schauen",
+    "refrain",
+    {"sprich": "Schau mal, die Autos warten auf uns!"},
+    "danke",
+    "refrain"
+  ],
+  "tschuess": "Rot heißt stehen, Grün heißt gehen. Und immer schön an der Hand! Summ, summ, tschüss!",
+  "vorschau_bilder": ["ampel_rot", "ampel_gruen", "auto"],
+  "beschreibung": "Rot heißt stehen, Grün heißt gehen! Bella Biene geht zum Spielplatz und zeigt, wie man sicher über die Straße kommt: an der roten Ampel warten, bei Grün gehen, links und rechts schauen und an der Hand bleiben. Ein fröhliches Lernlied zur Verkehrserziehung für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Ampel Lied Kinder", "Verkehrserziehung Kinder", "Ampellied", "Kinderlied Straße", "Lernlied Kleinkinder"],
+  "tags": ["Kinderlied", "Ampel", "Verkehrserziehung", "Lernlied", "Biene"]
+}

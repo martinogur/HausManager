@@ -1,0 +1,22 @@
+{
+  "titel": "Welche Form hat das Plätzchen? Formen raten mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "WELCHE FORM?",
+  "akzent": "#bf6d2a",
+  "palette": 1,
+  "tempo": 112,
+  "tonart": "A",
+  "instrument": "glockenspiel",
+  "start": "Hopsi hat Plätzchen gebacken! Welche Form haben sie? Rate mal!",
+  "fragen": ["Und welche Form hat dieses Plätzchen?", "Und das hier?", "Und das letzte Plätzchen?"],
+  "dinge": [
+    {"bild": "keks_stern", "wort": "STERN", "antwort": "Ein Stern! Fünf Zacken!", "farbe": "#f9a825"},
+    {"bild": "keks_herz", "wort": "HERZ", "antwort": "Ein Herz! Für dich!", "farbe": "#e53935"},
+    {"bild": "keks_mond", "wort": "MOND", "antwort": "Ein Mond! Wie am Himmel!", "farbe": "#5e35b1"},
+    {"bild": "keks_kreis", "wort": "KREIS", "antwort": "Ein Kreis! Ganz rund!", "farbe": "#43a047"}
+  ],
+  "ende": "Welches Plätzchen magst du am liebsten?",
+  "beschreibung": "Stern, Herz, Mond oder Kreis? Rate mit Hopsi Hase, welche Form die Weihnachtsplätzchen haben! 3, 2, 1 – und los! Ein Formen-Ratespiel für die Adventszeit, für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Formen lernen Kinder", "Plätzchen Kinder", "Rate mal Kinder", "Formen raten Advent"],
+  "tags": ["Ratespiel für Kinder", "Formen", "Plätzchen", "Advent", "Liederwiese"]
+}

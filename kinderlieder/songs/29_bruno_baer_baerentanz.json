@@ -1,0 +1,66 @@
+{
+  "titel": "Brunos Bärentanz – Bewegungslied zum Mitmachen mit Bruno Bär",
+  "kurztitel": "Brunos Bärentanz",
+  "figur": {"typ": "baer", "name": "Bruno"},
+  "melodie": "C",
+  "tempo": 104,
+  "tonart": "D",
+  "instrument": "xylophon",
+  "begleitung": "klavier",
+  "akzent": "#8d6e63",
+  "winter": true,
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "tatze", "zeilen": [
+      {"text": "Brumm, brumm, brumm, der Bär tanzt rum,", "effekt": "boing"},
+      "stampft so schwer und dreht sich um!",
+      "Tanz mit mir den Bärentanz",
+      {"text": "mit Tatzen, Bauch und Stummelschwanz!", "effekt": "glitzer"}
+    ]},
+    "stampfen": {"art": "strophe", "farbe": "#6d4c41", "wort": "STAMPFEN", "zeilen": [
+      {"text": "Stampf, stampf, stampf, so schwer wie ich,", "bild": "tatze", "effekt": "boing"},
+      {"text": "der Boden wackelt – sicherlich!", "bild": "stiefel", "effekt": "boing"},
+      {"text": "Linker Fuß und rechter Fuß,", "bild": "stiefel"},
+      {"text": "stampf mit mir zum Bärengruß!", "bild": "tatze", "effekt": "tada"}
+    ]},
+    "drehen": {"art": "strophe", "farbe": "#1e88e5", "wort": "DREHEN", "zeilen": [
+      {"text": "Dreh dich einmal rund herum,", "bild": "schneeflocke", "effekt": "wusch"},
+      {"text": "Bärenpopo – wackel, bum!", "bild": "herz", "effekt": "boing"},
+      {"text": "Und noch mal andersrum, juchhe,", "bild": "schneeflocke", "effekt": "wusch"},
+      {"text": "bis ich lauter Sterne seh!", "bild": "sterne", "effekt": "glitzer"}
+    ]},
+    "brummen": {"art": "strophe", "farbe": "#ff8f00", "wort": "BRUMMEN", "zeilen": [
+      {"text": "Brumm ganz tief, so wie ein Bär,", "bild": "honig"},
+      {"text": "brumm, brumm, brumm – das ist nicht schwer!", "bild": "honig", "effekt": "summ"},
+      {"text": "Brumm ganz leise, brumm ganz laut,", "bild": "honig"},
+      {"text": "hast du dich schon mal getraut?", "bild": "herz", "effekt": "glitzer"}
+    ]},
+    "tatzen": {"art": "strophe", "farbe": "#43a047", "wort": "TATZEN HOCH", "zeilen": [
+      {"text": "Tatzen hoch, so hoch es geht,", "bild": "tatze", "effekt": "boing"},
+      {"text": "bis der Bär auf Zehen steht!", "bild": "tatze"},
+      {"text": "Tatzen runter, klopf den Bauch,", "bild": "herz", "effekt": "plopp"},
+      {"text": "Bärentanz – das kannst du auch!", "bild": "honig", "effekt": "tada"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Bruno Bär! Weißt du, wie Bären tanzen? Ich zeig es dir! Steh auf und mach mit!"},
+    "refrain",
+    {"sprich": "Zuerst stampfen wir, ganz schwer, wie ein großer Bär!"},
+    "stampfen",
+    "refrain",
+    {"sprich": "Und jetzt drehen wir uns im Kreis!"},
+    "drehen",
+    "refrain",
+    {"sprich": "Kannst du brummen wie ein Bär? Brumm mit mir!"},
+    "brummen",
+    "refrain",
+    {"sprich": "Und jetzt die Tatzen hoch!"},
+    "tatzen",
+    "refrain"
+  ],
+  "tschuess": "Stampfen, drehen, brummen und Tatzen hoch. Du bist ein toller Tanzbär! Brumm, brumm, tschüss!",
+  "vorschau_bilder": ["tatze", "honig", "sterne"],
+  "beschreibung": "Brumm, brumm, brumm – Bruno Bär tanzt den Bärentanz, und alle machen mit: schwer stampfen, im Kreis drehen, tief brummen und die Tatzen hoch! Ein lustiges Bewegungslied zum Mitmachen für Kita und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Bewegungslied Kinder", "Tanzlied für Kinder", "Bärentanz", "Mitmachlied Kinder", "Bewegungslieder Kita"],
+  "tags": ["Kinderlied", "Bewegungslied", "Mitmachlied", "Tanzen", "Bär"]
+}

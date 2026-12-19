@@ -1,0 +1,22 @@
+{
+  "titel": "Was gehört in die Küche? Rate mal mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "IN DER KÜCHE",
+  "akzent": "#ef6c00",
+  "palette": 0,
+  "tempo": 108,
+  "tonart": "D",
+  "instrument": "xylophon",
+  "start": "Wir sind in der Küche! Was ist hier versteckt? Rate mal!",
+  "fragen": ["Und was ist das?", "Was steht denn hier?", "Und das letzte?"],
+  "dinge": [
+    {"bild": "schuessel", "wort": "SCHÜSSEL", "antwort": "Eine Schüssel! Zum Rühren!", "farbe": "#1e88e5"},
+    {"bild": "ofen", "wort": "OFEN", "antwort": "Der Ofen! Da wird gebacken. Vorsicht, heiß!", "farbe": "#e53935"},
+    {"bild": "teller", "wort": "TELLER", "antwort": "Ein Teller! Zum Essen!", "farbe": "#8d6e63"},
+    {"bild": "ei", "wort": "EI", "antwort": "Ein Ei! Für den Kuchen!", "farbe": "#fbc02d"}
+  ],
+  "ende": "Hilfst du auch gern in der Küche?",
+  "beschreibung": "Schüssel, Ofen, Teller oder Ei? Rate mit Hopsi Hase, was in der Küche versteckt ist! 3, 2, 1 – und los! Ein Schattenbild-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Küche Kinder", "Ratespiel Kinder", "Rate mal Kinder", "Kinder Quiz"],
+  "tags": ["Ratespiel für Kinder", "Küche", "Backen", "Kinder Quiz", "Liederwiese"]
+}

@@ -1,0 +1,22 @@
+{
+  "titel": "Was ist weiß? Farben lernen mit Bruno Bär 🐻 Ratespiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "WAS IST WEISS?",
+  "akzent": "#546e7a",
+  "palette": 1,
+  "tempo": 108,
+  "tonart": "C",
+  "instrument": "xylophon",
+  "start": "Heute suchen wir die Farbe Weiß! Was versteckt sich hier? Rate mal!",
+  "fragen": ["Und was ist auch weiß?", "Was ist das? Auch weiß!", "Und das letzte weiße Ding?"],
+  "dinge": [
+    {"bild": "schneeflocke", "wort": "SCHNEEFLOCKE", "antwort": "Eine Schneeflocke! Weiß und kalt!", "farbe": "#546e7a"},
+    {"bild": "schaf", "wort": "SCHAF", "antwort": "Ein weißes Schaf! Mäh!", "farbe": "#546e7a"},
+    {"bild": "ei", "wort": "EI", "antwort": "Ein weißes Ei! Vom Huhn!", "farbe": "#546e7a"},
+    {"bild": "schneemann", "wort": "SCHNEEMANN", "antwort": "Ein Schneemann! Ganz aus weißem Schnee!", "farbe": "#546e7a"}
+  ],
+  "ende": "Was ist bei dir zu Hause weiß?",
+  "beschreibung": "Schneeflocke, Schaf, Ei oder Schneemann – alles ist weiß! Rate mit Bruno Bär, was sich im Schatten versteckt. Ein Farben-Ratespiel für Kinder ab 2 Jahren. 3, 2, 1 – und los!",
+  "suchbegriffe": ["Farben lernen Kinder", "Farbe weiß Kinder", "Rate mal Kinder", "Farben Ratespiel"],
+  "tags": ["Ratespiel für Kinder", "Farben lernen", "Weiß", "Winter", "Liederwiese"]
+}

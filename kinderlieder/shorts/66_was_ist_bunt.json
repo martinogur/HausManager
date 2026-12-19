@@ -1,0 +1,22 @@
+{
+  "titel": "Was ist bunt? Farben raten mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "WAS IST BUNT?",
+  "akzent": "#e53935",
+  "palette": 3,
+  "tempo": 110,
+  "tonart": "E",
+  "instrument": "xylophon",
+  "start": "Heute suchen wir Dinge mit vielen Farben! Was versteckt sich hier? Rate mal!",
+  "fragen": ["Und was ist auch bunt?", "Was ist das? Auch ganz bunt!", "Und das letzte bunte Ding?"],
+  "dinge": [
+    {"bild": "regenbogen", "wort": "REGENBOGEN", "antwort": "Ein Regenbogen! Rot, gelb, grün und blau!", "farbe": "#e53935"},
+    {"bild": "schmetterling", "wort": "SCHMETTERLING", "antwort": "Ein bunter Schmetterling! Flatter, flatter!", "farbe": "#8e24aa"},
+    {"bild": "ball", "wort": "BALL", "antwort": "Ein bunter Ball! Der rollt!", "farbe": "#1e88e5"},
+    {"bild": "blume", "wort": "BLUME", "antwort": "Eine Blume! Orange, gelb und grün!", "farbe": "#ef6c00"}
+  ],
+  "ende": "Welche Farbe magst du am liebsten?",
+  "beschreibung": "Regenbogen, Schmetterling, Ball oder Blume – alles ist bunt! Rate mit Hopsi Hase, was sich im Schatten versteckt. Ein Farben-Ratespiel für Kinder ab 2 Jahren. 3, 2, 1 – und los!",
+  "suchbegriffe": ["Farben lernen Kinder", "bunt Kinder", "Rate mal Kinder", "Farben Ratespiel"],
+  "tags": ["Ratespiel für Kinder", "Farben lernen", "Bunt", "Kinder Quiz", "Liederwiese"]
+}

@@ -1,0 +1,21 @@
+{
+  "titel": "Wer macht Quak, Summ und Piep? Tiergeräusche raten mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "WER IST DAS?",
+  "akzent": "#00897b",
+  "palette": 1,
+  "tempo": 112,
+  "tonart": "C",
+  "instrument": "xylophon",
+  "start": "Hör gut zu! Wer macht dieses Geräusch? Rate mal!",
+  "dinge": [
+    {"bild": "frosch", "frage": "Hör mal! Wer macht das?", "geraeusch": "quak", "wort": "FROSCH", "antwort": "Ein Frosch! Quak, quak!", "farbe": "#43a047"},
+    {"bild": "figur:biene", "frage": "Und wer summt da?", "geraeusch": "summ", "wort": "BIENE", "antwort": "Bella, die Biene! Summ, summ!", "farbe": "#f9b800"},
+    {"bild": "vogel", "frage": "Wer piepst denn hier?", "geraeusch": "piep", "wort": "VOGEL", "antwort": "Ein Vogel! Piep, piep!", "farbe": "#42a5f5"},
+    {"bild": "fisch", "frage": "Und wer macht blubb, blubb?", "geraeusch": "blubb", "wort": "FISCH", "antwort": "Ein Fisch! Blubb, blubb!", "farbe": "#fb8c00"}
+  ],
+  "ende": "Welches Tiergeräusch kannst du nachmachen?",
+  "beschreibung": "Quak, summ, piep oder blubb? Hör gut zu und rate mit Hopsi Hase, welches Tier das ist! 3, 2, 1 – und los! Ein Tiergeräusche-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Tiergeräusche Kinder", "Tierstimmen Kinder", "Ratespiel Kinder", "Rate mal Kinder"],
+  "tags": ["Ratespiel für Kinder", "Tiergeräusche", "Tiere", "Kinder Quiz", "Liederwiese"]
+}

@@ -1,0 +1,742 @@
+{
+  "titel": "Hänschen klein – Kinderlied mit Hopsi Hase",
+  "kurztitel": "Hänschen klein",
+  "herkunft": "Text: nach Franz Wiedemann (†1882), 1860, heute verbreitete volkstümliche Fassung; Melodie: Volksweise",
+  "figur": {
+    "typ": "hase",
+    "name": "Hopsi"
+  },
+  "tempo": 100,
+  "tonart": "E",
+  "instrument": "musikbox",
+  "begleitung": "gitarre",
+  "akzent": "#ef6c00",
+  "zwischenspiele": false,
+  "veroeffentlichen_um": "07:30",
+  "teile": {
+    "eins": {
+      "art": "strophe",
+      "farbe": "#ef6c00",
+      "wort": "HÄNSCHEN KLEIN",
+      "melodie": [
+        [
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Hänschen klein ging allein in die weite Welt hinein.",
+          "bild": "regenbogen"
+        },
+        {
+          "text": "Stock und Hut stehn ihm gut, ist gar wohlgemut.",
+          "bild": "muetze"
+        },
+        {
+          "text": "Aber Mutter weinet sehr, hat ja nun kein Hänschen mehr!",
+          "bild": "herz"
+        },
+        {
+          "text": "Da besinnt sich das Kind, läuft nach Haus geschwind.",
+          "bild": "tuer",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "zwei": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "IN DIE WELT",
+      "melodie": [
+        [
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Hänschen klein ging allein in die weite Welt hinein.",
+          "bild": "himmel"
+        },
+        {
+          "text": "Stock und Hut stehn ihm gut, ist gar wohlgemut.",
+          "bild": "stiefel"
+        },
+        {
+          "text": "Aber Mutter weinet sehr, hat ja nun kein Hänschen mehr!",
+          "bild": "herz"
+        },
+        {
+          "text": "Da besinnt sich das Kind, läuft nach Haus geschwind.",
+          "bild": "tuer",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "drei": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "NACH HAUSE",
+      "melodie": [
+        [
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Hänschen klein ging allein in die weite Welt hinein.",
+          "bild": "regenbogen"
+        },
+        {
+          "text": "Stock und Hut stehn ihm gut, ist gar wohlgemut.",
+          "bild": "muetze"
+        },
+        {
+          "text": "Aber Mutter weinet sehr, hat ja nun kein Hänschen mehr!",
+          "bild": "herz"
+        },
+        {
+          "text": "Da besinnt sich das Kind, läuft nach Haus geschwind.",
+          "bild": "herz",
+          "effekt": "tada"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Hopsi Hase! Kennst du das Lied vom Hänschen klein? Sing mit mir!"
+    },
+    "eins",
+    {
+      "sprich": "Hänschen geht ganz allein los. Aber zu Hause ist es doch am schönsten! Noch einmal?"
+    },
+    "zwei",
+    {
+      "sprich": "Und jetzt singen wir es zusammen, ganz laut!"
+    },
+    "drei"
+  ],
+  "tschuess": "Hänschen ist wieder zu Hause. Da freut sich die Mama! Hopp, hopp, tschüss!",
+  "vorschau_bilder": [
+    "muetze",
+    "regenbogen",
+    "herz"
+  ],
+  "beschreibung": "Hänschen klein ging allein in die weite Welt hinein – das bekannte Kinderlied zum Mitsingen mit Text, gesungen von Hopsi Hase. Für Kinder ab 2 Jahren, für Kita, Kindergarten und zu Hause.",
+  "suchbegriffe": [
+    "Hänschen klein",
+    "Hänschen klein Kinderlied",
+    "Kinderlieder zum Mitsingen",
+    "Kinderlieder Klassiker",
+    "Kinderlieder deutsch"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Volkslied",
+    "Klassiker",
+    "Hase"
+  ]
+}

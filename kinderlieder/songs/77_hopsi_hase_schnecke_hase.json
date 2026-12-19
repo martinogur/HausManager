@@ -1,0 +1,202 @@
+{
+  "titel": "Langsam wie die Schnecke, schnell wie der Hase – Mitmachlied mit Hopsi Hase",
+  "kurztitel": "Langsam wie die Schnecke",
+  "figur": {
+    "typ": "hase",
+    "name": "Hopsi"
+  },
+  "melodie": "A",
+  "tempo": 108,
+  "tonart": "D",
+  "instrument": "marimba",
+  "begleitung": "gitarre",
+  "akzent": "#ff8f00",
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "schnecke",
+      "zeilen": [
+        {
+          "text": "Langsam, langsam wie die Schnecke",
+          "bild": "schnecke"
+        },
+        {
+          "text": "kriechen wir um jede Ecke.",
+          "bild": "schnecke"
+        },
+        {
+          "text": "Schnell, schnell, schnell wie Hopsi Hase",
+          "bild": "figur:hase",
+          "effekt": {
+            "typ": "boing",
+            "wort": "schnell",
+            "alle": true
+          }
+        },
+        {
+          "text": "hüpfen wir mit Schnuppernase!",
+          "bild": "figur:hase",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "schnecke": {
+      "art": "strophe",
+      "farbe": "#8d6e63",
+      "wort": "GANZ LANGSAM",
+      "zeilen": [
+        {
+          "text": "Ganz, ganz langsam gehn wir jetzt,",
+          "bild": "schnecke"
+        },
+        {
+          "text": "Schritt für Schritt, nicht abgehetzt.",
+          "bild": "schnecke"
+        },
+        {
+          "text": "Finger hoch als Fühler, schau,",
+          "bild": "schnecke",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Schnecke kriecht ganz leis und schlau.",
+          "bild": "schnecke"
+        }
+      ]
+    },
+    "hase": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "GANZ SCHNELL",
+      "zeilen": [
+        {
+          "text": "Jetzt ganz schnell, hopp, hopp, hopp, hopp,",
+          "bild": "figur:hase",
+          "effekt": {
+            "typ": "boing",
+            "wort": "hopp",
+            "alle": true
+          }
+        },
+        {
+          "text": "Hasenohren hoch, und stopp!",
+          "bild": "figur:hase",
+          "effekt": "tada"
+        },
+        {
+          "text": "Hüpf nach vorne, hüpf zurück,",
+          "bild": "hasenspur",
+          "effekt": "boing"
+        },
+        {
+          "text": "Hase hüpft, das bringt uns Glück!",
+          "bild": "herz",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "maus_baer": {
+      "art": "strophe",
+      "farbe": "#7e57c2",
+      "wort": "TRIPPELN + STAMPFEN",
+      "zeilen": [
+        {
+          "text": "Trippel, trappel, kleine Maus,",
+          "bild": "maus",
+          "effekt": "tick"
+        },
+        {
+          "text": "Zehenspitzen, schnell nach Haus!",
+          "bild": "maus",
+          "effekt": "wusch"
+        },
+        {
+          "text": "Und der Bär stapft schwer und breit,",
+          "bild": "figur:baer",
+          "effekt": "stampf"
+        },
+        {
+          "text": "stampf, stampf, stampf, er hat viel Zeit.",
+          "bild": "tatze",
+          "effekt": {
+            "typ": "stampf",
+            "wort": "stampf",
+            "alle": true
+          }
+        }
+      ]
+    },
+    "karussell": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "STOPP!",
+      "zeilen": [
+        {
+          "text": "Erst ganz langsam, dann ganz schnell,",
+          "bild": "schnecke"
+        },
+        {
+          "text": "rund im Kreis wie ein Karussell!",
+          "bild": "figur:hase",
+          "effekt": "wusch"
+        },
+        {
+          "text": "Und jetzt: Stopp! Wir bleiben stehn,",
+          "bild": "ampel_rot"
+        },
+        {
+          "text": "schnaufen aus, das war so schön!",
+          "bild": "gefuehl_froh",
+          "effekt": "tada"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Hopsi Hase! Heute spielen wir langsam und schnell. Steh auf und mach mit!"
+    },
+    "refrain",
+    {
+      "sprich": "Wir sind eine Schnecke. Ganz, ganz langsam!"
+    },
+    "schnecke",
+    {
+      "sprich": "Und jetzt sind wir Hasen. Ganz schnell!"
+    },
+    "hase",
+    "refrain",
+    {
+      "sprich": "Wie läuft eine Maus? Und wie stapft ein Bär?"
+    },
+    "maus_baer",
+    {
+      "sprich": "Zum Schluss: erst langsam, dann schnell. Und gut zuhören, wann Stopp kommt!"
+    },
+    "karussell",
+    "refrain"
+  ],
+  "tschuess": "Langsam wie die Schnecke, schnell wie der Hase. Super gemacht! Hopp, hopp, tschüss!",
+  "vorschau_bilder": [
+    "schnecke",
+    "figur:hase",
+    "maus"
+  ],
+  "beschreibung": "Langsam wie die Schnecke, schnell wie der Hase! Hopsi Hase spielt mit dir ein Tempo-Spiel: ganz langsam kriechen, schnell hüpfen, wie eine Maus trippeln, wie ein Bär stampfen, im Kreis drehen und auf Stopp stehen bleiben. Ein Mitmach- und Bewegungslied für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Bewegungslied Kinder",
+    "Mitmachlied Kinder",
+    "langsam schnell Kinder",
+    "Tempo Spiel Kinder",
+    "Kinderlied zum Mitmachen"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Mitmachlied",
+    "Bewegungslied",
+    "Schnecke",
+    "Hase"
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "titel": "Wir vertragen uns wieder – Lernlied mit Bruno Bär: Streit, Entschuldigung und Teilen",
+  "kurztitel": "Wir vertragen uns wieder",
+  "figur": {
+    "typ": "baer",
+    "name": "Bruno"
+  },
+  "melodie": "F",
+  "tempo": 100,
+  "tonart": "A",
+  "instrument": "celesta",
+  "begleitung": "gitarre",
+  "akzent": "#0277bd",
+  "winter": true,
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "herz",
+      "zeilen": [
+        {
+          "text": "Wir vertragen uns, juchhe,",
+          "bild": "herz",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "streiten tut uns beiden weh.",
+          "bild": "gefuehl_traurig"
+        },
+        {
+          "text": "Gib mir deine Hand, komm her,",
+          "bild": "figur:hase"
+        },
+        {
+          "text": "Freunde sein, das mag ich sehr!",
+          "bild": "herz",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "streit": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "STREIT",
+      "zeilen": [
+        {
+          "text": "Bruno will den roten Ball,",
+          "bild": "ball"
+        },
+        {
+          "text": "Hopsi will ihn auch einmal.",
+          "bild": "figur:hase"
+        },
+        {
+          "text": "Beide ziehen, keiner lacht,",
+          "bild": "gefuehl_wuetend"
+        },
+        {
+          "text": "Streit hat keinen Spaß gemacht.",
+          "bild": "gefuehl_traurig"
+        }
+      ]
+    },
+    "entschuldigung": {
+      "art": "strophe",
+      "farbe": "#fb8c00",
+      "wort": "ES TUT MIR LEID",
+      "zeilen": [
+        {
+          "text": "Tief durchatmen, eins, zwei, drei,",
+          "bild": "wind",
+          "effekt": "wusch"
+        },
+        {
+          "text": "und der Ärger ist vorbei.",
+          "bild": "gefuehl_froh"
+        },
+        {
+          "text": "Bruno sagt: Es tut mir leid!",
+          "bild": "figur:baer"
+        },
+        {
+          "text": "Hopsi sagt: Ich auch, verzeih!",
+          "bild": "figur:hase",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "zusammen": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "ZUSAMMEN",
+      "zeilen": [
+        {
+          "text": "Jetzt gibt jeder seine Hand,",
+          "bild": "klatschen"
+        },
+        {
+          "text": "und der Streit ist weggerannt.",
+          "bild": "gefuehl_froh"
+        },
+        {
+          "text": "Einmal du und einmal ich,",
+          "bild": "ball",
+          "effekt": "boing"
+        },
+        {
+          "text": "so wird's lustig, sicherlich!",
+          "bild": "herz",
+          "effekt": "tada"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bruno Bär! Manchmal streite ich mit Hopsi. Das ist nicht schön. Aber weißt du was? Wir können uns wieder vertragen!"
+    },
+    "refrain",
+    {
+      "sprich": "Hör mal, was heute passiert ist."
+    },
+    "streit",
+    {
+      "sprich": "Was hilft, wenn man wütend ist? Tief atmen. Und dann sagen: Es tut mir leid."
+    },
+    "entschuldigung",
+    "refrain",
+    {
+      "sprich": "Und jetzt spielen wir zusammen. Wir wechseln uns ab!"
+    },
+    "zusammen",
+    "refrain"
+  ],
+  "tschuess": "Tief atmen, Entschuldigung sagen, Hand geben und zusammen spielen. Brumm, brumm, tschüss!",
+  "vorschau_bilder": [
+    "figur:hase",
+    "herz",
+    "ball"
+  ],
+  "beschreibung": "Bruno Bär und Hopsi Hase streiten sich um den Ball – und vertragen sich wieder! Ein Lernlied über Streit, tief durchatmen, Entschuldigung sagen, Hand geben und abwechselnd spielen. Für Kita und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Streit Kinder Lied",
+    "Entschuldigung Kinderlied",
+    "Lernlied Kinder",
+    "Freundschaft Kinderlied",
+    "Teilen lernen Kinder"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Lernlied",
+    "Freundschaft",
+    "Streit",
+    "Teilen",
+    "Bär"
+  ]
+}

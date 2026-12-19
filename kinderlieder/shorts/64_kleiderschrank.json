@@ -1,0 +1,22 @@
+{
+  "titel": "Was ist im Kleiderschrank? Rate mal mit Bruno Bär 🐻 Ratespiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "KLEIDERSCHRANK",
+  "akzent": "#00897b",
+  "palette": 0,
+  "tempo": 108,
+  "tonart": "Es",
+  "instrument": "musikbox",
+  "start": "Bruno macht den Kleiderschrank auf. Was versteckt sich da? Rate mal!",
+  "fragen": ["Und was ist das?", "Was liegt da noch im Schrank?", "Und das letzte?"],
+  "dinge": [
+    {"bild": "hose", "wort": "HOSE", "antwort": "Eine Hose! Zwei Beine rein!", "farbe": "#1e88e5"},
+    {"bild": "pulli", "wort": "PULLI", "antwort": "Ein Pulli! Schön kuschelig!", "farbe": "#e53935"},
+    {"bild": "unterhemd", "wort": "UNTERHEMD", "antwort": "Ein Unterhemd! Das kommt zuerst an!", "farbe": "#8e24aa"},
+    {"bild": "stiefel", "wort": "STIEFEL", "antwort": "Stiefel! Die stehen unten im Schrank!", "farbe": "#6d4c41"}
+  ],
+  "ende": "Was ziehst du heute an?",
+  "beschreibung": "Hose, Pulli, Unterhemd oder Stiefel? Rate mit Bruno Bär, was sich im Kleiderschrank versteckt! 3, 2, 1 – und los! Ein Schattenbild-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Kleidung lernen Kinder", "Ratespiel Kinder", "Rate mal Kinder", "Schattenbild Kinder"],
+  "tags": ["Ratespiel für Kinder", "Kleidung", "Anziehen", "Kinder Quiz", "Liederwiese"]
+}

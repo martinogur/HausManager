@@ -1,0 +1,193 @@
+{
+  "titel": "A, B, C mit Bruno Bär – Lernlied: Buchstaben lernen mit Bildern",
+  "kurztitel": "A, B, C mit Bruno",
+  "figur": {
+    "typ": "baer",
+    "name": "Bruno"
+  },
+  "melodie": "E",
+  "tempo": 104,
+  "tonart": "D",
+  "instrument": "glockenspiel",
+  "begleitung": "gitarre",
+  "akzent": "#7b1fa2",
+  "winter": true,
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "12:30",
+  "aussprache": {
+    "ABC": "A-B-C"
+  },
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "buch",
+      "zeilen": [
+        {
+          "text": "A, B, C, D, E, F, G,",
+          "bild": "buch"
+        },
+        {
+          "text": "Bruno lernt das ABC!",
+          "bild": "figur:baer",
+          "effekt": "tada"
+        },
+        {
+          "text": "Jeder Buchstabe hat ein Wort,",
+          "bild": "buch"
+        },
+        {
+          "text": "sing mit mir, wir singen fort!",
+          "bild": "herz",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "ab": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "A  B",
+      "zeilen": [
+        {
+          "text": "A wie Apfel, rot und rund,",
+          "bild": "apfel",
+          "farbe": "#e53935"
+        },
+        {
+          "text": "A wie Ampel, schön und bunt!",
+          "bild": "ampel"
+        },
+        {
+          "text": "B wie Buch, das lese ich,",
+          "bild": "buch"
+        },
+        {
+          "text": "B wie Ball, der hüpft für dich!",
+          "bild": "ball",
+          "effekt": "boing"
+        }
+      ]
+    },
+    "cd": {
+      "art": "strophe",
+      "farbe": "#2e7d32",
+      "wort": "C  D",
+      "zeilen": [
+        {
+          "text": "C wie Christbaum, hell und schön,",
+          "bild": "tannenbaum",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Lichter, die wir gerne sehn.",
+          "bild": "kerze"
+        },
+        {
+          "text": "D wie Dreieck, eins, zwei, drei,",
+          "bild": "dreieck"
+        },
+        {
+          "text": "hat drei Ecken, schau, juchhei!",
+          "bild": "dreieck",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "ef": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "E  F",
+      "zeilen": [
+        {
+          "text": "E wie Ente schwimmt im See,",
+          "bild": "ente",
+          "effekt": "quak"
+        },
+        {
+          "text": "E wie Ei, so weiß wie Schnee!",
+          "bild": "ei"
+        },
+        {
+          "text": "F wie Fisch, der blubbern kann,",
+          "bild": "fisch",
+          "effekt": "blubb"
+        },
+        {
+          "text": "F wie Frosch, der springt voran!",
+          "bild": "frosch",
+          "effekt": "boing"
+        }
+      ]
+    },
+    "gh": {
+      "art": "strophe",
+      "farbe": "#fb8c00",
+      "wort": "G  H",
+      "zeilen": [
+        {
+          "text": "G wie Glocke, bimm, bimm, bamm,",
+          "bild": "glocke",
+          "effekt": "klingel"
+        },
+        {
+          "text": "G wie Gurke, grün und lang.",
+          "bild": "gurke"
+        },
+        {
+          "text": "H wie Hund, der bellt: wau, wau,",
+          "bild": "hund"
+        },
+        {
+          "text": "H wie Herz, ich mag dich, schau!",
+          "bild": "herz",
+          "effekt": "glitzer"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bruno Bär! Bella hat mir Buchstaben gezeigt. Jetzt zeig ich sie dir. Sprich mit: A wie Apfel!"
+    },
+    "refrain",
+    {
+      "sprich": "Wir fangen an mit A und B."
+    },
+    "ab",
+    {
+      "sprich": "Weiter geht's mit C und D."
+    },
+    "cd",
+    "refrain",
+    {
+      "sprich": "Jetzt kommen E und F."
+    },
+    "ef",
+    {
+      "sprich": "Und zum Schluss G und H."
+    },
+    "gh",
+    "refrain"
+  ],
+  "tschuess": "A, B, C, D, E, F, G, H. Super gelernt! Brumm, brumm, tschüss!",
+  "vorschau_bilder": [
+    "apfel",
+    "ball",
+    "buch"
+  ],
+  "beschreibung": "A wie Apfel, B wie Ball, C wie Christbaum … Bruno Bär singt die ersten Buchstaben von A bis H, zu jedem Buchstaben gibt es ein Bild und ein Wort zum Mitsprechen. Ein Lernlied zum ABC für Kita und zu Hause, für Kinder ab 3 Jahren.",
+  "suchbegriffe": [
+    "ABC Lied Kinder",
+    "Buchstaben lernen Kinder",
+    "ABC lernen",
+    "Lernlied Kinder",
+    "Alphabet Kinderlied"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Lernlied",
+    "ABC",
+    "Buchstaben",
+    "Alphabet",
+    "Bär"
+  ]
+}

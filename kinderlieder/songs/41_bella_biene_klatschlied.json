@@ -1,0 +1,243 @@
+{
+  "titel": "Klatsch mit Bella – Mitmachlied mit Klatschen, Stampfen und Schnipsen für Kinder",
+  "kurztitel": "Klatsch mit Bella",
+  "figur": {
+    "typ": "biene",
+    "name": "Bella"
+  },
+  "melodie": "B",
+  "tempo": 112,
+  "tonart": "D",
+  "instrument": "marimba",
+  "begleitung": "gitarre",
+  "akzent": "#7b1fa2",
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "klatschen",
+      "zeilen": [
+        {
+          "text": "Klatschen, stampfen, eins, zwei, drei,",
+          "effekt": [
+            {
+              "typ": "klatsch",
+              "wort": "klatschen"
+            },
+            {
+              "typ": "stampf",
+              "wort": "stampfen"
+            }
+          ]
+        },
+        "komm, mach mit, sei auch dabei!",
+        "Hände, Füße, Finger, Knie,",
+        {
+          "text": "machen Musik wie noch nie!",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "klatschen": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "KLATSCHEN",
+      "zeilen": [
+        {
+          "text": "Klatsch, klatsch, klatsch, die Hände laut,",
+          "bild": "klatschen",
+          "effekt": {
+            "typ": "klatsch",
+            "wort": "klatsch",
+            "alle": true
+          }
+        },
+        {
+          "text": "bis die Bella staunend schaut!",
+          "bild": "klatschen",
+          "effekt": "tada"
+        },
+        {
+          "text": "Oben klatschen, unten auch,",
+          "bild": "klatschen",
+          "effekt": [
+            {
+              "typ": "klatsch",
+              "wort": "oben"
+            },
+            {
+              "typ": "klatsch",
+              "wort": "unten"
+            }
+          ]
+        },
+        {
+          "text": "hinterm Rücken, vor dem Bauch!",
+          "bild": "klatschen",
+          "effekt": [
+            {
+              "typ": "klatsch",
+              "wort": "rücken"
+            },
+            {
+              "typ": "klatsch",
+              "wort": "bauch"
+            }
+          ]
+        }
+      ]
+    },
+    "stampfen": {
+      "art": "strophe",
+      "farbe": "#6d4c41",
+      "wort": "STAMPFEN",
+      "zeilen": [
+        {
+          "text": "Stampf, stampf, stampf, die Füße schwer,",
+          "bild": "stiefel",
+          "effekt": {
+            "typ": "stampf",
+            "wort": "stampf",
+            "alle": true
+          }
+        },
+        {
+          "text": "wie ein großer, dicker Bär!",
+          "bild": "tatze",
+          "effekt": "boing"
+        },
+        {
+          "text": "Erst ganz leise, dann mit Krach,",
+          "bild": "stiefel",
+          "effekt": {
+            "typ": "stampf",
+            "wort": "krach"
+          }
+        },
+        {
+          "text": "stampfen, bis der Boden lacht!",
+          "bild": "stiefel",
+          "effekt": [
+            {
+              "typ": "stampf",
+              "wort": "stampfen"
+            },
+            {
+              "typ": "stampf",
+              "wort": "boden"
+            }
+          ]
+        }
+      ]
+    },
+    "schnipsen": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "SCHNIPSEN",
+      "zeilen": [
+        {
+          "text": "Schnips, schnips, schnips, die Finger klein,",
+          "bild": "sterne",
+          "effekt": {
+            "typ": "schnips",
+            "wort": "schnips",
+            "alle": true
+          }
+        },
+        {
+          "text": "das kann gar nicht schwierig sein!",
+          "bild": "sterne"
+        },
+        {
+          "text": "Klappt's noch nicht? Dann sag es so:",
+          "bild": "herz"
+        },
+        {
+          "text": "Schnipp, schnapp, schnipp – und du bist froh!",
+          "bild": "herz",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "patschen": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "PATSCHEN",
+      "zeilen": [
+        {
+          "text": "Patsch, patsch, patsch, auf jedes Knie,",
+          "bild": "hose",
+          "effekt": {
+            "typ": "patsch",
+            "wort": "patsch",
+            "alle": true
+          }
+        },
+        {
+          "text": "das ist leicht, das kann ich, sieh!",
+          "bild": "hose"
+        },
+        {
+          "text": "Schnell wie Regen, tropf, tropf, tropf,",
+          "bild": "regen",
+          "effekt": {
+            "typ": "patsch",
+            "wort": "tropf",
+            "alle": true
+          }
+        },
+        {
+          "text": "langsam, langsam – und dann: Stopp!",
+          "bild": "ampel_rot",
+          "effekt": "tada"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bella Biene! Heute machen wir Musik nur mit unseren Händen und Füßen. Steh auf und mach mit!"
+    },
+    "refrain",
+    {
+      "sprich": "Zuerst klatschen wir in die Hände. Ganz laut!"
+    },
+    "klatschen",
+    "refrain",
+    {
+      "sprich": "Jetzt stampfen wir mit den Füßen, wie ein Bär!"
+    },
+    "stampfen",
+    {
+      "sprich": "Und jetzt schnipsen wir mit den Fingern. Das ist schwer? Macht nichts!"
+    },
+    "schnipsen",
+    "refrain",
+    {
+      "sprich": "Und zum Schluss patschen wir auf die Knie, wie Regen!"
+    },
+    "patschen",
+    "refrain"
+  ],
+  "tschuess": "Klatschen, stampfen, schnipsen, patschen. Das war eine tolle Musik! Summ, summ, tschüss!",
+  "vorschau_bilder": [
+    "klatschen",
+    "stiefel",
+    "regen"
+  ],
+  "beschreibung": "Klatschen, stampfen, schnipsen und patschen – Bella Biene macht Musik nur mit Händen und Füßen, und alle machen mit! Ein fröhliches Mitmachlied für Kita und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Mitmachlied Kinder",
+    "Bewegungslied Kinder",
+    "Klatschlied Kinder",
+    "Körpermusik Kinder",
+    "Bewegungslieder Kita"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Mitmachlied",
+    "Bewegungslied",
+    "Klatschen",
+    "Biene"
+  ]
+}

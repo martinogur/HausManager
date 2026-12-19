@@ -1,0 +1,937 @@
+{
+  "titel": "Summ, summ, summ – Kinderlied zum Mitsingen mit Bella Biene",
+  "kurztitel": "Summ, summ, summ",
+  "herkunft": "Text: August Heinrich Hoffmann von Fallersleben (†1874), 1835/1843; Melodie: Volksweise aus Böhmen",
+  "figur": {
+    "typ": "biene",
+    "name": "Bella"
+  },
+  "takt": 2,
+  "tempo": 100,
+  "tonart": "E",
+  "instrument": "celesta",
+  "begleitung": "gitarre",
+  "akzent": "#f9a825",
+  "zwischenspiele": false,
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "07:30",
+  "teile": {
+    "s1": {
+      "art": "strophe",
+      "farbe": "#f57f17",
+      "wort": "SUMM, SUMM!",
+      "melodie": [
+        [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Summ, summ, summ!",
+          "bild": "figur:biene",
+          "effekt": "summ"
+        },
+        {
+          "text": "Bienchen, summ herum!",
+          "bild": "figur:biene"
+        },
+        {
+          "text": "Ei, wir tun dir nichts zuleide,",
+          "bild": "herz"
+        },
+        {
+          "text": "flieg nun aus in Wald und Heide!",
+          "bild": "tannenbaum"
+        },
+        {
+          "text": "Summ, summ, summ!",
+          "bild": "figur:biene",
+          "effekt": "summ"
+        },
+        {
+          "text": "Bienchen, summ herum!",
+          "bild": "figur:biene",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "s2": {
+      "art": "strophe",
+      "farbe": "#e91e63",
+      "wort": "BLUMEN",
+      "melodie": [
+        [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Summ, summ, summ!",
+          "bild": "figur:biene",
+          "effekt": "summ"
+        },
+        {
+          "text": "Bienchen, summ herum!",
+          "bild": "figur:biene"
+        },
+        {
+          "text": "such in Blumen, such in Blümchen",
+          "bild": "blume"
+        },
+        {
+          "text": "dir ein Tröpfchen, dir ein Krümchen!",
+          "bild": "blume"
+        },
+        {
+          "text": "Summ, summ, summ!",
+          "bild": "figur:biene",
+          "effekt": "summ"
+        },
+        {
+          "text": "Bienchen, summ herum!",
+          "bild": "figur:biene",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "s3": {
+      "art": "strophe",
+      "farbe": "#ff8f00",
+      "wort": "WABEN",
+      "melodie": [
+        [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Summ, summ, summ!",
+          "bild": "figur:biene",
+          "effekt": "summ"
+        },
+        {
+          "text": "Bienchen, summ herum!",
+          "bild": "figur:biene"
+        },
+        {
+          "text": "kehre heim mit reicher Habe,",
+          "bild": "honig"
+        },
+        {
+          "text": "bau uns manche volle Wabe!",
+          "bild": "honig"
+        },
+        {
+          "text": "Summ, summ, summ!",
+          "bild": "figur:biene",
+          "effekt": "summ"
+        },
+        {
+          "text": "Bienchen, summ herum!",
+          "bild": "figur:biene",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "s4": {
+      "art": "strophe",
+      "farbe": "#c62828",
+      "wort": "WEIHNACHTEN",
+      "melodie": [
+        [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Summ, summ, summ!",
+          "bild": "figur:biene",
+          "effekt": "summ"
+        },
+        {
+          "text": "Bienchen, summ herum!",
+          "bild": "figur:biene"
+        },
+        {
+          "text": "bei den heilig Christgeschenken",
+          "bild": "geschenk"
+        },
+        {
+          "text": "wollen wir auch dein gedenken,",
+          "bild": "kerze"
+        },
+        {
+          "text": "Summ, summ, summ!",
+          "bild": "figur:biene",
+          "effekt": "summ"
+        },
+        {
+          "text": "Bienchen, summ herum!",
+          "bild": "figur:biene",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "s5": {
+      "art": "strophe",
+      "farbe": "#6d4c41",
+      "wort": "HONIGKUCHEN",
+      "melodie": [
+        [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Summ, summ, summ!",
+          "bild": "figur:biene",
+          "effekt": "summ"
+        },
+        {
+          "text": "Bienchen, summ herum!",
+          "bild": "figur:biene"
+        },
+        {
+          "text": "wenn wir mit dem Wachsstock suchen",
+          "bild": "kerze"
+        },
+        {
+          "text": "Pfeffernüss und Honigkuchen.",
+          "bild": "plaetzchen"
+        },
+        {
+          "text": "Summ, summ, summ!",
+          "bild": "figur:biene",
+          "effekt": "summ"
+        },
+        {
+          "text": "Bienchen, summ herum!",
+          "bild": "figur:biene",
+          "effekt": "glitzer"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bella Biene! Es gibt ein Lied über Bienen, so wie mich. Summ, summ! Sing mit!"
+    },
+    "s1",
+    "s2",
+    {
+      "sprich": "Wir Bienen sammeln Nektar aus den Blumen. Daraus wird Honig!"
+    },
+    "s3",
+    {
+      "sprich": "Und aus Bienenwachs macht man Kerzen. Für die Weihnachtszeit!"
+    },
+    "s4",
+    "s5"
+  ],
+  "tschuess": "Summ, summ, summ! Bella fliegt nach Hause. Summ, summ, tschüss!",
+  "vorschau_bilder": [
+    "figur:biene",
+    "blume",
+    "honig"
+  ],
+  "beschreibung": "Summ, summ, summ, Bienchen summ herum! Das bekannte Kinderlied von Hoffmann von Fallersleben zum Mitsingen mit Text – gesungen von Bella Biene persönlich. Mit Blumen, Honig, Waben und Honigkuchen. Für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Summ summ summ",
+    "Summ summ summ Bienchen summ herum",
+    "Kinderlieder zum Mitsingen",
+    "Bienenlied Kinder",
+    "Volkslieder Kinder"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Volkslied",
+    "Biene",
+    "Hoffmann von Fallersleben",
+    "Mitsingen"
+  ]
+}

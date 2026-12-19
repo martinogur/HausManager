@@ -1,0 +1,1321 @@
+{
+  "titel": "Süßer die Glocken nie klingen – Weihnachtslied mit Bella Biene",
+  "kurztitel": "Süßer die Glocken nie klingen",
+  "herkunft": "Text: Friedrich Wilhelm Kritzinger (†1890), erstmals 1860; Melodie: Volksweise („Seht, wie die Sonne dort sinket“, Thüringen 1841)",
+  "figur": {
+    "typ": "biene",
+    "name": "Bella"
+  },
+  "takt": "6/8",
+  "tempo": 88,
+  "tonart": "F",
+  "instrument": "celesta",
+  "begleitung": "klavier",
+  "akzent": "#c62828",
+  "winter": true,
+  "zwischenspiele": false,
+  "veroeffentlichen_um": "07:30",
+  "aussprache": {
+    "Meere": "Mehre"
+  },
+  "teile": {
+    "glocken": {
+      "art": "strophe",
+      "farbe": "#c62828",
+      "wort": "GLOCKEN",
+      "melodie": [
+        [
+          [
+            2,
+            1.5
+          ],
+          [
+            2,
+            0.5
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1.5
+          ],
+          [
+            1,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            1.5
+          ],
+          [
+            4,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            1,
+            1.5
+          ],
+          [
+            1,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            3,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1.5
+          ],
+          [
+            1,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            3,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            1.5
+          ],
+          [
+            3,
+            0.5
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            7,
+            6,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Süßer die Glocken nie klingen",
+          "bild": "glocke"
+        },
+        {
+          "text": "als zu der Weihnachtszeit,",
+          "bild": "tannenbaum"
+        },
+        {
+          "text": "ist, als ob Engelein singen",
+          "bild": "stern"
+        },
+        {
+          "text": "wieder von Frieden und Freud,",
+          "bild": "herz"
+        },
+        {
+          "text": "wie sie gesungen in seliger Nacht,",
+          "bild": "sterne",
+          "effekt": "klingel"
+        },
+        {
+          "text": "wie sie gesungen in seliger Nacht!",
+          "bild": "sterne"
+        },
+        {
+          "text": "Glocken mit heiligem Klang,",
+          "bild": "glocke",
+          "effekt": "klingel"
+        },
+        {
+          "text": "klingt doch die Erde entlang!",
+          "bild": "glocke",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "christkind": {
+      "art": "strophe",
+      "farbe": "#f9a825",
+      "wort": "CHRISTKIND",
+      "melodie": [
+        [
+          [
+            2,
+            1.5
+          ],
+          [
+            2,
+            0.5
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1.5
+          ],
+          [
+            1,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            1.5
+          ],
+          [
+            4,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            1,
+            1.5
+          ],
+          [
+            1,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            3,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1.5
+          ],
+          [
+            1,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            3,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            1.5
+          ],
+          [
+            3,
+            0.5
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            7,
+            6,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "O wenn die Glocken erklingen,",
+          "bild": "glocke"
+        },
+        {
+          "text": "schnell sie das Christkindlein hört,",
+          "bild": "stern"
+        },
+        {
+          "text": "tut sich vom Himmel dann schwingen,",
+          "bild": "sterne"
+        },
+        {
+          "text": "eilet hernieder zur Erd,",
+          "bild": "schneeflocke"
+        },
+        {
+          "text": "segnet den Vater, die Mutter, das Kind,",
+          "bild": "herz",
+          "effekt": "klingel"
+        },
+        {
+          "text": "segnet den Vater, die Mutter, das Kind!",
+          "bild": "herz"
+        },
+        {
+          "text": "Glocken mit heiligem Klang,",
+          "bild": "glocke",
+          "effekt": "klingel"
+        },
+        {
+          "text": "klingt doch die Erde entlang!",
+          "bild": "glocke",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "ueberall": {
+      "art": "strophe",
+      "farbe": "#1565c0",
+      "wort": "ÜBERALL",
+      "melodie": [
+        [
+          [
+            2,
+            1.5
+          ],
+          [
+            2,
+            0.5
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1.5
+          ],
+          [
+            1,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            1.5
+          ],
+          [
+            4,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            1,
+            1.5
+          ],
+          [
+            1,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            3,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1.5
+          ],
+          [
+            1,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            3,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            1.5
+          ],
+          [
+            3,
+            0.5
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            7,
+            6,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Klinget mit lieblichem Schalle",
+          "bild": "glocke"
+        },
+        {
+          "text": "über die Meere noch weit,",
+          "bild": "schiff"
+        },
+        {
+          "text": "dass sich erfreuen doch alle",
+          "bild": "herz"
+        },
+        {
+          "text": "seliger Weihnachtszeit,",
+          "bild": "tannenbaum"
+        },
+        {
+          "text": "alle aufjauchzen mit einem Gesang,",
+          "bild": "kerze",
+          "effekt": "klingel"
+        },
+        {
+          "text": "alle aufjauchzen mit einem Gesang!",
+          "bild": "kerze"
+        },
+        {
+          "text": "Glocken mit heiligem Klang,",
+          "bild": "glocke",
+          "effekt": "klingel"
+        },
+        {
+          "text": "klingt doch die Erde entlang!",
+          "bild": "glocke",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "glocken_ende": {
+      "art": "strophe",
+      "farbe": "#c62828",
+      "wort": "GLOCKEN",
+      "melodie": [
+        [
+          [
+            2,
+            1.5
+          ],
+          [
+            2,
+            0.5
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1.5
+          ],
+          [
+            1,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            1.5
+          ],
+          [
+            4,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            1,
+            1.5
+          ],
+          [
+            1,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            3,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1.5
+          ],
+          [
+            1,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            3,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            1.5
+          ],
+          [
+            3,
+            0.5
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            7,
+            6,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Süßer die Glocken nie klingen",
+          "bild": "glocke"
+        },
+        {
+          "text": "als zu der Weihnachtszeit,",
+          "bild": "tannenbaum"
+        },
+        {
+          "text": "ist, als ob Engelein singen",
+          "bild": "stern"
+        },
+        {
+          "text": "wieder von Frieden und Freud,",
+          "bild": "herz"
+        },
+        {
+          "text": "wie sie gesungen in seliger Nacht,",
+          "bild": "sterne",
+          "effekt": "klingel"
+        },
+        {
+          "text": "wie sie gesungen in seliger Nacht!",
+          "bild": "sterne"
+        },
+        {
+          "text": "Glocken mit heiligem Klang,",
+          "bild": "glocke",
+          "effekt": "klingel"
+        },
+        {
+          "text": "klingt doch die Erde entlang!",
+          "bild": "glocke",
+          "effekt": "glitzer"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bella Biene. Hörst du die Glocken? Bimm, bamm! Sing mit mir das Glockenlied!"
+    },
+    "glocken",
+    {
+      "sprich": "Wenn die Glocken klingen, wird es ganz festlich."
+    },
+    "christkind",
+    {
+      "sprich": "Die Glocken klingen ganz weit, über das Meer, bis zu allen Kindern."
+    },
+    "ueberall",
+    {
+      "sprich": "Und noch einmal die erste Strophe, alle zusammen!"
+    },
+    "glocken_ende"
+  ],
+  "tschuess": "Bimm, bamm! Frohe Weihnachtszeit wünscht dir Bella Biene. Summ, summ, tschüss!",
+  "vorschau_bilder": [
+    "glocke",
+    "tannenbaum",
+    "sterne"
+  ],
+  "beschreibung": "Süßer die Glocken nie klingen – das bekannte Weihnachtslied zum Mitsingen mit Text, gesungen von Bella Biene. Mit goldenen Glocken, Tannenbaum und Sternen für die Advents- und Weihnachtszeit. Für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Süßer die Glocken nie klingen",
+    "Weihnachtslieder für Kinder",
+    "Weihnachtslied Kinder",
+    "Weihnachtslieder zum Mitsingen",
+    "Adventslieder für Kinder"
+  ],
+  "tags": [
+    "Weihnachtslied",
+    "Adventslied",
+    "Glocken",
+    "Volkslied",
+    "Biene"
+  ]
+}

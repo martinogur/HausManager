@@ -1,0 +1,65 @@
+{
+  "titel": "Hopsi hüpft – Bewegungslied zum Mitmachen mit Hopsi Hase",
+  "kurztitel": "Hopsi hüpft",
+  "figur": {"typ": "hase", "name": "Hopsi"},
+  "melodie": "D",
+  "tempo": 120,
+  "tonart": "F",
+  "instrument": "celesta",
+  "begleitung": "klavier",
+  "akzent": "#00897b",
+  "veroeffentlichen_um": "18:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "moehre", "zeilen": [
+      {"text": "Hopp, hopp, hopp, wer hüpft mit mir?", "effekt": "boing"},
+      "Hopsi Hase hüpft schon hier!",
+      "Hüpf mal hoch und hüpf mal weit,",
+      {"text": "hüpfen ist die schönste Zeit!", "effekt": "glitzer"}
+    ]},
+    "zwei": {"art": "strophe", "farbe": "#1e88e5", "wort": "ZWEI BEINE", "zeilen": [
+      {"text": "Auf zwei Beinen, Füße zu,", "bild": "stiefel", "effekt": "boing"},
+      {"text": "hopp und hopp, so hüpfst auch du!", "bild": "stiefel", "effekt": "boing"},
+      {"text": "Eins, zwei, drei, vier, fünf mal hopp,", "zahlen": true, "zaehlobjekt": "moehre"},
+      {"text": "und dann bleiben wir kurz stopp!", "bild": "herz", "effekt": "tick"}
+    ]},
+    "ein": {"art": "strophe", "farbe": "#fb8c00", "wort": "EIN BEIN", "zeilen": [
+      {"text": "Jetzt ein Bein, das andre hoch,", "bild": "stiefel"},
+      {"text": "wackel, wackel – hältst du's noch?", "bild": "stiefel", "effekt": "wusch"},
+      {"text": "Hüpf auf einem Bein herum,", "bild": "ball", "effekt": "boing"},
+      {"text": "und das andre – plumps, bum, bum!", "bild": "ball", "effekt": "platsch"}
+    ]},
+    "hasensprung": {"art": "strophe", "farbe": "#43a047", "wort": "HASENSPRUNG", "zeilen": [
+      {"text": "Hasensprung, die Pfoten vor,", "bild": "moehre"},
+      {"text": "Pfoten runter, Po empor!", "bild": "blume", "effekt": "boing"},
+      {"text": "Hoppel, hoppel, durch das Gras,", "bild": "blume"},
+      {"text": "Hasenhüpfen macht viel Spaß!", "bild": "moehre", "effekt": "glitzer"}
+    ]},
+    "hoch": {"art": "strophe", "farbe": "#8e24aa", "wort": "GANZ HOCH", "zeilen": [
+      {"text": "Jetzt ganz hoch, die Arme rauf,", "bild": "regenbogen", "effekt": "boing"},
+      {"text": "spring zum Himmel, spring hinauf!", "bild": "regenbogen", "effekt": "boing"},
+      {"text": "Und dann leise, Schritt für Schritt,", "bild": "herz"},
+      {"text": "Hopsi ruht sich aus – du mit!", "bild": "herz", "effekt": "tada"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Hopsi Hase! Ich hüpfe sooo gern! Hüpfst du mit mir? Steh auf und mach mit!"},
+    "refrain",
+    {"sprich": "Zuerst hüpfen wir auf beiden Beinen. Zählst du mit?"},
+    "zwei",
+    "refrain",
+    {"sprich": "Und jetzt auf einem Bein! Das ist ganz schön schwer!"},
+    "ein",
+    "refrain",
+    {"sprich": "Jetzt machen wir den Hasensprung! Hände auf den Boden und hoppel los!"},
+    "hasensprung",
+    "refrain",
+    {"sprich": "Und jetzt hüpfen wir ganz, ganz hoch!"},
+    "hoch",
+    "refrain"
+  ],
+  "tschuess": "Zwei Beine, ein Bein, Hasensprung und ganz hoch. Du bist ein toller Hüpfer! Hopp, hopp, tschüss!",
+  "vorschau_bilder": ["moehre", "stiefel", "regenbogen"],
+  "beschreibung": "Hopp, hopp, hopp – Hopsi Hase hüpft, und alle machen mit: auf zwei Beinen, auf einem Bein, im Hasensprung und ganz hoch zum Himmel! Ein fröhliches Bewegungslied zum Mitmachen und Austoben für Kita und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Bewegungslied Kinder", "Hüpflied Kinder", "Mitmachlied Kinder", "Bewegungslieder Kita", "Tanzlied für Kinder"],
+  "tags": ["Kinderlied", "Bewegungslied", "Mitmachlied", "Hüpfen", "Hase"]
+}

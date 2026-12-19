@@ -1,0 +1,22 @@
+{
+  "titel": "Welche Form hat der Baumschmuck? Formen raten mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "WELCHE FORM?",
+  "akzent": "#2e7d32",
+  "palette": 0,
+  "tempo": 110,
+  "tonart": "D",
+  "instrument": "glockenspiel",
+  "start": "Hopsi schmückt den Weihnachtsbaum! Welche Form hat der Schmuck? Rate mal!",
+  "fragen": ["Und welche Form hat das?", "Und das hier?", "Und der ganze Baum?"],
+  "dinge": [
+    {"bild": "kugel", "hinweis_bild": "kugel", "hinweis_farbe": "#e53935", "wort": "KREIS", "antwort": "Ein Kreis! Die Kugel ist ganz rund!", "farbe": "#e53935"},
+    {"bild": "stern", "wort": "STERN", "antwort": "Ein Stern! Der kommt ganz nach oben!", "farbe": "#f9a825"},
+    {"bild": "herz", "wort": "HERZ", "antwort": "Ein Herz! Für dich!", "farbe": "#ec407a"},
+    {"bild": "tannenbaum", "wort": "DREIECK", "antwort": "Ein Dreieck! Der Tannenbaum ist spitz wie ein Dreieck!", "farbe": "#2e7d32"}
+  ],
+  "ende": "Welchen Baumschmuck magst du am liebsten?",
+  "beschreibung": "Kreis, Stern, Herz oder Dreieck? Rate mit Hopsi Hase, welche Form der Weihnachtsschmuck hat! 3, 2, 1 – und los! Ein Formen-Ratespiel für die Weihnachtszeit, für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Formen lernen Kinder", "Weihnachtsbaum Kinder", "Rate mal Kinder", "Formen raten Weihnachten"],
+  "tags": ["Ratespiel für Kinder", "Formen", "Weihnachtsbaum", "Weihnachten", "Liederwiese"]
+}

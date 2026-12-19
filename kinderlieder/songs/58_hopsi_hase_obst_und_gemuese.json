@@ -1,0 +1,63 @@
+{
+  "titel": "Obst und Gemüse – Lernlied über gesundes Essen mit Hopsi Hase",
+  "kurztitel": "Obst und Gemüse",
+  "figur": {"typ": "hase", "name": "Hopsi"},
+  "melodie": "A",
+  "tempo": 108,
+  "tonart": "C",
+  "instrument": "marimba",
+  "begleitung": "klavier",
+  "akzent": "#43a047",
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "apfel", "zeilen": [
+      "Obst, Gemüse, bunt und frisch,",
+      {"text": "kommen heute auf den Tisch!", "effekt": "plopp"},
+      "Knackig, saftig, süß und fein,",
+      {"text": "Hopsi beißt mit Freude rein!", "effekt": "tada"}
+    ]},
+    "obst": {"art": "strophe", "farbe": "#e53935", "wort": "OBST", "zeilen": [
+      {"text": "Roter Apfel, knack, knack, knack,", "bild": "apfel", "effekt": {"typ": "plopp", "wort": "knack", "alle": true}},
+      {"text": "in die Brotdose, zack, zack!", "bild": "apfel", "effekt": "wusch"},
+      {"text": "Die Banane, krumm und gelb,", "bild": "banane"},
+      {"text": "schäl sie ab – so geht das, gell?", "bild": "banane", "effekt": "glitzer"}
+    ]},
+    "gemuese": {"art": "strophe", "farbe": "#fb8c00", "wort": "GEMÜSE", "zeilen": [
+      {"text": "Möhren knacken, knusper, knack,", "bild": "moehre", "effekt": "plopp"},
+      {"text": "Hopsi isst sie Sack für Sack!", "bild": "moehre", "effekt": "boing"},
+      {"text": "Grüne Gurke, lang und kühl,", "bild": "gurke"},
+      {"text": "rote Tomaten – ganz viel!", "bild": "tomate", "effekt": "glitzer"}
+    ]},
+    "brokkoli": {"art": "strophe", "farbe": "#2e7d32", "wort": "BROKKOLI", "zeilen": [
+      {"text": "Brokkoli, ein kleiner Baum,", "bild": "brokkoli"},
+      {"text": "grün und lecker – wie im Traum!", "bild": "brokkoli", "effekt": "glitzer"},
+      {"text": "Kleine Bäumchen, iss sie auf,", "bild": "brokkoli", "effekt": "plopp"},
+      {"text": "und dann wächst du hoch hinauf!", "bild": "tannenbaum", "effekt": "boing"}
+    ]},
+    "bunt": {"art": "strophe", "farbe": "#8e24aa", "wort": "BUNT ESSEN", "zeilen": [
+      {"text": "Rot und gelb und grün und blau,", "bild": "regenbogen"},
+      {"text": "bunte Teller – schau, schau, schau!", "bild": "teller", "effekt": "glitzer"},
+      {"text": "Iss dich bunt, das ist gesund,", "bild": "traube"},
+      {"text": "Wasser trinken – kerngesund!", "bild": "herz", "effekt": "tada"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Hopsi Hase! Ich habe Hunger. Was essen wir heute? Obst und Gemüse! Das macht stark."},
+    "refrain",
+    {"sprich": "Zuerst das Obst: Apfel und Banane."},
+    "obst",
+    {"sprich": "Und jetzt Gemüse. Meine Lieblings-Möhren!"},
+    "gemuese",
+    "refrain",
+    {"sprich": "Kennst du Brokkoli? Er sieht aus wie ein kleiner Baum!"},
+    "brokkoli",
+    {"sprich": "Und das Beste: ganz bunt essen!"},
+    "bunt",
+    "refrain"
+  ],
+  "tschuess": "Apfel, Banane, Möhre, Gurke, Tomate und Brokkoli. Guten Appetit! Hopp, hopp, tschüss!",
+  "vorschau_bilder": ["apfel", "moehre", "brokkoli"],
+  "beschreibung": "Obst und Gemüse, bunt und frisch! Hopsi Hase singt über Apfel und Banane, Möhren, Gurke und Tomaten und den Brokkoli, der aussieht wie ein kleiner Baum. Ein Lernlied über gesundes, buntes Essen für Kita und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Obst und Gemüse Kinder", "gesundes Essen Kinder", "Lernlied Kinder", "Ernährung Kinderlied", "Kinderlied Essen"],
+  "tags": ["Kinderlied", "Lernlied", "Obst", "Gemüse", "Gesund", "Hase"]
+}

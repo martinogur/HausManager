@@ -1,0 +1,20 @@
+{
+  "titel": "Wie viele Schneemänner? Zählen bis 5 mit Bella Biene 🐝 Zählspiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "WIE VIELE?",
+  "akzent": "#0277bd",
+  "palette": 1,
+  "tempo": 104,
+  "tonart": "E",
+  "instrument": "celesta",
+  "dinge": [
+    {"bild": "schneemann", "anzahl": 3, "frage": "Wie viele Schneemänner sind das? Zähl mit!", "wort": "DREI", "antwort": "Drei Schneemänner! Eins, zwei, drei!", "farbe": "#0277bd"},
+    {"bild": "schneemann", "anzahl": 1, "frage": "Und wie viele sind es jetzt?", "wort": "EINS", "antwort": "Nur einer! Ein Schneemann ganz allein.", "farbe": "#00897b"},
+    {"bild": "schneemann", "anzahl": 5, "frage": "Oh, so viele! Wie viele siehst du?", "wort": "FÜNF", "antwort": "Fünf Schneemänner! Super gezählt!", "farbe": "#5e35b1"},
+    {"bild": "schneemann", "anzahl": 2, "frage": "Und zum Schluss? Zähl mal!", "wort": "ZWEI", "antwort": "Zwei Schneemänner! Eins, zwei!", "farbe": "#e53935"}
+  ],
+  "ende": "Hast du schon einmal einen Schneemann gebaut?",
+  "beschreibung": "Wie viele Schneemänner siehst du? Zähl mit Bella Biene bis fünf! 3, 2, 1 – und los! Ein Winter-Zählspiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Zählen lernen Kinder", "Zählen bis 5", "Schneemann Kinder", "Zählspiel für Kinder"],
+  "tags": ["Ratespiel für Kinder", "Zahlen lernen", "Schneemann", "Winter", "Liederwiese"]
+}

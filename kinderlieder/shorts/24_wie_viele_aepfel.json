@@ -1,0 +1,20 @@
+{
+  "titel": "Wie viele Äpfel? Zählen bis 5 mit Hopsi Hase 🐰 Zählspiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "WIE VIELE?",
+  "akzent": "#43a047",
+  "palette": 2,
+  "tempo": 112,
+  "tonart": "C",
+  "instrument": "xylophon",
+  "dinge": [
+    {"bild": "apfel", "anzahl": 3, "frage": "Wie viele rote Äpfel sind das? Zähl mit!", "wort": "DREI", "antwort": "Drei rote Äpfel! Eins, zwei, drei!", "farbe": "#e53935"},
+    {"bild": "apfel", "anzahl": 5, "frage": "Und wie viele grüne Äpfel?", "wort": "FÜNF", "antwort": "Fünf grüne Äpfel! Knack, knack!", "farbe": "#7cb342"},
+    {"bild": "apfel", "anzahl": 1, "frage": "Wie viele gelbe Äpfel siehst du?", "wort": "EINS", "antwort": "Ein gelber Apfel! Mmh!", "farbe": "#fbc02d"},
+    {"bild": "apfel", "anzahl": 4, "frage": "Und jetzt? Wie viele Äpfel?", "wort": "VIER", "antwort": "Vier Äpfel! Super gezählt!", "farbe": "#e53935"}
+  ],
+  "ende": "Toll gezählt! Isst du auch gern Äpfel?",
+  "beschreibung": "Wie viele rote, grüne und gelbe Äpfel siehst du? Zähl mit Hopsi Hase bis fünf! 3, 2, 1 – und los! Ein Zählspiel mit Farben für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Zählen lernen Kinder", "Zählen bis 5", "Zahlen lernen Kleinkinder", "Zählspiel für Kinder"],
+  "tags": ["Ratespiel für Kinder", "Zahlen lernen", "Obst", "Kinder Quiz", "Liederwiese"]
+}

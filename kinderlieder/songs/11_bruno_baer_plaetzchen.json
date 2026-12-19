@@ -1,0 +1,55 @@
+{
+  "titel": "Bruno backt Plätzchen – Plätzchen-Backlied für die Adventszeit",
+  "kurztitel": "Bruno backt Plätzchen",
+  "figur": {"typ": "baer", "name": "Bruno"},
+  "melodie": "A",
+  "tempo": 104,
+  "tonart": "F",
+  "instrument": "xylophon",
+  "begleitung": "klavier",
+  "akzent": "#ff8f00",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "plaetzchen", "zeilen": [
+      "Bruno backt im Weihnachtshaus,",
+      {"text": "Plätzchen kommen bald heraus!", "effekt": "glitzer"},
+      "Stern und Herz und Mond so fein,",
+      "ach, wie lecker wird das sein!"
+    ]},
+    "zutaten": {"art": "strophe", "farbe": "#1e88e5", "wort": "ZUTATEN", "zeilen": [
+      {"text": "Mehl kommt in die Schüssel rein,", "bild": "mehl", "effekt": "plopp"},
+      {"text": "Zucker, Butter obendrein.", "bild": "schuessel"},
+      {"text": "Eier, eins und zwei, schau her,", "zahlen": true, "zaehlobjekt": "ei"},
+      {"text": "rühren, rühren, gar nicht schwer!", "bild": "schuessel", "effekt": "schrubb"}
+    ]},
+    "ausstechen": {"art": "strophe", "farbe": "#e53935", "wort": "AUSSTECHEN", "zeilen": [
+      {"text": "Teig ausrollen, flach und breit,", "bild": "teig"},
+      {"text": "Förmchen liegen schon bereit.", "bild": "formen"},
+      {"text": "Ausstechen: ein Stern, ein Herz,", "bild": "stern", "farbe": "#fbc02d"},
+      {"text": "und ein Mond, das ist kein Scherz!", "bild": "mond", "effekt": "glitzer"}
+    ]},
+    "ofen": {"art": "strophe", "farbe": "#ff8f00", "wort": "OFEN", "zeilen": [
+      {"text": "In den Ofen, warm und heiß,", "bild": "ofen"},
+      {"text": "Bruno wartet still und leis.", "bild": "ofen"},
+      {"text": "Bimmel, bimmel, kling, kling, kling:", "bild": "wecker", "effekt": "klingel"},
+      {"text": "fertig ist das gute Ding!", "bild": "plaetzchen", "effekt": "glitzer"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Bruno Bär! Heute backen wir Plätzchen. Hast du schon mal Plätzchen gebacken?"},
+    "refrain",
+    {"sprich": "Was brauchen wir? Mehl, Zucker, Butter und Eier. Zählst du die Eier mit?"},
+    "zutaten",
+    "refrain",
+    {"sprich": "Jetzt stechen wir Formen aus. Welche Form magst du am liebsten?"},
+    "ausstechen",
+    "refrain",
+    {"sprich": "Ab in den Ofen! Aber Vorsicht, der Ofen ist heiß. Das macht ein Erwachsener!"},
+    "ofen",
+    "refrain"
+  ],
+  "tschuess": "Mmh, lecker! Ich teile meine Plätzchen mit Bella und Hopsi. Teilen macht Freude! Tschüss!",
+  "vorschau_bilder": ["plaetzchen", "schuessel", "ofen"],
+  "beschreibung": "Bruno Bär backt Weihnachtsplätzchen: Mehl, Zucker, Butter und zwei Eier in die Schüssel, rühren, Teig ausrollen und Sterne, Herzen und Monde ausstechen. Ab in den Ofen – das macht ein Erwachsener! Ein fröhliches Backlied für die Adventszeit zum Mitsingen für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Plätzchen backen Lied", "Backlied für Kinder", "Adventslieder für Kinder", "Kinderlied Plätzchen"],
+  "tags": ["Kinderlied", "Plätzchen", "Backen", "Advent", "Weihnachten", "Formen", "Bär"]
+}

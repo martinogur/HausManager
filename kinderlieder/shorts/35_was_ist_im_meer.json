@@ -1,0 +1,22 @@
+{
+  "titel": "Was ist im Meer? Rate mal mit Bella Biene 🐝 Ratespiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "WAS IST IM MEER?",
+  "akzent": "#0288d1",
+  "palette": 1,
+  "tempo": 112,
+  "tonart": "D",
+  "instrument": "glockenspiel",
+  "start": "Wir sind am Meer! Was ist da versteckt? Rate mal!",
+  "fragen": ["Und was ist das?", "Was schwimmt denn hier?", "Und das letzte?"],
+  "dinge": [
+    {"bild": "muschel", "wort": "MUSCHEL", "antwort": "Eine Muschel! Die finde ich am Strand.", "farbe": "#ec407a"},
+    {"bild": "fisch", "wort": "FISCH", "antwort": "Ein Fisch! Blubb, blubb!", "farbe": "#fb8c00", "geraeusch": "blubb"},
+    {"bild": "schiff", "wort": "SCHIFF", "antwort": "Ein Schiff! Es schaukelt auf den Wellen.", "farbe": "#e53935"},
+    {"bild": "seestern", "wort": "SEESTERN", "antwort": "Ein Seestern! Hallo, Seestern!", "farbe": "#ff7043"}
+  ],
+  "ende": "Warst du schon einmal am Meer?",
+  "beschreibung": "Muschel, Fisch, Schiff oder Seestern? Rate mit Bella Biene, was am Meer versteckt ist! 3, 2, 1 – und los! Ein Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Ratespiel Kinder", "Meer Kinder", "Meerestiere Kinder", "Rate mal Kinder"],
+  "tags": ["Ratespiel für Kinder", "Meer", "Meerestiere", "Kinder Quiz", "Liederwiese"]
+}

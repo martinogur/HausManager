@@ -1,0 +1,20 @@
+{
+  "titel": "Wie viele Sterne? Zählen bis 5 mit Bella Biene 🐝 Zählspiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "WIE VIELE?",
+  "akzent": "#fbc02d",
+  "palette": 3,
+  "tempo": 102,
+  "tonart": "C",
+  "instrument": "celesta",
+  "dinge": [
+    {"bild": "stern", "anzahl": 2, "frage": "Schau mal, Sterne! Wie viele sind es? Zähl mit!", "wort": "ZWEI", "antwort": "Zwei Sterne! Eins, zwei!", "farbe": "#fbc02d"},
+    {"bild": "stern", "anzahl": 5, "frage": "Und jetzt? Wie viele Sterne?", "wort": "FÜNF", "antwort": "Fünf Sterne! Eins, zwei, drei, vier, fünf!", "farbe": "#1e88e5"},
+    {"bild": "stern", "anzahl": 3, "frage": "Zähl noch mal! Wie viele?", "wort": "DREI", "antwort": "Drei Sterne! Eins, zwei, drei!", "farbe": "#8e24aa"},
+    {"bild": "stern", "anzahl": 1, "frage": "Und zum Schluss? Zähl mal!", "wort": "EINS", "antwort": "Ein Stern! Ganz oben am Tannenbaum!", "farbe": "#c62828"}
+  ],
+  "ende": "Wie viele Sterne siehst du heute Abend?",
+  "beschreibung": "Wie viele Sterne leuchten da? Zähl mit Bella Biene bis fünf! Ein Zählspiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Zählen lernen Kinder", "Zählen bis 5", "Sterne zählen", "Zählspiel für Kinder"],
+  "tags": ["Ratespiel für Kinder", "Zahlen lernen", "Sterne", "Zählen", "Liederwiese"]
+}

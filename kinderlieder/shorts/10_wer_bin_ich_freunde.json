@@ -1,0 +1,20 @@
+{
+  "titel": "Wer bin ich? Die Liederwiese-Freunde raten mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "WER BIN ICH?",
+  "akzent": "#8e24aa",
+  "palette": 0,
+  "tempo": 116,
+  "tonart": "G",
+  "instrument": "glockenspiel",
+  "dinge": [
+    {"bild": "figur:biene", "frage": "Summ, summ! Wer bin ich?", "geraeusch": "summ", "wort": "BELLA", "antwort": "Bella Biene! Hallo, Bella!", "farbe": "#f9b800"},
+    {"bild": "figur:baer", "frage": "Brumm, brumm! Wer ist das?", "wort": "BRUNO", "antwort": "Bruno Bär! Brumm, brumm!", "farbe": "#8d6e63"},
+    {"bild": "figur:frosch", "frage": "Quak, quak! Wer bin ich?", "geraeusch": "quak", "wort": "FROSCH", "antwort": "Fritz Frosch! Quak, quak!", "farbe": "#43a047"},
+    {"bild": "figur:katze", "frage": "Miau! Wer ist das?", "wort": "KATZE", "antwort": "Mimi Katze! Miau, miau!", "farbe": "#f4511e"}
+  ],
+  "ende": "Wie viele Freunde hast du erraten?",
+  "beschreibung": "Summ, brumm, quak, miau – wer versteckt sich da? Rate mit Hopsi Hase die Liederwiese-Freunde: Bella Biene, Bruno Bär, Fritz Frosch und Mimi Katze! 3, 2, 1 – und los! Ein Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Tierstimmen für Kinder", "Wer bin ich Kinder", "Ratespiel Kleinkinder", "Rate mal Tiere"],
+  "tags": ["Ratespiel für Kinder", "Tiere", "Kinder Quiz", "Rate mal", "Liederwiese"]
+}

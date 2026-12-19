@@ -1,0 +1,23 @@
+{
+  "titel": "Welche Form ist das? Formen raten mit Bella Biene 🐝 Ratespiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "WELCHE FORM?",
+  "akzent": "#8e24aa",
+  "palette": 3,
+  "tempo": 116,
+  "tonart": "C",
+  "instrument": "marimba",
+  "start": "Welche Form ist das? Rate mal!",
+  "fragen": ["Und welche Form ist das?", "Weißt du, wie die heißt?", "Und jetzt? Welche Form?", "Und die letzte?"],
+  "dinge": [
+    {"bild": "kreis", "wort": "KREIS", "antwort": "Ein Kreis! Ganz rund, wie ein Ball!", "farbe": "#e53935"},
+    {"bild": "dreieck", "wort": "DREIECK", "antwort": "Ein Dreieck! Eins, zwei, drei Ecken!", "farbe": "#43a047"},
+    {"bild": "stern", "wort": "STERN", "antwort": "Ein Stern! Funkel, funkel!", "farbe": "#fbc02d"},
+    {"bild": "viereck", "wort": "VIERECK", "antwort": "Ein Viereck! Vier Ecken!", "farbe": "#1e88e5"},
+    {"bild": "herz", "wort": "HERZ", "antwort": "Ein Herz! Bumm, bumm!", "farbe": "#e91e63"}
+  ],
+  "ende": "Wie viele Formen hast du erraten?",
+  "beschreibung": "Kreis, Dreieck, Stern, Viereck oder Herz? Rate mit Bella Biene, welche Form sich im Schatten versteckt! 3, 2, 1 – und los! Ein Formen-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Formen lernen Kinder", "Formen raten", "Kreis Dreieck Viereck", "Formen für Kleinkinder"],
+  "tags": ["Ratespiel für Kinder", "Formen", "Kinder Quiz", "Rate mal", "Liederwiese"]
+}
