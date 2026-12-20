@@ -93,7 +93,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [ ] **Hopsi zählt Finger**: zählen bis 5 an einer Hand, dann bis 10 – *am 18.12. übersprungen: Finger-Short 63 lief erst am 16.12.; frühestens ab 24.12.*
 - [x] **Bruno geht baden**: Badewanne, Quietscheente, Haare waschen, Schaum
 - [x] **Mein Körper**: Augen, Ohren, Nase, Mund, Hände, Füße, was sie alles können
-- [ ] **Die Jahreszeiten**: Frühling, Sommer, Herbst, Winter
+- [x] **Die Jahreszeiten**: Frühling, Sommer, Herbst, Winter
 - [ ] **Geburtstag auf der Liederwiese**: eigenes Geburtstagslied mit Kuchen und Kerzen zählen
 - [ ] **Bella zählt Blumen**: 1 bis 10, jede Strophe eine neue Farbe
 - [ ] **Der Bauernhof**: Traktor, Heu, Eier, Milch, woher das Essen kommt
@@ -150,6 +150,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was brauchst du im Schnee?** (Schlitten, Mütze, Schaufel, Schneemann; Hinweis-Rätsel) – vom Lernlied-Agenten am 19.12. ergänzt, Liste war leer
 - [x] **Wie viele Sterne?** (Zählen; `anzahl`, bunte Sterne) – vom Mitmach-Agenten am 19.12. ergänzt, Liste war leer
 - [x] **Was gehört ins Badezimmer?** (Zahnbürste, Seife, Quietscheente, Handtuch; Hinweis-Rätsel) – vom Klassiker-Agenten am 20.12. ergänzt, Liste war leer
+- [x] **Welches Tier ist das?** (Pinguin, Schaf, Igel, Katze; Schattenbild) – vom Lernlied-Agenten am 20.12. ergänzt, Liste war leer
 - [x] **Rate mal! Weihnachten** (Tannenbaum, Glocke, Plätzchen, Nikolaus; Schattenbild)
 - [x] **Was ist gelb?** (Banane, Sonne, Küken, Biene; Farben)
 - [x] **Wer macht Muh, Mäh und Wau?** (Geräusch raten; Kuh, Hund, Ente, Schaf)
@@ -213,6 +214,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-20: Lied 79 „Die Jahreszeiten“ (Bella; Frühling mit Blumen und Vögeln, Sommer am Strand, Herbst mit Blättern und Pfützen, Winter mit Schneemann; Melodie B, Pizzicato); Short 76 „Welches Tier ist das?“ (Bruno, Schattenbild, eigene Idee)
 - 2026-12-20: Lied 78 „Stille Nacht, heilige Nacht“ (Bruno; Gruber-Originalmelodie 1818 und Mohrs Originaltext aus der Wikipedia (LilyPond), 6/8, nach C transponiert; Strophen 1, 6 (Hirten) und 2 (Gottes Sohn); Nachtbilder, Gitarre); Short 75 „Was gehört ins Badezimmer?“ (Hopsi, Hinweis-Rätsel, eigene Idee)
 - 2026-12-19: Lied 77 „Langsam wie die Schnecke“ (Hopsi; langsam kriechen mit Fühler-Fingern, schnell hüpfen, Maus trippelt, Bär stampft, Karussell, Stopp; Melodie A, Marimba); Short 74 „Wie viele Sterne?“ (Bella, Zählen, eigene Idee). Uploads laufen wieder (Zugang am 18./19.12. erneuert); liegengebliebene Läufe werden nach und nach neu gestartet
 - 2026-12-19: Lied 76 „Mein Körper“ (Bella; Augen, Ohren, Nase, Mund, Hände, Füße zum Mitzeigen; eigener Text, nicht „Kopf und Schulter“; neue Bilder `gesicht_kind`, `gesicht_augen`, `gesicht_ohren`, `gesicht_nase`, `gesicht_mund`; „Sterne zählen“ und „Hopsi zählt Finger“ bis 24.12. zurückgestellt; Melodie E, Glockenspiel); Short 73 „Was brauchst du im Schnee?“ (Bruno, Hinweis-Rätsel, eigene Idee)
