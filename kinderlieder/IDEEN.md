@@ -3,17 +3,21 @@
 Jeder Agent nimmt jeden Morgen die **erste offene Idee** (`[ ]`) aus der Liste seiner Spur, setzt sie danach auf `[x]` und trägt
 Datum und Dateiname ein. Du kannst die Liste jederzeit umsortieren, ergänzen oder Ideen streichen.
 
-## Abwechslung (Ideen-Agent, Stand 2026-12-13)
+## Abwechslung (Ideen-Agent, Stand 2026-12-20)
 
-Auswertung der Lieder 39–59 und Shorts 36–56 (letzte 7 Tage):
-- **Figuren:** Lieder Bella 8×, Hopsi 7×, Bruno 6× – ausgeglichen. Shorts ebenso (8/7/6).
-- **Tonart:** F 6× von 21 → seltener F, öfter G, Es oder B.
-- **Begleitung:** Gitarre 11×, Klavier 10× – ausgeglichen.
-- **Instrumente/Melodien:** gut verteilt; Pizzicato und Spieluhr seltener (je 2×).
-- **Themen:** viel Winter/Weihnachten – passt zur Jahreszeit; ab dem 27.12. mehr ganzjährige Themen (Uhr, ABC, Körper, Freunde).
-- **Klassiker:** „Alle meine Entchen“ und „Bruder Jakob“ haben nur eine traditionelle Strophe – Videos dadurch kurz (1–2 Minuten); das ist für Kleinkinder in Ordnung.
-- **Short-Formate:** Schattenbild/Farben/Formen 8×, Zählen 5×, Hinweis-Rätsel/Geräusch 5×, Hinweis-Bild 3× – ausgeglichen.
-  Die Short-Liste war zweimal leer (12. und 13.12.) – jetzt wieder 14 Ideen.
+Auswertung der Lieder 63–80 und Shorts 60–77 (15.–20.12.):
+- **Figuren:** Lieder je 6× Bella, Bruno, Hopsi; Shorts ebenso je 6× – ausgeglichen.
+- **Tonart:** F 4× von 18, sonst gut verteilt → weiter seltener F; B und Es wieder öfter.
+- **Instrumente:** Xylophon 4×, Klavier und Spieluhr nur je 1× → mehr Klavier/Spieluhr, weniger Xylophon.
+- **Begleitung:** Gitarre 10×, Klavier 8× – ausgeglichen.
+- **Klassiker:** 6 von 18 Liedern; Weihnachtslieder bis 26.12. vorziehen, danach Winter- und Ganzjahreslieder.
+- **Short-Formate:** Schattenbild/Farben/Formen 9×, Zählen 5×, Hinweis/Geräusch 4× → mehr Geräusch-Rätsel.
+  Die Short-Liste war vom 18. bis 20.12. leer; die Agenten haben eigene Ideen ergänzt (Kerzen, Weihnachten, Schnee,
+  Sterne, Bad, Tiere, Glocken). Jetzt wieder 14 Ideen.
+- **Bilder:** Neu sind `engel`, `roboter`, `seifenblasen`, `pferd`, `hand1`–`hand5`, `gesicht_*`. Für Bus, Traktor,
+  Elefant, Giraffe oder Affe gibt es noch keine Bilder – Ideen damit erst nach dem Zeichnen nehmen.
+- **YouTube:** Zugang lief vom 15. bis 18.12. nicht; alle liegengebliebenen Videos sind am 19./20.12. nachgeladen.
+  Alle Videos sind weiterhin privat, bis sie in YouTube Studio freigeschaltet werden.
 - **Gelernt:** Die erste offene Idee wird übersprungen, wenn dieselbe Figur gerade gesungen hat oder das Thema
   in den letzten 7 Tagen schon vorkam – in dem Fall singt eine andere Figur oder die Idee bekommt einen Vermerk.
 
@@ -50,6 +54,8 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Guten Abend, gut' Nacht** (Bruno) – Melodie Johannes Brahms (†1897), Text volkstümlich (Des Knaben Wunderhorn)
 - [x] **Grün, grün, grün sind alle meine Kleider** (Bella, Farben) – volkstümlich
 - [x] **Hopp, hopp, hopp, Pferdchen lauf Galopp** (Hopsi) – Text Karl Hahn (Lebensdaten vor Verwendung prüfen), Melodie Carl Gottlieb Hering (†1853)
+- [ ] **Es ist ein Ros entsprungen** (Bruno, ruhig, 21.–24.12.) – volkstümlich, Speyerer Gesangbuch 1599; LilyPond-Noten in der Wikipedia
+- [ ] **Zu Bethlehem geboren** (Bella, bis 26.12.) – Text Friedrich Spee (†1635), Köln 1638, Melodie volkstümlich; LilyPond-Noten in der Wikipedia
 - [ ] **Zeigt her eure Füße** (Hopsi) – volkstümlich
 - [ ] **Auf der Mauer, auf der Lauer** (Hopsi) – volkstümlich
 - [ ] **Wer will fleißige Handwerker sehn** (Bruno) – volkstümlich
@@ -60,6 +66,8 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [ ] **Kuckuck, Kuckuck, ruft's aus dem Wald** (Hopsi, Frühling) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
 - [ ] **Ein Männlein steht im Walde** (Bruno, Herbst) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
 - [ ] **A, B, C, die Katze lief im Schnee** (am 4.12. übersprungen: keine verlässliche Notenquelle gefunden – vor Verwendung Noten aus einer verlässlichen Quelle beschaffen) (Bella, Januar) – volkstümlich (Text meist Karl Simrock †1876 zugeschrieben, Melodie Volksweise aus Sachsen/Thüringen)
+- [ ] **Der Mond ist aufgegangen** (Bella, Gute Nacht) – Text Matthias Claudius (†1815), Melodie Johann Abraham Peter Schulz (†1800); nur die Strophen ohne Tod/Krankheit (z. B. 1, 2 und 7), Noten in der Wikipedia („Abendlied (Matthias Claudius)“)
+- [ ] **Es war eine Mutter, die hatte vier Kinder** (Hopsi, ab 27.12., nicht direkt nach Lied 79 „Jahreszeiten“) – Volkslied, gedruckt 1902; LilyPond-Noten in der Wikipedia
 
 ## Eigene Lieder (Lernlied-Agent)
 
@@ -99,6 +107,12 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [ ] **Der Bauernhof**: Traktor, Heu, Eier, Milch, woher das Essen kommt
 - [ ] **Gute Freunde**: teilen, trösten, zusammen spielen
 - [ ] **Hopsi im Herbst**: Blätter, Kastanien, Drachen steigen lassen
+- [ ] **Gesund durch den Winter** (Bruno): Hände waschen, in den Ellenbogen niesen, Taschentuch, warm anziehen, viel trinken
+- [ ] **Der Tannenbaum wird abgeschmückt** (Bella, um den 6.1.): Kugeln in die Kiste, Lichter aus, Stern verpacken, tschüss bis nächstes Jahr
+- [ ] **Links und rechts** (Hopsi): Richtungen lernen – linke Hand, rechte Hand, links schauen, rechts schauen
+- [ ] **Was ist größer?** (Bruno): Größen vergleichen – Maus, Katze, Hund, Bär; klein, größer, am größten
+- [ ] **Die Farben des Regenbogens** (Bella): Rot, Orange, Gelb, Grün, Blau, Lila – je eine Sache in der Farbe
+- [ ] **Guten Morgen, Liederwiese!** (alle drei, Wochenstart): aufwachen, strecken, Hallo sagen, was machen wir heute?
 
 ## Mitmach- und Bewegungslieder (Mitmach-Agent, eigene Lieder)
 
@@ -134,6 +148,13 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Der Luftballon** (Hopsi): Ballon aufblasen (groß werden), fliegen lassen, sanft landen
 - [ ] **Kuscheltanz zum Schluss** (Bruno): ruhig, sanft schaukeln, sich selbst umarmen (zum Runterkommen)
 - [ ] **Der Regentanz** (Bella): Finger tropfen lassen, in Pfützen springen, Schirm aufspannen
+- [ ] **Der Schnee-Tanz** (Bella): Schneeflocken mit den Fingern fallen lassen, Schneeball rollen, Schneemann bauen, Schlitten fahren
+- [ ] **Der Pinguin-Watschel-Tanz** (Hopsi): watscheln, mit den Flossen flattern, auf dem Bauch rutschen (Bild `pinguin` vorhanden)
+- [ ] **Bruno, der Zappelbär** (Bruno): Arme zappeln, Beine zappeln, alles zappelt – und dann ganz still
+- [ ] **Wackelpudding** (Hopsi): Kopf, Schultern, Bauch und Po wackeln lassen, immer mehr, dann stopp
+- [ ] **Der Schneemann schmilzt** (Bella): groß wie ein Schneemann stehen, langsam schmelzen bis auf den Boden, neu aufbauen
+- [ ] **Wir sind Raketen** (Bruno, um Neujahr, ohne Feuerwerk): in die Hocke, Countdown 5 bis 1, hochspringen, im Weltall schweben, landen
+- [ ] **Der Farben-Tanz** (Hopsi): Reaktionsspiel – bei Rot springen, bei Blau ducken, bei Grün drehen, bei Gelb klatschen
 
 ## Shorts (3 pro Tag, je Agent eins, „Rate mal!“-Format; nächste offene Idee nehmen)
 
@@ -213,6 +234,20 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wie viele Kerzen?** (Zählen bis 4, Advent; `anzahl`) – vom Mitmach-Agenten am 18.12. ergänzt, weil die Liste leer war
 - [x] **Wie viele Muscheln?** (Zählen; `anzahl`)
 - [x] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
+- [ ] **Was ist rot?** (Apfel, Tomate, Erdbeere, Herz; Farben)
+- [ ] **Wie viele Pinguine?** (Zählen; `anzahl`)
+- [ ] **Was klingt im Haus?** (Wecker tick, Glocke an der Tür, Zahnbürste schrubb, Wasserhahn platsch; Geräusch raten)
+- [ ] **Was ist rund?** (Ball, Plätzchen `keks_kreis`, Pizza, Kreis; Formen)
+- [ ] **Was brauchst du zum Backen?** (Mehl, Ei, Schüssel, Ofen; Schattenbild)
+- [ ] **Wie viele Äpfel?** (Zählen; `anzahl`, Farbe wechseln)
+- [ ] **Wer lebt im Wasser?** (Fisch, Ente, Frosch, Seestern; Hinweis-Rätsel)
+- [ ] **Was ist gelb?** (Banane, Sonne, Ente, Stern; Farben)
+- [ ] **Was hört man im Winter?** (Glocke, Schlitten wusch, Stiefel stampf, Schaufel schrubb; Geräusch raten)
+- [ ] **Was ist dreieckig?** (Dreieck, Tannenbaum, Pizza, Partyhut; Formen)
+- [ ] **Welches Fahrzeug ist das?** (Zug, Feuerwehr, Schiff, Flugzeug; Schattenbild – frühestens ab 3.1., Fahrzeug-Lied 70 war am 17.12.)
+- [ ] **Wie viele Kekse?** (Zählen; `anzahl` mit `keks_stern`)
+- [ ] **Was ist blau?** (Fisch, Meer, See, Regenschirm; Farben)
+- [ ] **Welche Form hat das Plätzchen?** (Stern, Herz, Mond, Kreis – `keks_*`; Formen)
 
 ## Erledigt
 - 2026-12-20: Lied 80 „Hüpf so oft wie die Zahl“ (Hopsi; 1 bis 5 hüpfen und bei 0 stehen bleiben, große Zahlen mit Möhren (`zahlen`); „Wir fahren Auto“ und „Wir sind Flugzeuge“ zurückgestellt, zu nah an Lied 70; Melodie C, Xylophon); Short 77 „Wie viele Glocken?“ (Bella, Zählen, eigene Idee)
