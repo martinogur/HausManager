@@ -1,0 +1,742 @@
+{
+  "titel": "Stille Nacht, heilige Nacht – Weihnachtslied mit Bruno Bär",
+  "kurztitel": "Stille Nacht, heilige Nacht",
+  "herkunft": "Text: Joseph Mohr (†1848), 1816; Melodie: Franz Xaver Gruber (†1863), 1818; Originalmelodie und Originaltext nach dem Mohr-Autograph aus der Wikipedia (LilyPond-Noten); Strophen 1, 6 und 2",
+  "figur": {
+    "typ": "baer",
+    "name": "Bruno"
+  },
+  "takt": "6/8",
+  "tempo": 70,
+  "tonart": "C",
+  "instrument": "celesta",
+  "begleitung": "gitarre",
+  "akzent": "#283593",
+  "winter": true,
+  "anfang_nacht": true,
+  "ende_nacht": true,
+  "zwischenspiele": false,
+  "veroeffentlichen_um": "07:30",
+  "teile": {
+    "eins": {
+      "art": "strophe",
+      "farbe": "#3949ab",
+      "wort": "STILLE NACHT",
+      "melodie": [
+        [
+          [
+            4,
+            2,
+            5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            8,
+            2,
+            7.5
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            7,
+            2,
+            6
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        [
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            7,
+            2,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            7,
+            2,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            6,
+            1.5
+          ],
+          [
+            6,
+            0.5
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            8,
+            1.5
+          ],
+          [
+            7,
+            0.5
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            6,
+            9
+          ]
+        ],
+        [
+          [
+            7,
+            1.5
+          ],
+          [
+            4,
+            0.5
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            3,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ]
+      ],
+      "nacht": true,
+      "zeilen": [
+        {
+          "text": "Stille Nacht! Heilige Nacht!",
+          "bild": "sterne",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Alles schläft; einsam wacht",
+          "bild": "mond"
+        },
+        {
+          "text": "nur das traute heilige Paar.",
+          "bild": "kerze"
+        },
+        {
+          "text": "Holder Knab’ im lockigten Haar,",
+          "bild": "stern",
+          "farbe": "#fbc02d"
+        },
+        {
+          "text": "schlafe in himmlischer Ruh!",
+          "bild": "engel"
+        },
+        {
+          "text": "Schlafe in himmlischer Ruh!",
+          "bild": "sterne",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "hirten": {
+      "art": "strophe",
+      "farbe": "#5c6bc0",
+      "wort": "HIRTEN",
+      "melodie": [
+        [
+          [
+            4,
+            2,
+            5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            8,
+            2,
+            7.5
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            7,
+            2,
+            6
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        [
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            7,
+            2,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            7,
+            2,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            6,
+            1.5
+          ],
+          [
+            6,
+            0.5
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            8,
+            1.5
+          ],
+          [
+            7,
+            0.5
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            6,
+            9
+          ]
+        ],
+        [
+          [
+            7,
+            1.5
+          ],
+          [
+            4,
+            0.5
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            3,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ]
+      ],
+      "nacht": true,
+      "zeilen": [
+        {
+          "text": "Stille Nacht! Heilige Nacht!",
+          "bild": "sterne"
+        },
+        {
+          "text": "Hirten erst kundgemacht",
+          "bild": "schaf"
+        },
+        {
+          "text": "durch der Engel Alleluja,",
+          "bild": "engel",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "tönt es laut bei Ferne und Nah:",
+          "bild": "glocke",
+          "effekt": "klingel"
+        },
+        {
+          "text": "Jesus, der Retter, ist da!",
+          "bild": "stern",
+          "farbe": "#fbc02d"
+        },
+        {
+          "text": "Jesus, der Retter, ist da!",
+          "bild": "herz",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "lacht": {
+      "art": "strophe",
+      "farbe": "#283593",
+      "wort": "FREUDE",
+      "melodie": [
+        [
+          [
+            4,
+            2,
+            5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            8,
+            2,
+            7.5
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            7,
+            2,
+            6
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        [
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            7,
+            2,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            7,
+            2,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            5,
+            0.5
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            6,
+            1.5
+          ],
+          [
+            6,
+            0.5
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            8,
+            1.5
+          ],
+          [
+            7,
+            0.5
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            6,
+            9
+          ]
+        ],
+        [
+          [
+            7,
+            1.5
+          ],
+          [
+            4,
+            0.5
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1.5
+          ],
+          [
+            3,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            6
+          ]
+        ]
+      ],
+      "nacht": true,
+      "zeilen": [
+        {
+          "text": "Stille Nacht! Heilige Nacht!",
+          "bild": "mond"
+        },
+        {
+          "text": "Gottes Sohn! O wie lacht",
+          "bild": "stern",
+          "farbe": "#fbc02d"
+        },
+        {
+          "text": "Lieb’ aus deinem göttlichen Mund,",
+          "bild": "herz"
+        },
+        {
+          "text": "da uns schlägt die rettende Stund’.",
+          "bild": "glocke",
+          "effekt": "klingel"
+        },
+        {
+          "text": "Jesus in deiner Geburt!",
+          "bild": "tannenbaum",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Jesus in deiner Geburt!",
+          "bild": "sterne"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bruno Bär. Bald ist Weihnachten. Draußen ist es still, und die Sterne leuchten. Ich singe dir das schönste Weihnachtslied.",
+      "nacht": true
+    },
+    "eins",
+    {
+      "sprich": "Die Hirten auf dem Feld hören die Engel singen.",
+      "nacht": true
+    },
+    "hirten",
+    {
+      "sprich": "Und alle freuen sich.",
+      "nacht": true
+    },
+    "lacht"
+  ],
+  "tschuess": "Frohe Weihnachten! Brumm, brumm.",
+  "vorschau_bilder": [
+    "sterne",
+    "kerze",
+    "engel"
+  ],
+  "beschreibung": "Stille Nacht, heilige Nacht – das berühmteste Weihnachtslied der Welt zum Mitsingen mit Text. Bruno Bär singt drei Strophen nach Joseph Mohrs Originaltext auf Franz Xaver Grubers Originalmelodie von 1818, ganz ruhig mit Sternen, Kerze und Engel. Für Kinder und die ganze Familie.",
+  "suchbegriffe": [
+    "Stille Nacht",
+    "Stille Nacht heilige Nacht",
+    "Weihnachtslieder für Kinder",
+    "Stille Nacht Kinder",
+    "Weihnachtslied zum Mitsingen"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Weihnachtslied",
+    "Stille Nacht",
+    "Weihnachten",
+    "Bär"
+  ]
+}

@@ -42,7 +42,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **O du fröhliche** (Bella, Weihnachten) – Text Johannes Daniel Falk (†1826), Melodie sizilianisches Volkslied
 - [x] **Am Weihnachtsbaum die Lichter brennen** (Hopsi, Advent) – Text Hermann Kletke (†1886), 1841; Melodie volkstümlich (vor 1866)
 - [x] **Fröhliche Weihnacht überall** (Bella, kurz vor Weihnachten) – laut Wikipedia: Original „Merry, merry Christmas“ von Rebecca S. Cook (New York 1870), deutscher Text anonym (1880, nicht von Hoffmann von Fallersleben nachweisbar)
-- [ ] **Stille Nacht, heilige Nacht** (Bruno, ruhig, 24.12.) – *erst ab ca. 20.12. dran (bis dahin überspringen)* – Text Joseph Mohr (†1848), Melodie Franz Xaver Gruber (†1863)
+- [x] **Stille Nacht, heilige Nacht** (Bruno, ruhig, 24.12.) – *erst ab ca. 20.12. dran (bis dahin überspringen)* – Text Joseph Mohr (†1848), Melodie Franz Xaver Gruber (†1863)
 - [x] **Alle meine Entchen** (Bella) – volkstümlich
 - [x] **Bruder Jakob** (Bruno) – volkstümlich
 - [x] **Summ, summ, summ, Bienchen summ herum** (Bella) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
@@ -149,6 +149,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was gehört zu Weihnachten?** (Tannenbaum, Glocke, Geschenk, Stern; Schattenbild) – vom Klassiker-Agenten am 19.12. ergänzt, Liste war leer
 - [x] **Was brauchst du im Schnee?** (Schlitten, Mütze, Schaufel, Schneemann; Hinweis-Rätsel) – vom Lernlied-Agenten am 19.12. ergänzt, Liste war leer
 - [x] **Wie viele Sterne?** (Zählen; `anzahl`, bunte Sterne) – vom Mitmach-Agenten am 19.12. ergänzt, Liste war leer
+- [x] **Was gehört ins Badezimmer?** (Zahnbürste, Seife, Quietscheente, Handtuch; Hinweis-Rätsel) – vom Klassiker-Agenten am 20.12. ergänzt, Liste war leer
 - [x] **Rate mal! Weihnachten** (Tannenbaum, Glocke, Plätzchen, Nikolaus; Schattenbild)
 - [x] **Was ist gelb?** (Banane, Sonne, Küken, Biene; Farben)
 - [x] **Wer macht Muh, Mäh und Wau?** (Geräusch raten; Kuh, Hund, Ente, Schaf)
@@ -212,6 +213,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-20: Lied 78 „Stille Nacht, heilige Nacht“ (Bruno; Gruber-Originalmelodie 1818 und Mohrs Originaltext aus der Wikipedia (LilyPond), 6/8, nach C transponiert; Strophen 1, 6 (Hirten) und 2 (Gottes Sohn); Nachtbilder, Gitarre); Short 75 „Was gehört ins Badezimmer?“ (Hopsi, Hinweis-Rätsel, eigene Idee)
 - 2026-12-19: Lied 77 „Langsam wie die Schnecke“ (Hopsi; langsam kriechen mit Fühler-Fingern, schnell hüpfen, Maus trippelt, Bär stampft, Karussell, Stopp; Melodie A, Marimba); Short 74 „Wie viele Sterne?“ (Bella, Zählen, eigene Idee). Uploads laufen wieder (Zugang am 18./19.12. erneuert); liegengebliebene Läufe werden nach und nach neu gestartet
 - 2026-12-19: Lied 76 „Mein Körper“ (Bella; Augen, Ohren, Nase, Mund, Hände, Füße zum Mitzeigen; eigener Text, nicht „Kopf und Schulter“; neue Bilder `gesicht_kind`, `gesicht_augen`, `gesicht_ohren`, `gesicht_nase`, `gesicht_mund`; „Sterne zählen“ und „Hopsi zählt Finger“ bis 24.12. zurückgestellt; Melodie E, Glockenspiel); Short 73 „Was brauchst du im Schnee?“ (Bruno, Hinweis-Rätsel, eigene Idee)
 - 2026-12-19: Lied 75 „Hopp, hopp, hopp, Pferdchen lauf Galopp“ (Hopsi; Kniereiter; Text Karl Hahn †1854, Melodie Carl Gottlieb Hering †1853, Noten aus der Wikipedia, 2/4, nach F transponiert; Strophe 1 (gesungene Fassung) + „Hopp, hopp, ho … Hafer“ (Böhme 1897) + Strophe 1; Hahns Originalstrophen 2/3 weggelassen wegen Peitschenhieben; neues Bild `pferd` (Steckenpferd); „Stille Nacht“ ab 20.12.); Short 72 „Was gehört zu Weihnachten?“ (Hopsi, Schattenbild, eigene Idee)
