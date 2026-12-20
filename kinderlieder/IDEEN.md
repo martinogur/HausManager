@@ -126,9 +126,9 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Seifenblasen** (Bella): pusten, fangen, auf die Nase, platzen lassen
 - [x] **Wir spielen Orchester** (Hopsi): Trommel schlagen, Flöte spielen, Klavier tippen, Glocke läuten – mit den Instrumenten-Bildern
 - [x] **Kinder-Yoga mit Bruno** (Bruno, ruhig): Baum, Katze, Hund, Schmetterling – Haltungen nachmachen
-- [ ] **Wir fahren Auto** (Bruno): lenken, hupen, bremsen, um die Kurve
-- [ ] **Wir sind Flugzeuge** (Bella): Arme ausbreiten, fliegen, landen, Kurve fliegen
-- [ ] **Hüpf so oft wie die Zahl** (Hopsi): Zahl sehen, so oft hüpfen (1 bis 5)
+- [ ] **Wir fahren Auto** (Bruno): lenken, hupen, bremsen, um die Kurve – *am 20.12. übersprungen: Auto und Ampel kamen in Lied 70 (17.12.) vor; frühestens ab 25.12.*
+- [ ] **Wir sind Flugzeuge** (Bella): Arme ausbreiten, fliegen, landen, Kurve fliegen – *am 20.12. übersprungen: Flugzeug kam in Lied 70 (17.12.) vor; frühestens ab 25.12.*
+- [x] **Hüpf so oft wie die Zahl** (Hopsi): Zahl sehen, so oft hüpfen (1 bis 5)
 - [ ] **Der Bienen-Summ-Tanz** (Bella): summen, flattern, von Blume zu Blume fliegen
 - [ ] **Mach mir nach!** (Bruno): Spiegel-Spiel, Grimassen, Bewegungen nachmachen
 - [ ] **Der Luftballon** (Hopsi): Ballon aufblasen (groß werden), fliegen lassen, sanft landen
@@ -151,6 +151,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wie viele Sterne?** (Zählen; `anzahl`, bunte Sterne) – vom Mitmach-Agenten am 19.12. ergänzt, Liste war leer
 - [x] **Was gehört ins Badezimmer?** (Zahnbürste, Seife, Quietscheente, Handtuch; Hinweis-Rätsel) – vom Klassiker-Agenten am 20.12. ergänzt, Liste war leer
 - [x] **Welches Tier ist das?** (Pinguin, Schaf, Igel, Katze; Schattenbild) – vom Lernlied-Agenten am 20.12. ergänzt, Liste war leer
+- [x] **Wie viele Glocken?** (Zählen bis 4; `anzahl`) – vom Mitmach-Agenten am 20.12. ergänzt
 - [x] **Rate mal! Weihnachten** (Tannenbaum, Glocke, Plätzchen, Nikolaus; Schattenbild)
 - [x] **Was ist gelb?** (Banane, Sonne, Küken, Biene; Farben)
 - [x] **Wer macht Muh, Mäh und Wau?** (Geräusch raten; Kuh, Hund, Ente, Schaf)
@@ -214,6 +215,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 
 ## Erledigt
+- 2026-12-20: Lied 80 „Hüpf so oft wie die Zahl“ (Hopsi; 1 bis 5 hüpfen und bei 0 stehen bleiben, große Zahlen mit Möhren (`zahlen`); „Wir fahren Auto“ und „Wir sind Flugzeuge“ zurückgestellt, zu nah an Lied 70; Melodie C, Xylophon); Short 77 „Wie viele Glocken?“ (Bella, Zählen, eigene Idee)
 - 2026-12-20: Lied 79 „Die Jahreszeiten“ (Bella; Frühling mit Blumen und Vögeln, Sommer am Strand, Herbst mit Blättern und Pfützen, Winter mit Schneemann; Melodie B, Pizzicato); Short 76 „Welches Tier ist das?“ (Bruno, Schattenbild, eigene Idee)
 - 2026-12-20: Lied 78 „Stille Nacht, heilige Nacht“ (Bruno; Gruber-Originalmelodie 1818 und Mohrs Originaltext aus der Wikipedia (LilyPond), 6/8, nach C transponiert; Strophen 1, 6 (Hirten) und 2 (Gottes Sohn); Nachtbilder, Gitarre); Short 75 „Was gehört ins Badezimmer?“ (Hopsi, Hinweis-Rätsel, eigene Idee)
 - 2026-12-19: Lied 77 „Langsam wie die Schnecke“ (Hopsi; langsam kriechen mit Fühler-Fingern, schnell hüpfen, Maus trippelt, Bär stampft, Karussell, Stopp; Melodie A, Marimba); Short 74 „Wie viele Sterne?“ (Bella, Zählen, eigene Idee). Uploads laufen wieder (Zugang am 18./19.12. erneuert); liegengebliebene Läufe werden nach und nach neu gestartet

@@ -1,0 +1,230 @@
+{
+  "titel": "Hüpf so oft wie die Zahl – Mitmachlied mit Hopsi Hase: zählen und hüpfen von 1 bis 5",
+  "kurztitel": "Hüpf so oft wie die Zahl",
+  "figur": {
+    "typ": "hase",
+    "name": "Hopsi"
+  },
+  "melodie": "C",
+  "tempo": 104,
+  "tonart": "F",
+  "instrument": "xylophon",
+  "begleitung": "gitarre",
+  "akzent": "#d84315",
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "figur:hase",
+      "zeilen": [
+        {
+          "text": "Schau die Zahl, dann hüpf mit mir,",
+          "bild": "figur:hase"
+        },
+        {
+          "text": "so oft, wie ich zeige hier!",
+          "bild": "moehre"
+        },
+        {
+          "text": "Hopp, hopp, hopp, wie oft? Zähl mit!",
+          "bild": "hasenspur",
+          "effekt": {
+            "typ": "boing",
+            "wort": "hopp",
+            "alle": true
+          }
+        },
+        {
+          "text": "Hasenhüpfen, Schritt für Schritt!",
+          "bild": "figur:hase",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "eins_zwei": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "1 + 2",
+      "zahlen": true,
+      "zeilen": [
+        {
+          "text": "Zeig ich eins, dann hüpf einmal:",
+          "bild": "moehre"
+        },
+        {
+          "text": "eins! Und Stopp! Das war genial!",
+          "bild": "moehre",
+          "effekt": [
+            {
+              "typ": "boing",
+              "wort": "eins"
+            }
+          ]
+        },
+        {
+          "text": "Zeig ich zwei, dann hüpf zweimal:",
+          "bild": "moehre"
+        },
+        {
+          "text": "eins, zwei! Hopp! Und noch einmal!",
+          "bild": "moehre",
+          "effekt": [
+            {
+              "typ": "boing",
+              "wort": "eins"
+            },
+            {
+              "typ": "boing",
+              "wort": "zwei"
+            }
+          ]
+        }
+      ]
+    },
+    "drei_vier": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "3 + 4",
+      "zahlen": true,
+      "zeilen": [
+        {
+          "text": "Zeig ich drei, dann hüpf dreimal:",
+          "bild": "moehre"
+        },
+        {
+          "text": "eins, zwei, drei! Wie phänomenal!",
+          "bild": "moehre",
+          "effekt": [
+            {
+              "typ": "boing",
+              "wort": "eins"
+            },
+            {
+              "typ": "boing",
+              "wort": "zwei"
+            },
+            {
+              "typ": "boing",
+              "wort": "drei"
+            }
+          ]
+        },
+        {
+          "text": "Zeig ich vier, dann hüpf viermal:",
+          "bild": "moehre"
+        },
+        {
+          "text": "eins, zwei, drei, vier! Super-Zahl!",
+          "bild": "moehre",
+          "effekt": [
+            {
+              "typ": "boing",
+              "wort": "eins"
+            },
+            {
+              "typ": "boing",
+              "wort": "zwei"
+            },
+            {
+              "typ": "boing",
+              "wort": "drei"
+            },
+            {
+              "typ": "boing",
+              "wort": "vier"
+            }
+          ]
+        }
+      ]
+    },
+    "fuenf_null": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "5 + 0",
+      "zahlen": true,
+      "zeilen": [
+        {
+          "text": "Zeig ich fünf, dann hüpf fünfmal:",
+          "bild": "moehre"
+        },
+        {
+          "text": "eins, zwei, drei, vier, fünf! Hurra!",
+          "bild": "moehre",
+          "effekt": [
+            {
+              "typ": "boing",
+              "wort": "eins"
+            },
+            {
+              "typ": "boing",
+              "wort": "zwei"
+            },
+            {
+              "typ": "boing",
+              "wort": "drei"
+            },
+            {
+              "typ": "boing",
+              "wort": "vier"
+            },
+            {
+              "typ": "boing",
+              "wort": "fünf"
+            }
+          ]
+        },
+        {
+          "text": "Und die Null? Dann bleib ganz stehn,",
+          "bild": "ampel_rot"
+        },
+        {
+          "text": "keinmal hüpfen, auch mal schön!",
+          "bild": "gefuehl_froh",
+          "effekt": "tada"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Hopsi Hase! Ich zeige dir eine Zahl, und du hüpfst genau so oft. Steh auf und mach mit!"
+    },
+    "refrain",
+    {
+      "sprich": "Wir fangen klein an: eins und zwei."
+    },
+    "eins_zwei",
+    {
+      "sprich": "Jetzt wird es mehr: drei und vier!"
+    },
+    "drei_vier",
+    "refrain",
+    {
+      "sprich": "Und jetzt fünf! Und gut aufpassen bei der Null!"
+    },
+    "fuenf_null",
+    "refrain"
+  ],
+  "tschuess": "Eins, zwei, drei, vier, fünf. Du kannst super zählen und hüpfen! Hopp, hopp, tschüss!",
+  "vorschau_bilder": [
+    "figur:hase",
+    "moehre",
+    "hasenspur"
+  ],
+  "beschreibung": "Hüpf so oft wie die Zahl! Hopsi Hase zeigt eine Zahl von 1 bis 5, und du hüpfst genau so oft – und bei der Null bleibst du stehen. Mit großen Zahlen und Möhren zum Mitzählen. Ein Mitmach- und Zähllied für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Zählen lernen Kinder",
+    "Zahlen Lied Kinder",
+    "Mitmachlied Kinder",
+    "Bewegungslied Kinder",
+    "Zählen bis 5"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Mitmachlied",
+    "Zählen",
+    "Zahlen",
+    "Hase"
+  ]
+}
