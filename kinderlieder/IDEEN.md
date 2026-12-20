@@ -14,6 +14,8 @@ Auswertung der Lieder 63–80 und Shorts 60–77 (15.–20.12.):
 - **Short-Formate:** Schattenbild/Farben/Formen 9×, Zählen 5×, Hinweis/Geräusch 4× → mehr Geräusch-Rätsel.
   Die Short-Liste war vom 18. bis 20.12. leer; die Agenten haben eigene Ideen ergänzt (Kerzen, Weihnachten, Schnee,
   Sterne, Bad, Tiere, Glocken). Jetzt wieder 14 Ideen.
+  Dabei sind drei Dopplungen zu älteren Shorts entstanden (Kerzen ~ Short 12, Sterne ~ 17, Bad ~ 9) – künftig vor
+  einer eigenen Idee `ls shorts/` prüfen. Die neuen 14 Ideen sind gegen alle 77 bisherigen Shorts abgeglichen.
 - **Bilder:** Neu sind `engel`, `roboter`, `seifenblasen`, `pferd`, `hand1`–`hand5`, `gesicht_*`. Für Bus, Traktor,
   Elefant, Giraffe oder Affe gibt es noch keine Bilder – Ideen damit erst nach dem Zeichnen nehmen.
 - **YouTube:** Zugang lief vom 15. bis 18.12. nicht; alle liegengebliebenen Videos sind am 19./20.12. nachgeladen.
@@ -234,20 +236,20 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wie viele Kerzen?** (Zählen bis 4, Advent; `anzahl`) – vom Mitmach-Agenten am 18.12. ergänzt, weil die Liste leer war
 - [x] **Wie viele Muscheln?** (Zählen; `anzahl`)
 - [x] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
-- [ ] **Was ist rot?** (Apfel, Tomate, Erdbeere, Herz; Farben)
+- [ ] **Was ist rosa?** (Seife, Herz, Blume in Rosa, Schleife; Farben)
 - [ ] **Wie viele Pinguine?** (Zählen; `anzahl`)
 - [ ] **Was klingt im Haus?** (Wecker tick, Glocke an der Tür, Zahnbürste schrubb, Wasserhahn platsch; Geräusch raten)
-- [ ] **Was ist rund?** (Ball, Plätzchen `keks_kreis`, Pizza, Kreis; Formen)
-- [ ] **Was brauchst du zum Backen?** (Mehl, Ei, Schüssel, Ofen; Schattenbild)
-- [ ] **Wie viele Äpfel?** (Zählen; `anzahl`, Farbe wechseln)
-- [ ] **Wer lebt im Wasser?** (Fisch, Ente, Frosch, Seestern; Hinweis-Rätsel)
-- [ ] **Was ist gelb?** (Banane, Sonne, Ente, Stern; Farben)
+- [ ] **Groß oder klein?** (Kuh, Maus, Schiff, Ei; Größen vergleichen, Formen-Format)
+- [ ] **Welches Spielzeug ist das?** (Ball, Kuscheltier, Trommel, Steckenpferd `pferd`; Schattenbild)
+- [ ] **Wie viele Schnecken?** (Zählen; `anzahl`)
+- [ ] **Wer hat Federn?** (Vogel, Ente, Pinguin, Amsel; Hinweis-Rätsel)
+- [ ] **Vorsicht, heiß!** (Ofen, Kerze, Sonne, Teller mit Essen; Hinweis-Rätsel – was ist heiß, was nicht anfassen)
 - [ ] **Was hört man im Winter?** (Glocke, Schlitten wusch, Stiefel stampf, Schaufel schrubb; Geräusch raten)
 - [ ] **Was ist dreieckig?** (Dreieck, Tannenbaum, Pizza, Partyhut; Formen)
-- [ ] **Welches Fahrzeug ist das?** (Zug, Feuerwehr, Schiff, Flugzeug; Schattenbild – frühestens ab 3.1., Fahrzeug-Lied 70 war am 17.12.)
+- [ ] **Was macht Tatü?** (Feuerwehr tatü, Wecker tick, Glocke kling, Ente quak; Geräusch raten – frühestens ab 3.1., Fahrzeug-Lied 70 war am 17.12.)
 - [ ] **Wie viele Kekse?** (Zählen; `anzahl` mit `keks_stern`)
-- [ ] **Was ist blau?** (Fisch, Meer, See, Regenschirm; Farben)
-- [ ] **Welche Form hat das Plätzchen?** (Stern, Herz, Mond, Kreis – `keks_*`; Formen)
+- [ ] **Wie viele Schmetterlinge?** (Zählen; `anzahl`)
+- [ ] **Lang oder kurz?** (Zug, Gurke, Ei, Ball; Formen)
 
 ## Erledigt
 - 2026-12-20: Lied 80 „Hüpf so oft wie die Zahl“ (Hopsi; 1 bis 5 hüpfen und bei 0 stehen bleiben, große Zahlen mit Möhren (`zahlen`); „Wir fahren Auto“ und „Wir sind Flugzeuge“ zurückgestellt, zu nah an Lied 70; Melodie C, Xylophon); Short 77 „Wie viele Glocken?“ (Bella, Zählen, eigene Idee)
