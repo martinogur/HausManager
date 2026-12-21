@@ -145,7 +145,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Wir fahren Auto** (Bruno): lenken, hupen, bremsen, um die Kurve – *am 20.12. übersprungen: Auto und Ampel kamen in Lied 70 (17.12.) vor; frühestens ab 25.12.*
 - [ ] **Wir sind Flugzeuge** (Bella): Arme ausbreiten, fliegen, landen, Kurve fliegen – *am 20.12. übersprungen: Flugzeug kam in Lied 70 (17.12.) vor; frühestens ab 25.12.*
 - [x] **Hüpf so oft wie die Zahl** (Hopsi): Zahl sehen, so oft hüpfen (1 bis 5)
-- [ ] **Der Bienen-Summ-Tanz** (Bella): summen, flattern, von Blume zu Blume fliegen
+- [x] **Der Bienen-Summ-Tanz** (Bella): summen, flattern, von Blume zu Blume fliegen
 - [ ] **Mach mir nach!** (Bruno): Spiegel-Spiel, Grimassen, Bewegungen nachmachen
 - [ ] **Der Luftballon** (Hopsi): Ballon aufblasen (groß werden), fliegen lassen, sanft landen
 - [ ] **Kuscheltanz zum Schluss** (Bruno): ruhig, sanft schaukeln, sich selbst umarmen (zum Runterkommen)
@@ -238,7 +238,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 - [x] **Was ist rosa?** (Seife, Herz, Blume in Rosa, Schleife; Farben)
 - [x] **Wie viele Pinguine?** (Zählen; `anzahl`)
-- [ ] **Was klingt im Haus?** (Wecker tick, Glocke an der Tür, Zahnbürste schrubb, Wasserhahn platsch; Geräusch raten)
+- [x] **Was klingt im Haus?** (Wecker tick, Glocke an der Tür, Zahnbürste schrubb, Wasserhahn platsch; Geräusch raten)
 - [ ] **Groß oder klein?** (Kuh, Maus, Schiff, Ei; Größen vergleichen, Formen-Format)
 - [ ] **Welches Spielzeug ist das?** (Ball, Kuscheltier, Trommel, Steckenpferd `pferd`; Schattenbild)
 - [ ] **Wie viele Schnecken?** (Zählen; `anzahl`)
@@ -252,6 +252,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Lang oder kurz?** (Zug, Gurke, Ei, Ball; Formen)
 
 ## Erledigt
+- 2026-12-21: Lied 83 „Der Bienen-Summ-Tanz“ (Bella; leise und laut summen, Arme flattern, auf der Blume landen, drehen; „Wir fahren Auto“ und „Wir sind Flugzeuge“ weiter bis 25.12. zurückgestellt; Melodie E, Flöte); Short 80 „Was klingt im Haus?“ (Hopsi, Geräusch raten)
 - 2026-12-21: Lied 82 „Geburtstag auf der Liederwiese“ (Bella; Party, Kerzen zählen 1–5 mit großen Zahlen (`zahlen`), Geschenk auspacken, teilen; neues Bild `torte` mit flackernden Kerzen; Melodie F, Spieluhr); Short 79 „Wie viele Pinguine?“ (Bruno, Zählen)
 - 2026-12-21: Lied 81 „Es ist ein Ros entsprungen“ (Bruno; Praetorius-Melodie 1609 aus der Wikipedia (Sopranstimme), in der Originaltonart F; Text Layriz 1844, Strophen 1 und 2, dann 1 leise; Zeilen als 5/4-Takt (`"takt": 5`), weil jede Melodiezeile 2½ Takte lang ist – Pausen vor „Und hat“ und „mitten“ minimal verschoben); Short 78 „Was ist rosa?“ (Hopsi, Farben)
 - 2026-12-20: Lied 80 „Hüpf so oft wie die Zahl“ (Hopsi; 1 bis 5 hüpfen und bei 0 stehen bleiben, große Zahlen mit Möhren (`zahlen`); „Wir fahren Auto“ und „Wir sind Flugzeuge“ zurückgestellt, zu nah an Lied 70; Melodie C, Xylophon); Short 77 „Wie viele Glocken?“ (Bella, Zählen, eigene Idee)

@@ -1,0 +1,21 @@
+{
+  "titel": "Was klingt im Haus? Geräusche raten mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "IM HAUS",
+  "akzent": "#00897b",
+  "palette": 1,
+  "tempo": 106,
+  "tonart": "A",
+  "instrument": "xylophon",
+  "start": "Pssst! Hör mal ganz genau! Was klingt da bei uns im Haus? Rate mal!",
+  "dinge": [
+    {"bild": "wecker", "frage": "Hör mal! Was tickt da im Schlafzimmer?", "geraeusch": "tick", "wort": "WECKER", "antwort": "Ein Wecker! Tick, tack – Zeit zum Aufstehen!", "farbe": "#e53935"},
+    {"bild": "tuer", "frage": "Und was klingelt da? Wer kommt zu Besuch?", "geraeusch": "klingel", "wort": "TÜRKLINGEL", "antwort": "Die Türklingel! Ding, dong, mach auf!", "farbe": "#8d6e63"},
+    {"bild": "zahnbuerste", "frage": "Was schrubbt da im Badezimmer?", "geraeusch": "schrubb", "wort": "ZAHNBÜRSTE", "antwort": "Eine Zahnbürste! Schrubb, schrubb, blitzeblank!", "farbe": "#1e88e5"},
+    {"bild": "wasserhahn", "frage": "Und was plätschert da?", "geraeusch": "platsch", "wort": "WASSERHAHN", "antwort": "Der Wasserhahn! Platsch, Hände waschen!", "farbe": "#0288d1"}
+  ],
+  "ende": "Was klingt bei dir zu Hause?",
+  "beschreibung": "Tick, tack, ding, dong, schrubb oder platsch? Hör gut zu und rate mit Hopsi Hase, was im Haus klingt! 3, 2, 1 – und los! Ein Geräusche-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Geräusche raten Kinder", "Ratespiel Kinder", "Hörspiel Kinder", "Rate mal Kinder"],
+  "tags": ["Ratespiel für Kinder", "Geräusche", "Zuhause", "Kinder Quiz", "Liederwiese"]
+}
