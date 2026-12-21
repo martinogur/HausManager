@@ -2654,3 +2654,30 @@ ZEICHNER["gesicht_kind"] = lambda z, f, t: _koerper_gesicht(z, t)
 for _teil in ("augen", "ohren", "nase", "mund"):
     ZEICHNER["gesicht_" + _teil] = (lambda teil: (lambda z, f, t: _koerper_gesicht(z, t, teil)))(_teil)
     ANIMIERT.add("gesicht_" + _teil)
+
+
+def _torte(z, f, t):
+    """Geburtstagstorte mit rosa Guss, Streuseln und fünf flackernden Kerzen."""
+    z.ell(50, 86, 36, 5, (220, 220, 230, 255), outline=(170, 170, 190, 255))
+    z.rrect(18, 58, 82, 84, 5, (255, 224, 178, 255), outline=(161, 110, 70, 255))
+    z.rrect(18, 58, 82, 66, 4, (244, 143, 177, 255), outline=None)
+    for k in range(7):
+        x = 22 + k * 9.5
+        z.ell(x, 66, 3.2, 3.5, (244, 143, 177, 255), outline=None)
+    z.linie([(18, 74), (82, 74)], (240, 98, 146, 255), 2)
+    rng = random.Random(3)
+    for _ in range(14):
+        z.ell(rng.uniform(24, 76), rng.uniform(59, 64), 1, 0.6,
+              rng.choice([(255, 235, 59, 255), (66, 165, 245, 255), (102, 187, 106, 255), (255, 255, 255, 255)]),
+              outline=None, winkel=rng.uniform(0, 180))
+    farben = [(66, 165, 245, 255), (255, 202, 40, 255), (102, 187, 106, 255), (239, 83, 80, 255), (171, 71, 188, 255)]
+    for k, x in enumerate((30, 40, 50, 60, 70)):
+        z.rrect(x - 2, 40, x + 2, 58, 1, farben[k], outline=None)
+        fl = 1 + 0.12 * math.sin(t * 15 + k * 1.7)
+        z.ell(x, 35, 2.6 * fl, 4.4 * fl, (255, 167, 38, 255), outline=None)
+        z.ell(x, 36, 1.3, 2.3, (255, 241, 118, 255), outline=None)
+
+
+ZEICHNER.update({"torte": _torte})
+ANIMIERT.add("torte")
+HINTERGRUND.update({"torte": (255, 243, 224, 255)})

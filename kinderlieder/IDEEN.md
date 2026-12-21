@@ -104,7 +104,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Bruno geht baden**: Badewanne, Quietscheente, Haare waschen, Schaum
 - [x] **Mein Körper**: Augen, Ohren, Nase, Mund, Hände, Füße, was sie alles können
 - [x] **Die Jahreszeiten**: Frühling, Sommer, Herbst, Winter
-- [ ] **Geburtstag auf der Liederwiese**: eigenes Geburtstagslied mit Kuchen und Kerzen zählen
+- [x] **Geburtstag auf der Liederwiese**: eigenes Geburtstagslied mit Kuchen und Kerzen zählen
 - [ ] **Bella zählt Blumen**: 1 bis 10, jede Strophe eine neue Farbe
 - [ ] **Der Bauernhof**: Traktor, Heu, Eier, Milch, woher das Essen kommt
 - [ ] **Gute Freunde**: teilen, trösten, zusammen spielen
@@ -237,7 +237,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wie viele Muscheln?** (Zählen; `anzahl`)
 - [x] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
 - [x] **Was ist rosa?** (Seife, Herz, Blume in Rosa, Schleife; Farben)
-- [ ] **Wie viele Pinguine?** (Zählen; `anzahl`)
+- [x] **Wie viele Pinguine?** (Zählen; `anzahl`)
 - [ ] **Was klingt im Haus?** (Wecker tick, Glocke an der Tür, Zahnbürste schrubb, Wasserhahn platsch; Geräusch raten)
 - [ ] **Groß oder klein?** (Kuh, Maus, Schiff, Ei; Größen vergleichen, Formen-Format)
 - [ ] **Welches Spielzeug ist das?** (Ball, Kuscheltier, Trommel, Steckenpferd `pferd`; Schattenbild)
@@ -252,6 +252,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Lang oder kurz?** (Zug, Gurke, Ei, Ball; Formen)
 
 ## Erledigt
+- 2026-12-21: Lied 82 „Geburtstag auf der Liederwiese“ (Bella; Party, Kerzen zählen 1–5 mit großen Zahlen (`zahlen`), Geschenk auspacken, teilen; neues Bild `torte` mit flackernden Kerzen; Melodie F, Spieluhr); Short 79 „Wie viele Pinguine?“ (Bruno, Zählen)
 - 2026-12-21: Lied 81 „Es ist ein Ros entsprungen“ (Bruno; Praetorius-Melodie 1609 aus der Wikipedia (Sopranstimme), in der Originaltonart F; Text Layriz 1844, Strophen 1 und 2, dann 1 leise; Zeilen als 5/4-Takt (`"takt": 5`), weil jede Melodiezeile 2½ Takte lang ist – Pausen vor „Und hat“ und „mitten“ minimal verschoben); Short 78 „Was ist rosa?“ (Hopsi, Farben)
 - 2026-12-20: Lied 80 „Hüpf so oft wie die Zahl“ (Hopsi; 1 bis 5 hüpfen und bei 0 stehen bleiben, große Zahlen mit Möhren (`zahlen`); „Wir fahren Auto“ und „Wir sind Flugzeuge“ zurückgestellt, zu nah an Lied 70; Melodie C, Xylophon); Short 77 „Wie viele Glocken?“ (Bella, Zählen, eigene Idee)
 - 2026-12-20: Lied 79 „Die Jahreszeiten“ (Bella; Frühling mit Blumen und Vögeln, Sommer am Strand, Herbst mit Blättern und Pfützen, Winter mit Schneemann; Melodie B, Pizzicato); Short 76 „Welches Tier ist das?“ (Bruno, Schattenbild, eigene Idee)

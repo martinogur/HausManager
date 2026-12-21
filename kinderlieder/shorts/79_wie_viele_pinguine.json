@@ -1,0 +1,20 @@
+{
+  "titel": "Wie viele Pinguine? Zählen bis 5 mit Bruno Bär 🐻 Zählspiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "WIE VIELE?",
+  "akzent": "#1565c0",
+  "palette": 0,
+  "tempo": 100,
+  "tonart": "Es",
+  "instrument": "klavier",
+  "dinge": [
+    {"bild": "pinguin", "anzahl": 2, "frage": "Watschel, watschel! Wie viele Pinguine sind das? Zähl mit!", "wort": "ZWEI", "antwort": "Zwei Pinguine! Eins, zwei!", "farbe": "#1565c0"},
+    {"bild": "pinguin", "anzahl": 4, "frage": "Und jetzt? Wie viele Pinguine?", "wort": "VIER", "antwort": "Vier Pinguine! Eins, zwei, drei, vier!", "farbe": "#00897b"},
+    {"bild": "pinguin", "anzahl": 1, "frage": "Zähl noch mal! Wie viele?", "wort": "EINS", "antwort": "Ein Pinguin! Ganz allein auf dem Eis.", "farbe": "#5e35b1"},
+    {"bild": "pinguin", "anzahl": 5, "frage": "Oh, ganz viele! Zähl mal!", "wort": "FÜNF", "antwort": "Fünf Pinguine! Super gezählt!", "farbe": "#e53935"}
+  ],
+  "ende": "Kannst du wie ein Pinguin watscheln?",
+  "beschreibung": "Watschel, watschel! Wie viele Pinguine siehst du? Zähl mit Bruno Bär bis fünf! Ein Zählspiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Zählen lernen Kinder", "Zählen bis 5", "Pinguin Kinder", "Zählspiel für Kinder"],
+  "tags": ["Ratespiel für Kinder", "Zahlen lernen", "Pinguin", "Zählen", "Liederwiese"]
+}
