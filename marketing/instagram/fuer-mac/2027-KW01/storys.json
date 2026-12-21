@@ -1,0 +1,300 @@
+{
+  "zeitraum": "Storys Mo 04.01. - So 10.01.2027 (KW01), je 3 (08:15, 12:15, 19:15)",
+  "hinweis": "Entwurf instagram-manager 21.12.2026. 1080x1920 mit Story-Rand; Antworten per DM, Sticker optional (platz_unten). Erreichbarkeit laut Inhaber: Mo-Sa 7-20 Uhr, kein Notdienst. Keine Preise.",
+  "posts": [
+    {
+      "id": "04-1-umfrage-januar",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Antworte per DM",
+          "titel": "Was steht im *Januar* an?",
+          "text": "A Treppenhaus · B Winterdienst · C Kleinreparatur",
+          "schrift": 112,
+          "platz_unten": 380
+        }
+      ]
+    },
+    {
+      "id": "04-2-reel-hinweis",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Neu im Feed",
+          "titel": "Zurück aus der *Pause*?",
+          "text": "Feiertage vorbei. Wir sind für dich da."
+        }
+      ]
+    },
+    {
+      "id": "04-3-erreichbar",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "So erreichst du uns",
+          "titel": "Mo–⁠Sa *7–⁠20* Uhr",
+          "text": "Telefon oder WhatsApp 05241 3389748. Der Inhaber ist dein fester Ansprechpartner.",
+          "platz_unten": 380
+        }
+      ]
+    },
+    {
+      "id": "05-1-countdown-probe",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Probereinigung",
+          "titel": "Anfrage bis *31.01.*",
+          "text": "Kostenlos, 1 Treppenhaus je Auftraggeber. Die letzten 4 Wochen laufen."
+        }
+      ]
+    },
+    {
+      "id": "05-2-feed-hinweis",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Neu im Feed",
+          "titel": "Für wen lohnt die *Probe*?",
+          "text": "4 Situationen, in denen sich die kostenlose Probereinigung lohnt.",
+          "schrift": 112
+        }
+      ]
+    },
+    {
+      "id": "05-3-dm-treppenhaus",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Antworte per DM",
+          "titel": "Wer putzt bei dir den *Flur*?",
+          "text": "A Die Mieter · B Ich selbst · C Eine Firma",
+          "schrift": 112,
+          "platz_unten": 380
+        }
+      ]
+    },
+    {
+      "id": "06-1-quiz-wasserhahn",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Quiz",
+          "titel": "Wasserhahn *draußen* im Winter?",
+          "text": "Antworte per DM: A Einfach zudrehen · B Innen absperren und leerlaufen lassen",
+          "schrift": 104,
+          "platz_unten": 380
+        }
+      ]
+    },
+    {
+      "id": "06-2-feed-hinweis",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Neu im Feed",
+          "titel": "Checkliste *Januar*",
+          "text": "Was ein Hausmeister jetzt prüft: 6 Punkte zum Speichern."
+        }
+      ]
+    },
+    {
+      "id": "06-3-aufloesung-wasserhahn",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Auflösung",
+          "titel": "B: Innen *absperren*",
+          "text": "Ventil innen zu, Außenhahn öffnen und leerlaufen lassen. So kann nichts einfrieren."
+        }
+      ]
+    },
+    {
+      "id": "07-1-umfrage-typ",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Antworte per DM",
+          "titel": "Welcher *Typ* bist du?",
+          "text": "A Ich pack lieber an · B Ich red lieber mit Leuten",
+          "schrift": 112,
+          "platz_unten": 380
+        }
+      ]
+    },
+    {
+      "id": "07-2-reel-hinweis",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Neu im Feed",
+          "titel": "Anpacker oder *Redner*?",
+          "text": "Zwei offene Stellen: Allrounder und Vertrieb (m/w/d)."
+        }
+      ]
+    },
+    {
+      "id": "07-3-teilen-job",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Story teilen",
+          "titel": "Kennst du *wen*?",
+          "text": "Wir suchen Verstärkung in Gütersloh & Umgebung. Schreib „Job“ per WhatsApp.",
+          "platz_unten": 380
+        }
+      ]
+    },
+    {
+      "id": "08-1-umfrage-belege",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Antworte per DM",
+          "titel": "Wo sind deine *Belege*?",
+          "text": "A Ordentlich im Ordner · B Irgendwo im Postfach · C Schuhkarton",
+          "schrift": 112,
+          "platz_unten": 380
+        }
+      ]
+    },
+    {
+      "id": "08-2-feed-hinweis",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Neu im Feed",
+          "titel": "Neben*kosten*: Belege sortieren",
+          "text": "5 Tipps rund um die Hausmeisterkosten.",
+          "schrift": 112
+        }
+      ]
+    },
+    {
+      "id": "08-3-tipp-protokoll",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Tipp",
+          "titel": "Protokoll zur *Rechnung*",
+          "text": "Einsatzprotokoll und Fotos direkt neben die Rechnung legen. Spart später Suchen.",
+          "schrift": 112
+        }
+      ]
+    },
+    {
+      "id": "09-1-quiz-salz",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Quiz",
+          "titel": "Streu*salz* überall erlaubt?",
+          "text": "Antworte per DM: A Ja, überall · B Hängt von der Stadt ab",
+          "schrift": 104,
+          "platz_unten": 380
+        }
+      ]
+    },
+    {
+      "id": "09-2-feed-hinweis",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Neu im Feed",
+          "titel": "Streugut *nachkaufen*",
+          "text": "4 Dinge, bevor du in den Baumarkt fährst.",
+          "schrift": 130
+        }
+      ]
+    },
+    {
+      "id": "09-3-aufloesung-salz",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Auflösung",
+          "titel": "B: *Satzung* lesen",
+          "text": "Was erlaubt ist, regelt die Stadt. Vor dem Kauf nachlesen oder bei der Stadt nachfragen."
+        }
+      ]
+    },
+    {
+      "id": "10-1-frage-sammeln",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Frag den Hausmeister",
+          "titel": "Was wolltest du immer *wissen*?",
+          "text": "Schreib uns deine Frage per DM. Die besten beantworten wir hier.",
+          "schrift": 104,
+          "platz_unten": 380
+        }
+      ]
+    },
+    {
+      "id": "10-2-reel-hinweis",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Neu im Feed",
+          "titel": "4 Fragen, *4 Antworten*",
+          "text": "Besichtigung, Abrechnung, Kontrolle, Ansprechpartner."
+        }
+      ]
+    },
+    {
+      "id": "10-3-kontakt",
+      "format": "reel",
+      "story_rand": true,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Neue Woche, neuer Plan",
+          "titel": "Schreib *uns*",
+          "text": "WhatsApp 05241 3389748. Besichtigung kostenlos, in Gütersloh & Umgebung.",
+          "platz_unten": 380
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "zeitraum": "Feed-Beitrag 12:00 pro Tag, Mo 04.01. - So 10.01.2027 (KW01)",
+  "hinweis": "Entwurf instagram-manager 21.12.2026. Nur Grafiken, keine Fotos, keine Kundenstimmen, keine erfundenen Zahlen, keine Rechtsbehauptungen mit Zahlen. Kein Preis-Beitrag diese Woche (letzter Preis-Beitrag 03.01.). Stundenlohn 15-20 EUR/h nur im Jobs-Reel. Kein Kontrollpreis, keine Anfahrtskosten.",
+  "posts": [
+    {
+      "id": "01-zurueck-fuer-dich-da-reel",
+      "format": "reel",
+      "story_rand": true,
+      "sekunden_pro_folie": 3.5,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Januar 2027",
+          "titel": "Zurück aus der *Pause*?",
+          "text": "Feiertage vorbei, Alltag zurück. Wir sind für dich da."
+        },
+        {
+          "art": "punkt",
+          "nr": "1",
+          "titel": "Treppenhaus *sauber*",
+          "text": "Nach den Feiertagen sieht's oft wild aus. Wir übernehmen die regelmäßige Reinigung."
+        },
+        {
+          "art": "punkt",
+          "nr": "2",
+          "titel": "Winter*dienst* läuft",
+          "text": "Werktags bis 7 Uhr geräumt und gestreut, mit Einsatzprotokoll."
+        },
+        {
+          "art": "punkt",
+          "nr": "3",
+          "titel": "Ein fester *Ansprech­partner*",
+          "text": "Der Inhaber persönlich, kein Callcenter. Mo–⁠Sa 7–⁠20 Uhr."
+        },
+        {
+          "art": "cta",
+          "titel": "Was steht *an*?",
+          "text": "Treppenhaus, Winterdienst, Garten, Mülltonnen, kleine Reparaturen: Schreib uns."
+        }
+      ]
+    },
+    {
+      "id": "02-probereinigung-letzte-wochen",
+      "format": "karussell",
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Probereinigung",
+          "titel": "Die letzten *4 Wochen*",
+          "text": "Anfrage nur bis 31.01.2027. Für wen lohnt sich die kostenlose Probe?"
+        },
+        {
+          "art": "punkt",
+          "nr": "1",
+          "titel": "Neues *Objekt*",
+          "text": "Du hast ein Haus übernommen und suchst noch jemanden fürs Treppenhaus."
+        },
+        {
+          "art": "punkt",
+          "nr": "2",
+          "titel": "Mieter-Plan *klappt* nicht",
+          "text": "Der Putzplan im Flur hängt, aber keiner hält sich dran. Das sorgt für Streit."
+        },
+        {
+          "art": "punkt",
+          "nr": "3",
+          "titel": "Du machst es *selbst*",
+          "text": "Und merkst: Die Zeit fehlt dir woanders. Teste, wie es ist, wenn es jemand übernimmt."
+        },
+        {
+          "art": "punkt",
+          "nr": "4",
+          "titel": "Erst *sehen*, dann entscheiden",
+          "text": "Du willst wissen, wie wir arbeiten, bevor du unterschreibst. Ohne Verpflichtung."
+        },
+        {
+          "art": "cta",
+          "titel": "Schreib *„Probe“*",
+          "text": "1 Treppenhaus je Auftraggeber. Für Verwaltungen, WEGs und private Vermieter."
+        }
+      ]
+    },
+    {
+      "id": "03-januar-checkliste-hausmeister",
+      "format": "karussell",
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Checkliste Januar",
+          "titel": "Was ein *Hausmeister* jetzt prüft",
+          "text": "6 Punkte für den Wintermonat. Zum Speichern."
+        },
+        {
+          "art": "liste",
+          "titel": "Draußen",
+          "punkte": [
+            "Außenwasserhahn abgestellt und leer?",
+            "Streugut, Schaufel und Besen am Eingang?",
+            "Eiszapfen an Rinne und Fallrohr? Nur vom Boden aus schauen."
+          ]
+        },
+        {
+          "art": "liste",
+          "titel": "Drinnen & am *Haus*",
+          "punkte": [
+            "Fußmatten und nasse Böden im Eingang: Rutschgefahr?",
+            "Müllplatz: Kartons und Feiertagsreste weg?",
+            "Außenlicht und Bewegungsmelder an dunklen Morgen?"
+          ]
+        },
+        {
+          "art": "punkt",
+          "nr": "→",
+          "titel": "Auffälliges *notieren*",
+          "text": "Mit Datum und Foto. Was Fachwissen braucht, an den Fachbetrieb melden."
+        },
+        {
+          "art": "cta",
+          "titel": "Prüfen *lassen*?",
+          "text": "Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive."
+        }
+      ]
+    },
+    {
+      "id": "04-allrounder-oder-vertrieb-reel",
+      "format": "reel",
+      "story_rand": true,
+      "sekunden_pro_folie": 3.5,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Jobs in Gütersloh",
+          "titel": "Anpacker oder *Redner*?",
+          "text": "Zwei offene Stellen. Welche passt zu dir?"
+        },
+        {
+          "art": "punkt",
+          "nr": "A",
+          "titel": "Du packst gern *an*",
+          "text": "Allrounder (m/w/d): Treppenhaus, Garten, Mülltonnen, Winterdienst. 15–⁠20 €/h je nach Erfahrung."
+        },
+        {
+          "art": "punkt",
+          "nr": "A",
+          "titel": "Gleitzeit nach *Absprache*",
+          "text": "Minijob, Teilzeit oder Vollzeit. Bereitschaft nur im Winterdienst."
+        },
+        {
+          "art": "punkt",
+          "nr": "B",
+          "titel": "Du redest gern mit *Menschen*",
+          "text": "Vertrieb & Kundenbetreuung (m/w/d) vor Ort in Gütersloh: Grundgehalt plus Provision je gewonnenem Auftrag.",
+          "schrift": 88
+        },
+        {
+          "art": "cta",
+          "titel": "Schreib *„Job“*",
+          "text": "Kein Anschreiben nötig. Sag einfach, ob A oder B. Einarbeitung durch den Inhaber."
+        }
+      ]
+    },
+    {
+      "id": "05-nebenkosten-belege",
+      "format": "karussell",
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Für Vermieter",
+          "titel": "Neben*kosten*: Belege sortieren",
+          "text": "Abrechnungs-Saison. 5 Tipps rund um die Hausmeisterkosten."
+        },
+        {
+          "art": "punkt",
+          "nr": "1",
+          "titel": "Alles an *einen* Ort",
+          "text": "Rechnungen fürs ganze Jahr sammeln: digital oder in einem Ordner pro Objekt."
+        },
+        {
+          "art": "punkt",
+          "nr": "2",
+          "titel": "Leistungen *trennen*",
+          "text": "Reinigung, Winterdienst, Garten und Reparaturen getrennt halten. Das macht die Zuordnung leichter."
+        },
+        {
+          "art": "punkt",
+          "nr": "3",
+          "titel": "Zeitraum *prüfen*",
+          "text": "Passt der Leistungszeitraum auf der Rechnung zum Abrechnungsjahr?"
+        },
+        {
+          "art": "punkt",
+          "nr": "4",
+          "titel": "Nachweise *dazu*",
+          "text": "Einsatzprotokolle und Fotos legst du gleich daneben. Dann sind Rückfragen schnell geklärt."
+        },
+        {
+          "art": "punkt",
+          "nr": "5",
+          "titel": "Unklar? *Fragen*",
+          "text": "Was umgelegt werden darf, klärst du mit Verwaltung, Steuerberatung oder Rechtsberatung."
+        },
+        {
+          "art": "cta",
+          "titel": "Ordnung *inklusive*",
+          "text": "Winterdienst mit Einsatzprotokoll, Gebäudekontrolle mit Fotoprotokoll."
+        }
+      ]
+    },
+    {
+      "id": "06-glatteis-streugut",
+      "format": "karussell",
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Glatteis im Januar",
+          "titel": "Streugut *nachkaufen*",
+          "text": "4 Dinge, bevor du am Samstag in den Baumarkt fährst."
+        },
+        {
+          "art": "punkt",
+          "nr": "1",
+          "titel": "Welches *Streugut*?",
+          "text": "Abstumpfend: Splitt, Granulat oder Sand. Ob Salz erlaubt ist, steht in der Satzung deiner Stadt."
+        },
+        {
+          "art": "punkt",
+          "nr": "2",
+          "titel": "Lieber *Vorrat*",
+          "text": "Bei Glatteis wird oft mehrmals am Tag gestreut. Ein Sack mehr im Keller schadet nicht."
+        },
+        {
+          "art": "punkt",
+          "nr": "3",
+          "titel": "Trocken & *nah*",
+          "text": "Nasses Streugut klumpt. Lager es trocken und nah am Eingang, nicht hinten im Gartenhaus."
+        },
+        {
+          "art": "punkt",
+          "nr": "4",
+          "titel": "Werkzeug *checken*",
+          "text": "Schaufel, Besen, Eimer oder Streuwagen: alles da und heil? Wer streut, wenn du weg bist?"
+        },
+        {
+          "art": "cta",
+          "titel": "Lieber *ausschlafen*?",
+          "text": "Winterdienst werktags bis 7 Uhr, mit Einsatzprotokoll."
+        }
+      ]
+    },
+    {
+      "id": "07-frag-den-hausmeister-reel",
+      "format": "reel",
+      "story_rand": true,
+      "sekunden_pro_folie": 3.5,
+      "folien": [
+        {
+          "art": "titel",
+          "kicker": "Frag den Hausmeister",
+          "titel": "4 Fragen, *4 Antworten*",
+          "text": "Was uns am häufigsten gefragt wird."
+        },
+        {
+          "art": "punkt",
+          "nr": "?",
+          "titel": "Kostet die *Besichtigung*?",
+          "text": "Nein. Erstbesichtigung kostenlos, das Angebot ist unverbindlich."
+        },
+        {
+          "art": "punkt",
+          "nr": "?",
+          "titel": "Rechnet ihr pro *Wohnung*?",
+          "text": "Nein. Wir rechnen nach Aufwand, nicht pro Wohneinheit."
+        },
+        {
+          "art": "punkt",
+          "nr": "?",
+          "titel": "Ist die Kontrolle *extra*?",
+          "text": "Nein. Gebäudekontrolle mit Fotoprotokoll ist bei jedem Auftrag inklusive."
+        },
+        {
+          "art": "punkt",
+          "nr": "?",
+          "titel": "Wer ist mein *Ansprech­partner*?",
+          "text": "Der Inhaber persönlich. Mo–⁠Sa 7–⁠20 Uhr per Telefon oder WhatsApp."
+        },
+        {
+          "art": "cta",
+          "titel": "Deine *Frage*?",
+          "text": "Schreib sie per DM oder WhatsApp. Die besten beantworten wir hier."
+        }
+      ]
+    }
+  ]
+}
