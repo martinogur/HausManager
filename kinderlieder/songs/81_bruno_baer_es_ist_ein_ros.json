@@ -9,7 +9,7 @@
   "takt": 5,
   "auftakt": 4,
   "tempo": 80,
-  "tonart": "G",
+  "tonart": "F",
   "instrument": "klavier",
   "begleitung": "gitarre",
   "akzent": "#ad1457",
@@ -161,7 +161,7 @@
             2
           ],
           [
-            -4,
+            -3,
             8
           ]
         ],
@@ -397,7 +397,7 @@
             2
           ],
           [
-            -4,
+            -3,
             8
           ]
         ],
@@ -632,7 +632,7 @@
             2
           ],
           [
-            -4,
+            -3,
             8
           ]
         ],
