@@ -56,7 +56,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Guten Abend, gut' Nacht** (Bruno) – Melodie Johannes Brahms (†1897), Text volkstümlich (Des Knaben Wunderhorn)
 - [x] **Grün, grün, grün sind alle meine Kleider** (Bella, Farben) – volkstümlich
 - [x] **Hopp, hopp, hopp, Pferdchen lauf Galopp** (Hopsi) – Text Karl Hahn (Lebensdaten vor Verwendung prüfen), Melodie Carl Gottlieb Hering (†1853)
-- [ ] **Es ist ein Ros entsprungen** (Bruno, ruhig, 21.–24.12.) – volkstümlich, Speyerer Gesangbuch 1599; LilyPond-Noten in der Wikipedia
+- [x] **Es ist ein Ros entsprungen** (Bruno, ruhig, 21.–24.12.) – volkstümlich, Speyerer Gesangbuch 1599; LilyPond-Noten in der Wikipedia
 - [ ] **Zu Bethlehem geboren** (Bella, bis 26.12.) – Text Friedrich Spee (†1635), Köln 1638, Melodie volkstümlich; LilyPond-Noten in der Wikipedia
 - [ ] **Zeigt her eure Füße** (Hopsi) – volkstümlich
 - [ ] **Auf der Mauer, auf der Lauer** (Hopsi) – volkstümlich
@@ -236,7 +236,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wie viele Kerzen?** (Zählen bis 4, Advent; `anzahl`) – vom Mitmach-Agenten am 18.12. ergänzt, weil die Liste leer war
 - [x] **Wie viele Muscheln?** (Zählen; `anzahl`)
 - [x] **Was fliegt im Winter?** (Vogel, Schneeflocke, Flugzeug, Meise; Hinweis-Rätsel)
-- [ ] **Was ist rosa?** (Seife, Herz, Blume in Rosa, Schleife; Farben)
+- [x] **Was ist rosa?** (Seife, Herz, Blume in Rosa, Schleife; Farben)
 - [ ] **Wie viele Pinguine?** (Zählen; `anzahl`)
 - [ ] **Was klingt im Haus?** (Wecker tick, Glocke an der Tür, Zahnbürste schrubb, Wasserhahn platsch; Geräusch raten)
 - [ ] **Groß oder klein?** (Kuh, Maus, Schiff, Ei; Größen vergleichen, Formen-Format)
@@ -252,6 +252,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Lang oder kurz?** (Zug, Gurke, Ei, Ball; Formen)
 
 ## Erledigt
+- 2026-12-21: Lied 81 „Es ist ein Ros entsprungen“ (Bruno; Praetorius-Melodie 1609 aus der Wikipedia (Sopranstimme), nach G transponiert; Text Layriz 1844, Strophen 1 und 2, dann 1 leise; Zeilen als 5/4-Takt (`"takt": 5`), weil jede Melodiezeile 2½ Takte lang ist – Pausen vor „Und hat“ und „mitten“ minimal verschoben); Short 78 „Was ist rosa?“ (Hopsi, Farben)
 - 2026-12-20: Lied 80 „Hüpf so oft wie die Zahl“ (Hopsi; 1 bis 5 hüpfen und bei 0 stehen bleiben, große Zahlen mit Möhren (`zahlen`); „Wir fahren Auto“ und „Wir sind Flugzeuge“ zurückgestellt, zu nah an Lied 70; Melodie C, Xylophon); Short 77 „Wie viele Glocken?“ (Bella, Zählen, eigene Idee)
 - 2026-12-20: Lied 79 „Die Jahreszeiten“ (Bella; Frühling mit Blumen und Vögeln, Sommer am Strand, Herbst mit Blättern und Pfützen, Winter mit Schneemann; Melodie B, Pizzicato); Short 76 „Welches Tier ist das?“ (Bruno, Schattenbild, eigene Idee)
 - 2026-12-20: Lied 78 „Stille Nacht, heilige Nacht“ (Bruno; Gruber-Originalmelodie 1818 und Mohrs Originaltext aus der Wikipedia (LilyPond), 6/8, nach C transponiert; Strophen 1, 6 (Hirten) und 2 (Gottes Sohn); Nachtbilder, Gitarre); Short 75 „Was gehört ins Badezimmer?“ (Hopsi, Hinweis-Rätsel, eigene Idee)

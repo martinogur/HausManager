@@ -1,0 +1,22 @@
+{
+  "titel": "Was ist rosa? Farben lernen mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "WAS IST ROSA?",
+  "akzent": "#ec407a",
+  "palette": 1,
+  "tempo": 106,
+  "tonart": "B",
+  "instrument": "musikbox",
+  "start": "Heute ist alles rosa! Was versteckt sich hier? Rate mal!",
+  "fragen": ["Und was ist auch rosa?", "Was ist das? Auch rosa!", "Und das letzte rosa Ding?"],
+  "dinge": [
+    {"bild": "seife", "wort": "SEIFE", "antwort": "Rosa Seife! Riecht gut!", "farbe": "#ec407a"},
+    {"bild": "herz", "wort": "HERZ", "antwort": "Ein rosa Herz! Hab dich lieb!", "farbe": "#d81b60"},
+    {"bild": "blume", "wort": "BLUME", "antwort": "Eine rosa Blume! Schön!", "farbe": "#f48fb1"},
+    {"bild": "schleife", "wort": "SCHLEIFE", "antwort": "Eine Schleife! Für ein Geschenk!", "farbe": "#f06292"}
+  ],
+  "ende": "Was ist bei dir zu Hause rosa?",
+  "beschreibung": "Seife, Herz, Blume oder Schleife – alles ist rosa! Rate mit Hopsi Hase, was sich im Schatten versteckt. Ein Farben-Ratespiel für Kinder ab 2 Jahren. 3, 2, 1 – und los!",
+  "suchbegriffe": ["Farben lernen Kinder", "Farbe rosa Kinder", "Rate mal Kinder", "Farben Ratespiel"],
+  "tags": ["Ratespiel für Kinder", "Farben lernen", "Rosa", "Kinder Quiz", "Liederwiese"]
+}
