@@ -1,3 +1,15 @@
+# Wochenplan KW52 (21.–27.12.2026) – Weihnachtswoche
+
+- **Keine Anrufe** (Verwaltungen kaum erreichbar). Anrufe und Postkarte (nach Freigabe) ab **Mo 04.01.2027**.
+- **Instagram:** Tagespakete kommen werktags automatisch; Inhalte bis 03.01. fertig, KW1/2027 in Arbeit.
+- **Facebook:** Beiträge KW49–KW51 liegen bereit, warten auf Umbenennung der Seite („Cledo“ → „Hausmeister Helden“).
+- **Erreichbarkeit:** wie gewohnt Mo–Sa 7–20 Uhr.
+- **Kennzahlen:** Briefe 79 versendet · Anrufe dokumentiert 0 · Termine 0 · Angebote offen 2 (TMG, Spenge) · Aufträge/Bewerbungen [OFFEN].
+- **Offen beim Inhaber:** Postkarte freigeben (Versand 04.01.), Anrufergebnisse KW49–51, Stand Stellenanzeigen (BA/Indeed), Facebook umbenennen.
+
+---
+
+## Archiv: Wochenplan KW51
 # Wochenplan KW51 (Mo 14.12. – So 20.12.2026)
 
 > Erstellt vom `wachstums-chef` am 14.12.2026. Grundlage: `firma/profil.md`, Briefings 01.–14.12., `akquise/nachfass-briefaktion-2511.md`,
