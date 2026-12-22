@@ -57,7 +57,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Grün, grün, grün sind alle meine Kleider** (Bella, Farben) – volkstümlich
 - [x] **Hopp, hopp, hopp, Pferdchen lauf Galopp** (Hopsi) – Text Karl Hahn (Lebensdaten vor Verwendung prüfen), Melodie Carl Gottlieb Hering (†1853)
 - [x] **Es ist ein Ros entsprungen** (Bruno, ruhig, 21.–24.12.) – volkstümlich, Speyerer Gesangbuch 1599; LilyPond-Noten in der Wikipedia
-- [ ] **Zu Bethlehem geboren** (Bella, bis 26.12.) – Text Friedrich Spee (†1635), Köln 1638, Melodie volkstümlich; LilyPond-Noten in der Wikipedia
+- [x] **Zu Bethlehem geboren** (Bella, bis 26.12.) – Text Friedrich Spee (†1635), Köln 1638, Melodie volkstümlich; LilyPond-Noten in der Wikipedia
 - [ ] **Zeigt her eure Füße** (Hopsi) – volkstümlich
 - [ ] **Auf der Mauer, auf der Lauer** (Hopsi) – volkstümlich
 - [ ] **Wer will fleißige Handwerker sehn** (Bruno) – volkstümlich
@@ -239,7 +239,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was ist rosa?** (Seife, Herz, Blume in Rosa, Schleife; Farben)
 - [x] **Wie viele Pinguine?** (Zählen; `anzahl`)
 - [x] **Was klingt im Haus?** (Wecker tick, Glocke an der Tür, Zahnbürste schrubb, Wasserhahn platsch; Geräusch raten)
-- [ ] **Groß oder klein?** (Kuh, Maus, Schiff, Ei; Größen vergleichen, Formen-Format)
+- [x] **Groß oder klein?** (Kuh, Maus, Schiff, Ei; Größen vergleichen, Formen-Format)
 - [ ] **Welches Spielzeug ist das?** (Ball, Kuscheltier, Trommel, Steckenpferd `pferd`; Schattenbild)
 - [ ] **Wie viele Schnecken?** (Zählen; `anzahl`)
 - [ ] **Wer hat Federn?** (Vogel, Ente, Pinguin, Amsel; Hinweis-Rätsel)
@@ -252,6 +252,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Lang oder kurz?** (Zug, Gurke, Ei, Ball; Formen)
 
 ## Erledigt
+- 2026-12-22: Lied 84 „Zu Bethlehem geboren“ (Bella; Text Friedrich Spee †1635, Köln 1637/38, Strophen 1–3; Melodie französische Chanson 1599 aus der Wikipedia (LilyPond), Originaltonart F, 4/4 mit Auftakt; „Eia, eia“ als eigene Zeile, die Viertelpause davor ist in die erste Silbe gezogen; Nachtbilder, Celesta); Short 81 „Groß oder klein?“ (Bruno, Vergleichen)
 - 2026-12-21: Lied 83 „Der Bienen-Summ-Tanz“ (Bella; leise und laut summen, Arme flattern, auf der Blume landen, drehen; „Wir fahren Auto“ und „Wir sind Flugzeuge“ weiter bis 25.12. zurückgestellt; Melodie E, Flöte); Short 80 „Was klingt im Haus?“ (Hopsi, Geräusch raten)
 - 2026-12-21: Lied 82 „Geburtstag auf der Liederwiese“ (Bella; Party, Kerzen zählen 1–5 mit großen Zahlen (`zahlen`), Geschenk auspacken, teilen; neues Bild `torte` mit flackernden Kerzen; Melodie F, Spieluhr); Short 79 „Wie viele Pinguine?“ (Bruno, Zählen)
 - 2026-12-21: Lied 81 „Es ist ein Ros entsprungen“ (Bruno; Praetorius-Melodie 1609 aus der Wikipedia (Sopranstimme), in der Originaltonart F; Text Layriz 1844, Strophen 1 und 2, dann 1 leise; Zeilen als 5/4-Takt (`"takt": 5`), weil jede Melodiezeile 2½ Takte lang ist – Pausen vor „Und hat“ und „mitten“ minimal verschoben); Short 78 „Was ist rosa?“ (Hopsi, Farben)
