@@ -1,0 +1,20 @@
+{
+  "titel": "Wie viele Schnecken? Zählen bis 5 mit Bella Biene 🐝 Zählspiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "WIE VIELE?",
+  "akzent": "#558b2f",
+  "palette": 3,
+  "tempo": 100,
+  "tonart": "D",
+  "instrument": "glockenspiel",
+  "dinge": [
+    {"bild": "schnecke", "anzahl": 3, "frage": "Langsam, langsam! Wie viele Schnecken sind das? Zähl mit!", "wort": "DREI", "antwort": "Drei Schnecken! Eins, zwei, drei!", "farbe": "#558b2f"},
+    {"bild": "schnecke", "anzahl": 1, "frage": "Und jetzt? Wie viele Schnecken?", "wort": "EINS", "antwort": "Eine Schnecke! Sie trägt ihr Haus auf dem Rücken.", "farbe": "#8d6e63"},
+    {"bild": "schnecke", "anzahl": 5, "frage": "Oh, ganz viele! Zähl mal!", "wort": "FÜNF", "antwort": "Fünf Schnecken! Eins, zwei, drei, vier, fünf!", "farbe": "#e53935"},
+    {"bild": "schnecke", "anzahl": 2, "frage": "Zähl noch mal! Wie viele?", "wort": "ZWEI", "antwort": "Zwei Schnecken! Die kriechen zusammen.", "farbe": "#1e88e5"}
+  ],
+  "ende": "Kannst du so langsam kriechen wie eine Schnecke?",
+  "beschreibung": "Langsam, langsam! Wie viele Schnecken siehst du? Zähl mit Bella Biene bis fünf! Ein Zählspiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Zählen lernen Kinder", "Zählen bis 5", "Schnecke Kinder", "Zählspiel für Kinder"],
+  "tags": ["Ratespiel für Kinder", "Zahlen lernen", "Schnecke", "Zählen", "Liederwiese"]
+}

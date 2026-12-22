@@ -2681,3 +2681,85 @@ def _torte(z, f, t):
 ZEICHNER.update({"torte": _torte})
 ANIMIERT.add("torte")
 HINTERGRUND.update({"torte": (255, 243, 224, 255)})
+
+
+def _traktor(z, f, t):
+    """Roter Traktor mit großem Hinterrad, Auspuffwölkchen und rollenden Rädern."""
+    h = abs(math.sin(t * 6)) * 1.2
+    rot, dunkel, grau = (229, 57, 53, 255), (66, 66, 66, 255), (189, 189, 189, 255)
+    z.ell(50, 90, 38, 4, (0, 0, 0, 35), outline=None)
+    z.rrect(56, 30 - h, 78, 56 - h, 3, (187, 222, 251, 255), outline=LINIE)
+    z.rrect(54, 26 - h, 80, 31 - h, 2, rot, outline=LINIE)
+    z.rrect(20, 50 - h, 80, 68 - h, 4, rot, outline=LINIE)
+    z.rrect(22, 46 - h, 54, 52 - h, 2, rot, outline=LINIE)
+    z.rrect(30, 30 - h, 34, 47 - h, 1, dunkel, outline=None)
+    for k in range(3):
+        z.ell(33 + k * 3, 24 - h - k * 5 - (t * 6 % 1) * 3, 3 + k, 2.5 + k * 0.6, (238, 238, 238, 200), outline=None)
+    for k in range(3):
+        z.linie([(24 + k * 6, 54 - h), (24 + k * 6, 62 - h)], (183, 28, 28, 255), 1.2)
+    for cx, cy, r in ((68, 72, 17), (30, 78, 10)):
+        z.ell(cx, cy, r, r, dunkel, outline=LINIE)
+        z.ell(cx, cy, r * 0.55, r * 0.55, (255, 202, 40, 255), outline=None)
+        for k in range(4):
+            a = t * 4 + k * math.pi / 2
+            z.linie([(cx, cy), (cx + math.cos(a) * r * 0.5, cy + math.sin(a) * r * 0.5)], (191, 144, 0, 255), 1.2)
+        z.ell(cx, cy, r * 0.15, r * 0.15, grau, outline=None)
+
+
+def _huhn(z, f, t):
+    """Weißes Huhn mit rotem Kamm, das nach Körnern pickt."""
+    p = max(0.0, math.sin(t * 4)) * 6
+    weiss, rand = (255, 255, 255, 255), (141, 110, 99, 255)
+    z.ell(50, 90, 26, 4, (0, 0, 0, 35), outline=None)
+    for x in (44, 56):
+        z.linie([(x, 76), (x, 88)], (255, 167, 38, 255), 2)
+        z.linie([(x - 4, 89), (x + 4, 89)], (255, 167, 38, 255), 1.6)
+    z.poly([(70, 50), (84, 36), (82, 56)], weiss, outline=rand)
+    z.ell(54, 62, 22, 16, weiss, outline=rand)
+    z.ell(58, 62, 10, 7, (245, 245, 245, 255), outline=rand, winkel=-15)
+    kx, ky = 34, 42 + p
+    z.ell(kx, ky, 11, 11, weiss, outline=rand)
+    for dx in (-4, 0, 4):
+        z.ell(kx + dx, ky - 11, 3, 4, (229, 57, 53, 255), outline=None)
+    z.ell(kx - 6, ky + 7, 2.5, 4, (229, 57, 53, 255), outline=None)
+    z.poly([(kx - 10, ky - 1), (kx - 19, ky + 2), (kx - 10, ky + 4)], (255, 167, 38, 255), outline=None)
+    z.ell(kx - 3, ky - 3, 2, 2.3, LINIE, outline=None)
+    z.ell(kx - 3.6, ky - 3.8, 0.7, 0.7, WEISS, outline=None)
+    for k, x in enumerate((18, 24, 28)):
+        z.ell(x, 86 + (k % 2), 1.4, 1, (255, 213, 79, 255), outline=None)
+
+
+def _milch(z, f, t):
+    """Milchflasche und volles Milchglas mit einem Tropfen."""
+    weiss, rand = (255, 255, 255, 255), (144, 164, 174, 255)
+    z.ell(50, 90, 32, 4, (0, 0, 0, 35), outline=None)
+    z.rrect(22, 34, 48, 88, 6, (227, 242, 253, 255), outline=rand)
+    z.rrect(24, 44, 46, 86, 5, weiss, outline=None)
+    z.rrect(28, 20, 42, 36, 3, (227, 242, 253, 255), outline=rand)
+    z.rrect(27, 14, 43, 21, 2, (30, 136, 229, 255), outline=LINIE)
+    z.rrect(26, 56, 44, 70, 3, (30, 136, 229, 255), outline=None)
+    z.ell(35, 63, 4, 3, weiss, outline=None)
+    z.poly([(56, 50), (80, 50), (77, 88), (59, 88)], (227, 242, 253, 255), outline=rand)
+    z.poly([(57, 56), (79, 56), (77, 86), (59, 86)], weiss, outline=None)
+    z.ell(68, 56, 11, 2, (245, 245, 245, 255), outline=None)
+
+
+def _brot(z, f, t):
+    """Brotlaib mit Einschnitten und eine Scheibe Brot daneben."""
+    kruste, innen, rand = (191, 120, 50, 255), (255, 236, 179, 255), (121, 72, 30, 255)
+    z.ell(50, 88, 36, 4, (0, 0, 0, 35), outline=None)
+    z.ell(42, 66, 28, 18, kruste, outline=rand)
+    for k in range(3):
+        x = 30 + k * 12
+        z.linie([(x - 4, 58), (x + 4, 54)], rand, 1.6)
+    z.rrect(66, 54, 86, 86, 8, kruste, outline=rand)
+    z.rrect(69, 57, 83, 84, 6, innen, outline=None)
+    rng = random.Random(7)
+    for _ in range(6):
+        z.ell(rng.uniform(71, 81), rng.uniform(60, 82), 0.9, 0.7, (240, 210, 150, 255), outline=None)
+
+
+ZEICHNER.update({"traktor": _traktor, "huhn": _huhn, "milch": _milch, "brot": _brot})
+ANIMIERT.update({"traktor", "huhn"})
+HINTERGRUND.update({"traktor": (232, 245, 233, 255), "huhn": (255, 248, 225, 255),
+                    "milch": (227, 242, 253, 255), "brot": (255, 243, 224, 255)})

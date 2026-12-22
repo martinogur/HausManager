@@ -105,8 +105,8 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Mein Körper**: Augen, Ohren, Nase, Mund, Hände, Füße, was sie alles können
 - [x] **Die Jahreszeiten**: Frühling, Sommer, Herbst, Winter
 - [x] **Geburtstag auf der Liederwiese**: eigenes Geburtstagslied mit Kuchen und Kerzen zählen
-- [ ] **Bella zählt Blumen**: 1 bis 10, jede Strophe eine neue Farbe
-- [ ] **Der Bauernhof**: Traktor, Heu, Eier, Milch, woher das Essen kommt
+- [ ] **Bella zählt Blumen**: 1 bis 10, jede Strophe eine neue Farbe – *am 22.12. übersprungen: Bella sang die letzten drei Lieder, und Zählen mit großen Zahlen kam in Lied 80 und 82 vor; frühestens ab 28.12.*
+- [x] **Der Bauernhof**: Traktor, Heu, Eier, Milch, woher das Essen kommt
 - [ ] **Gute Freunde**: teilen, trösten, zusammen spielen
 - [ ] **Hopsi im Herbst**: Blätter, Kastanien, Drachen steigen lassen
 - [ ] **Gesund durch den Winter** (Bruno): Hände waschen, in den Ellenbogen niesen, Taschentuch, warm anziehen, viel trinken
@@ -241,7 +241,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was klingt im Haus?** (Wecker tick, Glocke an der Tür, Zahnbürste schrubb, Wasserhahn platsch; Geräusch raten)
 - [x] **Groß oder klein?** (Kuh, Maus, Schiff, Ei; Größen vergleichen, Formen-Format)
 - [ ] **Welches Spielzeug ist das?** (Ball, Kuscheltier, Trommel, Steckenpferd `pferd`; Schattenbild)
-- [ ] **Wie viele Schnecken?** (Zählen; `anzahl`)
+- [x] **Wie viele Schnecken?** (Zählen; `anzahl`)
 - [ ] **Wer hat Federn?** (Vogel, Ente, Pinguin, Amsel; Hinweis-Rätsel)
 - [ ] **Vorsicht, heiß!** (Ofen, Kerze, Sonne, Teller mit Essen; Hinweis-Rätsel – was ist heiß, was nicht anfassen)
 - [ ] **Was hört man im Winter?** (Glocke, Schlitten wusch, Stiefel stampf, Schaufel schrubb; Geräusch raten)
@@ -252,6 +252,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Lang oder kurz?** (Zug, Gurke, Ei, Ball; Formen)
 
 ## Erledigt
+- 2026-12-22: Lied 85 „Der Bauernhof“ (Hopsi; Eier vom Huhn, Milch von der Kuh, Brot aus dem Korn; neue Bilder `traktor`, `huhn`, `milch`, `brot`; „Bella zählt Blumen“ zurückgestellt; Melodie A, Marimba); Short 82 „Wie viele Schnecken?“ (Bella, Zählen; „Welches Spielzeug ist das?“ bleibt offen, weil das letzte Short schon ein Schattenbild-Rätsel war)
 - 2026-12-22: Lied 84 „Zu Bethlehem geboren“ (Bella; Text Friedrich Spee †1635, Köln 1637/38, Strophen 1–3; Melodie französische Chanson 1599 aus der Wikipedia (LilyPond), Originaltonart F, 4/4 mit Auftakt; „Eia, eia“ als eigene Zeile, die Viertelpause davor ist in die erste Silbe gezogen; Nachtbilder, Celesta); Short 81 „Groß oder klein?“ (Bruno, Vergleichen)
 - 2026-12-21: Lied 83 „Der Bienen-Summ-Tanz“ (Bella; leise und laut summen, Arme flattern, auf der Blume landen, drehen; „Wir fahren Auto“ und „Wir sind Flugzeuge“ weiter bis 25.12. zurückgestellt; Melodie E, Flöte); Short 80 „Was klingt im Haus?“ (Hopsi, Geräusch raten)
 - 2026-12-21: Lied 82 „Geburtstag auf der Liederwiese“ (Bella; Party, Kerzen zählen 1–5 mit großen Zahlen (`zahlen`), Geschenk auspacken, teilen; neues Bild `torte` mit flackernden Kerzen; Melodie F, Spieluhr); Short 79 „Wie viele Pinguine?“ (Bruno, Zählen)

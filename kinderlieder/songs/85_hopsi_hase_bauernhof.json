@@ -1,0 +1,156 @@
+{
+  "titel": "Der Bauernhof – Lernlied mit Hopsi Hase: Woher kommen Eier, Milch und Brot?",
+  "kurztitel": "Der Bauernhof",
+  "figur": {
+    "typ": "hase",
+    "name": "Hopsi"
+  },
+  "melodie": "A",
+  "tempo": 104,
+  "tonart": "G",
+  "instrument": "marimba",
+  "begleitung": "gitarre",
+  "akzent": "#7cb342",
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "12:30",
+  "aussprache": {
+    "Joghurt": "Jo-gurt"
+  },
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "figur:hase",
+      "zeilen": [
+        {
+          "text": "Auf dem Bauernhof ist was los,",
+          "bild": "traktor"
+        },
+        {
+          "text": "Tiere klein und Tiere groß!",
+          "bild": "kuh"
+        },
+        {
+          "text": "Woher kommt das Essen her?",
+          "bild": "figur:hase"
+        },
+        {
+          "text": "Hopsi zeigt's dir, bitte sehr!",
+          "bild": "gefuehl_froh",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "eier": {
+      "art": "strophe",
+      "farbe": "#f9a825",
+      "wort": "EIER",
+      "zeilen": [
+        {
+          "text": "Gack, gack, gack, das Huhn ist hier,",
+          "bild": "huhn"
+        },
+        {
+          "text": "legt ein Ei, das schenkt es mir!",
+          "bild": "ei",
+          "effekt": {
+            "typ": "plopp",
+            "wort": "Ei"
+          }
+        },
+        {
+          "text": "Frühstücksei und Kuchen fein,",
+          "bild": "torte"
+        },
+        {
+          "text": "danke, liebes Hühnchen klein!",
+          "bild": "huhn"
+        }
+      ]
+    },
+    "milch": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "MILCH",
+      "zeilen": [
+        {
+          "text": "Muh, die Kuh frisst grünes Gras",
+          "bild": "kuh"
+        },
+        {
+          "text": "und gibt Milch, so weiß, ins Glas!",
+          "bild": "milch"
+        },
+        {
+          "text": "Milch und Käse, Joghurt auch,",
+          "bild": "milch"
+        },
+        {
+          "text": "das schmeckt gut in meinem Bauch!",
+          "bild": "gefuehl_froh"
+        }
+      ]
+    },
+    "brot": {
+      "art": "strophe",
+      "farbe": "#8d6e63",
+      "wort": "BROT",
+      "zeilen": [
+        {
+          "text": "Brumm, der Traktor fährt aufs Feld,",
+          "bild": "traktor"
+        },
+        {
+          "text": "Korn wächst unterm Himmelszelt.",
+          "bild": "sonne"
+        },
+        {
+          "text": "Aus dem Korn wird Mehl gemacht,",
+          "bild": "mehl"
+        },
+        {
+          "text": "Brot daraus – wer hätt's gedacht?",
+          "bild": "brot",
+          "effekt": "glitzer"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Hopsi Hase! Heute besuchen wir den Bauernhof. Weißt du, woher die Eier kommen?"
+    },
+    "refrain",
+    "eier",
+    {
+      "sprich": "Und wer gibt uns die Milch? Mach mal Muh!"
+    },
+    "milch",
+    "refrain",
+    {
+      "sprich": "Und woher kommt das Brot? Hörst du? Der Traktor kommt!"
+    },
+    "brot",
+    "refrain"
+  ],
+  "tschuess": "Eier vom Huhn, Milch von der Kuh und Brot aus dem Korn. Danke, Bauernhof! Tschüss!",
+  "vorschau_bilder": [
+    "traktor",
+    "kuh",
+    "huhn"
+  ],
+  "beschreibung": "Der Bauernhof! Hopsi Hase zeigt dir, woher unser Essen kommt: Eier vom Huhn, Milch von der Kuh und Brot aus dem Korn, das der Traktor auf dem Feld erntet. Ein Lernlied zum Mitsingen für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Bauernhof Kinderlied",
+    "Bauernhof Kinder",
+    "Woher kommt die Milch",
+    "Lernlied Kinder",
+    "Kinderlied Tiere Bauernhof"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Lernlied",
+    "Bauernhof",
+    "Traktor",
+    "Hase"
+  ]
+}
