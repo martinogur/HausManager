@@ -1,0 +1,165 @@
+{
+  "titel": "Mach mir nach! – Mitmachlied mit Bruno Bär: Grimassen, Hüpfen und Tiere nachmachen",
+  "kurztitel": "Mach mir nach!",
+  "figur": {
+    "typ": "baer",
+    "name": "Bruno"
+  },
+  "melodie": "C",
+  "tempo": 106,
+  "tonart": "C",
+  "instrument": "klavier",
+  "begleitung": "gitarre",
+  "akzent": "#ff7043",
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "figur:baer",
+      "zeilen": [
+        {
+          "text": "Mach mir nach, was Bruno macht,",
+          "bild": "figur:baer"
+        },
+        {
+          "text": "bis die ganze Wiese lacht!",
+          "bild": "gefuehl_froh"
+        },
+        {
+          "text": "Wie ein Spiegel, schau mich an,",
+          "bild": "gesicht_kind"
+        },
+        {
+          "text": "jetzt bist du als Nächstes dran!",
+          "bild": "klatschen",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "gesichter": {
+      "art": "strophe",
+      "farbe": "#ff7043",
+      "wort": "GESICHTER",
+      "zeilen": [
+        {
+          "text": "Mach die Augen groß und rund,",
+          "bild": "gesicht_augen"
+        },
+        {
+          "text": "zieh ein Lachen mit dem Mund!",
+          "bild": "gesicht_mund"
+        },
+        {
+          "text": "Kneif ein Auge zu, ganz klein,",
+          "bild": "gesicht_augen"
+        },
+        {
+          "text": "blinzel, blinzel, Sonnenschein!",
+          "bild": "sonne",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "huepfen": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "HÜPFEN",
+      "zeilen": [
+        {
+          "text": "Arme hoch und Arme breit,",
+          "bild": "figur:baer"
+        },
+        {
+          "text": "jetzt ganz klein, mach dich bereit!",
+          "bild": "maus"
+        },
+        {
+          "text": "Und dann springen – hopp, so hoch!",
+          "bild": "hasenspur",
+          "effekt": {
+            "typ": "boing",
+            "wort": "hopp"
+          }
+        },
+        {
+          "text": "Einmal hopp und einmal noch!",
+          "bild": "hasenspur",
+          "effekt": {
+            "typ": "boing",
+            "wort": "hopp",
+            "alle": true
+          }
+        }
+      ]
+    },
+    "tiere": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "TIERE",
+      "zeilen": [
+        {
+          "text": "Brumm, ich bin ein großer Bär,",
+          "bild": "tatze"
+        },
+        {
+          "text": "stampf mit mir, das ist nicht schwer!",
+          "bild": "tatze",
+          "effekt": {
+            "typ": "stampf",
+            "wort": "stampf"
+          }
+        },
+        {
+          "text": "Jetzt ein Frosch, der quakt und springt,",
+          "bild": "frosch",
+          "effekt": {
+            "typ": "quak",
+            "wort": "quakt"
+          }
+        },
+        {
+          "text": "bis er froh ein Liedchen singt!",
+          "bild": "frosch"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bruno Bär! Heute spielen wir Spiegel. Ich mache etwas vor, und du machst es nach. Steh auf und mach mit!"
+    },
+    "refrain",
+    "gesichter",
+    {
+      "sprich": "Super! Jetzt bewegen wir den ganzen Körper. Mach mir nach!"
+    },
+    "huepfen",
+    "refrain",
+    {
+      "sprich": "Kannst du auch Tiere nachmachen? Brumm!"
+    },
+    "tiere",
+    "refrain"
+  ],
+  "tschuess": "Du hast alles nachgemacht, toll! Und jetzt machst du etwas vor, und deine Familie macht es nach. Tschüss!",
+  "vorschau_bilder": [
+    "figur:baer",
+    "gesicht_kind",
+    "frosch"
+  ],
+  "beschreibung": "Mach mir nach! Bruno Bär macht vor, und du machst nach: große Augen, ein Lachen, Arme hoch, ganz klein, hoch springen, stampfen wie ein Bär und hüpfen wie ein Frosch. Ein Spiegel-Spiel und Mitmachlied für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Mitmachlied Kinder",
+    "Bewegungslied Kinder",
+    "Nachmachen Spiel Kinder",
+    "Spiegel Spiel Kinder",
+    "Kinderlied zum Mitmachen"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Mitmachlied",
+    "Bewegung",
+    "Nachmachen",
+    "Bär"
+  ]
+}

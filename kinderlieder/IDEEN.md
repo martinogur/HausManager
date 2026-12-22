@@ -146,7 +146,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Wir sind Flugzeuge** (Bella): Arme ausbreiten, fliegen, landen, Kurve fliegen – *am 20.12. übersprungen: Flugzeug kam in Lied 70 (17.12.) vor; frühestens ab 25.12.*
 - [x] **Hüpf so oft wie die Zahl** (Hopsi): Zahl sehen, so oft hüpfen (1 bis 5)
 - [x] **Der Bienen-Summ-Tanz** (Bella): summen, flattern, von Blume zu Blume fliegen
-- [ ] **Mach mir nach!** (Bruno): Spiegel-Spiel, Grimassen, Bewegungen nachmachen
+- [x] **Mach mir nach!** (Bruno): Spiegel-Spiel, Grimassen, Bewegungen nachmachen
 - [ ] **Der Luftballon** (Hopsi): Ballon aufblasen (groß werden), fliegen lassen, sanft landen
 - [ ] **Kuscheltanz zum Schluss** (Bruno): ruhig, sanft schaukeln, sich selbst umarmen (zum Runterkommen)
 - [ ] **Der Regentanz** (Bella): Finger tropfen lassen, in Pfützen springen, Schirm aufspannen
@@ -240,7 +240,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wie viele Pinguine?** (Zählen; `anzahl`)
 - [x] **Was klingt im Haus?** (Wecker tick, Glocke an der Tür, Zahnbürste schrubb, Wasserhahn platsch; Geräusch raten)
 - [x] **Groß oder klein?** (Kuh, Maus, Schiff, Ei; Größen vergleichen, Formen-Format)
-- [ ] **Welches Spielzeug ist das?** (Ball, Kuscheltier, Trommel, Steckenpferd `pferd`; Schattenbild)
+- [x] **Welches Spielzeug ist das?** (Ball, Kuscheltier, Trommel, Steckenpferd `pferd`; Schattenbild)
 - [x] **Wie viele Schnecken?** (Zählen; `anzahl`)
 - [ ] **Wer hat Federn?** (Vogel, Ente, Pinguin, Amsel; Hinweis-Rätsel)
 - [ ] **Vorsicht, heiß!** (Ofen, Kerze, Sonne, Teller mit Essen; Hinweis-Rätsel – was ist heiß, was nicht anfassen)
@@ -252,6 +252,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Lang oder kurz?** (Zug, Gurke, Ei, Ball; Formen)
 
 ## Erledigt
+- 2026-12-22: Lied 86 „Mach mir nach!“ (Bruno; Spiegel-Spiel: große Augen, lachen, zwinkern, Arme hoch, ganz klein, hoch springen, stampfen wie ein Bär, hüpfen wie ein Frosch; Melodie C, Klavier); Short 83 „Welches Spielzeug ist das?“ (Hopsi, Schattenbild)
 - 2026-12-22: Lied 85 „Der Bauernhof“ (Hopsi; Eier vom Huhn, Milch von der Kuh, Brot aus dem Korn; neue Bilder `traktor`, `huhn`, `milch`, `brot`; „Bella zählt Blumen“ zurückgestellt; Melodie A, Marimba); Short 82 „Wie viele Schnecken?“ (Bella, Zählen; „Welches Spielzeug ist das?“ bleibt offen, weil das letzte Short schon ein Schattenbild-Rätsel war)
 - 2026-12-22: Lied 84 „Zu Bethlehem geboren“ (Bella; Text Friedrich Spee †1635, Köln 1637/38, Strophen 1–3; Melodie französische Chanson 1599 aus der Wikipedia (LilyPond), Originaltonart F, 4/4 mit Auftakt; „Eia, eia“ als eigene Zeile, die Viertelpause davor ist in die erste Silbe gezogen; Nachtbilder, Celesta); Short 81 „Groß oder klein?“ (Bruno, Vergleichen)
 - 2026-12-21: Lied 83 „Der Bienen-Summ-Tanz“ (Bella; leise und laut summen, Arme flattern, auf der Blume landen, drehen; „Wir fahren Auto“ und „Wir sind Flugzeuge“ weiter bis 25.12. zurückgestellt; Melodie E, Flöte); Short 80 „Was klingt im Haus?“ (Hopsi, Geräusch raten)
