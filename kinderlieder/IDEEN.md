@@ -147,7 +147,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Hüpf so oft wie die Zahl** (Hopsi): Zahl sehen, so oft hüpfen (1 bis 5)
 - [x] **Der Bienen-Summ-Tanz** (Bella): summen, flattern, von Blume zu Blume fliegen
 - [x] **Mach mir nach!** (Bruno): Spiegel-Spiel, Grimassen, Bewegungen nachmachen
-- [ ] **Der Luftballon** (Hopsi): Ballon aufblasen (groß werden), fliegen lassen, sanft landen
+- [x] **Der Luftballon** (Hopsi → Bella, weil Hopsi und Bruno am selben Tag schon singen): Ballon aufblasen (groß werden), fliegen lassen, sanft landen
 - [ ] **Kuscheltanz zum Schluss** (Bruno): ruhig, sanft schaukeln, sich selbst umarmen (zum Runterkommen)
 - [ ] **Der Regentanz** (Bella): Finger tropfen lassen, in Pfützen springen, Schirm aufspannen
 - [ ] **Der Schnee-Tanz** (Bella): Schneeflocken mit den Fingern fallen lassen, Schneeball rollen, Schneemann bauen, Schlitten fahren
@@ -243,7 +243,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Welches Spielzeug ist das?** (Ball, Kuscheltier, Trommel, Steckenpferd `pferd`; Schattenbild)
 - [x] **Wie viele Schnecken?** (Zählen; `anzahl`)
 - [x] **Wer hat Federn?** (Vogel, Ente, Pinguin, Amsel; Hinweis-Rätsel)
-- [ ] **Vorsicht, heiß!** (Ofen, Kerze, Sonne, Teller mit Essen; Hinweis-Rätsel – was ist heiß, was nicht anfassen)
+- [x] **Vorsicht, heiß!** (Ofen, Kerze, Sonne, Teller mit Essen; Hinweis-Rätsel – was ist heiß, was nicht anfassen)
 - [x] **Was hört man im Winter?** (Glocke, Schlitten wusch, Stiefel stampf, Schaufel schrubb; Geräusch raten)
 - [ ] **Was ist dreieckig?** (Dreieck, Tannenbaum, Pizza, Partyhut; Formen)
 - [ ] **Was macht Tatü?** (Feuerwehr tatü, Wecker tick, Glocke kling, Ente quak; Geräusch raten – frühestens ab 3.1., Fahrzeug-Lied 70 war am 17.12.)
@@ -252,6 +252,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Lang oder kurz?** (Zug, Gurke, Ei, Ball; Formen)
 
 ## Erledigt
+- 2026-12-23: Lied 89 „Der Luftballon“ (Bella statt Hopsi, weil Hopsi und Bruno heute schon singen; klein hocken, aufblasen, fliegen, drehen, sanft landen; neues Bild `luftballon`; Melodie B, Xylophon); Short 86 „Vorsicht, heiß!“ (Hopsi, Hinweis-Rätsel; Pizza statt Nikolausteller als heißes Essen)
 - 2026-12-23: Lied 88 „Heiligabend auf der Liederwiese“ (Bruno mit Bella und Hopsi; Lichter anzünden, Baum schmücken, Plätzchen teilen, Hand in Hand; Nachtbilder, Melodie D, Spieluhr); Short 85 „Was hört man im Winter?“ (Bella, Geräusch raten; „Vorsicht, heiß!“ bleibt offen, weil das letzte Short schon ein Hinweis-Rätsel war)
 - 2026-12-23: Lied 87 „Zeigt her eure Füße“ (Hopsi; Text volkstümlich um 1860, Melodie nach Albert Methfessel †1869 („Hinaus in die Ferne“, 1814), Noten aus der Wikipedia (LilyPond), nach F transponiert; vier Strophen waschen, wringen, aufhängen, bügeln; Notenwerte halbiert bei halbem Tempo, damit jede Textzeile ein ganzer Vers ist – klingt gleich; Glockenspiel); Short 84 „Wer hat Federn?“ (Bruno, Hinweis-Rätsel)
 - 2026-12-22: Lied 86 „Mach mir nach!“ (Bruno; Spiegel-Spiel: große Augen, lachen, zwinkern, Arme hoch, ganz klein, hoch springen, stampfen wie ein Bär, hüpfen wie ein Frosch; Melodie C, Klavier); Short 83 „Welches Spielzeug ist das?“ (Hopsi, Schattenbild)

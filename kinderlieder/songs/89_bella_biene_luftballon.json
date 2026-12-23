@@ -1,0 +1,167 @@
+{
+  "titel": "Der Luftballon – Mitmachlied mit Bella Biene: aufblasen, fliegen, sanft landen",
+  "kurztitel": "Der Luftballon",
+  "figur": {
+    "typ": "biene",
+    "name": "Bella"
+  },
+  "melodie": "B",
+  "tempo": 100,
+  "tonart": "E",
+  "instrument": "xylophon",
+  "begleitung": "klavier",
+  "akzent": "#1e88e5",
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "luftballon",
+      "zeilen": [
+        {
+          "text": "Blas, blas, blas, der Ballon wird groß,",
+          "bild": "luftballon"
+        },
+        {
+          "text": "hoch, hoch, hoch, jetzt lass ihn los!",
+          "bild": "luftballon",
+          "effekt": {
+            "typ": "wusch",
+            "wort": "los"
+          }
+        },
+        {
+          "text": "Fliegt durchs Zimmer, hin und her,",
+          "bild": "luftballon"
+        },
+        {
+          "text": "fliegen ist doch gar nicht schwer!",
+          "bild": "gefuehl_froh",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "aufblasen": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "AUFBLASEN",
+      "zeilen": [
+        {
+          "text": "Hock dich hin, ganz klein und rund,",
+          "bild": "figur:biene"
+        },
+        {
+          "text": "puste, puste mit dem Mund!",
+          "bild": "wind"
+        },
+        {
+          "text": "Langsam wachsen, Stück für Stück,",
+          "bild": "luftballon"
+        },
+        {
+          "text": "Arme auf – was für ein Glück!",
+          "bild": "gefuehl_froh",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "fliegen": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "FLIEGEN",
+      "zeilen": [
+        {
+          "text": "Lass ihn los, er saust davon,",
+          "bild": "luftballon",
+          "effekt": {
+            "typ": "wusch",
+            "wort": "saust"
+          }
+        },
+        {
+          "text": "tanzt und dreht sich, der Ballon!",
+          "bild": "luftballon"
+        },
+        {
+          "text": "Lauf mit ihm durchs Zimmer schnell,",
+          "bild": "figur:biene"
+        },
+        {
+          "text": "dreh dich rund wie ein Karussell!",
+          "bild": "luftballon",
+          "effekt": {
+            "typ": "boing",
+            "wort": "dreh"
+          }
+        }
+      ]
+    },
+    "landen": {
+      "art": "strophe",
+      "farbe": "#8e24aa",
+      "wort": "LANDEN",
+      "zeilen": [
+        {
+          "text": "Langsam sinkt er, sacht, ganz sacht,",
+          "bild": "blatt"
+        },
+        {
+          "text": "landet sanft, ganz ohne Krach.",
+          "bild": "luftballon",
+          "effekt": {
+            "typ": "plopp",
+            "wort": "landet"
+          }
+        },
+        {
+          "text": "Leg dich hin, ganz leis und still,",
+          "bild": "bett"
+        },
+        {
+          "text": "weil der Ballon schlafen will.",
+          "bild": "luftballon"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bella Biene! Heute bist du ein Luftballon. Steh auf und mach mit!"
+    },
+    "refrain",
+    {
+      "sprich": "Erst blasen wir dich auf. Mach dich ganz klein!"
+    },
+    "aufblasen",
+    {
+      "sprich": "Und jetzt lassen wir den Ballon los. Pfffft!"
+    },
+    "fliegen",
+    "refrain",
+    {
+      "sprich": "Der Ballon wird müde. Ganz langsam nach unten."
+    },
+    "landen",
+    "refrain"
+  ],
+  "tschuess": "Aufblasen, fliegen und sanft landen. Du warst ein super Luftballon! Tschüss!",
+  "vorschau_bilder": [
+    "luftballon",
+    "figur:biene",
+    "wind"
+  ],
+  "beschreibung": "Der Luftballon! Mit Bella Biene wirst du zum Luftballon: ganz klein hocken, groß aufblasen, durchs Zimmer fliegen, im Kreis drehen und am Ende sanft landen. Ein Mitmach- und Bewegungslied für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Mitmachlied Kinder",
+    "Bewegungslied Kinder",
+    "Luftballon Kinderlied",
+    "Kinderlied zum Mitmachen",
+    "Tanzlied Kinder"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Mitmachlied",
+    "Luftballon",
+    "Bewegung",
+    "Biene"
+  ]
+}

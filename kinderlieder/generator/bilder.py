@@ -2763,3 +2763,20 @@ ZEICHNER.update({"traktor": _traktor, "huhn": _huhn, "milch": _milch, "brot": _b
 ANIMIERT.update({"traktor", "huhn"})
 HINTERGRUND.update({"traktor": (232, 245, 233, 255), "huhn": (255, 248, 225, 255),
                     "milch": (227, 242, 253, 255), "brot": (255, 243, 224, 255)})
+
+
+def _luftballon(z, f, t):
+    """Luftballon, der an seiner Schnur sanft schwebt und schaukelt (Farbe wählbar, sonst rot)."""
+    farbe = (229, 57, 53, 255) if f is None else f
+    dy = math.sin(t * 2) * 3
+    dx = math.sin(t * 1.3) * 2
+    cx, cy = 50 + dx, 38 + dy
+    z.linie([(cx, cy + 27), (cx - 3, cy + 36), (cx + 2, cy + 44), (50, 90)], (120, 120, 120, 255), 1.1)
+    z.ell(cx, cy, 20, 24, farbe)
+    z.poly([(cx - 3, cy + 27), (cx + 3, cy + 27), (cx, cy + 23)], farbe)
+    z.ell(cx - 8, cy - 10, 4.5, 8, (255, 255, 255, 140), outline=None, winkel=-25)
+
+
+ZEICHNER.update({"luftballon": _luftballon})
+ANIMIERT.add("luftballon")
+HINTERGRUND.update({"luftballon": (227, 242, 253, 255)})
