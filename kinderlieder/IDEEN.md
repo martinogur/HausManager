@@ -58,7 +58,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Hopp, hopp, hopp, Pferdchen lauf Galopp** (Hopsi) – Text Karl Hahn (Lebensdaten vor Verwendung prüfen), Melodie Carl Gottlieb Hering (†1853)
 - [x] **Es ist ein Ros entsprungen** (Bruno, ruhig, 21.–24.12.) – volkstümlich, Speyerer Gesangbuch 1599; LilyPond-Noten in der Wikipedia
 - [x] **Zu Bethlehem geboren** (Bella, bis 26.12.) – Text Friedrich Spee (†1635), Köln 1638, Melodie volkstümlich; LilyPond-Noten in der Wikipedia
-- [ ] **Zeigt her eure Füße** (Hopsi) – volkstümlich
+- [x] **Zeigt her eure Füße** (Hopsi) – volkstümlich
 - [ ] **Auf der Mauer, auf der Lauer** (Hopsi) – volkstümlich
 - [ ] **Wer will fleißige Handwerker sehn** (Bruno) – volkstümlich
 - [ ] **Kommt ein Vogel geflogen** (Bella) – volkstümlich
@@ -242,7 +242,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Groß oder klein?** (Kuh, Maus, Schiff, Ei; Größen vergleichen, Formen-Format)
 - [x] **Welches Spielzeug ist das?** (Ball, Kuscheltier, Trommel, Steckenpferd `pferd`; Schattenbild)
 - [x] **Wie viele Schnecken?** (Zählen; `anzahl`)
-- [ ] **Wer hat Federn?** (Vogel, Ente, Pinguin, Amsel; Hinweis-Rätsel)
+- [x] **Wer hat Federn?** (Vogel, Ente, Pinguin, Amsel; Hinweis-Rätsel)
 - [ ] **Vorsicht, heiß!** (Ofen, Kerze, Sonne, Teller mit Essen; Hinweis-Rätsel – was ist heiß, was nicht anfassen)
 - [ ] **Was hört man im Winter?** (Glocke, Schlitten wusch, Stiefel stampf, Schaufel schrubb; Geräusch raten)
 - [ ] **Was ist dreieckig?** (Dreieck, Tannenbaum, Pizza, Partyhut; Formen)
@@ -252,6 +252,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Lang oder kurz?** (Zug, Gurke, Ei, Ball; Formen)
 
 ## Erledigt
+- 2026-12-23: Lied 87 „Zeigt her eure Füße“ (Hopsi; Text volkstümlich um 1860, Melodie nach Albert Methfessel †1869 („Hinaus in die Ferne“, 1814), Noten aus der Wikipedia (LilyPond), nach F transponiert; vier Strophen waschen, wringen, aufhängen, bügeln; Notenwerte halbiert bei halbem Tempo, damit jede Textzeile ein ganzer Vers ist – klingt gleich; Glockenspiel); Short 84 „Wer hat Federn?“ (Bruno, Hinweis-Rätsel)
 - 2026-12-22: Lied 86 „Mach mir nach!“ (Bruno; Spiegel-Spiel: große Augen, lachen, zwinkern, Arme hoch, ganz klein, hoch springen, stampfen wie ein Bär, hüpfen wie ein Frosch; Melodie C, Klavier); Short 83 „Welches Spielzeug ist das?“ (Hopsi, Schattenbild)
 - 2026-12-22: Lied 85 „Der Bauernhof“ (Hopsi; Eier vom Huhn, Milch von der Kuh, Brot aus dem Korn; neue Bilder `traktor`, `huhn`, `milch`, `brot`; „Bella zählt Blumen“ zurückgestellt; Melodie A, Marimba); Short 82 „Wie viele Schnecken?“ (Bella, Zählen; „Welches Spielzeug ist das?“ bleibt offen, weil das letzte Short schon ein Schattenbild-Rätsel war)
 - 2026-12-22: Lied 84 „Zu Bethlehem geboren“ (Bella; Text Friedrich Spee †1635, Köln 1637/38, Strophen 1–3; Melodie französische Chanson 1599 aus der Wikipedia (LilyPond), Originaltonart F, 4/4 mit Auftakt; „Eia, eia“ als eigene Zeile, die Viertelpause davor ist in die erste Silbe gezogen; Nachtbilder, Celesta); Short 81 „Groß oder klein?“ (Bruno, Vergleichen)

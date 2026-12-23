@@ -1,0 +1,21 @@
+{
+  "titel": "Wer hat Federn? Rätsel mit Bruno Bär 🐻 Ratespiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "FEDERN",
+  "akzent": "#00838f",
+  "palette": 1,
+  "tempo": 104,
+  "tonart": "G",
+  "instrument": "celesta",
+  "start": "Wer hat Federn? Ich gebe dir einen Tipp! Rate mal!",
+  "dinge": [
+    {"bild": "vogel", "frage": "Er hat Federn, sitzt im Baum und singt: piep, piep! Wer ist das?", "geraeusch": "piep", "wort": "VOGEL", "antwort": "Ein Vogel! Piep, piep!", "farbe": "#42a5f5"},
+    {"bild": "ente", "frage": "Sie hat Federn, schwimmt auf dem Teich und sagt quak! Wer ist das?", "geraeusch": "quak", "wort": "ENTE", "antwort": "Eine Ente! Quak, quak!", "farbe": "#f9a825"},
+    {"bild": "pinguin", "frage": "Er hat Federn, kann nicht fliegen, aber watscheln und rutschen! Wer ist das?", "wort": "PINGUIN", "antwort": "Ein Pinguin! Watschel, watschel!", "farbe": "#37474f"},
+    {"bild": "amsel", "frage": "Sie ist schwarz und hat einen gelben Schnabel. Wer ist das?", "wort": "AMSEL", "antwort": "Eine Amsel! Sie singt ganz schön!", "farbe": "#424242"}
+  ],
+  "ende": "Kannst du flattern wie ein Vogel?",
+  "beschreibung": "Vogel, Ente, Pinguin oder Amsel? Bruno Bär gibt dir einen Tipp – und du rätst, wer Federn hat! 3, 2, 1 – und los! Ein Tier-Rätsel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Vögel Kinder", "Rätsel für Kinder", "Ratespiel Kinder", "Tiere raten Kinder"],
+  "tags": ["Ratespiel für Kinder", "Vögel", "Federn", "Rätsel", "Liederwiese"]
+}
