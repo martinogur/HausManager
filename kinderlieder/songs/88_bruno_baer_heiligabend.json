@@ -1,0 +1,167 @@
+{
+  "titel": "Heiligabend auf der Liederwiese – Weihnachtslied mit Bruno, Bella und Hopsi",
+  "kurztitel": "Heiligabend auf der Liederwiese",
+  "figur": {
+    "typ": "baer",
+    "name": "Bruno"
+  },
+  "melodie": "D",
+  "tempo": 92,
+  "tonart": "D",
+  "instrument": "musikbox",
+  "begleitung": "klavier",
+  "akzent": "#c62828",
+  "winter": true,
+  "anfang_nacht": true,
+  "ende_nacht": true,
+  "zwischenspiele": false,
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "tannenbaum",
+      "nacht": true,
+      "zeilen": [
+        {
+          "text": "Heiligabend, Kerzenschein,",
+          "bild": "kerze"
+        },
+        {
+          "text": "alle Freunde kommen rein!",
+          "bild": "tuer"
+        },
+        {
+          "text": "Wir sind froh und singen leis,",
+          "bild": "herz"
+        },
+        {
+          "text": "draußen glitzert Schnee und Eis.",
+          "bild": "schneeflocke",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "lichter": {
+      "art": "strophe",
+      "farbe": "#f9a825",
+      "wort": "LICHTER",
+      "nacht": true,
+      "zeilen": [
+        {
+          "text": "Bella zündet Lichter an,",
+          "bild": "figur:biene"
+        },
+        {
+          "text": "hell und warm, so fängt es an.",
+          "bild": "kerze"
+        },
+        {
+          "text": "Kerzen leuchten hier und da,",
+          "bild": "kerze"
+        },
+        {
+          "text": "Weihnachten ist endlich da!",
+          "bild": "stern",
+          "farbe": "#fbc02d",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "baum": {
+      "art": "strophe",
+      "farbe": "#2e7d32",
+      "wort": "TANNENBAUM",
+      "nacht": true,
+      "zeilen": [
+        {
+          "text": "Hopsi schmückt den Tannenbaum,",
+          "bild": "figur:hase"
+        },
+        {
+          "text": "Kugeln glänzen wie im Traum.",
+          "bild": "kugel"
+        },
+        {
+          "text": "Ganz nach oben, hopp, hinauf,",
+          "bild": "tannenbaum",
+          "effekt": {
+            "typ": "boing",
+            "wort": "hopp"
+          }
+        },
+        {
+          "text": "setzt er noch den Stern hier drauf!",
+          "bild": "stern",
+          "farbe": "#fbc02d",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "teilen": {
+      "art": "strophe",
+      "farbe": "#c62828",
+      "wort": "ZUSAMMEN",
+      "nacht": true,
+      "zeilen": [
+        {
+          "text": "Bruno bringt die Plätzchen her,",
+          "bild": "plaetzchen"
+        },
+        {
+          "text": "teilen fällt uns gar nicht schwer!",
+          "bild": "herz"
+        },
+        {
+          "text": "Hand in Hand, so stehn wir hier,",
+          "bild": "figur:baer"
+        },
+        {
+          "text": "frohe Weihnacht, du und wir!",
+          "bild": "glocke",
+          "effekt": "klingel"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bruno Bär. Heute ist Heiligabend! Bella und Hopsi feiern mit mir. Was machst du heute Abend?",
+      "nacht": true
+    },
+    "refrain",
+    "lichter",
+    {
+      "sprich": "Jetzt schmückt Hopsi den Baum. Was hängt bei dir am Baum?",
+      "nacht": true
+    },
+    "baum",
+    "refrain",
+    {
+      "sprich": "Und ich habe Plätzchen mitgebracht. Teilst du auch gern?",
+      "nacht": true
+    },
+    "teilen",
+    "refrain"
+  ],
+  "tschuess": "Lichter, Tannenbaum und Plätzchen teilen. Frohe Weihnachten von Bella, Hopsi und Bruno!",
+  "vorschau_bilder": [
+    "tannenbaum",
+    "kerze",
+    "stern"
+  ],
+  "beschreibung": "Heiligabend auf der Liederwiese! Bella zündet die Lichter an, Hopsi schmückt den Tannenbaum und Bruno teilt Plätzchen mit allen. Ein ruhiges Weihnachtslied zum Mitsingen über Lichter, Freundschaft und Teilen – für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Weihnachtslieder für Kinder",
+    "Heiligabend Kinderlied",
+    "Weihnachtslied Kinder",
+    "Kinderlied Weihnachten",
+    "Tannenbaum Kinderlied"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Weihnachtslied",
+    "Heiligabend",
+    "Weihnachten",
+    "Bär"
+  ]
+}

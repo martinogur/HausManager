@@ -85,7 +85,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Futter für die Vögel** (Bella, Dezember): Vogelhäuschen, Körner, Meisenknödel, wer kommt zu Besuch (Vogel, Spatz, Amsel)
 - [x] **Spuren im Schnee** (Hopsi, Dezember): wer war das? Hasenspur, Vogelspur, Katzenspur, Bärentatze – raten und zählen
 - [x] **Wie bleiben Tiere warm?** (Bruno, Dezember): dickes Fell, Federn aufplustern, eng kuscheln, Winterschlaf (kurz)
-- [ ] **Heiligabend auf der Liederwiese** (alle drei, 23./24.12.): Lichter, Tannenbaum, Geschenke teilen, zusammen singen (ohne Weihnachtsmann-Marke)
+- [x] **Heiligabend auf der Liederwiese** (alle drei, 23./24.12.): Lichter, Tannenbaum, Geschenke teilen, zusammen singen (ohne Weihnachtsmann-Marke)
 - [ ] **Hallo, neues Jahr!** (alle drei, um den 30. Dezember): Uhr, zählen von 5 bis 1, Wünsche fürs neue Jahr (ohne Feuerwerk)
 - [x] **Bella räumt auf**: Aufräumlied, Spielzeug in die Kiste, Bücher ins Regal, Teddy aufs Bett
 - [x] **Brunos Wetterlied** (als „Bellas Wetterlied“, ohne Gewitter, weil Bruno heute schon singt): Sonne, Regen, Wind, Schnee, Gewitter, und was man dann anzieht
@@ -244,7 +244,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wie viele Schnecken?** (Zählen; `anzahl`)
 - [x] **Wer hat Federn?** (Vogel, Ente, Pinguin, Amsel; Hinweis-Rätsel)
 - [ ] **Vorsicht, heiß!** (Ofen, Kerze, Sonne, Teller mit Essen; Hinweis-Rätsel – was ist heiß, was nicht anfassen)
-- [ ] **Was hört man im Winter?** (Glocke, Schlitten wusch, Stiefel stampf, Schaufel schrubb; Geräusch raten)
+- [x] **Was hört man im Winter?** (Glocke, Schlitten wusch, Stiefel stampf, Schaufel schrubb; Geräusch raten)
 - [ ] **Was ist dreieckig?** (Dreieck, Tannenbaum, Pizza, Partyhut; Formen)
 - [ ] **Was macht Tatü?** (Feuerwehr tatü, Wecker tick, Glocke kling, Ente quak; Geräusch raten – frühestens ab 3.1., Fahrzeug-Lied 70 war am 17.12.)
 - [ ] **Wie viele Kekse?** (Zählen; `anzahl` mit `keks_stern`)
@@ -252,6 +252,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Lang oder kurz?** (Zug, Gurke, Ei, Ball; Formen)
 
 ## Erledigt
+- 2026-12-23: Lied 88 „Heiligabend auf der Liederwiese“ (Bruno mit Bella und Hopsi; Lichter anzünden, Baum schmücken, Plätzchen teilen, Hand in Hand; Nachtbilder, Melodie D, Spieluhr); Short 85 „Was hört man im Winter?“ (Bella, Geräusch raten; „Vorsicht, heiß!“ bleibt offen, weil das letzte Short schon ein Hinweis-Rätsel war)
 - 2026-12-23: Lied 87 „Zeigt her eure Füße“ (Hopsi; Text volkstümlich um 1860, Melodie nach Albert Methfessel †1869 („Hinaus in die Ferne“, 1814), Noten aus der Wikipedia (LilyPond), nach F transponiert; vier Strophen waschen, wringen, aufhängen, bügeln; Notenwerte halbiert bei halbem Tempo, damit jede Textzeile ein ganzer Vers ist – klingt gleich; Glockenspiel); Short 84 „Wer hat Federn?“ (Bruno, Hinweis-Rätsel)
 - 2026-12-22: Lied 86 „Mach mir nach!“ (Bruno; Spiegel-Spiel: große Augen, lachen, zwinkern, Arme hoch, ganz klein, hoch springen, stampfen wie ein Bär, hüpfen wie ein Frosch; Melodie C, Klavier); Short 83 „Welches Spielzeug ist das?“ (Hopsi, Schattenbild)
 - 2026-12-22: Lied 85 „Der Bauernhof“ (Hopsi; Eier vom Huhn, Milch von der Kuh, Brot aus dem Korn; neue Bilder `traktor`, `huhn`, `milch`, `brot`; „Bella zählt Blumen“ zurückgestellt; Melodie A, Marimba); Short 82 „Wie viele Schnecken?“ (Bella, Zählen; „Welches Spielzeug ist das?“ bleibt offen, weil das letzte Short schon ein Schattenbild-Rätsel war)

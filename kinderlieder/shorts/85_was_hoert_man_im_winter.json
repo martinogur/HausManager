@@ -1,0 +1,21 @@
+{
+  "titel": "Was hört man im Winter? Geräusche raten mit Bella Biene 🐝 Ratespiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "IM WINTER",
+  "akzent": "#3949ab",
+  "palette": 0,
+  "tempo": 104,
+  "tonart": "E",
+  "instrument": "glockenspiel",
+  "start": "Pssst! Es ist Winter. Hör mal ganz genau! Was klingt da? Rate mal!",
+  "dinge": [
+    {"bild": "glocke", "frage": "Hör mal! Was klingt da so festlich?", "geraeusch": "klingel", "wort": "GLOCKE", "antwort": "Eine Glocke! Kling, kling, kling!", "farbe": "#f9a825"},
+    {"bild": "schlitten", "frage": "Und was saust da den Berg hinunter?", "geraeusch": "wusch", "wort": "SCHLITTEN", "antwort": "Ein Schlitten! Wusch, den Berg hinab!", "farbe": "#c62828"},
+    {"bild": "stiefel", "frage": "Was stampft da durch den Schnee?", "geraeusch": "stampf", "wort": "STIEFEL", "antwort": "Stiefel! Stampf, stampf durch den Schnee!", "farbe": "#6d4c41"},
+    {"bild": "schaufel", "frage": "Und was schrubbt da vor der Tür?", "geraeusch": "schrubb", "wort": "SCHAUFEL", "antwort": "Eine Schaufel! Schipp, schipp, der Weg wird frei!", "farbe": "#ef6c00"}
+  ],
+  "ende": "Welches Winter-Geräusch kannst du nachmachen?",
+  "beschreibung": "Kling, wusch, stampf oder schrubb? Hör gut zu und rate mit Bella Biene, was im Winter klingt! 3, 2, 1 – und los! Ein Geräusche-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Geräusche raten Kinder", "Winter Kinder", "Ratespiel Kinder", "Rate mal Kinder"],
+  "tags": ["Ratespiel für Kinder", "Geräusche", "Winter", "Kinder Quiz", "Liederwiese"]
+}
