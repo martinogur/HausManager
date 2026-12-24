@@ -1,0 +1,20 @@
+{
+  "titel": "Wie viele Kekse? Zählen bis 5 mit Hopsi Hase 🐰 Zählspiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "WIE VIELE?",
+  "akzent": "#8d6e63",
+  "palette": 1,
+  "tempo": 100,
+  "tonart": "F",
+  "instrument": "xylophon",
+  "dinge": [
+    {"bild": "keks_stern", "anzahl": 2, "frage": "Mmh, lecker! Wie viele Kekse sind das? Zähl mit!", "wort": "ZWEI", "antwort": "Zwei Kekse! Eins, zwei!", "farbe": "#8d6e63"},
+    {"bild": "keks_stern", "anzahl": 5, "frage": "Und jetzt? Ganz viele! Zähl mal!", "wort": "FÜNF", "antwort": "Fünf Kekse! Eins, zwei, drei, vier, fünf!", "farbe": "#e53935"},
+    {"bild": "keks_stern", "anzahl": 3, "frage": "Wie viele Kekse sind es jetzt?", "wort": "DREI", "antwort": "Drei Kekse! Einer für dich, einer für mich, einer für Bruno!", "farbe": "#1e88e5"},
+    {"bild": "keks_stern", "anzahl": 1, "frage": "Oh! Wie viele sind noch übrig?", "wort": "EINS", "antwort": "Nur noch ein Keks! Wer hat die anderen gegessen?", "farbe": "#43a047"}
+  ],
+  "ende": "Wie viele Kekse möchtest du?",
+  "beschreibung": "Mmh, Kekse! Wie viele Sternkekse siehst du? Zähl mit Hopsi Hase bis fünf! Ein Zählspiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Zählen lernen Kinder", "Zählen bis 5", "Kekse Kinder", "Zählspiel für Kinder"],
+  "tags": ["Ratespiel für Kinder", "Zahlen lernen", "Kekse", "Zählen", "Liederwiese"]
+}

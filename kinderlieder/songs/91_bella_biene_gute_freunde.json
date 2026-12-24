@@ -1,0 +1,153 @@
+{
+  "titel": "Gute Freunde – Lernlied mit Bella Biene: zusammen spielen, trösten und helfen",
+  "kurztitel": "Gute Freunde",
+  "figur": {
+    "typ": "biene",
+    "name": "Bella"
+  },
+  "melodie": "F",
+  "tempo": 100,
+  "tonart": "E",
+  "instrument": "celesta",
+  "begleitung": "gitarre",
+  "akzent": "#ec407a",
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "herz",
+      "zeilen": [
+        {
+          "text": "Gute Freunde, du und ich,",
+          "bild": "figur:biene"
+        },
+        {
+          "text": "lassen keinen je im Stich.",
+          "bild": "herz"
+        },
+        {
+          "text": "Spielen, lachen, Hand in Hand,",
+          "bild": "klatschen"
+        },
+        {
+          "text": "Freunde sind ein festes Band.",
+          "bild": "herz",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "spielen": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "SPIELEN",
+      "zeilen": [
+        {
+          "text": "Komm, wir spielen mit dem Ball,",
+          "bild": "ball"
+        },
+        {
+          "text": "werfen, fangen, überall!",
+          "bild": "ball",
+          "effekt": {
+            "typ": "boing",
+            "wort": "fangen"
+          }
+        },
+        {
+          "text": "Du bist dran und dann bin ich,",
+          "bild": "figur:hase"
+        },
+        {
+          "text": "warten können, das lern ich.",
+          "bild": "wecker"
+        }
+      ]
+    },
+    "troesten": {
+      "art": "strophe",
+      "farbe": "#8e24aa",
+      "wort": "TRÖSTEN",
+      "zeilen": [
+        {
+          "text": "Bruno ist heut traurig, oh,",
+          "bild": "gefuehl_traurig"
+        },
+        {
+          "text": "ich nehm ihn in den Arm – so!",
+          "bild": "herz"
+        },
+        {
+          "text": "Komm, wir drücken uns ganz fest,",
+          "bild": "figur:baer"
+        },
+        {
+          "text": "weil man Freunde nie verlässt.",
+          "bild": "gefuehl_froh",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "helfen": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "HELFEN",
+      "zeilen": [
+        {
+          "text": "Hopsi fällt, ich helf ihm auf,",
+          "bild": "figur:hase"
+        },
+        {
+          "text": "und dann geht's im Dauerlauf!",
+          "bild": "hasenspur"
+        },
+        {
+          "text": "Bitte, danke, sagen wir,",
+          "bild": "herz"
+        },
+        {
+          "text": "gute Freunde, dort und hier!",
+          "bild": "klatschen",
+          "effekt": "klatsch"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bella Biene! Heute singen wir über Freunde. Wer ist dein bester Freund?"
+    },
+    "refrain",
+    "spielen",
+    {
+      "sprich": "Oh, Bruno ist traurig. Was machst du, wenn ein Freund traurig ist?"
+    },
+    "troesten",
+    "refrain",
+    {
+      "sprich": "Und wenn jemand hinfällt? Dann helfen wir!"
+    },
+    "helfen",
+    "refrain"
+  ],
+  "tschuess": "Zusammen spielen, trösten und helfen. So sind gute Freunde! Tschüss!",
+  "vorschau_bilder": [
+    "herz",
+    "figur:biene",
+    "ball"
+  ],
+  "beschreibung": "Gute Freunde! Bella Biene singt mit Bruno und Hopsi, was Freunde füreinander tun: zusammen spielen und warten, bis man dran ist, trösten, wenn jemand traurig ist, und helfen, wenn jemand hinfällt. Ein Lernlied über Freundschaft für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Freundschaft Kinderlied",
+    "Lied über Freunde Kinder",
+    "Lernlied Kinder",
+    "Kinderlied Freunde",
+    "Gefühle Kinder"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Lernlied",
+    "Freundschaft",
+    "Freunde",
+    "Biene"
+  ]
+}

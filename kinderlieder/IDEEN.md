@@ -98,16 +98,16 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Tick, tack – die Uhr** (Bella, Januar): morgens, mittags, abends, nachts – was machen wir wann?
 - [x] **Wir vertragen uns wieder** (Bruno): Streit, Entschuldigung sagen, Hand geben, wieder zusammen spielen
 - [x] **A, B, C mit Bella** (Bella): erste Buchstaben mit Bildern (A wie Apfel, B wie Ball, C … ), eigenes ABC-Lied
-- [ ] **Sterne zählen** (Bruno, ruhig, Gute Nacht): 1 bis 10 Sterne am Himmel, Augen zu – *am 17.12. übersprungen: Bruno sang am selben Morgen das Schlaflied „Guten Abend, gut’ Nacht“ (Lied 69); frühestens ab 24.12.*
+- [ ] **Sterne zählen** (Bruno, ruhig, Gute Nacht): 1 bis 10 Sterne am Himmel, Augen zu – *am 17.12. übersprungen: Bruno sang am selben Morgen das Schlaflied „Guten Abend, gut’ Nacht“ (Lied 69); frühestens ab 24.12. – am 24.12. erneut übersprungen: Zählen mit großen Zahlen kam in Lied 80 und 82 vor; frühestens ab 28.12.*
 - [x] **Fahrzeuge auf der Liederwiese**: Auto, Bus, Zug, Traktor, Feuerwehr, Flugzeug, mit Geräuschen
-- [ ] **Hopsi zählt Finger**: zählen bis 5 an einer Hand, dann bis 10 – *am 18.12. übersprungen: Finger-Short 63 lief erst am 16.12.; frühestens ab 24.12.*
+- [ ] **Hopsi zählt Finger**: zählen bis 5 an einer Hand, dann bis 10 – *am 18.12. übersprungen: Finger-Short 63 lief erst am 16.12.; frühestens ab 24.12. – am 24.12. erneut übersprungen: Zählen kam in Lied 80 und 82 vor; frühestens ab 28.12.*
 - [x] **Bruno geht baden**: Badewanne, Quietscheente, Haare waschen, Schaum
 - [x] **Mein Körper**: Augen, Ohren, Nase, Mund, Hände, Füße, was sie alles können
 - [x] **Die Jahreszeiten**: Frühling, Sommer, Herbst, Winter
 - [x] **Geburtstag auf der Liederwiese**: eigenes Geburtstagslied mit Kuchen und Kerzen zählen
 - [ ] **Bella zählt Blumen**: 1 bis 10, jede Strophe eine neue Farbe – *am 22.12. übersprungen: Bella sang die letzten drei Lieder, und Zählen mit großen Zahlen kam in Lied 80 und 82 vor; frühestens ab 28.12.*
 - [x] **Der Bauernhof**: Traktor, Heu, Eier, Milch, woher das Essen kommt
-- [ ] **Gute Freunde**: teilen, trösten, zusammen spielen
+- [x] **Gute Freunde**: teilen, trösten, zusammen spielen
 - [ ] **Hopsi im Herbst**: Blätter, Kastanien, Drachen steigen lassen
 - [ ] **Gesund durch den Winter** (Bruno): Hände waschen, in den Ellenbogen niesen, Taschentuch, warm anziehen, viel trinken
 - [ ] **Der Tannenbaum wird abgeschmückt** (Bella, um den 6.1.): Kugeln in die Kiste, Lichter aus, Stern verpacken, tschüss bis nächstes Jahr
@@ -247,11 +247,12 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was hört man im Winter?** (Glocke, Schlitten wusch, Stiefel stampf, Schaufel schrubb; Geräusch raten)
 - [x] **Was ist dreieckig?** (Dreieck, Tannenbaum, Pizza, Partyhut; Formen)
 - [ ] **Was macht Tatü?** (Feuerwehr tatü, Wecker tick, Glocke kling, Ente quak; Geräusch raten – frühestens ab 3.1., Fahrzeug-Lied 70 war am 17.12.)
-- [ ] **Wie viele Kekse?** (Zählen; `anzahl` mit `keks_stern`)
+- [x] **Wie viele Kekse?** (Zählen; `anzahl` mit `keks_stern`)
 - [ ] **Wie viele Schmetterlinge?** (Zählen; `anzahl`)
 - [ ] **Lang oder kurz?** (Zug, Gurke, Ei, Ball; Formen)
 
 ## Erledigt
+- 2026-12-24: Lied 91 „Gute Freunde“ (Bella; zusammen spielen und warten, trösten, helfen, bitte und danke; „Sterne zählen“ und „Hopsi zählt Finger“ bis 28.12. zurückgestellt; Melodie F, Celesta); Short 88 „Wie viele Kekse?“ (Hopsi, Zählen)
 - 2026-12-24: Lied 90 „Auf der Mauer, auf der Lauer“ (Hopsi; volkstümlich, ältester Druck 1890, Noten aus der Wikipedia (LilyPond), Originaltonart F; vier Strophen Wanze/tanzen, Wanz/tanz, Wan/tan, Wa/ta – die weggelassene Silbe wird mit dem Ton davor ausgehalten statt als Pause; neue Bilder `mauer`, `wanze`; Pizzicato); Short 87 „Was ist dreieckig?“ (Bruno, Formen)
 - 2026-12-23: Lied 89 „Der Luftballon“ (Bella statt Hopsi, weil Hopsi und Bruno heute schon singen; klein hocken, aufblasen, fliegen, drehen, sanft landen; neues Bild `luftballon`; Melodie B, Xylophon); Short 86 „Vorsicht, heiß!“ (Hopsi, Hinweis-Rätsel; Pizza statt Nikolausteller als heißes Essen)
 - 2026-12-23: Lied 88 „Heiligabend auf der Liederwiese“ (Bruno mit Bella und Hopsi; Lichter anzünden, Baum schmücken, Plätzchen teilen, Hand in Hand; Nachtbilder, Melodie D, Spieluhr); Short 85 „Was hört man im Winter?“ (Bella, Geräusch raten; „Vorsicht, heiß!“ bleibt offen, weil das letzte Short schon ein Hinweis-Rätsel war)
