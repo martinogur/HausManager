@@ -2780,3 +2780,50 @@ def _luftballon(z, f, t):
 ZEICHNER.update({"luftballon": _luftballon})
 ANIMIERT.add("luftballon")
 HINTERGRUND.update({"luftballon": (227, 242, 253, 255)})
+
+
+def _mauer(z, f, t):
+    """Ziegelmauer mit roten Steinen und etwas Moos."""
+    stein, fuge = (205, 92, 72, 255), (215, 204, 200, 255)
+    z.ell(50, 90, 38, 4, (0, 0, 0, 35), outline=None)
+    z.rrect(12, 40, 88, 88, 3, fuge, outline=LINIE)
+    for r in range(4):
+        y = 42 + r * 11.5
+        off = 0 if r % 2 == 0 else -9
+        x = 14 + off
+        while x < 86:
+            x0, x1 = max(14, x), min(86, x + 16)
+            if x1 - x0 > 3:
+                z.rrect(x0, y, x1, y + 9, 1.2, stein, outline=(150, 60, 45, 255))
+            x += 18
+    for x in (20, 46, 72):
+        z.ell(x, 41, 6, 2.2, (124, 179, 66, 255), outline=None)
+
+
+def _wanze(z, f, t):
+    """Kleine, freundliche grüne Wanze, die tanzt (Beinchen wackeln)."""
+    w = math.sin(t * 8)
+    dy = abs(math.sin(t * 4)) * -3
+    gruen, dunkel = (124, 179, 66, 255), (51, 105, 30, 255)
+    z.ell(50, 90, 24, 4, (0, 0, 0, 35), outline=None)
+    for k, y in enumerate((58, 66, 74)):
+        s = w * (1 if k % 2 else -1) * 4
+        z.linie([(34, y + dy), (22, y + 4 + s + dy), (18, y + 10 + s + dy)], LINIE, 1.6)
+        z.linie([(66, y + dy), (78, y + 4 - s + dy), (82, y + 10 - s + dy)], LINIE, 1.6)
+    z.poly([(30, 50 + dy), (70, 50 + dy), (66, 74 + dy), (50, 86 + dy), (34, 74 + dy)], gruen)
+    z.linie([(50, 56 + dy), (50, 84 + dy)], dunkel, 1.2)
+    z.poly([(40, 50 + dy), (60, 50 + dy), (50, 64 + dy)], (156, 204, 101, 255), outline=None)
+    z.linie([(44, 34 + dy), (38, 22 + dy + w * 2)], LINIE, 1.4)
+    z.linie([(56, 34 + dy), (62, 22 + dy - w * 2)], LINIE, 1.4)
+    z.ell(38, 22 + dy + w * 2, 2, 2, dunkel, outline=None)
+    z.ell(62, 22 + dy - w * 2, 2, 2, dunkel, outline=None)
+    z.ell(50, 42 + dy, 13, 10, gruen)
+    for sx in (-1, 1):
+        z.ell(50 + sx * 5, 40 + dy, 3.2, 3.6, WEISS, outline=None)
+        z.ell(50 + sx * 5, 41 + dy, 1.8, 2.2, LINIE, outline=None)
+    z.d.arc([z.P(45, 42 + dy), z.P(55, 49 + dy)], 20, 160, fill=LINIE, width=z.lw)
+
+
+ZEICHNER.update({"mauer": _mauer, "wanze": _wanze})
+ANIMIERT.add("wanze")
+HINTERGRUND.update({"mauer": (227, 242, 253, 255), "wanze": (241, 248, 233, 255)})

@@ -59,7 +59,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Es ist ein Ros entsprungen** (Bruno, ruhig, 21.–24.12.) – volkstümlich, Speyerer Gesangbuch 1599; LilyPond-Noten in der Wikipedia
 - [x] **Zu Bethlehem geboren** (Bella, bis 26.12.) – Text Friedrich Spee (†1635), Köln 1638, Melodie volkstümlich; LilyPond-Noten in der Wikipedia
 - [x] **Zeigt her eure Füße** (Hopsi) – volkstümlich
-- [ ] **Auf der Mauer, auf der Lauer** (Hopsi) – volkstümlich
+- [x] **Auf der Mauer, auf der Lauer** (Hopsi) – volkstümlich
 - [ ] **Wer will fleißige Handwerker sehn** (Bruno) – volkstümlich
 - [ ] **Kommt ein Vogel geflogen** (Bella) – volkstümlich
 - [ ] **Ein Vogel wollte Hochzeit machen** (Bella) – volkstümlich
@@ -245,13 +245,14 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wer hat Federn?** (Vogel, Ente, Pinguin, Amsel; Hinweis-Rätsel)
 - [x] **Vorsicht, heiß!** (Ofen, Kerze, Sonne, Teller mit Essen; Hinweis-Rätsel – was ist heiß, was nicht anfassen)
 - [x] **Was hört man im Winter?** (Glocke, Schlitten wusch, Stiefel stampf, Schaufel schrubb; Geräusch raten)
-- [ ] **Was ist dreieckig?** (Dreieck, Tannenbaum, Pizza, Partyhut; Formen)
+- [x] **Was ist dreieckig?** (Dreieck, Tannenbaum, Pizza, Partyhut; Formen)
 - [ ] **Was macht Tatü?** (Feuerwehr tatü, Wecker tick, Glocke kling, Ente quak; Geräusch raten – frühestens ab 3.1., Fahrzeug-Lied 70 war am 17.12.)
 - [ ] **Wie viele Kekse?** (Zählen; `anzahl` mit `keks_stern`)
 - [ ] **Wie viele Schmetterlinge?** (Zählen; `anzahl`)
 - [ ] **Lang oder kurz?** (Zug, Gurke, Ei, Ball; Formen)
 
 ## Erledigt
+- 2026-12-24: Lied 90 „Auf der Mauer, auf der Lauer“ (Hopsi; volkstümlich, ältester Druck 1890, Noten aus der Wikipedia (LilyPond), Originaltonart F; vier Strophen Wanze/tanzen, Wanz/tanz, Wan/tan, Wa/ta – die weggelassene Silbe wird mit dem Ton davor ausgehalten statt als Pause; neue Bilder `mauer`, `wanze`; Pizzicato); Short 87 „Was ist dreieckig?“ (Bruno, Formen)
 - 2026-12-23: Lied 89 „Der Luftballon“ (Bella statt Hopsi, weil Hopsi und Bruno heute schon singen; klein hocken, aufblasen, fliegen, drehen, sanft landen; neues Bild `luftballon`; Melodie B, Xylophon); Short 86 „Vorsicht, heiß!“ (Hopsi, Hinweis-Rätsel; Pizza statt Nikolausteller als heißes Essen)
 - 2026-12-23: Lied 88 „Heiligabend auf der Liederwiese“ (Bruno mit Bella und Hopsi; Lichter anzünden, Baum schmücken, Plätzchen teilen, Hand in Hand; Nachtbilder, Melodie D, Spieluhr); Short 85 „Was hört man im Winter?“ (Bella, Geräusch raten; „Vorsicht, heiß!“ bleibt offen, weil das letzte Short schon ein Hinweis-Rätsel war)
 - 2026-12-23: Lied 87 „Zeigt her eure Füße“ (Hopsi; Text volkstümlich um 1860, Melodie nach Albert Methfessel †1869 („Hinaus in die Ferne“, 1814), Noten aus der Wikipedia (LilyPond), nach F transponiert; vier Strophen waschen, wringen, aufhängen, bügeln; Notenwerte halbiert bei halbem Tempo, damit jede Textzeile ein ganzer Vers ist – klingt gleich; Glockenspiel); Short 84 „Wer hat Federn?“ (Bruno, Hinweis-Rätsel)
