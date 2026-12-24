@@ -1,0 +1,148 @@
+{
+  "titel": "Kuscheltanz – ruhiges Mitmachlied mit Bruno Bär: schaukeln, umarmen, atmen",
+  "kurztitel": "Kuscheltanz",
+  "figur": {
+    "typ": "baer",
+    "name": "Bruno"
+  },
+  "melodie": "D",
+  "tempo": 84,
+  "tonart": "D",
+  "instrument": "floete",
+  "begleitung": "klavier",
+  "akzent": "#7e57c2",
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "herz",
+      "zeilen": [
+        {
+          "text": "Kuscheltanz, ganz leis und sacht,",
+          "bild": "figur:baer"
+        },
+        {
+          "text": "nach dem Toben, still gemacht.",
+          "bild": "herz"
+        },
+        {
+          "text": "Hin und her, wir schaukeln fein,",
+          "bild": "meer"
+        },
+        {
+          "text": "kuschelig wie Bärchen klein.",
+          "bild": "kuscheltier"
+        }
+      ]
+    },
+    "schaukeln": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "SCHAUKELN",
+      "zeilen": [
+        {
+          "text": "Wie ein Boot auf weitem Meer",
+          "bild": "schiff"
+        },
+        {
+          "text": "schaukeln wir so hin und her.",
+          "bild": "meer"
+        },
+        {
+          "text": "Arme schwingen, sanft und leis,",
+          "bild": "blatt"
+        },
+        {
+          "text": "dreh dich langsam, ganz im Kreis.",
+          "bild": "figur:baer"
+        }
+      ]
+    },
+    "umarmen": {
+      "art": "strophe",
+      "farbe": "#ec407a",
+      "wort": "UMARMEN",
+      "zeilen": [
+        {
+          "text": "Leg die Arme um dich rum,",
+          "bild": "herz"
+        },
+        {
+          "text": "drück dich fest und mach: brumm, brumm!",
+          "bild": "figur:baer"
+        },
+        {
+          "text": "Hab dich lieb, so wie du bist,",
+          "bild": "herz",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "weil das Kuscheln wichtig ist.",
+          "bild": "kuscheltier"
+        }
+      ]
+    },
+    "atmen": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "ATMEN",
+      "zeilen": [
+        {
+          "text": "Atme ein, so tief wie's geht,",
+          "bild": "wind"
+        },
+        {
+          "text": "atme aus, wie Wind, der weht.",
+          "bild": "wind"
+        },
+        {
+          "text": "Augen zu und ruhig sein,",
+          "bild": "gefuehl_muede"
+        },
+        {
+          "text": "kuscheln, kuscheln, groß und klein.",
+          "bild": "herz"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bruno Bär. Heute haben wir viel getobt. Jetzt machen wir einen Kuscheltanz, ganz ruhig. Steh auf und schaukel mit mir."
+    },
+    "refrain",
+    "schaukeln",
+    {
+      "sprich": "Jetzt umarmst du dich selbst. Ganz fest!"
+    },
+    "umarmen",
+    "refrain",
+    {
+      "sprich": "Und jetzt atmen wir ganz tief ein und wieder aus."
+    },
+    "atmen",
+    "refrain"
+  ],
+  "tschuess": "Schaukeln, kuscheln, atmen. Jetzt bist du schön ruhig. Tschüss, brumm!",
+  "vorschau_bilder": [
+    "figur:baer",
+    "herz",
+    "kuscheltier"
+  ],
+  "beschreibung": "Kuscheltanz mit Bruno Bär! Nach dem Toben wird es ruhig: sanft hin und her schaukeln wie ein Boot, sich selbst ganz fest umarmen und tief ein- und ausatmen. Ein ruhiges Mitmachlied zum Runterkommen für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "ruhiges Kinderlied",
+    "Mitmachlied Kinder",
+    "Entspannung Kinder",
+    "Kinderlied zum Runterkommen",
+    "Bewegungslied ruhig"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Mitmachlied",
+    "Entspannung",
+    "Kuscheln",
+    "Bär"
+  ]
+}

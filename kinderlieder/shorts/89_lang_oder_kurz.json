@@ -1,0 +1,22 @@
+{
+  "titel": "Lang oder kurz? Raten mit Bella Biene 🐝 Ratespiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "LANG ODER KURZ?",
+  "akzent": "#00897b",
+  "palette": 2,
+  "tempo": 106,
+  "tonart": "G",
+  "instrument": "glockenspiel",
+  "start": "Lang oder kurz? Was versteckt sich hier? Rate mal!",
+  "fragen": ["Und das hier? Lang oder kurz?", "Was ist das? Lang oder kurz?", "Und das letzte?"],
+  "dinge": [
+    {"bild": "zug", "wort": "LANG", "antwort": "Ein Zug! Der ist ganz lang! Tschu, tschu!", "farbe": "#c62828"},
+    {"bild": "ei", "wort": "KURZ", "antwort": "Eier! Die sind klein und kurz!", "farbe": "#ef6c00"},
+    {"bild": "gurke", "wort": "LANG", "antwort": "Eine Gurke! Lang und grün!", "farbe": "#2e7d32"},
+    {"bild": "ball", "wort": "KURZ", "antwort": "Ein Ball! Rund und gar nicht lang!", "farbe": "#1e88e5"}
+  ],
+  "ende": "Was ist bei dir lang, und was ist kurz?",
+  "beschreibung": "Zug, Eier, Gurke oder Ball – lang oder kurz? Rate mit Bella Biene, was sich im Schatten versteckt! 3, 2, 1 – und los! Ein Ratespiel zum Vergleichen für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["lang und kurz Kinder", "Gegensätze lernen Kinder", "Rate mal Kinder", "Ratespiel Kinder"],
+  "tags": ["Ratespiel für Kinder", "Lang und kurz", "Gegensätze", "Kinder Quiz", "Liederwiese"]
+}

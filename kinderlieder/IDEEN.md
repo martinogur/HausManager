@@ -148,7 +148,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Der Bienen-Summ-Tanz** (Bella): summen, flattern, von Blume zu Blume fliegen
 - [x] **Mach mir nach!** (Bruno): Spiegel-Spiel, Grimassen, Bewegungen nachmachen
 - [x] **Der Luftballon** (Hopsi → Bella, weil Hopsi und Bruno am selben Tag schon singen): Ballon aufblasen (groß werden), fliegen lassen, sanft landen
-- [ ] **Kuscheltanz zum Schluss** (Bruno): ruhig, sanft schaukeln, sich selbst umarmen (zum Runterkommen)
+- [x] **Kuscheltanz zum Schluss** (Bruno): ruhig, sanft schaukeln, sich selbst umarmen (zum Runterkommen)
 - [ ] **Der Regentanz** (Bella): Finger tropfen lassen, in Pfützen springen, Schirm aufspannen
 - [ ] **Der Schnee-Tanz** (Bella): Schneeflocken mit den Fingern fallen lassen, Schneeball rollen, Schneemann bauen, Schlitten fahren
 - [ ] **Der Pinguin-Watschel-Tanz** (Hopsi): watscheln, mit den Flossen flattern, auf dem Bauch rutschen (Bild `pinguin` vorhanden)
@@ -249,9 +249,10 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [ ] **Was macht Tatü?** (Feuerwehr tatü, Wecker tick, Glocke kling, Ente quak; Geräusch raten – frühestens ab 3.1., Fahrzeug-Lied 70 war am 17.12.)
 - [x] **Wie viele Kekse?** (Zählen; `anzahl` mit `keks_stern`)
 - [ ] **Wie viele Schmetterlinge?** (Zählen; `anzahl`)
-- [ ] **Lang oder kurz?** (Zug, Gurke, Ei, Ball; Formen)
+- [x] **Lang oder kurz?** (Zug, Gurke, Ei, Ball; Formen)
 
 ## Erledigt
+- 2026-12-24: Lied 92 „Kuscheltanz“ (Bruno; ruhig: schaukeln wie ein Boot, sich selbst umarmen, tief atmen; „Wir fahren Auto“/„Wir sind Flugzeuge“ noch bis 25.12. zurückgestellt; Melodie D, Flöte, Tempo 84); Short 89 „Lang oder kurz?“ (Bella, Vergleichen; „Wie viele Schmetterlinge?“ bleibt offen, weil das letzte Short ein Zählrätsel war)
 - 2026-12-24: Lied 91 „Gute Freunde“ (Bella; zusammen spielen und warten, trösten, helfen, bitte und danke; „Sterne zählen“ und „Hopsi zählt Finger“ bis 28.12. zurückgestellt; Melodie F, Celesta); Short 88 „Wie viele Kekse?“ (Hopsi, Zählen)
 - 2026-12-24: Lied 90 „Auf der Mauer, auf der Lauer“ (Hopsi; volkstümlich, ältester Druck 1890, Noten aus der Wikipedia (LilyPond), Originaltonart F; vier Strophen Wanze/tanzen, Wanz/tanz, Wan/tan, Wa/ta – die weggelassene Silbe wird mit dem Ton davor ausgehalten statt als Pause; neue Bilder `mauer`, `wanze`; Pizzicato); Short 87 „Was ist dreieckig?“ (Bruno, Formen)
 - 2026-12-23: Lied 89 „Der Luftballon“ (Bella statt Hopsi, weil Hopsi und Bruno heute schon singen; klein hocken, aufblasen, fliegen, drehen, sanft landen; neues Bild `luftballon`; Melodie B, Xylophon); Short 86 „Vorsicht, heiß!“ (Hopsi, Hinweis-Rätsel; Pizza statt Nikolausteller als heißes Essen)
