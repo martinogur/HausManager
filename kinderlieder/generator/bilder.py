@@ -2827,3 +2827,32 @@ def _wanze(z, f, t):
 ZEICHNER.update({"mauer": _mauer, "wanze": _wanze})
 ANIMIERT.add("wanze")
 HINTERGRUND.update({"mauer": (227, 242, 253, 255), "wanze": (241, 248, 233, 255)})
+
+
+def _taschentuch(z, f, t):
+    """Taschentuchbox mit einem herausschauenden Tuch, das leicht flattert."""
+    w = math.sin(t * 3) * 2
+    z.ell(50, 90, 32, 4, (0, 0, 0, 35), outline=None)
+    z.rrect(20, 56, 80, 86, 4, (129, 212, 250, 255))
+    z.ell(50, 60, 12, 3.5, (2, 119, 189, 255), outline=None)
+    for k, x in enumerate((30, 45, 60, 72)):
+        z.ell(x, 74, 3, 3, (255, 255, 255, 200), outline=None)
+    z.poly([(42, 60), (58, 60), (64 + w, 34), (50, 26 + w), (36 - w, 34)], WEISS)
+    z.linie([(46, 40), (54, 38)], (200, 200, 200, 255), 1)
+
+
+def _wasserglas(z, f, t):
+    """Glas Wasser mit Blasen, die aufsteigen."""
+    z.ell(50, 90, 24, 4, (0, 0, 0, 35), outline=None)
+    z.poly([(30, 26), (70, 26), (65, 88), (35, 88)], (236, 239, 241, 255))
+    z.poly([(32, 40), (68, 40), (64, 86), (36, 86)], (129, 212, 250, 255), outline=None)
+    z.ell(50, 40, 18, 2.5, (179, 229, 252, 255), outline=None)
+    for k in range(4):
+        y = 84 - ((t * 0.7 + k * 0.25) % 1) * 40
+        z.ell(42 + k * 5, y, 1.6, 1.6, (255, 255, 255, 220), outline=None)
+    z.linie([(34, 30), (38, 82)], (255, 255, 255, 180), 2)
+
+
+ZEICHNER.update({"taschentuch": _taschentuch, "wasserglas": _wasserglas})
+ANIMIERT.update({"taschentuch", "wasserglas"})
+HINTERGRUND.update({"taschentuch": (227, 242, 253, 255), "wasserglas": (232, 245, 233, 255)})

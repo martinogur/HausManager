@@ -1,0 +1,22 @@
+{
+  "titel": "Laut oder leise? Raten mit Bella Biene 🐝 Ratespiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "LAUT ODER LEISE?",
+  "akzent": "#d81b60",
+  "palette": 1,
+  "tempo": 106,
+  "tonart": "D",
+  "instrument": "xylophon",
+  "start": "Laut oder leise? Wer versteckt sich hier? Rate mal!",
+  "fragen": ["Und das hier? Laut oder leise?", "Was ist das? Laut oder leise?", "Und das letzte?"],
+  "dinge": [
+    {"bild": "trommel", "wort": "LAUT", "antwort": "Eine Trommel! Bumm, bumm – ganz laut!", "farbe": "#c62828"},
+    {"bild": "maus", "wort": "LEISE", "antwort": "Eine Maus! Sie trippelt ganz leise. Pssst!", "farbe": "#546e7a"},
+    {"bild": "feuerwehr", "wort": "LAUT", "antwort": "Die Feuerwehr! Tatü, tata – ganz laut!", "farbe": "#d32f2f"},
+    {"bild": "schnecke", "wort": "LEISE", "antwort": "Eine Schnecke! Die ist ganz, ganz leise.", "farbe": "#6d4c41"}
+  ],
+  "ende": "Kannst du ganz laut klatschen? Und jetzt ganz leise?",
+  "beschreibung": "Trommel, Maus, Feuerwehr oder Schnecke – laut oder leise? Rate mit Bella Biene, wer sich im Schatten versteckt! 3, 2, 1 – und los! Ein Ratespiel über Gegensätze für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["laut und leise Kinder", "Gegensätze lernen Kinder", "Rate mal Kinder", "Ratespiel Kinder"],
+  "tags": ["Ratespiel für Kinder", "Laut und leise", "Gegensätze", "Kinder Quiz", "Liederwiese"]
+}

@@ -108,8 +108,8 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [ ] **Bella zählt Blumen**: 1 bis 10, jede Strophe eine neue Farbe – *am 22.12. übersprungen: Bella sang die letzten drei Lieder, und Zählen mit großen Zahlen kam in Lied 80 und 82 vor; frühestens ab 28.12.*
 - [x] **Der Bauernhof**: Traktor, Heu, Eier, Milch, woher das Essen kommt
 - [x] **Gute Freunde**: teilen, trösten, zusammen spielen
-- [ ] **Hopsi im Herbst**: Blätter, Kastanien, Drachen steigen lassen
-- [ ] **Gesund durch den Winter** (Bruno): Hände waschen, in den Ellenbogen niesen, Taschentuch, warm anziehen, viel trinken
+- [ ] **Hopsi im Herbst**: Blätter, Kastanien, Drachen steigen lassen – *am 25.12. übersprungen: passt nicht zur Jahreszeit; im Herbst nehmen*
+- [x] **Gesund durch den Winter** (Bruno): Hände waschen, in den Ellenbogen niesen, Taschentuch, warm anziehen, viel trinken
 - [ ] **Der Tannenbaum wird abgeschmückt** (Bella, um den 6.1.): Kugeln in die Kiste, Lichter aus, Stern verpacken, tschüss bis nächstes Jahr
 - [ ] **Links und rechts** (Hopsi): Richtungen lernen – linke Hand, rechte Hand, links schauen, rechts schauen
 - [ ] **Was ist größer?** (Bruno): Größen vergleichen – Maus, Katze, Hund, Bär; klein, größer, am größten
@@ -246,12 +246,14 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Vorsicht, heiß!** (Ofen, Kerze, Sonne, Teller mit Essen; Hinweis-Rätsel – was ist heiß, was nicht anfassen)
 - [x] **Was hört man im Winter?** (Glocke, Schlitten wusch, Stiefel stampf, Schaufel schrubb; Geräusch raten)
 - [x] **Was ist dreieckig?** (Dreieck, Tannenbaum, Pizza, Partyhut; Formen)
+- [x] **Laut oder leise?** (Trommel, Maus, Feuerwehr, Schnecke; Gegensätze – eigene Idee, Liste war leer)
 - [ ] **Was macht Tatü?** (Feuerwehr tatü, Wecker tick, Glocke kling, Ente quak; Geräusch raten – frühestens ab 3.1., Fahrzeug-Lied 70 war am 17.12.)
 - [x] **Wie viele Kekse?** (Zählen; `anzahl` mit `keks_stern`)
 - [x] **Wie viele Schmetterlinge?** (Zählen; `anzahl`)
 - [x] **Lang oder kurz?** (Zug, Gurke, Ei, Ball; Formen)
 
 ## Erledigt
+- 2026-12-25: Lied 94 „Gesund durch den Winter“ (Bruno; Hände waschen, in den Ellenbogen niesen, Taschentuch, warm anziehen, Wasser trinken; neue Bilder `taschentuch`, `wasserglas`; „Hopsi im Herbst“ übersprungen (Jahreszeit); Melodie A, Marimba); Short 91 „Laut oder leise?“ (Bella, Gegensätze, eigene Idee)
 - 2026-12-25: Lied 93 „Kommt ein Vogel geflogen“ (Bella; volkstümlich, vor 1824, Kinderfassung nach Johann Lewalter †1935; Noten aus der Wikipedia (LilyPond), 3/4, Originaltonart F; Strophen 1 und 2, dann beide noch einmal; in Strophe 2 haben zwei Zeilen eine Silbe mehr – dort wird eine Viertel in zwei Achtel geteilt; „Wer will fleißige Handwerker sehn“ übersprungen, keine Notenquelle; Klavier, Tempo 90); Short 90 „Wie viele Schmetterlinge?“ (Hopsi, Zählen)
 - 2026-12-24: Lied 92 „Kuscheltanz“ (Bruno; ruhig: schaukeln wie ein Boot, sich selbst umarmen, tief atmen; „Wir fahren Auto“/„Wir sind Flugzeuge“ noch bis 25.12. zurückgestellt; Melodie D, Flöte, Tempo 84); Short 89 „Lang oder kurz?“ (Bella, Vergleichen; „Wie viele Schmetterlinge?“ bleibt offen, weil das letzte Short ein Zählrätsel war)
 - 2026-12-24: Lied 91 „Gute Freunde“ (Bella; zusammen spielen und warten, trösten, helfen, bitte und danke; „Sterne zählen“ und „Hopsi zählt Finger“ bis 28.12. zurückgestellt; Melodie F, Celesta); Short 88 „Wie viele Kekse?“ (Hopsi, Zählen)
