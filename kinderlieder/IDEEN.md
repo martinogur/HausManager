@@ -142,7 +142,7 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Seifenblasen** (Bella): pusten, fangen, auf die Nase, platzen lassen
 - [x] **Wir spielen Orchester** (Hopsi): Trommel schlagen, Flöte spielen, Klavier tippen, Glocke läuten – mit den Instrumenten-Bildern
 - [x] **Kinder-Yoga mit Bruno** (Bruno, ruhig): Baum, Katze, Hund, Schmetterling – Haltungen nachmachen
-- [ ] **Wir fahren Auto** (Bruno): lenken, hupen, bremsen, um die Kurve – *am 20.12. übersprungen: Auto und Ampel kamen in Lied 70 (17.12.) vor; frühestens ab 25.12.*
+- [x] **Wir fahren Auto** (Bruno → Hopsi, weil Bella und Bruno am selben Tag schon singen): lenken, hupen, bremsen, um die Kurve – *am 20.12. übersprungen: Auto und Ampel kamen in Lied 70 (17.12.) vor; frühestens ab 25.12.*
 - [ ] **Wir sind Flugzeuge** (Bella): Arme ausbreiten, fliegen, landen, Kurve fliegen – *am 20.12. übersprungen: Flugzeug kam in Lied 70 (17.12.) vor; frühestens ab 25.12.*
 - [x] **Hüpf so oft wie die Zahl** (Hopsi): Zahl sehen, so oft hüpfen (1 bis 5)
 - [x] **Der Bienen-Summ-Tanz** (Bella): summen, flattern, von Blume zu Blume fliegen
@@ -247,12 +247,14 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was hört man im Winter?** (Glocke, Schlitten wusch, Stiefel stampf, Schaufel schrubb; Geräusch raten)
 - [x] **Was ist dreieckig?** (Dreieck, Tannenbaum, Pizza, Partyhut; Formen)
 - [x] **Laut oder leise?** (Trommel, Maus, Feuerwehr, Schnecke; Gegensätze – eigene Idee, Liste war leer)
+- [x] **Wie viele Luftballons?** (Zählen; `anzahl` mit `luftballon` – eigene Idee, Liste war leer)
 - [ ] **Was macht Tatü?** (Feuerwehr tatü, Wecker tick, Glocke kling, Ente quak; Geräusch raten – frühestens ab 3.1., Fahrzeug-Lied 70 war am 17.12.)
 - [x] **Wie viele Kekse?** (Zählen; `anzahl` mit `keks_stern`)
 - [x] **Wie viele Schmetterlinge?** (Zählen; `anzahl`)
 - [x] **Lang oder kurz?** (Zug, Gurke, Ei, Ball; Formen)
 
 ## Erledigt
+- 2026-12-25: Lied 95 „Wir fahren Auto“ (Hopsi statt Bruno; lenken, in die Kurve lehnen, hupen, als ein Huhn über die Straße läuft, bei Rot bremsen, bei Grün weiterfahren; Melodie C, Xylophon); Short 92 „Wie viele Luftballons?“ (Bruno, Zählen, eigene Idee)
 - 2026-12-25: Lied 94 „Gesund durch den Winter“ (Bruno; Hände waschen, in den Ellenbogen niesen, Taschentuch, warm anziehen, Wasser trinken; neue Bilder `taschentuch`, `wasserglas`; „Hopsi im Herbst“ übersprungen (Jahreszeit); Melodie A, Marimba); Short 91 „Laut oder leise?“ (Bella, Gegensätze, eigene Idee)
 - 2026-12-25: Lied 93 „Kommt ein Vogel geflogen“ (Bella; volkstümlich, vor 1824, Kinderfassung nach Johann Lewalter †1935; Noten aus der Wikipedia (LilyPond), 3/4, Originaltonart F; Strophen 1 und 2, dann beide noch einmal; in Strophe 2 haben zwei Zeilen eine Silbe mehr – dort wird eine Viertel in zwei Achtel geteilt; „Wer will fleißige Handwerker sehn“ übersprungen, keine Notenquelle; Klavier, Tempo 90); Short 90 „Wie viele Schmetterlinge?“ (Hopsi, Zählen)
 - 2026-12-24: Lied 92 „Kuscheltanz“ (Bruno; ruhig: schaukeln wie ein Boot, sich selbst umarmen, tief atmen; „Wir fahren Auto“/„Wir sind Flugzeuge“ noch bis 25.12. zurückgestellt; Melodie D, Flöte, Tempo 84); Short 89 „Lang oder kurz?“ (Bella, Vergleichen; „Wie viele Schmetterlinge?“ bleibt offen, weil das letzte Short ein Zählrätsel war)
