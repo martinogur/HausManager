@@ -60,8 +60,8 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Zu Bethlehem geboren** (Bella, bis 26.12.) – Text Friedrich Spee (†1635), Köln 1638, Melodie volkstümlich; LilyPond-Noten in der Wikipedia
 - [x] **Zeigt her eure Füße** (Hopsi) – volkstümlich
 - [x] **Auf der Mauer, auf der Lauer** (Hopsi) – volkstümlich
-- [ ] **Wer will fleißige Handwerker sehn** (Bruno) – volkstümlich
-- [ ] **Kommt ein Vogel geflogen** (Bella) – volkstümlich
+- [ ] **Wer will fleißige Handwerker sehn** (am 25.12. übersprungen: kein Wikipedia-Artikel mit Noten gefunden – vor Verwendung Noten aus einer verlässlichen Quelle beschaffen) (Bruno) – volkstümlich
+- [x] **Kommt ein Vogel geflogen** (Bella) – volkstümlich
 - [ ] **Ein Vogel wollte Hochzeit machen** (Bella) – volkstümlich
 - [ ] **Winter ade** (Hopsi, Ende Februar) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
 - [ ] **Alle Vögel sind schon da** (Bella, Frühling) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
@@ -248,10 +248,11 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was ist dreieckig?** (Dreieck, Tannenbaum, Pizza, Partyhut; Formen)
 - [ ] **Was macht Tatü?** (Feuerwehr tatü, Wecker tick, Glocke kling, Ente quak; Geräusch raten – frühestens ab 3.1., Fahrzeug-Lied 70 war am 17.12.)
 - [x] **Wie viele Kekse?** (Zählen; `anzahl` mit `keks_stern`)
-- [ ] **Wie viele Schmetterlinge?** (Zählen; `anzahl`)
+- [x] **Wie viele Schmetterlinge?** (Zählen; `anzahl`)
 - [x] **Lang oder kurz?** (Zug, Gurke, Ei, Ball; Formen)
 
 ## Erledigt
+- 2026-12-25: Lied 93 „Kommt ein Vogel geflogen“ (Bella; volkstümlich, vor 1824, Kinderfassung nach Johann Lewalter †1935; Noten aus der Wikipedia (LilyPond), 3/4, Originaltonart F; Strophen 1 und 2, dann beide noch einmal; in Strophe 2 haben zwei Zeilen eine Silbe mehr – dort wird eine Viertel in zwei Achtel geteilt; „Wer will fleißige Handwerker sehn“ übersprungen, keine Notenquelle; Klavier, Tempo 90); Short 90 „Wie viele Schmetterlinge?“ (Hopsi, Zählen)
 - 2026-12-24: Lied 92 „Kuscheltanz“ (Bruno; ruhig: schaukeln wie ein Boot, sich selbst umarmen, tief atmen; „Wir fahren Auto“/„Wir sind Flugzeuge“ noch bis 25.12. zurückgestellt; Melodie D, Flöte, Tempo 84); Short 89 „Lang oder kurz?“ (Bella, Vergleichen; „Wie viele Schmetterlinge?“ bleibt offen, weil das letzte Short ein Zählrätsel war)
 - 2026-12-24: Lied 91 „Gute Freunde“ (Bella; zusammen spielen und warten, trösten, helfen, bitte und danke; „Sterne zählen“ und „Hopsi zählt Finger“ bis 28.12. zurückgestellt; Melodie F, Celesta); Short 88 „Wie viele Kekse?“ (Hopsi, Zählen)
 - 2026-12-24: Lied 90 „Auf der Mauer, auf der Lauer“ (Hopsi; volkstümlich, ältester Druck 1890, Noten aus der Wikipedia (LilyPond), Originaltonart F; vier Strophen Wanze/tanzen, Wanz/tanz, Wan/tan, Wa/ta – die weggelassene Silbe wird mit dem Ton davor ausgehalten statt als Pause; neue Bilder `mauer`, `wanze`; Pizzicato); Short 87 „Was ist dreieckig?“ (Bruno, Formen)

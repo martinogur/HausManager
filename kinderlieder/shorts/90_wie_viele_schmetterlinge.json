@@ -1,0 +1,20 @@
+{
+  "titel": "Wie viele Schmetterlinge? Zählen bis 5 mit Hopsi Hase 🐰 Zählspiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "WIE VIELE?",
+  "akzent": "#8e24aa",
+  "palette": 3,
+  "tempo": 100,
+  "tonart": "G",
+  "instrument": "celesta",
+  "dinge": [
+    {"bild": "schmetterling", "anzahl": 3, "frage": "Flatter, flatter! Wie viele Schmetterlinge sind das? Zähl mit!", "wort": "DREI", "antwort": "Drei Schmetterlinge! Eins, zwei, drei!", "farbe": "#8e24aa"},
+    {"bild": "schmetterling", "anzahl": 1, "frage": "Und jetzt? Wie viele Schmetterlinge?", "wort": "EINS", "antwort": "Ein Schmetterling! Er fliegt zur Blume.", "farbe": "#1e88e5"},
+    {"bild": "schmetterling", "anzahl": 4, "frage": "Oh, ganz viele! Zähl mal!", "wort": "VIER", "antwort": "Vier Schmetterlinge! Eins, zwei, drei, vier!", "farbe": "#e53935"},
+    {"bild": "schmetterling", "anzahl": 2, "frage": "Zähl noch mal! Wie viele?", "wort": "ZWEI", "antwort": "Zwei Schmetterlinge! Die tanzen zusammen.", "farbe": "#43a047"}
+  ],
+  "ende": "Kannst du flattern wie ein Schmetterling?",
+  "beschreibung": "Flatter, flatter! Wie viele Schmetterlinge siehst du? Zähl mit Hopsi Hase bis fünf! Ein Zählspiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Zählen lernen Kinder", "Zählen bis 5", "Schmetterling Kinder", "Zählspiel für Kinder"],
+  "tags": ["Ratespiel für Kinder", "Zahlen lernen", "Schmetterling", "Zählen", "Liederwiese"]
+}
