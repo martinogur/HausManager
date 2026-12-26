@@ -111,7 +111,7 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [ ] **Hopsi im Herbst**: Blätter, Kastanien, Drachen steigen lassen – *am 25.12. übersprungen: passt nicht zur Jahreszeit; im Herbst nehmen*
 - [x] **Gesund durch den Winter** (Bruno): Hände waschen, in den Ellenbogen niesen, Taschentuch, warm anziehen, viel trinken
 - [ ] **Der Tannenbaum wird abgeschmückt** (Bella, um den 6.1.): Kugeln in die Kiste, Lichter aus, Stern verpacken, tschüss bis nächstes Jahr
-- [ ] **Links und rechts** (Hopsi): Richtungen lernen – linke Hand, rechte Hand, links schauen, rechts schauen
+- [x] **Links und rechts** (Hopsi): Richtungen lernen – linke Hand, rechte Hand, links schauen, rechts schauen
 - [ ] **Was ist größer?** (Bruno): Größen vergleichen – Maus, Katze, Hund, Bär; klein, größer, am größten
 - [ ] **Die Farben des Regenbogens** (Bella): Rot, Orange, Gelb, Grün, Blau, Lila – je eine Sache in der Farbe
 - [ ] **Guten Morgen, Liederwiese!** (alle drei, Wochenstart): aufwachen, strecken, Hallo sagen, was machen wir heute?
@@ -249,12 +249,14 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Laut oder leise?** (Trommel, Maus, Feuerwehr, Schnecke; Gegensätze – eigene Idee, Liste war leer)
 - [x] **Wie viele Luftballons?** (Zählen; `anzahl` mit `luftballon` – eigene Idee, Liste war leer)
 - [x] **Was brauchst du zum Schlafengehen?** (Zahnbürste, Buch, Kuscheltier, Nachtlicht; Hinweis-Rätsel – eigene Idee, Liste war leer)
+- [x] **Wie viele Hühner?** (Zählen; `anzahl` mit `huhn` – eigene Idee, Liste war leer)
 - [ ] **Was macht Tatü?** (Feuerwehr tatü, Wecker tick, Glocke kling, Ente quak; Geräusch raten – frühestens ab 3.1., Fahrzeug-Lied 70 war am 17.12.)
 - [x] **Wie viele Kekse?** (Zählen; `anzahl` mit `keks_stern`)
 - [x] **Wie viele Schmetterlinge?** (Zählen; `anzahl`)
 - [x] **Lang oder kurz?** (Zug, Gurke, Ei, Ball; Formen)
 
 ## Erledigt
+- 2026-12-26: Lied 97 „Links und rechts“ (Hopsi; rechte und linke Hand winken, mit dem rechten Fuß stampfen, mit dem linken hüpfen, an der Straße links-rechts-links schauen; Melodie E, Glockenspiel); Short 94 „Wie viele Hühner?“ (Bruno, Zählen, eigene Idee)
 - 2026-12-26: Lied 96 „Der Mond ist aufgegangen“ (Bella; Text Matthias Claudius †1815, Melodie J. A. P. Schulz †1800, Noten aus der Wikipedia (LilyPond), Originaltonart F; Strophen 1–3 (ohne die Strophen über Tod, Sünde und Strafen); Nachtbilder, Spieluhr, Tempo 72; „Ein Vogel wollte Hochzeit machen“ zurückgestellt, zu nah an Lied 93; die Klassiker dazwischen passen nicht zur Jahreszeit oder haben keine Noten); Short 93 „Was brauchst du zum Schlafengehen?“ (Hopsi, Hinweis-Rätsel, eigene Idee)
 - 2026-12-25: Lied 95 „Wir fahren Auto“ (Hopsi statt Bruno; lenken, in die Kurve lehnen, hupen, als ein Huhn über die Straße läuft, bei Rot bremsen, bei Grün weiterfahren; Melodie C, Xylophon); Short 92 „Wie viele Luftballons?“ (Bruno, Zählen, eigene Idee)
 - 2026-12-25: Lied 94 „Gesund durch den Winter“ (Bruno; Hände waschen, in den Ellenbogen niesen, Taschentuch, warm anziehen, Wasser trinken; neue Bilder `taschentuch`, `wasserglas`; „Hopsi im Herbst“ übersprungen (Jahreszeit); Melodie A, Marimba); Short 91 „Laut oder leise?“ (Bella, Gegensätze, eigene Idee)
