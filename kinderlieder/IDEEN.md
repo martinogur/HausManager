@@ -143,13 +143,13 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wir spielen Orchester** (Hopsi): Trommel schlagen, Flöte spielen, Klavier tippen, Glocke läuten – mit den Instrumenten-Bildern
 - [x] **Kinder-Yoga mit Bruno** (Bruno, ruhig): Baum, Katze, Hund, Schmetterling – Haltungen nachmachen
 - [x] **Wir fahren Auto** (Bruno → Hopsi, weil Bella und Bruno am selben Tag schon singen): lenken, hupen, bremsen, um die Kurve – *am 20.12. übersprungen: Auto und Ampel kamen in Lied 70 (17.12.) vor; frühestens ab 25.12.*
-- [ ] **Wir sind Flugzeuge** (Bella): Arme ausbreiten, fliegen, landen, Kurve fliegen – *am 20.12. übersprungen: Flugzeug kam in Lied 70 (17.12.) vor; frühestens ab 25.12.*
+- [ ] **Wir sind Flugzeuge** (Bella): Arme ausbreiten, fliegen, landen, Kurve fliegen – *am 20.12. übersprungen: Flugzeug kam in Lied 70 (17.12.) vor; frühestens ab 25.12. – am 26.12. erneut übersprungen: Auto-Lied 95 lief am 25.12. und der fliegende Luftballon (89) am 23.12.; frühestens ab 2.1.*
 - [x] **Hüpf so oft wie die Zahl** (Hopsi): Zahl sehen, so oft hüpfen (1 bis 5)
 - [x] **Der Bienen-Summ-Tanz** (Bella): summen, flattern, von Blume zu Blume fliegen
 - [x] **Mach mir nach!** (Bruno): Spiegel-Spiel, Grimassen, Bewegungen nachmachen
 - [x] **Der Luftballon** (Hopsi → Bella, weil Hopsi und Bruno am selben Tag schon singen): Ballon aufblasen (groß werden), fliegen lassen, sanft landen
 - [x] **Kuscheltanz zum Schluss** (Bruno): ruhig, sanft schaukeln, sich selbst umarmen (zum Runterkommen)
-- [ ] **Der Regentanz** (Bella): Finger tropfen lassen, in Pfützen springen, Schirm aufspannen
+- [x] **Der Regentanz** (Bella → Bruno, weil Bella und Hopsi am selben Tag schon singen): Finger tropfen lassen, in Pfützen springen, Schirm aufspannen
 - [ ] **Der Schnee-Tanz** (Bella): Schneeflocken mit den Fingern fallen lassen, Schneeball rollen, Schneemann bauen, Schlitten fahren
 - [ ] **Der Pinguin-Watschel-Tanz** (Hopsi): watscheln, mit den Flossen flattern, auf dem Bauch rutschen (Bild `pinguin` vorhanden)
 - [ ] **Bruno, der Zappelbär** (Bruno): Arme zappeln, Beine zappeln, alles zappelt – und dann ganz still
@@ -250,12 +250,14 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Wie viele Luftballons?** (Zählen; `anzahl` mit `luftballon` – eigene Idee, Liste war leer)
 - [x] **Was brauchst du zum Schlafengehen?** (Zahnbürste, Buch, Kuscheltier, Nachtlicht; Hinweis-Rätsel – eigene Idee, Liste war leer)
 - [x] **Wie viele Hühner?** (Zählen; `anzahl` mit `huhn` – eigene Idee, Liste war leer)
+- [x] **Was hat die Form eines Sterns?** (Stern, Seestern, Sternkeks, Schneeflocke; Formen – eigene Idee, Liste war leer)
 - [ ] **Was macht Tatü?** (Feuerwehr tatü, Wecker tick, Glocke kling, Ente quak; Geräusch raten – frühestens ab 3.1., Fahrzeug-Lied 70 war am 17.12.)
 - [x] **Wie viele Kekse?** (Zählen; `anzahl` mit `keks_stern`)
 - [x] **Wie viele Schmetterlinge?** (Zählen; `anzahl`)
 - [x] **Lang oder kurz?** (Zug, Gurke, Ei, Ball; Formen)
 
 ## Erledigt
+- 2026-12-26: Lied 98 „Der Regentanz“ (Bruno statt Bella; Tropfen mit den Fingern, leise und laut, in die Pfütze springen, Regenschirm drehen, Regenbogen; „Wir sind Flugzeuge“ bis 2.1. zurückgestellt; Melodie F, Pizzicato); Short 95 „Was hat die Form eines Sterns?“ (Bella, Formen, eigene Idee)
 - 2026-12-26: Lied 97 „Links und rechts“ (Hopsi; rechte und linke Hand winken, mit dem rechten Fuß stampfen, mit dem linken hüpfen, an der Straße links-rechts-links schauen; Melodie E, Glockenspiel); Short 94 „Wie viele Hühner?“ (Bruno, Zählen, eigene Idee)
 - 2026-12-26: Lied 96 „Der Mond ist aufgegangen“ (Bella; Text Matthias Claudius †1815, Melodie J. A. P. Schulz †1800, Noten aus der Wikipedia (LilyPond), Originaltonart F; Strophen 1–3 (ohne die Strophen über Tod, Sünde und Strafen); Nachtbilder, Spieluhr, Tempo 72; „Ein Vogel wollte Hochzeit machen“ zurückgestellt, zu nah an Lied 93; die Klassiker dazwischen passen nicht zur Jahreszeit oder haben keine Noten); Short 93 „Was brauchst du zum Schlafengehen?“ (Hopsi, Hinweis-Rätsel, eigene Idee)
 - 2026-12-25: Lied 95 „Wir fahren Auto“ (Hopsi statt Bruno; lenken, in die Kurve lehnen, hupen, als ein Huhn über die Straße läuft, bei Rot bremsen, bei Grün weiterfahren; Melodie C, Xylophon); Short 92 „Wie viele Luftballons?“ (Bruno, Zählen, eigene Idee)

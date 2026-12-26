@@ -1,0 +1,22 @@
+{
+  "titel": "Was hat die Form eines Sterns? Formen raten mit Bella Biene 🐝 Ratespiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "STERNFORM?",
+  "akzent": "#f9a825",
+  "palette": 0,
+  "tempo": 106,
+  "tonart": "A",
+  "instrument": "celesta",
+  "start": "Ein Stern hat Zacken! Was hat hier die Form eines Sterns? Rate mal!",
+  "fragen": ["Und das hier? Auch mit Zacken?", "Was ist das? Rate mal!", "Und das letzte?"],
+  "dinge": [
+    {"bild": "stern", "wort": "STERN", "antwort": "Ein Stern! Er funkelt am Himmel!", "farbe": "#f9a825"},
+    {"bild": "seestern", "wort": "SEESTERN", "antwort": "Ein Seestern! Er wohnt im Meer!", "farbe": "#ef6c00"},
+    {"bild": "keks_stern", "wort": "STERNKEKS", "antwort": "Ein Sternkeks! Mmh, lecker!", "farbe": "#8d6e63"},
+    {"bild": "schneeflocke", "wort": "SCHNEEFLOCKE", "antwort": "Eine Schneeflocke! Sie sieht aus wie ein kleiner Stern!", "farbe": "#1e88e5"}
+  ],
+  "ende": "Kannst du mit deinen Fingern einen Stern machen?",
+  "beschreibung": "Stern, Seestern, Sternkeks oder Schneeflocke – alles hat Zacken wie ein Stern! Rate mit Bella Biene, was sich im Schatten versteckt! 3, 2, 1 – und los! Ein Formen-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Formen lernen Kinder", "Stern Kinder", "Rate mal Kinder", "Formen Ratespiel"],
+  "tags": ["Ratespiel für Kinder", "Formen lernen", "Stern", "Kinder Quiz", "Liederwiese"]
+}
