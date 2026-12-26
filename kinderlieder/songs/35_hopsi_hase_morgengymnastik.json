@@ -1,0 +1,66 @@
+{
+  "titel": "Morgengymnastik mit Hopsi – Bewegungslied zum Wachwerden für Kinder",
+  "kurztitel": "Morgengymnastik mit Hopsi",
+  "figur": {"typ": "hase", "name": "Hopsi"},
+  "melodie": "E",
+  "tempo": 112,
+  "tonart": "A",
+  "instrument": "xylophon",
+  "begleitung": "klavier",
+  "akzent": "#f57c00",
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "sonne", "zeilen": [
+      "Guten Morgen, aufgewacht,",
+      {"text": "Hopsi hat schon Sport gemacht!", "effekt": "boing"},
+      "Recken, strecken, eins, zwei, drei,",
+      {"text": "Morgensport – sei mit dabei!", "effekt": "glitzer"}
+    ]},
+    "strecken": {"art": "strophe", "farbe": "#fb8c00", "wort": "STRECKEN", "zeilen": [
+      {"text": "Augen auf und gähn ganz weit,", "bild": "wecker", "effekt": "gaehn"},
+      {"text": "uaah – jetzt ist Aufstehzeit!", "bild": "wecker", "effekt": "tick"},
+      {"text": "Arme hoch und streck dich lang,", "bild": "sonne"},
+      {"text": "wie ein Baum, so groß und schlank!", "bild": "tannenbaum", "effekt": "glitzer"}
+    ]},
+    "zehen": {"art": "strophe", "farbe": "#43a047", "wort": "ZEHEN FASSEN", "zeilen": [
+      {"text": "Bück dich runter, tief, tief, tief,", "bild": "socken"},
+      {"text": "fass die Zehen – ach, wie schief!", "bild": "socken", "effekt": "boing"},
+      {"text": "Eins, zwei, drei, und wieder hoch,", "zahlen": true, "zaehlobjekt": "moehre"},
+      {"text": "Hopsi kann das, du auch noch!", "bild": "herz", "effekt": "tada"}
+    ]},
+    "kreisen": {"art": "strophe", "farbe": "#1e88e5", "wort": "ARME KREISEN", "zeilen": [
+      {"text": "Arme kreisen, rundherum,", "bild": "wind", "effekt": "wusch"},
+      {"text": "wie ein Windrad – summ, summ, summ!", "bild": "wind", "effekt": "wusch"},
+      {"text": "Und die Schultern hoch und runter,", "bild": "herz"},
+      {"text": "jetzt sind alle munter, munter!", "bild": "sonne", "effekt": "glitzer"}
+    ]},
+    "hampeln": {"art": "strophe", "farbe": "#e53935", "wort": "HAMPELMANN", "zeilen": [
+      {"text": "Hampelmann, die Beine breit,", "bild": "stiefel", "effekt": "boing"},
+      {"text": "Arme hoch – es ist so weit!", "bild": "regenbogen", "effekt": "boing"},
+      {"text": "Hüpf und klatsch und hüpf zurück,", "bild": "ball", "effekt": "boing"},
+      {"text": "guten Morgen – so viel Glück!", "bild": "herz", "effekt": "tada"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Guten Morgen! Ich bin Hopsi Hase. Ich bin gerade aufgewacht. Machst du mit bei meiner Morgengymnastik? Steh auf!"},
+    "refrain",
+    {"sprich": "Zuerst gähnen wir ganz laut. Und dann strecken wir uns!"},
+    "strecken",
+    "refrain",
+    {"sprich": "Jetzt bücken wir uns und fassen die Zehen!"},
+    "zehen",
+    "refrain",
+    {"sprich": "Und jetzt lassen wir die Arme kreisen!"},
+    "kreisen",
+    "refrain",
+    {"sprich": "Und zum Schluss: der Hampelmann!"},
+    "hampeln",
+    "refrain"
+  ],
+  "tschuess": "Gähnen, strecken, bücken, kreisen und hampeln. Jetzt sind wir wach! Hopp, hopp, tschüss!",
+  "vorschau_bilder": ["wecker", "sonne", "socken"],
+  "beschreibung": "Guten Morgen! Hopsi Hase macht Morgengymnastik – und alle machen mit: gähnen und strecken, die Zehen fassen, die Arme kreisen lassen und zum Schluss den Hampelmann! Ein fröhliches Bewegungslied zum Wachwerden für Kita und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Bewegungslied Kinder", "Morgenlied Kinder", "Morgengymnastik Kinder", "Mitmachlied Kinder", "Bewegungslieder Kita"],
+  "tags": ["Kinderlied", "Bewegungslied", "Mitmachlied", "Morgen", "Hase"]
+}

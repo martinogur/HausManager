@@ -1,0 +1,165 @@
+{
+  "titel": "Links und rechts – Lernlied mit Hopsi Hase: Richtungen lernen und sicher über die Straße",
+  "kurztitel": "Links und rechts",
+  "figur": {
+    "typ": "hase",
+    "name": "Hopsi"
+  },
+  "melodie": "E",
+  "tempo": 104,
+  "tonart": "F",
+  "instrument": "glockenspiel",
+  "begleitung": "gitarre",
+  "akzent": "#fb8c00",
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "figur:hase",
+      "zeilen": [
+        {
+          "text": "Links ist hier und rechts ist da,",
+          "bild": "figur:hase"
+        },
+        {
+          "text": "das weiß Hopsi, hopp, hurra!",
+          "bild": "gefuehl_froh",
+          "effekt": {
+            "typ": "boing",
+            "wort": "hopp"
+          }
+        },
+        {
+          "text": "Rechte Hand und linke Hand,",
+          "bild": "klatschen"
+        },
+        {
+          "text": "winken wir durchs ganze Land!",
+          "bild": "hand5",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "haende": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "HÄNDE",
+      "zeilen": [
+        {
+          "text": "Heb die rechte Hand hoch, schau,",
+          "bild": "hand5"
+        },
+        {
+          "text": "winke, winke, ganz genau!",
+          "bild": "hand5"
+        },
+        {
+          "text": "Heb die linke Hand jetzt hoch,",
+          "bild": "hand5"
+        },
+        {
+          "text": "winke, winke, einmal noch!",
+          "bild": "klatschen"
+        }
+      ]
+    },
+    "fuesse": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "FÜSSE",
+      "zeilen": [
+        {
+          "text": "Rechter Fuß stampft auf den Grund,",
+          "bild": "stiefel",
+          "effekt": {
+            "typ": "stampf",
+            "wort": "stampft"
+          }
+        },
+        {
+          "text": "stampf, stampf, stampf, das ist gesund!",
+          "bild": "stiefel",
+          "effekt": {
+            "typ": "stampf",
+            "wort": "stampf",
+            "alle": true
+          }
+        },
+        {
+          "text": "Linker Fuß, jetzt bist du dran,",
+          "bild": "stiefel"
+        },
+        {
+          "text": "hüpf, so hoch der Hopsi kann!",
+          "bild": "hasenspur",
+          "effekt": {
+            "typ": "boing",
+            "wort": "hüpf"
+          }
+        }
+      ]
+    },
+    "strasse": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "STRASSE",
+      "zeilen": [
+        {
+          "text": "An der Straße bleib ich stehn,",
+          "bild": "ampel_rot"
+        },
+        {
+          "text": "links und rechts und links mal sehn.",
+          "bild": "gesicht_augen"
+        },
+        {
+          "text": "Ist die Straße frei? Dann geh,",
+          "bild": "ampel_gruen"
+        },
+        {
+          "text": "Hand in Hand, juchhe, juchhe!",
+          "bild": "herz",
+          "effekt": "glitzer"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Hopsi Hase! Heute lernen wir links und rechts. Steh auf und mach mit!"
+    },
+    "refrain",
+    "haende",
+    {
+      "sprich": "Jetzt die Füße! Welcher ist dein rechter Fuß?"
+    },
+    "fuesse",
+    "refrain",
+    {
+      "sprich": "Und an der Straße? Da schauen wir immer links, rechts und noch mal links. Und gehen mit Mama oder Papa an der Hand!"
+    },
+    "strasse",
+    "refrain"
+  ],
+  "tschuess": "Rechte Hand, linke Hand, rechter Fuß, linker Fuß. Und an der Straße: links, rechts, links! Tschüss!",
+  "vorschau_bilder": [
+    "figur:hase",
+    "hand5",
+    "ampel"
+  ],
+  "beschreibung": "Links und rechts mit Hopsi Hase! Rechte Hand winken, linke Hand winken, mit dem rechten Fuß stampfen und mit dem linken hüpfen – und an der Straße erst links, rechts und links schauen. Ein Lernlied zu Richtungen und Verkehrssicherheit für Kinder ab 3 Jahren.",
+  "suchbegriffe": [
+    "links und rechts lernen",
+    "Lernlied Kinder",
+    "Richtungen lernen Kinder",
+    "Verkehrserziehung Kinder Lied",
+    "Mitmachlied Kinder"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Lernlied",
+    "Links und rechts",
+    "Straße",
+    "Hase"
+  ]
+}

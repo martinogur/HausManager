@@ -1,0 +1,22 @@
+{
+  "titel": "Welches Obst ist das? Rate mal mit Bruno Bär 🐻 Ratespiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "OBST",
+  "akzent": "#c62828",
+  "palette": 4,
+  "tempo": 106,
+  "tonart": "A",
+  "instrument": "pizzicato",
+  "start": "Welches Obst versteckt sich hier? Rate mal!",
+  "fragen": ["Und was ist das?", "Welches Obst ist das?", "Und das letzte?"],
+  "dinge": [
+    {"bild": "banane", "wort": "BANANE", "antwort": "Eine Banane! Lang und gelb!", "farbe": "#f9a825"},
+    {"bild": "erdbeere", "wort": "ERDBEERE", "antwort": "Eine Erdbeere! Rot und süß!", "farbe": "#e53935"},
+    {"bild": "traube", "wort": "TRAUBEN", "antwort": "Trauben! Ganz viele kleine Kugeln!", "farbe": "#8e24aa"},
+    {"bild": "pflaume", "wort": "PFLAUME", "antwort": "Eine Pflaume! Lecker!", "farbe": "#5e35b1"}
+  ],
+  "ende": "Welches Obst isst du am liebsten?",
+  "beschreibung": "Banane, Erdbeere, Trauben oder Pflaume? Rate mit Bruno Bär, welches Obst sich im Schatten versteckt! 3, 2, 1 – und los! Ein Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Obst Kinder", "Ratespiel Kinder", "Rate mal Kinder", "Obst lernen Kinder"],
+  "tags": ["Ratespiel für Kinder", "Obst", "Gesund", "Kinder Quiz", "Liederwiese"]
+}

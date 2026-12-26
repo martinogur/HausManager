@@ -1,0 +1,64 @@
+{
+  "titel": "Groß und klein, schnell und langsam – Gegensätze-Lied mit Hopsi Hase",
+  "kurztitel": "Groß und klein – das Gegensätze-Lied",
+  "figur": {"typ": "hase", "name": "Hopsi"},
+  "melodie": "E",
+  "tempo": 106,
+  "tonart": "D",
+  "instrument": "pizzicato",
+  "begleitung": "klavier",
+  "akzent": "#00897b",
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "figur:hase", "zeilen": [
+      "Groß und klein und schnell und sacht,",
+      {"text": "Gegenteile – gib gut acht!", "effekt": "glitzer"},
+      "Eins ist so und eins ist so,",
+      {"text": "Hopsi zeigt's dir – hopp, hallo!", "effekt": "boing"}
+    ]},
+    "gross": {"art": "strophe", "farbe": "#6d4c41", "wort": "GROSS UND KLEIN", "zeilen": [
+      {"text": "Groß ist Bruno, groß und breit,", "bild": "figur:baer", "effekt": "stampf"},
+      {"text": "mach dich groß – so weit, so weit!", "bild": "figur:baer", "effekt": "boing"},
+      {"text": "Klein die Maus, so winzig klein,", "bild": "maus", "effekt": "piep"},
+      {"text": "mach dich klein – so soll es sein!", "bild": "maus", "effekt": "plopp"}
+    ]},
+    "oben": {"art": "strophe", "farbe": "#1e88e5", "wort": "OBEN UND UNTEN", "zeilen": [
+      {"text": "Oben fliegt der Vogel, schau,", "bild": "vogel", "effekt": "piep"},
+      {"text": "hoch am Himmel, hell und blau.", "bild": "vogel"},
+      {"text": "Unten, wo die Fische sind,", "bild": "fisch", "effekt": "blubb"},
+      {"text": "tief im Wasser, ganz geschwind.", "bild": "fisch"}
+    ]},
+    "schnell": {"art": "strophe", "farbe": "#e53935", "wort": "SCHNELL/LANGSAM", "zeilen": [
+      {"text": "Schnell fährt dort das Auto: Brumm!", "bild": "auto", "effekt": "wusch"},
+      {"text": "Schnell, schnell, schnell, die Räder rum!", "bild": "auto", "effekt": "wusch"},
+      {"text": "Langsam kriecht die Schnecke, schau,", "bild": "schnecke"},
+      {"text": "ganz, ganz langsam – ganz genau.", "bild": "schnecke", "effekt": "gaehn"}
+    ]},
+    "hell": {"art": "strophe", "farbe": "#3949ab", "wort": "HELL UND DUNKEL", "zeilen": [
+      {"text": "Hell am Tag, die Sonne lacht,", "bild": "sonne", "effekt": "glitzer"},
+      {"text": "dunkel wird es in der Nacht.", "bild": "mond"},
+      {"text": "Mond und Sterne leuchten sacht,", "bild": "sterne", "effekt": "glitzer"},
+      {"text": "Augen zu – nun gute Nacht!", "bild": "mond", "effekt": "gaehn"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Hopsi Hase! Heute lernen wir Gegenteile. Groß und klein, schnell und langsam. Mach mit!"},
+    "refrain",
+    {"sprich": "Bruno ist groß. Streck dich ganz hoch! Und die Maus ist klein. Mach dich ganz klein!"},
+    "gross",
+    {"sprich": "Was ist oben, und was ist unten?"},
+    "oben",
+    "refrain",
+    {"sprich": "Und jetzt: schnell und langsam!"},
+    "schnell",
+    {"sprich": "Und zum Schluss: hell und dunkel."},
+    "hell",
+    "refrain"
+  ],
+  "tschuess": "Groß und klein, oben und unten, schnell und langsam, hell und dunkel. Super gemacht! Hopp, hopp, tschüss!",
+  "vorschau_bilder": ["maus", "schnecke", "auto"],
+  "beschreibung": "Groß und klein, oben und unten, schnell und langsam, hell und dunkel: Hopsi Hase singt ein Lied über Gegensätze – mit Bruno Bär und der Maus, Vogel und Fisch, Auto und Schnecke, Sonne und Mond. Ein Lernlied zum Mitmachen für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Gegensätze Kinder", "Gegenteile lernen", "Lernlied Kinder", "groß und klein Kinder", "Kinderlied lernen"],
+  "tags": ["Kinderlied", "Lernlied", "Gegensätze", "Mitmachen", "Hase"]
+}

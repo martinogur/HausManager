@@ -1,0 +1,63 @@
+{
+  "titel": "Tanzen und Stopp! – Stopptanz-Lied zum Mitmachen mit Bella Biene",
+  "kurztitel": "Tanzen und Stopp!",
+  "figur": {"typ": "biene", "name": "Bella"},
+  "melodie": "C",
+  "tempo": 116,
+  "tonart": "G",
+  "instrument": "glockenspiel",
+  "begleitung": "gitarre",
+  "akzent": "#d81b60",
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "ampel_rot", "zeilen": [
+      {"text": "Tanzen, tanzen, dreh dich rum,", "effekt": "wusch"},
+      {"text": "hüpf und wackel, bum, bum, bum!", "effekt": {"typ": "stampf", "wort": "bum", "alle": true}},
+      "Doch hörst du das Wörtchen Stopp,",
+      {"text": "bleibst du stehen – plötzlich, hopp!", "effekt": "tada"}
+    ]},
+    "arme": {"art": "strophe", "farbe": "#8e24aa", "wort": "ARME", "zeilen": [
+      {"text": "Arme hoch und Arme weit,", "bild": "figur:biene", "effekt": "boing"},
+      {"text": "tanzen, tanzen, jederzeit!", "bild": "figur:biene", "effekt": "glitzer"},
+      {"text": "Winke hier und winke da,", "bild": "finger5", "effekt": "wusch"},
+      {"text": "alle tanzen – tralala!", "bild": "herz", "effekt": "tada"}
+    ]},
+    "huepfen": {"art": "strophe", "farbe": "#43a047", "wort": "HÜPFEN", "zeilen": [
+      {"text": "Hüpfen, hüpfen wie ein Ball,", "bild": "ball", "effekt": "boing"},
+      {"text": "hüpfen, hüpfen überall!", "bild": "ball", "effekt": "boing"},
+      {"text": "Hopsi hüpft und du hüpfst mit,", "bild": "figur:hase", "effekt": "boing"},
+      {"text": "hopp und hopp im Hüpfeschritt!", "bild": "figur:hase", "effekt": "tada"}
+    ]},
+    "wackeln": {"art": "strophe", "farbe": "#fb8c00", "wort": "WACKELN", "zeilen": [
+      {"text": "Wackel mit dem Po – juchhe!", "bild": "hose", "effekt": "boing"},
+      {"text": "Bruno wackelt, ach herrje!", "bild": "figur:baer", "effekt": "stampf"},
+      {"text": "Dreh dich wie ein Kreisel, schnell,", "bild": "kreis", "effekt": "wusch"},
+      {"text": "rundherum, ein Karussell!", "bild": "kreis", "effekt": "glitzer"}
+    ]},
+    "schweben": {"art": "strophe", "farbe": "#1e88e5", "wort": "SCHWEBEN", "zeilen": [
+      {"text": "Langsam, langsam, wie im Traum,", "bild": "blatt"},
+      {"text": "schweben wie ein Blatt vom Baum.", "bild": "blatt", "effekt": "wusch"},
+      {"text": "Und zum Schluss ganz laut: Hurra!", "bild": "stern", "effekt": "glitzer"},
+      {"text": "Tanzen war ganz wunderbar!", "bild": "herz", "effekt": "tada"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Bella Biene! Wir tanzen. Aber wenn ich Stopp rufe, bleibst du ganz still stehen, wie eine Statue! Bereit?"},
+    "refrain",
+    "arme",
+    {"sprich": "Stopp! Ganz still stehen! Nicht wackeln! ... Und weiter!"},
+    "huepfen",
+    {"sprich": "Stopp! Wie eine Statue! ... Super! Weiter geht's!"},
+    "refrain",
+    "wackeln",
+    {"sprich": "Stopp! Bleib ganz still! ... Und jetzt ganz langsam."},
+    "schweben",
+    {"sprich": "Stopp! ... Und alle zusammen!"},
+    "refrain"
+  ],
+  "tschuess": "Tanzen und stopp, tanzen und stopp. Du bist ein toller Tänzer! Summ, summ, tschüss!",
+  "vorschau_bilder": ["ampel_rot", "figur:hase", "ball"],
+  "beschreibung": "Tanzen und Stopp! Bella Biene, Hopsi Hase und Bruno Bär tanzen, hüpfen, wackeln und schweben – und wenn Bella „Stopp!“ ruft, bleiben alle stehen wie eine Statue. Ein Stopptanz-Lied zum Mitmachen für Kita, Kindergeburtstag und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Stopptanz Kinder", "Bewegungslied Kinder", "Mitmachlied Kinder", "Tanzlied Kinder", "Bewegungslieder Kita"],
+  "tags": ["Kinderlied", "Bewegungslied", "Stopptanz", "Tanzen", "Biene"]
+}

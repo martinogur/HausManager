@@ -1,0 +1,22 @@
+{
+  "titel": "Rate mal! Was gehört zu Weihnachten? Mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "WAS IST DAS?",
+  "akzent": "#2e7d32",
+  "palette": 3,
+  "tempo": 112,
+  "tonart": "G",
+  "instrument": "musikbox",
+  "start": "Bald ist Weihnachten! Was versteckt sich hier? Rate mal!",
+  "fragen": ["Und was ist das?", "Was klingt so schön?", "Und das hier?"],
+  "dinge": [
+    {"bild": "tannenbaum", "wort": "TANNENBAUM", "antwort": "Der Tannenbaum! So schön geschmückt!", "farbe": "#2e7d32"},
+    {"bild": "glocke", "wort": "GLOCKE", "antwort": "Eine Glocke! Kling, kling!", "farbe": "#f9a825", "geraeusch": "klingel"},
+    {"bild": "plaetzchen", "wort": "PLÄTZCHEN", "antwort": "Plätzchen! Mmh, lecker!", "farbe": "#ff8f00"},
+    {"bild": "nikolaus", "wort": "NIKOLAUS", "antwort": "Der Nikolaus! Hallo, Nikolaus!", "farbe": "#c62828"}
+  ],
+  "ende": "Was freut dich an Weihnachten am meisten?",
+  "beschreibung": "Tannenbaum, Glocke, Plätzchen oder Nikolaus? Rate mit Hopsi Hase, was sich hinter den Schattenbildern versteckt! 3, 2, 1 – und los! Ein Weihnachts-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Ratespiel Kinder Weihnachten", "Weihnachten Kinder", "Rate mal Kinder", "Kinder Quiz Weihnachten"],
+  "tags": ["Ratespiel für Kinder", "Weihnachten", "Advent", "Kinder Quiz", "Liederwiese"]
+}

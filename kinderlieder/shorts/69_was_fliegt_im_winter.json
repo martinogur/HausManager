@@ -1,0 +1,60 @@
+{
+  "titel": "Was fliegt im Winter? Rätsel mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {
+    "typ": "hase"
+  },
+  "banner": "WAS FLIEGT DA?",
+  "akzent": "#1e88e5",
+  "palette": 0,
+  "tempo": 104,
+  "tonart": "G",
+  "instrument": "glockenspiel",
+  "start": "Schau mal nach oben! Im Winter fliegt so einiges. Ich gebe dir einen Tipp!",
+  "dinge": [
+    {
+      "bild": "schneeflocke",
+      "frage": "Es ist weiß und kalt und fällt leise vom Himmel. Was ist das?",
+      "wort": "SCHNEEFLOCKE",
+      "antwort": "Eine Schneeflocke! Sie schmilzt auf der Hand.",
+      "farbe": "#1e88e5"
+    },
+    {
+      "bild": "meise",
+      "frage": "Es hat einen gelben Bauch und piept am Futterhaus. Was ist das?",
+      "wort": "MEISE",
+      "antwort": "Eine Meise! Piep, piep!",
+      "farbe": "#f9a825",
+      "geraeusch": "piep"
+    },
+    {
+      "bild": "flugzeug",
+      "frage": "Es fliegt ganz hoch und hat große Flügel aus Metall. Was ist das?",
+      "wort": "FLUGZEUG",
+      "antwort": "Ein Flugzeug! Wusch!",
+      "farbe": "#e53935",
+      "geraeusch": "wusch"
+    },
+    {
+      "bild": "spatz",
+      "frage": "Es ist klein und braun und hüpft auf dem Boden herum. Was ist das?",
+      "wort": "SPATZ",
+      "antwort": "Ein Spatz! Tschilp, tschilp!",
+      "farbe": "#6d4c41"
+    }
+  ],
+  "ende": "Was hast du heute am Himmel gesehen?",
+  "beschreibung": "Schneeflocke, Meise, Flugzeug oder Spatz? Hopsi Hase gibt dir einen Tipp – und du rätst, was im Winter fliegt! 3, 2, 1 – und los! Ein Winter-Rätsel für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Rätsel für Kinder",
+    "Winter Kinder",
+    "Ratespiel Kinder",
+    "Rate mal Kinder"
+  ],
+  "tags": [
+    "Ratespiel für Kinder",
+    "Winter",
+    "Rätsel",
+    "Kinder Quiz",
+    "Liederwiese"
+  ]
+}

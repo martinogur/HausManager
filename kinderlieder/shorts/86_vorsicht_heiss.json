@@ -1,0 +1,21 @@
+{
+  "titel": "Vorsicht, heiß! Rätsel mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "VORSICHT, HEISS!",
+  "akzent": "#e64a19",
+  "palette": 4,
+  "tempo": 104,
+  "tonart": "D",
+  "instrument": "marimba",
+  "start": "Was ist heiß? Da passen wir gut auf! Ich gebe dir einen Tipp. Rate mal!",
+  "dinge": [
+    {"bild": "ofen", "frage": "Darin backen wir Plätzchen. Er wird ganz heiß! Was ist das?", "wort": "OFEN", "antwort": "Der Ofen! Nicht anfassen – heiß!", "farbe": "#e64a19"},
+    {"bild": "kerze", "frage": "Sie hat eine kleine Flamme und leuchtet. Was ist das?", "wort": "KERZE", "antwort": "Eine Kerze! Nur anschauen, nicht anfassen!", "farbe": "#c62828"},
+    {"bild": "sonne", "frage": "Sie scheint am Himmel und ist ganz, ganz heiß. Was ist das?", "wort": "SONNE", "antwort": "Die Sonne! Im Sommer Mütze auf!", "farbe": "#f9a825"},
+    {"bild": "pizza", "frage": "Frisch aus dem Ofen, noch ganz heiß. Erst pusten! Was ist das?", "wort": "PIZZA", "antwort": "Eine Pizza! Erst pusten, dann essen!", "farbe": "#ef6c00"}
+  ],
+  "ende": "Was machst du, wenn etwas heiß ist? Pusten und warten!",
+  "beschreibung": "Ofen, Kerze, Sonne oder Pizza? Hopsi Hase gibt dir einen Tipp – und du rätst, was heiß ist und was man nicht anfasst! 3, 2, 1 – und los! Ein Rätsel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["heiß und kalt Kinder", "Rätsel für Kinder", "Ratespiel Kinder", "Vorsicht heiß Kinder"],
+  "tags": ["Ratespiel für Kinder", "Heiß", "Vorsicht", "Rätsel", "Liederwiese"]
+}

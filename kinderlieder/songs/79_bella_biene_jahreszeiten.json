@@ -1,0 +1,197 @@
+{
+  "titel": "Die Jahreszeiten – Lernlied mit Bella Biene: Frühling, Sommer, Herbst und Winter",
+  "kurztitel": "Die Jahreszeiten",
+  "figur": {
+    "typ": "biene",
+    "name": "Bella"
+  },
+  "melodie": "B",
+  "tempo": 106,
+  "tonart": "E",
+  "instrument": "pizzicato",
+  "begleitung": "klavier",
+  "akzent": "#26a69a",
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "regenbogen",
+      "zeilen": [
+        {
+          "text": "Frühling, Sommer, Herbst und Winter,",
+          "bild": "regenbogen"
+        },
+        {
+          "text": "Bella fliegt mit allen Kindern!",
+          "bild": "figur:biene",
+          "effekt": "summ"
+        },
+        {
+          "text": "Vier Zeiten hat das ganze Jahr,",
+          "bild": "sonne"
+        },
+        {
+          "text": "und jede ist ganz wunderbar!",
+          "bild": "herz",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "fruehling": {
+      "art": "strophe",
+      "farbe": "#66bb6a",
+      "wort": "FRÜHLING",
+      "zeilen": [
+        {
+          "text": "Frühling, Blumen wachen auf,",
+          "bild": "blume",
+          "farbe": "#ec407a"
+        },
+        {
+          "text": "Bienen summen, ich flieg rauf!",
+          "bild": "figur:biene",
+          "effekt": "summ"
+        },
+        {
+          "text": "Vögel singen: piep, piep, piep,",
+          "bild": "vogel",
+          "effekt": {
+            "typ": "piep",
+            "wort": "piep",
+            "alle": true
+          }
+        },
+        {
+          "text": "alles grünt, das hab ich lieb!",
+          "bild": "blume",
+          "farbe": "#ffb300"
+        }
+      ]
+    },
+    "sommer": {
+      "art": "strophe",
+      "farbe": "#fbc02d",
+      "wort": "SOMMER",
+      "zeilen": [
+        {
+          "text": "Sommer, Sonne, heiß und hell,",
+          "bild": "sonne"
+        },
+        {
+          "text": "ab ins Wasser, platsch, ganz schnell!",
+          "bild": "meer",
+          "effekt": {
+            "typ": "platsch",
+            "wort": "platsch"
+          }
+        },
+        {
+          "text": "Muscheln sammeln an dem Strand,",
+          "bild": "muschel"
+        },
+        {
+          "text": "Burgen bauen aus dem Sand!",
+          "bild": "schaufel",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "herbst": {
+      "art": "strophe",
+      "farbe": "#ef6c00",
+      "wort": "HERBST",
+      "zeilen": [
+        {
+          "text": "Herbst, die Blätter fallen sacht,",
+          "bild": "blatt",
+          "effekt": "wusch"
+        },
+        {
+          "text": "rot und gelb, welch bunte Pracht!",
+          "bild": "blatt",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Wind und Regen, Schirm ist da,",
+          "bild": "regenschirm"
+        },
+        {
+          "text": "Pfützenspringen, hopp, hurra!",
+          "bild": "stiefel",
+          "effekt": "platsch"
+        }
+      ]
+    },
+    "winter": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "WINTER",
+      "zeilen": [
+        {
+          "text": "Winter, Schnee fällt weiß und still,",
+          "bild": "schneeflocke"
+        },
+        {
+          "text": "Schneemann bauen, wer da will!",
+          "bild": "schneemann"
+        },
+        {
+          "text": "Mütze, Schal und Handschuh an,",
+          "bild": "muetze"
+        },
+        {
+          "text": "und dann fängt der Frühling an!",
+          "bild": "blume",
+          "effekt": "tada",
+          "farbe": "#ec407a"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bella Biene! Ein Jahr hat vier Jahreszeiten. Weißt du, welche? Sing mit!"
+    },
+    "refrain",
+    {
+      "sprich": "Im Frühling wird es warm, und alles blüht."
+    },
+    "fruehling",
+    {
+      "sprich": "Im Sommer ist es heiß. Ab ans Wasser!"
+    },
+    "sommer",
+    "refrain",
+    {
+      "sprich": "Im Herbst werden die Blätter bunt und fallen herunter."
+    },
+    "herbst",
+    {
+      "sprich": "Und im Winter ist es kalt. Jetzt gerade ist Winter!"
+    },
+    "winter",
+    "refrain"
+  ],
+  "tschuess": "Frühling, Sommer, Herbst und Winter. Super! Summ, summ, tschüss!",
+  "vorschau_bilder": [
+    "blume",
+    "sonne",
+    "schneemann"
+  ],
+  "beschreibung": "Frühling, Sommer, Herbst und Winter! Bella Biene singt von den vier Jahreszeiten: Blumen und Vögel im Frühling, Sonne und Strand im Sommer, bunte Blätter und Pfützen im Herbst, Schnee und Schneemann im Winter. Ein Lernlied für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Jahreszeiten Lied Kinder",
+    "Jahreszeiten lernen",
+    "Lernlied Kinder",
+    "Frühling Sommer Herbst Winter Kinder",
+    "Kinderlied Jahreszeiten"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Lernlied",
+    "Jahreszeiten",
+    "Natur",
+    "Biene"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "titel": "Die Tiere auf der Liederwiese – Tierstimmen-Lied mit Hopsi Hase",
+  "kurztitel": "Die Tiere auf der Liederwiese",
+  "figur": {"typ": "hase", "name": "Hopsi"},
+  "melodie": "F",
+  "tempo": 108,
+  "tonart": "G",
+  "instrument": "marimba",
+  "begleitung": "gitarre",
+  "akzent": "#f57c00",
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "blume", "farbe": "#ec407a", "zeilen": [
+      "Auf der Wiese, groß und weit,",
+      {"text": "singen Tiere jederzeit.", "effekt": "glitzer"},
+      "Hör mal zu und mach es nach:",
+      {"text": "wer ruft da, wer ist schon wach?", "effekt": "plopp"}
+    ]},
+    "weide": {"art": "strophe", "farbe": "#43a047", "wort": "WEIDE", "zeilen": [
+      {"text": "Auf der Weide steht die Kuh,", "bild": "kuh"},
+      {"text": "und sie ruft ganz laut: Muh, muh!", "bild": "kuh"},
+      {"text": "Und das Schaf mit weißem Fell", "bild": "schaf"},
+      {"text": "ruft: Mäh, mäh! Ganz hoch und hell.", "bild": "schaf"}
+    ]},
+    "haus": {"art": "strophe", "farbe": "#e53935", "wort": "HAUS", "zeilen": [
+      {"text": "Unser Hund springt hin und her,", "bild": "hund", "effekt": "boing"},
+      {"text": "bellt: Wau, wau! Das freut ihn sehr.", "bild": "hund"},
+      {"text": "Und die Katze, weich und klein,", "bild": "katze"},
+      {"text": "ruft: Miau! Lass mich herein!", "bild": "katze"}
+    ]},
+    "teich": {"art": "strophe", "farbe": "#1e88e5", "wort": "TEICH", "zeilen": [
+      {"text": "Auf dem Teich die Ente schwimmt,", "bild": "ente", "effekt": "platsch"},
+      {"text": "quak, quak, quak, sie ruft bestimmt!", "bild": "ente", "effekt": "quak"},
+      {"text": "Und der Frosch hüpft froh herbei,", "bild": "frosch", "effekt": "boing"},
+      {"text": "ruft: Quak, quak! Ich bin dabei!", "bild": "frosch", "effekt": "quak"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Hopsi Hase! Auf unserer Wiese wohnen viele Tiere. Kannst du die Tierstimmen nachmachen?"},
+    "refrain",
+    {"sprich": "Wer steht denn da auf der Weide? Wie ruft die Kuh?"},
+    "weide",
+    "refrain",
+    {"sprich": "Und wer wohnt bei uns im Haus? Wie bellt der Hund?"},
+    "haus",
+    "refrain",
+    {"sprich": "Jetzt gehen wir zum Teich. Wer schwimmt denn da?"},
+    "teich",
+    "refrain"
+  ],
+  "tschuess": "Muh, mäh, wau, miau und quak! Jetzt kennst du die Tierstimmen. Hopp, hopp, tschüss!",
+  "vorschau_bilder": ["kuh", "hund", "ente"],
+  "beschreibung": "Wie macht die Kuh? Wie bellt der Hund? Hopsi Hase besucht die Tiere auf der Liederwiese: Kuh, Schaf, Hund, Katze, Ente und Frosch. Ein fröhliches Tierstimmen-Lied zum Mitsingen und Nachmachen für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Tierstimmen für Kinder", "Tierstimmen Lied", "Tiergeräusche Kinder", "Kinderlied Tiere", "Bauernhoftiere Kinder"],
+  "tags": ["Kinderlied", "Tiere", "Tierstimmen", "Bauernhof", "Hase", "Kinderlieder zum Mitsingen"]
+}

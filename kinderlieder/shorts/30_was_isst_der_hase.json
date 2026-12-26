@@ -1,0 +1,21 @@
+{
+  "titel": "Was isst der Hase? Rate mal mit Bruno Bär 🐻 Ratespiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "WAS ISST DER HASE?",
+  "akzent": "#fb8c00",
+  "palette": 2,
+  "tempo": 112,
+  "tonart": "B",
+  "instrument": "marimba",
+  "start": "Hopsi hat Hunger! Was isst ein Hase gern? Rate mal!",
+  "dinge": [
+    {"bild": "moehre", "frage": "Es ist orange und knackig. Was ist das?", "wort": "MÖHRE", "antwort": "Eine Möhre! Knack, knack, lecker!", "farbe": "#fb8c00"},
+    {"bild": "apfel", "frage": "Es ist rund und saftig. Was ist das?", "wort": "APFEL", "antwort": "Ein Apfel! Mampf, mampf!", "farbe": "#7cb342"},
+    {"bild": "blatt", "frage": "Es ist grün und wächst im Garten. Was ist das?", "wort": "SALAT", "antwort": "Ein Salatblatt! Knusper, knusper!", "farbe": "#43a047"},
+    {"bild": "blume", "frage": "Es ist gelb und wächst auf der Wiese. Was ist das?", "wort": "LÖWENZAHN", "antwort": "Löwenzahn! Den mögen Hasen sehr!", "farbe": "#fbc02d"}
+  ],
+  "ende": "Was isst du am liebsten?",
+  "beschreibung": "Möhre, Apfel, Salat oder Löwenzahn? Rate mit Bruno Bär, was Hasen gern essen! Ein Ratespiel mit Hinweisen für Kinder ab 2 Jahren. 3, 2, 1 – und los!",
+  "suchbegriffe": ["Ratespiel Kinder", "Was essen Hasen Kinder", "Tiere Kinder", "Rate mal Kinder"],
+  "tags": ["Ratespiel für Kinder", "Hase", "Obst und Gemüse", "Kinder Quiz", "Liederwiese"]
+}

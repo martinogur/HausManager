@@ -1,0 +1,22 @@
+{
+  "titel": "Was ist lila? Farben lernen mit Bella Biene 🐝 Ratespiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "WAS IST LILA?",
+  "akzent": "#8e24aa",
+  "palette": 2,
+  "tempo": 110,
+  "tonart": "F",
+  "instrument": "musikbox",
+  "start": "Heute ist alles lila! Was versteckt sich hier? Rate mal!",
+  "fragen": ["Und was ist auch lila?", "Was ist das? Auch lila!", "Und das letzte lila Ding?"],
+  "dinge": [
+    {"bild": "traube", "wort": "TRAUBEN", "antwort": "Lila Trauben! Mmh, süß!", "farbe": "#8e24aa"},
+    {"bild": "pflaume", "wort": "PFLAUME", "antwort": "Eine Pflaume! Lecker!", "farbe": "#6a1b9a"},
+    {"bild": "blume", "wort": "BLUME", "antwort": "Eine lila Blume! Riecht gut!", "farbe": "#ab47bc"},
+    {"bild": "kreis", "wort": "KREIS", "antwort": "Ein lila Kreis! Ganz rund!", "farbe": "#7b1fa2"}
+  ],
+  "ende": "Was ist bei dir zu Hause lila?",
+  "beschreibung": "Trauben, Pflaume, Blume oder Kreis – alles ist lila! Rate mit Bella Biene, was sich im Schatten versteckt. Ein Farben-Ratespiel für Kinder ab 2 Jahren. 3, 2, 1 – und los!",
+  "suchbegriffe": ["Farben lernen Kinder", "Farbe lila Kinder", "Rate mal Kinder", "Farben Ratespiel"],
+  "tags": ["Ratespiel für Kinder", "Farben lernen", "Lila", "Kinder Quiz", "Liederwiese"]
+}

@@ -1,0 +1,198 @@
+{
+  "titel": "Tick, tack – die Uhr: Morgens, mittags, abends, nachts – Lernlied mit Bella Biene",
+  "kurztitel": "Tick, tack – die Uhr",
+  "figur": {
+    "typ": "biene",
+    "name": "Bella"
+  },
+  "melodie": "B",
+  "tempo": 104,
+  "tonart": "G",
+  "instrument": "musikbox",
+  "begleitung": "klavier",
+  "akzent": "#3949ab",
+  "winter": true,
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "wecker",
+      "zeilen": [
+        {
+          "text": "Tick, tack, tick, tack, macht die Uhr,",
+          "bild": "wecker",
+          "effekt": {
+            "typ": "tick",
+            "wort": "tack",
+            "alle": true
+          }
+        },
+        {
+          "text": "wie spät ist es? Schau mal nur!",
+          "bild": "wecker"
+        },
+        {
+          "text": "Morgens, mittags, abends, Nacht,",
+          "bild": "sonne"
+        },
+        {
+          "text": "Bella weiß, was man dann macht!",
+          "bild": "wecker",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "morgens": {
+      "art": "strophe",
+      "farbe": "#fb8c00",
+      "wort": "MORGENS",
+      "zeilen": [
+        {
+          "text": "Morgens, wenn die Sonne lacht,",
+          "bild": "sonne"
+        },
+        {
+          "text": "bin ich ausgeschlafen, wach!",
+          "bild": "wecker",
+          "effekt": "klingel"
+        },
+        {
+          "text": "Zähne putzen, eins, zwei, drei,",
+          "bild": "zaehneputzen",
+          "effekt": "schrubb"
+        },
+        {
+          "text": "dann gibt's Frühstück mit dem Ei!",
+          "bild": "ei",
+          "effekt": "plopp"
+        }
+      ]
+    },
+    "mittags": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "MITTAGS",
+      "zeilen": [
+        {
+          "text": "Mittags ist der Teller voll,",
+          "bild": "teller"
+        },
+        {
+          "text": "Nudeln, Suppe, schmeckt ganz toll!",
+          "bild": "schuessel",
+          "effekt": "tada"
+        },
+        {
+          "text": "Danach ruh ich mich kurz aus,",
+          "bild": "kuscheltier"
+        },
+        {
+          "text": "leise ist es dann im Haus.",
+          "bild": "fenster",
+          "effekt": "gaehn"
+        }
+      ]
+    },
+    "abends": {
+      "art": "strophe",
+      "farbe": "#d81b60",
+      "wort": "ABENDS",
+      "zeilen": [
+        {
+          "text": "Abends geht das Licht dann an,",
+          "bild": "lampe",
+          "effekt": "tick"
+        },
+        {
+          "text": "Abendbrot für jedermann!",
+          "bild": "teller"
+        },
+        {
+          "text": "Dann geht's in die Wanne, platsch,",
+          "bild": "seife",
+          "effekt": {
+            "typ": "platsch",
+            "wort": "platsch"
+          }
+        },
+        {
+          "text": "Seife, Schaum und Quietschequatsch!",
+          "bild": "seife",
+          "effekt": "blubb"
+        }
+      ]
+    },
+    "nachts": {
+      "art": "strophe",
+      "farbe": "#1a237e",
+      "wort": "NACHTS",
+      "zeilen": [
+        {
+          "text": "Nachts, da leuchten Mond und Stern,",
+          "bild": "mond",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "kuscheln hab ich ja so gern.",
+          "bild": "kuscheltier"
+        },
+        {
+          "text": "Augen zu und schlafe ein,",
+          "bild": "bett",
+          "effekt": "gaehn"
+        },
+        {
+          "text": "morgen kommt der Sonnenschein!",
+          "bild": "sonne",
+          "effekt": "glitzer"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bella Biene! Hörst du die Uhr? Tick, tack! Weißt du, was wir am Tag alles machen? Komm, ich zeig es dir!"
+    },
+    "refrain",
+    {
+      "sprich": "Am Morgen wird es hell. Wir stehen auf!"
+    },
+    "morgens",
+    {
+      "sprich": "Am Mittag steht die Sonne ganz hoch. Zeit zum Essen!"
+    },
+    "mittags",
+    "refrain",
+    {
+      "sprich": "Am Abend wird es dunkel. Bald ist Schlafenszeit."
+    },
+    "abends",
+    {
+      "sprich": "Und in der Nacht schlafen wir. Psst!"
+    },
+    "nachts",
+    "refrain"
+  ],
+  "tschuess": "Morgens, mittags, abends, nachts. Super! Summ, summ, tschüss!",
+  "vorschau_bilder": [
+    "wecker",
+    "sonne",
+    "mond"
+  ],
+  "beschreibung": "Tick, tack, macht die Uhr! Bella Biene singt, was wir morgens, mittags, abends und nachts machen: aufstehen, Zähne putzen, frühstücken, Mittagessen, ausruhen, baden und schlafen. Ein Lernlied über die Tageszeiten und den Tagesablauf für Kita und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Tageszeiten lernen Kinder",
+    "Tagesablauf Kinder Lied",
+    "Lernlied Kinder",
+    "Uhr Kinderlied",
+    "morgens mittags abends Kinder"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Lernlied",
+    "Tageszeiten",
+    "Uhr",
+    "Biene"
+  ]
+}

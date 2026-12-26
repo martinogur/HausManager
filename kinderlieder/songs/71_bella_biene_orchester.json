@@ -1,0 +1,214 @@
+{
+  "titel": "Wir spielen Orchester – Mitmachlied mit Bella Biene: trommeln, Flöte, Klavier und Glocke",
+  "kurztitel": "Wir spielen Orchester",
+  "figur": {
+    "typ": "biene",
+    "name": "Bella"
+  },
+  "melodie": "C",
+  "tempo": 108,
+  "tonart": "A",
+  "instrument": "klavier",
+  "begleitung": "gitarre",
+  "akzent": "#00897b",
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "trommel",
+      "zeilen": [
+        {
+          "text": "Bumm, bumm, tüt, tüt, kling, kling, klang,",
+          "bild": "trommel",
+          "effekt": {
+            "typ": "klingel",
+            "wort": "klang"
+          }
+        },
+        {
+          "text": "spiel mit uns das ganze Lied lang!",
+          "bild": "floete"
+        },
+        {
+          "text": "Bella zeigt dir, was man macht,",
+          "bild": "figur:biene"
+        },
+        {
+          "text": "das Orchester spielt und lacht!",
+          "bild": "klavier",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "trommel": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "TROMMEL",
+      "zeilen": [
+        {
+          "text": "Trommeln wir auf unsre Knie,",
+          "bild": "trommel",
+          "effekt": "patsch"
+        },
+        {
+          "text": "bumm, bumm, bumm, so laut wie nie!",
+          "bild": "trommel",
+          "effekt": {
+            "typ": "patsch",
+            "wort": "bumm",
+            "alle": true
+          }
+        },
+        {
+          "text": "Erst ganz leise, dann ganz laut,",
+          "bild": "trommel",
+          "effekt": "patsch"
+        },
+        {
+          "text": "trommel mit, wer sich was traut!",
+          "bild": "trommel",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "floete": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "FLÖTE",
+      "zeilen": [
+        {
+          "text": "Halt die Flöte an den Mund,",
+          "bild": "floete"
+        },
+        {
+          "text": "tüt, tüt, tüt, so hell und rund!",
+          "bild": "floete",
+          "effekt": {
+            "typ": "piep",
+            "wort": "tüt",
+            "alle": true
+          }
+        },
+        {
+          "text": "Finger hoch und Finger runter,",
+          "bild": "floete"
+        },
+        {
+          "text": "jeder Ton wird immer munter!",
+          "bild": "floete",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "klavier": {
+      "art": "strophe",
+      "farbe": "#5e35b1",
+      "wort": "KLAVIER",
+      "zeilen": [
+        {
+          "text": "Am Klavier, da tippen wir,",
+          "bild": "klavier"
+        },
+        {
+          "text": "pling, plong, pling, mit Fingern hier!",
+          "bild": "klavier",
+          "effekt": {
+            "typ": "tick",
+            "wort": "pling",
+            "alle": true
+          }
+        },
+        {
+          "text": "Alle zehn Finger, tipp, tipp, tipp,",
+          "bild": "klavier",
+          "effekt": {
+            "typ": "tick",
+            "wort": "tipp",
+            "alle": true
+          }
+        },
+        {
+          "text": "jeder Finger macht schön mit!",
+          "bild": "klavier",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "glocke": {
+      "art": "strophe",
+      "farbe": "#f9a825",
+      "wort": "GLOCKE",
+      "zeilen": [
+        {
+          "text": "Und die Glocke, ding, dang, dong,",
+          "bild": "glocke",
+          "effekt": "klingel"
+        },
+        {
+          "text": "schwing den Arm im Glockenton!",
+          "bild": "glocke",
+          "effekt": "klingel"
+        },
+        {
+          "text": "Und zum Schluss, ganz laut, juchhei,",
+          "bild": "klatschen",
+          "effekt": {
+            "typ": "klatsch",
+            "wort": "laut"
+          }
+        },
+        {
+          "text": "spielen alle mit dabei!",
+          "bild": "klatschen",
+          "effekt": "tada"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bella Biene! Heute spielen wir zusammen Orchester. Du brauchst keine Instrumente, nur deine Hände. Mach mit!"
+    },
+    "refrain",
+    {
+      "sprich": "Zuerst die Trommel. Klopf mit den Händen auf deine Knie!"
+    },
+    "trommel",
+    {
+      "sprich": "Jetzt die Flöte. Halt die Hände an den Mund und beweg die Finger!"
+    },
+    "floete",
+    "refrain",
+    {
+      "sprich": "Und jetzt Klavier. Tipp mit allen Fingern in die Luft!"
+    },
+    "klavier",
+    {
+      "sprich": "Zum Schluss die Glocke. Schwing den Arm hin und her!"
+    },
+    "glocke",
+    "refrain"
+  ],
+  "tschuess": "Trommel, Flöte, Klavier und Glocke. Was für ein tolles Orchester! Summ, summ, tschüss!",
+  "vorschau_bilder": [
+    "trommel",
+    "floete",
+    "klavier"
+  ],
+  "beschreibung": "Bumm, tüt, pling und ding, dang, dong! Bella Biene spielt mit dir Orchester – ganz ohne Instrumente: auf die Knie trommeln, Flöte spielen, Klavier in der Luft tippen und den Arm wie eine Glocke schwingen. Ein Mitmach- und Bewegungslied für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Musikinstrumente Kinder",
+    "Mitmachlied Kinder",
+    "Bewegungslied Kinder",
+    "Orchester Kinderlied",
+    "Kinderlied zum Mitmachen"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Mitmachlied",
+    "Musikinstrumente",
+    "Orchester",
+    "Biene"
+  ]
+}

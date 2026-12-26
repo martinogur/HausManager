@@ -1,0 +1,185 @@
+{
+  "titel": "Eislaufen im Wohnzimmer – Bewegungslied zum Mitmachen mit Hopsi Hase",
+  "kurztitel": "Eislaufen im Wohnzimmer",
+  "figur": {
+    "typ": "hase",
+    "name": "Hopsi"
+  },
+  "melodie": "D",
+  "tempo": 100,
+  "tonart": "E",
+  "instrument": "xylophon",
+  "begleitung": "gitarre",
+  "akzent": "#039be5",
+  "winter": true,
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "schlittschuh",
+      "zeilen": [
+        "Auf den Socken, eins, zwei, drei,",
+        {
+          "text": "gleiten wir ganz leicht und frei!",
+          "effekt": "wusch"
+        },
+        "Wohnzimmer wird heut zum Eis,",
+        {
+          "text": "gleite mit im großen Kreis!",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "gleiten": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "GLEITEN",
+      "zeilen": [
+        {
+          "text": "Arme breit, wie Flügel weit,",
+          "bild": "vogel"
+        },
+        {
+          "text": "gleiten – das macht Spaß zu zweit!",
+          "bild": "socken",
+          "effekt": "wusch"
+        },
+        {
+          "text": "Rechts und links, so schieb dich an,",
+          "bild": "socken",
+          "effekt": "wusch"
+        },
+        {
+          "text": "gleite wie ein Schlittschuhmann!",
+          "bild": "schlittschuh",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "drehen": {
+      "art": "strophe",
+      "farbe": "#8e24aa",
+      "wort": "DREHEN",
+      "zeilen": [
+        {
+          "text": "Jetzt ein Kreis, dreh dich herum,",
+          "bild": "kreis",
+          "effekt": "wusch"
+        },
+        {
+          "text": "wie ein Kreisel – summ, summ, summ!",
+          "bild": "kreis",
+          "effekt": "summ"
+        },
+        {
+          "text": "Langsam, langsam, nicht zu schnell,",
+          "bild": "schneeflocke"
+        },
+        {
+          "text": "drehen ist ein Karussell!",
+          "bild": "schneeflocke",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "pinguin": {
+      "art": "strophe",
+      "farbe": "#37474f",
+      "wort": "PINGUIN",
+      "zeilen": [
+        {
+          "text": "Mach dich klein, ganz tief gebückt,",
+          "bild": "pinguin"
+        },
+        {
+          "text": "wie ein Pinguin – verrückt!",
+          "bild": "pinguin",
+          "effekt": "boing"
+        },
+        {
+          "text": "Watschel, watschel übers Eis,",
+          "bild": "pinguin",
+          "effekt": "plopp"
+        },
+        {
+          "text": "das kann jeder, wie man weiß!",
+          "bild": "pinguin",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "bremsen": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "BREMSEN",
+      "zeilen": [
+        {
+          "text": "Und zum Schluss die Bremse: Stopp!",
+          "bild": "ampel_rot",
+          "effekt": "stampf"
+        },
+        {
+          "text": "Füße fest, nicht hopp, hopp, hopp!",
+          "bild": "ampel_rot"
+        },
+        {
+          "text": "Arme hoch, ein Kunststück, schau:",
+          "bild": "stern",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Hopsi verbeugt sich – genau!",
+          "bild": "herz",
+          "effekt": "tada"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Hopsi Hase! Heute machen wir Eislaufen im Wohnzimmer. Zieh Socken an! Aber nur, wenn ein Erwachsener dabei ist."
+    },
+    "refrain",
+    {
+      "sprich": "Arme ausbreiten und gleiten!"
+    },
+    "gleiten",
+    "refrain",
+    {
+      "sprich": "Jetzt drehen wir uns im Kreis. Langsam!"
+    },
+    "drehen",
+    {
+      "sprich": "Und jetzt machen wir uns ganz klein, wie ein Pinguin!"
+    },
+    "pinguin",
+    "refrain",
+    {
+      "sprich": "Und zum Schluss: bremsen und stehen bleiben!"
+    },
+    "bremsen",
+    "refrain"
+  ],
+  "tschuess": "Gleiten, drehen, watscheln und bremsen. Du bist ein echter Eislauf-Star! Hopp, hopp, tschüss!",
+  "vorschau_bilder": [
+    "schlittschuh",
+    "pinguin",
+    "socken"
+  ],
+  "beschreibung": "Eislaufen im Wohnzimmer! Hopsi Hase gleitet auf Socken, dreht sich im Kreis, watschelt wie ein Pinguin und bremst zum Schluss – und alle machen mit! Ein fröhliches Winter-Bewegungslied für Kita und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Bewegungslied Kinder",
+    "Winterlied Bewegung",
+    "Mitmachlied Kinder",
+    "Eislaufen Kinder",
+    "Bewegungslieder Kita"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Bewegungslied",
+    "Mitmachlied",
+    "Winter",
+    "Eislaufen",
+    "Hase"
+  ]
+}

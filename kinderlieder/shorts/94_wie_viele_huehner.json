@@ -1,0 +1,20 @@
+{
+  "titel": "Wie viele Hühner? Zählen bis 5 mit Bruno Bär 🐻 Zählspiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "WIE VIELE?",
+  "akzent": "#f9a825",
+  "palette": 3,
+  "tempo": 100,
+  "tonart": "D",
+  "instrument": "marimba",
+  "dinge": [
+    {"bild": "huhn", "anzahl": 3, "frage": "Gack, gack! Wie viele Hühner sind das? Zähl mit!", "wort": "DREI", "antwort": "Drei Hühner! Eins, zwei, drei!", "farbe": "#f9a825"},
+    {"bild": "huhn", "anzahl": 5, "frage": "Oh, ganz viele! Zähl mal!", "wort": "FÜNF", "antwort": "Fünf Hühner! Eins, zwei, drei, vier, fünf!", "farbe": "#e53935"},
+    {"bild": "huhn", "anzahl": 1, "frage": "Und jetzt? Wie viele Hühner?", "wort": "EINS", "antwort": "Ein Huhn! Es pickt Körner.", "farbe": "#43a047"},
+    {"bild": "huhn", "anzahl": 4, "frage": "Zähl noch mal! Wie viele?", "wort": "VIER", "antwort": "Vier Hühner! Gack, gack, gack, gack!", "farbe": "#1e88e5"}
+  ],
+  "ende": "Kannst du gackern wie ein Huhn?",
+  "beschreibung": "Gack, gack! Wie viele Hühner siehst du? Zähl mit Bruno Bär bis fünf! Ein Zählspiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Zählen lernen Kinder", "Zählen bis 5", "Huhn Kinder", "Zählspiel für Kinder"],
+  "tags": ["Ratespiel für Kinder", "Zahlen lernen", "Huhn", "Zählen", "Liederwiese"]
+}

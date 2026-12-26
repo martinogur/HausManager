@@ -1,0 +1,22 @@
+{
+  "titel": "Was ist dreieckig? Formen raten mit Bruno Bär 🐻 Ratespiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "DREIECKIG?",
+  "akzent": "#f4511e",
+  "palette": 0,
+  "tempo": 106,
+  "tonart": "C",
+  "instrument": "marimba",
+  "start": "Ein Dreieck hat drei Ecken! Was ist hier dreieckig? Rate mal!",
+  "fragen": ["Und das hier? Auch drei Ecken?", "Was ist das? Zähl die Ecken!", "Und das letzte?"],
+  "dinge": [
+    {"bild": "dreieck", "wort": "DREIECK", "antwort": "Ein Dreieck! Eins, zwei, drei Ecken!", "farbe": "#f4511e"},
+    {"bild": "tannenbaum", "wort": "TANNENBAUM", "antwort": "Ein Tannenbaum! Er sieht aus wie ein Dreieck!", "farbe": "#2e7d32"},
+    {"bild": "pizza", "wort": "PIZZA", "antwort": "Ein Stück Pizza! Lecker und dreieckig!", "farbe": "#ef6c00"},
+    {"bild": "partyhut", "wort": "PARTYHUT", "antwort": "Ein Partyhut! Spitz wie ein Dreieck!", "farbe": "#8e24aa"}
+  ],
+  "ende": "Was ist bei dir zu Hause dreieckig?",
+  "beschreibung": "Dreieck, Tannenbaum, Pizza oder Partyhut – was hat drei Ecken? Rate mit Bruno Bär, was sich im Schatten versteckt! 3, 2, 1 – und los! Ein Formen-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Formen lernen Kinder", "Dreieck Kinder", "Rate mal Kinder", "Formen Ratespiel"],
+  "tags": ["Ratespiel für Kinder", "Formen lernen", "Dreieck", "Kinder Quiz", "Liederwiese"]
+}

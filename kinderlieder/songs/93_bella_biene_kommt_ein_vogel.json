@@ -1,0 +1,641 @@
+{
+  "titel": "Kommt ein Vogel geflogen – Kinderlied mit Bella Biene zum Mitsingen",
+  "kurztitel": "Kommt ein Vogel geflogen",
+  "herkunft": "Text und Melodie: volkstümlich (Wien, vor 1824, bekannt durch Karl von Holtei); Kinderfassung nach Johann Lewalter (†1935), um 1911; Noten aus der Wikipedia",
+  "figur": {
+    "typ": "biene",
+    "name": "Bella"
+  },
+  "takt": 3,
+  "auftakt": 2,
+  "tempo": 90,
+  "tonart": "F",
+  "instrument": "klavier",
+  "begleitung": "gitarre",
+  "akzent": "#42a5f5",
+  "zwischenspiele": false,
+  "veroeffentlichen_um": "07:30",
+  "teile": {
+    "eins": {
+      "art": "strophe",
+      "farbe": "#42a5f5",
+      "wort": "VOGEL",
+      "melodie": [
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Kommt ein Vogel geflogen,",
+          "bild": "vogel"
+        },
+        {
+          "text": "setzt sich nieder auf mein’ Fuß,",
+          "bild": "socken"
+        },
+        {
+          "text": "hat ein’ Zettel im Schnabel,",
+          "bild": "vogel"
+        },
+        {
+          "text": "von der Mutter ein’ Gruß.",
+          "bild": "herz",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "zwei": {
+      "art": "strophe",
+      "farbe": "#ec407a",
+      "wort": "GRUSS",
+      "melodie": [
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Lieber Vogel, fliege weiter,",
+          "bild": "vogel"
+        },
+        {
+          "text": "nimm ein’ Gruß mit und ein’ Kuss,",
+          "bild": "herz"
+        },
+        {
+          "text": "denn ich kann dich nicht begleiten,",
+          "bild": "figur:biene"
+        },
+        {
+          "text": "weil ich hier bleiben muss.",
+          "bild": "blume"
+        }
+      ]
+    },
+    "eins_wieder": {
+      "art": "strophe",
+      "farbe": "#7e57c2",
+      "wort": "VOGEL",
+      "melodie": [
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Kommt ein Vogel geflogen,",
+          "bild": "vogel"
+        },
+        {
+          "text": "setzt sich nieder auf mein’ Fuß,",
+          "bild": "socken"
+        },
+        {
+          "text": "hat ein’ Zettel im Schnabel,",
+          "bild": "vogel"
+        },
+        {
+          "text": "von der Mutter ein’ Gruß.",
+          "bild": "herz",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "zwei_wieder": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "GRUSS",
+      "melodie": [
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "zeilen": [
+        {
+          "text": "Lieber Vogel, fliege weiter,",
+          "bild": "vogel"
+        },
+        {
+          "text": "nimm ein’ Gruß mit und ein’ Kuss,",
+          "bild": "herz"
+        },
+        {
+          "text": "denn ich kann dich nicht begleiten,",
+          "bild": "figur:biene"
+        },
+        {
+          "text": "weil ich hier bleiben muss.",
+          "bild": "blume"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bella Biene! Schau mal, da kommt ein kleiner Vogel geflogen. Was hat er wohl im Schnabel?"
+    },
+    "eins",
+    {
+      "sprich": "Einen Gruß von der Mama! Und jetzt fliegt der Vogel weiter."
+    },
+    "zwei",
+    {
+      "sprich": "Das Lied ist schon über zweihundert Jahre alt. Jetzt singen wir es noch einmal zusammen. Breite deine Flügel aus und flieg mit!"
+    },
+    "eins_wieder",
+    "zwei_wieder",
+    {
+      "sprich": "Wem schickst du einen Gruß?"
+    }
+  ],
+  "tschuess": "Der Vogel bringt einen Gruß, und wir schicken einen Kuss zurück. Tschüss, summ, summ!",
+  "vorschau_bilder": [
+    "vogel",
+    "herz",
+    "blume"
+  ],
+  "suchbegriffe": [
+    "Kommt ein Vogel geflogen",
+    "Kommt ein Vogel geflogen Text",
+    "Kinderlieder zum Mitsingen",
+    "Volkslieder für Kinder",
+    "Kinderlied Vogel"
+  ],
+  "beschreibung": "Kommt ein Vogel geflogen, setzt sich nieder auf mein’ Fuß! Das bekannte alte Volkslied zum Mitsingen mit Bella Biene – mit Text zum Mitlesen und Bildern zu jeder Zeile. Für Kinder ab 2 Jahren und die ganze Familie.",
+  "tags": [
+    "Kinderlied",
+    "Volkslied",
+    "Klassiker",
+    "Vogel",
+    "Biene"
+  ]
+}

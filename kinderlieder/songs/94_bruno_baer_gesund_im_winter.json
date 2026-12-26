@@ -1,0 +1,158 @@
+{
+  "titel": "Gesund durch den Winter – Lernlied mit Bruno Bär: Hände waschen, richtig niesen, warm anziehen",
+  "kurztitel": "Gesund durch den Winter",
+  "figur": {
+    "typ": "baer",
+    "name": "Bruno"
+  },
+  "melodie": "A",
+  "tempo": 104,
+  "tonart": "C",
+  "instrument": "marimba",
+  "begleitung": "gitarre",
+  "akzent": "#00897b",
+  "winter": true,
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "figur:baer",
+      "zeilen": [
+        {
+          "text": "Gesund und munter, so soll's sein,",
+          "bild": "gefuehl_froh"
+        },
+        {
+          "text": "Bruno zeigt dir, groß und klein:",
+          "bild": "figur:baer"
+        },
+        {
+          "text": "Waschen, warm und trinken, hey,",
+          "bild": "haende"
+        },
+        {
+          "text": "fit durch Winter, Eis und Schnee!",
+          "bild": "schneeflocke",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "waschen": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "HÄNDE WASCHEN",
+      "zeilen": [
+        {
+          "text": "Komm ich heim, dann wasch ich mir",
+          "bild": "tuer"
+        },
+        {
+          "text": "meine Hände, so wie hier:",
+          "bild": "wasserhahn"
+        },
+        {
+          "text": "Seife, schrubben, Wasser drauf,",
+          "bild": "seife",
+          "effekt": {
+            "typ": "schrubb",
+            "wort": "schrubben"
+          }
+        },
+        {
+          "text": "und das Handtuch nimmt es auf.",
+          "bild": "handtuch"
+        }
+      ]
+    },
+    "niesen": {
+      "art": "strophe",
+      "farbe": "#8e24aa",
+      "wort": "NIESEN",
+      "zeilen": [
+        {
+          "text": "Hatschi! Wenn ich niesen muss,",
+          "bild": "figur:baer"
+        },
+        {
+          "text": "Ellenbogen hoch – und Schluss!",
+          "bild": "figur:baer"
+        },
+        {
+          "text": "Läuft die Nase, nimm ein Tuch,",
+          "bild": "taschentuch"
+        },
+        {
+          "text": "putzen, weg damit – genug!",
+          "bild": "taschentuch"
+        }
+      ]
+    },
+    "warm": {
+      "art": "strophe",
+      "farbe": "#ef6c00",
+      "wort": "WARM & TRINKEN",
+      "zeilen": [
+        {
+          "text": "Mütze, Schal und Jacke an,",
+          "bild": "muetze"
+        },
+        {
+          "text": "dass die Kälte nicht rein kann.",
+          "bild": "jacke"
+        },
+        {
+          "text": "Wasser trinken, gluck, gluck, gluck,",
+          "bild": "wasserglas",
+          "effekt": {
+            "typ": "blubb",
+            "wort": "gluck",
+            "alle": true
+          }
+        },
+        {
+          "text": "Apfel essen, Stück für Stück!",
+          "bild": "apfel",
+          "farbe": "#e53935"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bruno Bär. Im Winter wollen wir gesund bleiben. Weißt du, wie das geht?"
+    },
+    "refrain",
+    "waschen",
+    {
+      "sprich": "Hatschi! Oh, ich muss niesen. Wohin niest man? In den Ellenbogen!"
+    },
+    "niesen",
+    "refrain",
+    {
+      "sprich": "Draußen ist es kalt. Was ziehst du an?"
+    },
+    "warm",
+    "refrain"
+  ],
+  "tschuess": "Hände waschen, in den Ellenbogen niesen, warm anziehen und viel trinken. So bleibst du gesund! Tschüss!",
+  "vorschau_bilder": [
+    "figur:baer",
+    "seife",
+    "taschentuch"
+  ],
+  "beschreibung": "Gesund durch den Winter mit Bruno Bär! Hände waschen mit Seife, in den Ellenbogen niesen, die Nase mit dem Taschentuch putzen, warm anziehen und viel Wasser trinken. Ein Lernlied über Gesundheit für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Hände waschen Lied Kinder",
+    "Gesundheit Kinder Lied",
+    "Lernlied Kinder",
+    "Niesen Ellenbogen Kinder",
+    "Winter Kinderlied"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Lernlied",
+    "Gesundheit",
+    "Hände waschen",
+    "Bär"
+  ]
+}

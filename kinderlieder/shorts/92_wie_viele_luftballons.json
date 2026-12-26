@@ -1,0 +1,20 @@
+{
+  "titel": "Wie viele Luftballons? Zählen bis 5 mit Bruno Bär 🐻 Zählspiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "WIE VIELE?",
+  "akzent": "#e53935",
+  "palette": 4,
+  "tempo": 100,
+  "tonart": "C",
+  "instrument": "glockenspiel",
+  "dinge": [
+    {"bild": "luftballon", "anzahl": 4, "frage": "Schau mal, Luftballons! Wie viele sind das? Zähl mit!", "wort": "VIER", "antwort": "Vier Luftballons! Eins, zwei, drei, vier!", "farbe": "#e53935"},
+    {"bild": "luftballon", "anzahl": 2, "frage": "Und jetzt? Wie viele Luftballons?", "wort": "ZWEI", "antwort": "Zwei Luftballons! Eins, zwei!", "farbe": "#1e88e5"},
+    {"bild": "luftballon", "anzahl": 5, "frage": "Oh, ganz viele! Zähl mal!", "wort": "FÜNF", "antwort": "Fünf Luftballons! Super gezählt!", "farbe": "#8e24aa"},
+    {"bild": "luftballon", "anzahl": 1, "frage": "Zähl noch mal! Wie viele?", "wort": "EINS", "antwort": "Ein Luftballon! Er fliegt hoch in den Himmel.", "farbe": "#43a047"}
+  ],
+  "ende": "Welche Farbe hat dein Luftballon?",
+  "beschreibung": "Schau mal, Luftballons! Wie viele siehst du? Zähl mit Bruno Bär bis fünf! Ein Zählspiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Zählen lernen Kinder", "Zählen bis 5", "Luftballon Kinder", "Zählspiel für Kinder"],
+  "tags": ["Ratespiel für Kinder", "Zahlen lernen", "Luftballon", "Zählen", "Liederwiese"]
+}

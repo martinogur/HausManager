@@ -1,0 +1,21 @@
+{
+  "titel": "Wer wohnt auf dem Bauernhof? Rätsel mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "BAUERNHOF",
+  "akzent": "#6d4c41",
+  "palette": 0,
+  "tempo": 106,
+  "tonart": "F",
+  "instrument": "floete",
+  "start": "Wir sind auf dem Bauernhof! Wer wohnt hier? Ich gebe dir einen Tipp!",
+  "dinge": [
+    {"bild": "kuh", "frage": "Sie ist groß, hat Flecken und gibt Milch. Wer ist das?", "wort": "KUH", "antwort": "Die Kuh! Muh!", "farbe": "#5d4037"},
+    {"bild": "schaf", "frage": "Es hat ganz weiche Wolle. Wer ist das?", "wort": "SCHAF", "antwort": "Das Schaf! Mäh!", "farbe": "#8d6e63"},
+    {"bild": "hund", "frage": "Er passt auf den Hof auf und bellt. Wer ist das?", "wort": "HUND", "antwort": "Der Hund! Wau, wau!", "farbe": "#a1887f"},
+    {"bild": "ente", "frage": "Sie schwimmt im Teich und watschelt. Wer ist das?", "wort": "ENTE", "antwort": "Die Ente! Quak, quak!", "farbe": "#fbc02d"}
+  ],
+  "ende": "Welches Tier vom Bauernhof magst du am liebsten?",
+  "beschreibung": "Kuh, Schaf, Hund oder Ente? Hopsi Hase gibt dir einen Tipp – und du rätst, wer auf dem Bauernhof wohnt! 3, 2, 1 – und los! Ein Tier-Rätsel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Bauernhoftiere Kinder", "Tiere raten Kinder", "Ratespiel Kinder", "Rate mal Kinder"],
+  "tags": ["Ratespiel für Kinder", "Bauernhof", "Tiere", "Rätsel", "Liederwiese"]
+}

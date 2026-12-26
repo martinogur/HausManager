@@ -1,0 +1,185 @@
+{
+  "titel": "Bruno hält Winterschlaf – Lernlied über Tiere im Winter mit Bella Biene",
+  "kurztitel": "Bruno hält Winterschlaf",
+  "figur": {
+    "typ": "biene",
+    "name": "Bella"
+  },
+  "melodie": "F",
+  "tempo": 100,
+  "tonart": "G",
+  "instrument": "glockenspiel",
+  "begleitung": "gitarre",
+  "akzent": "#6d4c41",
+  "winter": true,
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "hoehle",
+      "zeilen": [
+        "Draußen fällt der weiße Schnee,",
+        {
+          "text": "Bruno schläft, ich sag: Ade!",
+          "effekt": "gaehn"
+        },
+        "In der Höhle, warm und klein,",
+        {
+          "text": "schläft er bis zum Sonnenschein.",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "herbst": {
+      "art": "strophe",
+      "farbe": "#ef6c00",
+      "wort": "SATT ESSEN",
+      "zeilen": [
+        {
+          "text": "Erst im Herbst isst Bruno satt,",
+          "bild": "apfel"
+        },
+        {
+          "text": "Äpfel, Honig, was er hat.",
+          "bild": "honig",
+          "effekt": "plopp"
+        },
+        {
+          "text": "Rund und dick ist Brunos Bauch,",
+          "bild": "tatze",
+          "effekt": "boing"
+        },
+        {
+          "text": "so reicht's für den Winter auch.",
+          "bild": "schneeflocke",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "hoehle": {
+      "art": "strophe",
+      "farbe": "#6d4c41",
+      "wort": "HÖHLE",
+      "zeilen": [
+        {
+          "text": "Wird es kalt, geht Bruno raus,",
+          "bild": "schneeflocke",
+          "effekt": "wusch"
+        },
+        {
+          "text": "eine Höhle sucht er aus.",
+          "bild": "hoehle"
+        },
+        {
+          "text": "Legt sich hin aufs weiche Moos,",
+          "bild": "blatt"
+        },
+        {
+          "text": "und sein Gähnen ist ganz groß!",
+          "bild": "hoehle",
+          "effekt": "gaehn"
+        }
+      ]
+    },
+    "freunde": {
+      "art": "strophe",
+      "farbe": "#2e7d32",
+      "wort": "WINTERSCHLÄFER",
+      "zeilen": [
+        {
+          "text": "Auch der Igel schläft ganz fest",
+          "bild": "igel"
+        },
+        {
+          "text": "unterm Laub in seinem Nest.",
+          "bild": "igel",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Und der Frosch im kalten Teich",
+          "bild": "frosch",
+          "effekt": "quak"
+        },
+        {
+          "text": "schläft im Schlamm, so weich, so weich.",
+          "bild": "see",
+          "effekt": "blubb"
+        }
+      ]
+    },
+    "fruehling": {
+      "art": "strophe",
+      "farbe": "#f9a825",
+      "wort": "FRÜHLING",
+      "zeilen": [
+        {
+          "text": "Wenn die Sonne wieder lacht,",
+          "bild": "sonne"
+        },
+        {
+          "text": "ist der Bruno aufgewacht.",
+          "bild": "wecker",
+          "effekt": "klingel"
+        },
+        {
+          "text": "Streckt sich, gähnt und brummt ganz froh:",
+          "bild": "tatze",
+          "effekt": "gaehn"
+        },
+        {
+          "text": "Hunger hab ich! Honig, wo?",
+          "bild": "honig",
+          "effekt": "tada"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bella Biene. Wo ist denn Bruno Bär? Ah, da! Er schläft in seiner Höhle. Bären schlafen fast den ganzen Winter lang. Weißt du, warum?"
+    },
+    "refrain",
+    {
+      "sprich": "Im Herbst frisst Bruno ganz viel. So hat er genug Kraft für den langen Winter."
+    },
+    "herbst",
+    {
+      "sprich": "Wenn es kalt wird, sucht er sich eine gemütliche Höhle."
+    },
+    "hoehle",
+    "refrain",
+    {
+      "sprich": "Bruno ist nicht allein. Auch andere Tiere halten Winterschlaf. Wer denn?"
+    },
+    "freunde",
+    "refrain",
+    {
+      "sprich": "Und wir Bienen? Wir kuscheln uns im Bienenstock ganz eng zusammen. Und im Frühling ..."
+    },
+    "fruehling",
+    "refrain"
+  ],
+  "tschuess": "Bär, Igel und Frosch schlafen im Winter. Und im Frühling wachen sie wieder auf. Summ, summ, tschüss!",
+  "vorschau_bilder": [
+    "hoehle",
+    "igel",
+    "honig"
+  ],
+  "beschreibung": "Warum schläft Bruno Bär im Winter? Bella Biene erklärt es mit einem Lied: Im Herbst isst Bruno sich satt, dann sucht er eine warme Höhle und schläft, bis die Sonne wieder lacht. Auch Igel und Frosch halten Winterschlaf! Ein Lernlied über Tiere im Winter für Kita und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Winterschlaf Kinder",
+    "Tiere im Winter Kinder",
+    "Lernlied Kinder",
+    "Winterlied Kinder",
+    "Kinderlied Bär"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Lernlied",
+    "Winterschlaf",
+    "Tiere im Winter",
+    "Winter",
+    "Bär",
+    "Igel"
+  ]
+}

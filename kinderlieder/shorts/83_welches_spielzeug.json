@@ -1,0 +1,22 @@
+{
+  "titel": "Welches Spielzeug ist das? Schattenbild raten mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "SPIELZEUG",
+  "akzent": "#8e24aa",
+  "palette": 2,
+  "tempo": 108,
+  "tonart": "F",
+  "instrument": "musikbox",
+  "start": "Welches Spielzeug versteckt sich im Schatten? Rate mal!",
+  "fragen": ["Und dieses Spielzeug?", "Was ist das? Rate mal!", "Und das letzte?"],
+  "dinge": [
+    {"bild": "ball", "wort": "BALL", "antwort": "Ein Ball! Boing, boing, er hüpft!", "farbe": "#e53935"},
+    {"bild": "kuscheltier", "wort": "KUSCHELTIER", "antwort": "Ein Kuscheltier! Ein weiches Schäfchen zum Kuscheln!", "farbe": "#8e24aa"},
+    {"bild": "trommel", "wort": "TROMMEL", "antwort": "Eine Trommel! Bumm, bumm, bumm!", "farbe": "#c62828"},
+    {"bild": "pferd", "wort": "STECKENPFERD", "antwort": "Ein Steckenpferd! Hopp, hopp, Galopp!", "farbe": "#6d4c41"}
+  ],
+  "ende": "Was ist dein Lieblingsspielzeug?",
+  "beschreibung": "Ball, Kuscheltier, Trommel oder Steckenpferd? Rate mit Hopsi Hase, welches Spielzeug sich im Schatten versteckt! 3, 2, 1 – und los! Ein Schattenbild-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Schattenbild raten Kinder", "Spielzeug Kinder", "Rate mal Kinder", "Ratespiel Kinder"],
+  "tags": ["Ratespiel für Kinder", "Schattenbild", "Spielzeug", "Kinder Quiz", "Liederwiese"]
+}

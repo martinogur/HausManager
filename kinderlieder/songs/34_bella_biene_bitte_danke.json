@@ -1,0 +1,180 @@
+{
+  "titel": "Bitte und Danke – Zauberwörter-Lied für Kinder mit Bella Biene",
+  "kurztitel": "Bitte und Danke",
+  "figur": {
+    "typ": "biene",
+    "name": "Bella"
+  },
+  "melodie": "D",
+  "tempo": 104,
+  "tonart": "F",
+  "instrument": "celesta",
+  "begleitung": "gitarre",
+  "akzent": "#ec407a",
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "herz",
+      "zeilen": [
+        "Bitte, danke, sag es fein,",
+        {
+          "text": "das sind Zauberwörter klein!",
+          "effekt": "glitzer"
+        },
+        "Wer sie sagt, der macht uns froh,",
+        {
+          "text": "bitte, danke – ganz genau so!",
+          "effekt": "plopp"
+        }
+      ]
+    },
+    "bitte": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "BITTE",
+      "zeilen": [
+        {
+          "text": "Willst du etwas haben, dann",
+          "bild": "ball"
+        },
+        {
+          "text": "fragst du lieb und freundlich an:",
+          "bild": "herz"
+        },
+        {
+          "text": "„Bitte, gib mir doch den Ball!“",
+          "bild": "ball",
+          "effekt": "boing"
+        },
+        {
+          "text": "Und schon rollt er – überall!",
+          "bild": "ball",
+          "effekt": "boing"
+        }
+      ]
+    },
+    "danke": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "DANKE",
+      "zeilen": [
+        {
+          "text": "Hat dir jemand was geschenkt,",
+          "bild": "geschenk"
+        },
+        {
+          "text": "weil er ganz lieb an dich denkt,",
+          "bild": "herz"
+        },
+        {
+          "text": "sag ganz froh: „Ich danke dir!“",
+          "bild": "geschenk",
+          "effekt": "tada"
+        },
+        {
+          "text": "Und dann freun sich alle hier!",
+          "bild": "herz",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "teilen": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "BITTE SCHÖN",
+      "zeilen": [
+        {
+          "text": "Teilst du deinen Apfel hier,",
+          "bild": "apfel"
+        },
+        {
+          "text": "sagst du: „Bitte schön, von mir!“",
+          "bild": "apfel"
+        },
+        {
+          "text": "Hopsi strahlt und sagt: „Juhu,",
+          "bild": "moehre",
+          "effekt": "boing"
+        },
+        {
+          "text": "danke, Bella, danke du!“",
+          "bild": "herz",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "entschuldigung": {
+      "art": "strophe",
+      "farbe": "#8e24aa",
+      "wort": "ENTSCHULDIGUNG",
+      "zeilen": [
+        {
+          "text": "Stößt du aus Versehen an,",
+          "bild": "kuscheltier"
+        },
+        {
+          "text": "sag „Entschuldigung“ – na dann!",
+          "bild": "herz"
+        },
+        {
+          "text": "Und schon ist der Streit vorbei,",
+          "bild": "herz",
+          "effekt": "plopp"
+        },
+        {
+          "text": "und wir spielen alle drei!",
+          "bild": "ball",
+          "effekt": "tada"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bella Biene! Kennst du Zauberwörter? Bitte und Danke! Die machen alle froh. Sing mit mir!"
+    },
+    "refrain",
+    {
+      "sprich": "Wenn du etwas möchtest, sagst du: Bitte!"
+    },
+    "bitte",
+    "refrain",
+    {
+      "sprich": "Und wenn du etwas bekommst, sagst du: Danke!"
+    },
+    "danke",
+    "refrain",
+    {
+      "sprich": "Ich teile meinen Apfel mit Hopsi. Bitte schön, Hopsi!"
+    },
+    "teilen",
+    "refrain",
+    {
+      "sprich": "Und wenn mal etwas schiefgeht? Dann sagen wir: Entschuldigung!"
+    },
+    "entschuldigung",
+    "refrain"
+  ],
+  "tschuess": "Bitte, danke und Entschuldigung. Drei Zauberwörter für dich! Summ, summ, tschüss!",
+  "vorschau_bilder": [
+    "herz",
+    "geschenk",
+    "ball"
+  ],
+  "beschreibung": "Bitte und Danke sind Zauberwörter! Bella Biene zeigt, wann man bitte, danke, bitte schön und Entschuldigung sagt – beim Spielen, Schenken und Teilen. Ein fröhliches Lernlied über Höflichkeit und Freundschaft für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Bitte und Danke Lied",
+    "Höflichkeit Kinder",
+    "Zauberwörter Kinder",
+    "Kinderlied Benehmen",
+    "Lernlied Kleinkinder"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Höflichkeit",
+    "Bitte und Danke",
+    "Lernlied",
+    "Biene"
+  ]
+}

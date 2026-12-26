@@ -1,0 +1,22 @@
+{
+  "titel": "Welches Tier ist das? Rate mal mit Bruno Bär 🐻 Ratespiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "WELCHES TIER?",
+  "akzent": "#6d4c41",
+  "palette": 0,
+  "tempo": 106,
+  "tonart": "G",
+  "instrument": "xylophon",
+  "start": "Welches Tier versteckt sich im Schatten? Rate mal!",
+  "fragen": ["Und wer ist das?", "Welches Tier ist das?", "Und das letzte Tier?"],
+  "dinge": [
+    {"bild": "pinguin", "wort": "PINGUIN", "antwort": "Ein Pinguin! Er watschelt übers Eis!", "farbe": "#1e88e5"},
+    {"bild": "schaf", "wort": "SCHAF", "antwort": "Ein Schaf! Mäh, mäh!", "farbe": "#8e24aa"},
+    {"bild": "igel", "wort": "IGEL", "antwort": "Ein Igel! Pieks, pieks!", "farbe": "#6d4c41"},
+    {"bild": "katze", "wort": "KATZE", "antwort": "Eine Katze! Miau!", "farbe": "#ef6c00"}
+  ],
+  "ende": "Welches Tier magst du am liebsten?",
+  "beschreibung": "Pinguin, Schaf, Igel oder Katze? Rate mit Bruno Bär, welches Tier sich im Schatten versteckt! 3, 2, 1 – und los! Ein Tier-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Tiere Kinder", "Ratespiel Kinder", "Rate mal Kinder", "Schattenbild Kinder"],
+  "tags": ["Ratespiel für Kinder", "Tiere", "Kinder Quiz", "Schattenbild", "Liederwiese"]
+}

@@ -1,0 +1,22 @@
+{
+  "titel": "Groß oder klein? Raten mit Bruno Bär 🐻 Ratespiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "GROSS ODER KLEIN?",
+  "akzent": "#6d4c41",
+  "palette": 4,
+  "tempo": 104,
+  "tonart": "C",
+  "instrument": "marimba",
+  "start": "Groß oder klein? Wer versteckt sich hier? Rate mal!",
+  "fragen": ["Und das hier? Groß oder klein?", "Was ist das? Groß oder klein?", "Und das letzte?"],
+  "dinge": [
+    {"bild": "kuh", "wort": "GROSS", "antwort": "Eine Kuh! Die ist groß! Muuuh!", "farbe": "#6d4c41"},
+    {"bild": "maus", "wort": "KLEIN", "antwort": "Eine Maus! Die ist ganz klein! Piep!", "farbe": "#546e7a"},
+    {"bild": "schiff", "wort": "GROSS", "antwort": "Ein Schiff! Das ist riesengroß!", "farbe": "#1e88e5"},
+    {"bild": "ei", "wort": "KLEIN", "antwort": "Eier! Die sind klein und passen in die Hand!", "farbe": "#ef6c00"}
+  ],
+  "ende": "Was ist bei dir zu Hause groß, und was ist klein?",
+  "beschreibung": "Kuh, Maus, Schiff oder Eier – groß oder klein? Rate mit Bruno Bär, wer sich im Schatten versteckt! 3, 2, 1 – und los! Ein Ratespiel zum Vergleichen für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["groß und klein Kinder", "Gegensätze lernen Kinder", "Rate mal Kinder", "Ratespiel Kinder"],
+  "tags": ["Ratespiel für Kinder", "Groß und klein", "Gegensätze", "Kinder Quiz", "Liederwiese"]
+}

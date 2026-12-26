@@ -1,0 +1,771 @@
+{
+  "titel": "Es ist ein Ros entsprungen – Weihnachtslied mit Bruno Bär",
+  "kurztitel": "Es ist ein Ros entsprungen",
+  "herkunft": "Text: volkstümlich (Speyerer Gesangbuch 1599), Fassung Friedrich Layriz 1844, Strophen 1 und 2; Melodie: volkstümlich (1599) in der Fassung von Michael Praetorius (†1621), 1609; Noten aus der Wikipedia",
+  "figur": {
+    "typ": "baer",
+    "name": "Bruno"
+  },
+  "takt": 5,
+  "auftakt": 4,
+  "tempo": 80,
+  "tonart": "F",
+  "instrument": "klavier",
+  "begleitung": "gitarre",
+  "akzent": "#ad1457",
+  "winter": true,
+  "anfang_nacht": true,
+  "ende_nacht": true,
+  "zwischenspiele": false,
+  "veroeffentlichen_um": "07:30",
+  "aussprache": {
+    "Jesaias": "Jesajas"
+  },
+  "teile": {
+    "eins": {
+      "art": "strophe",
+      "farbe": "#ad1457",
+      "wort": "ROSE",
+      "melodie": [
+        [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            -3,
+            8
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "nacht": true,
+      "zeilen": [
+        {
+          "text": "Es ist ein Ros entsprungen",
+          "bild": "blume",
+          "farbe": "#e57373"
+        },
+        {
+          "text": "aus einer Wurzel zart,",
+          "bild": "blume",
+          "farbe": "#e57373"
+        },
+        {
+          "text": "wie uns die Alten sungen,",
+          "bild": "buch"
+        },
+        {
+          "text": "von Jesse kam die Art,",
+          "bild": "tannenbaum"
+        },
+        {
+          "text": "und hat ein Blümlein bracht",
+          "bild": "blume",
+          "farbe": "#ec407a"
+        },
+        {
+          "text": "mitten im kalten Winter,",
+          "bild": "schneeflocke"
+        },
+        {
+          "text": "wohl zu der halben Nacht.",
+          "bild": "mond",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "zwei": {
+      "art": "strophe",
+      "farbe": "#6a1b9a",
+      "wort": "WEIHNACHT",
+      "melodie": [
+        [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            -3,
+            8
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "nacht": true,
+      "zeilen": [
+        {
+          "text": "Das Röslein, das ich meine,",
+          "bild": "blume",
+          "farbe": "#e57373"
+        },
+        {
+          "text": "davon Jesaias sagt,",
+          "bild": "buch"
+        },
+        {
+          "text": "hat uns gebracht alleine",
+          "bild": "stern",
+          "farbe": "#fbc02d"
+        },
+        {
+          "text": "Marie, die reine Magd.",
+          "bild": "herz"
+        },
+        {
+          "text": "Aus Gottes ewgem Rat",
+          "bild": "sterne"
+        },
+        {
+          "text": "hat sie ein Kind geboren,",
+          "bild": "engel",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "wohl zu der halben Nacht.",
+          "bild": "mond"
+        }
+      ]
+    },
+    "leise": {
+      "art": "strophe",
+      "farbe": "#880e4f",
+      "wort": "ROSE",
+      "melodie": [
+        [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            -3,
+            8
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "nacht": true,
+      "zeilen": [
+        {
+          "text": "Es ist ein Ros entsprungen",
+          "bild": "blume",
+          "farbe": "#e57373"
+        },
+        {
+          "text": "aus einer Wurzel zart,",
+          "bild": "blume",
+          "farbe": "#e57373"
+        },
+        {
+          "text": "wie uns die Alten sungen,",
+          "bild": "buch"
+        },
+        {
+          "text": "von Jesse kam die Art,",
+          "bild": "tannenbaum"
+        },
+        {
+          "text": "und hat ein Blümlein bracht",
+          "bild": "blume",
+          "farbe": "#ec407a"
+        },
+        {
+          "text": "mitten im kalten Winter,",
+          "bild": "schneeflocke"
+        },
+        {
+          "text": "wohl zu der halben Nacht.",
+          "bild": "mond",
+          "effekt": "glitzer"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bruno Bär. Mitten im kalten Winter blüht in diesem alten Lied eine Rose. Hör mal zu!",
+      "nacht": true
+    },
+    "eins",
+    {
+      "sprich": "Das Lied ist über vierhundert Jahre alt.",
+      "nacht": true
+    },
+    "zwei",
+    {
+      "sprich": "Und noch einmal die erste Strophe.",
+      "nacht": true
+    },
+    "leise"
+  ],
+  "tschuess": "Frohe Weihnachten! Brumm, brumm.",
+  "vorschau_bilder": [
+    "blume",
+    "schneeflocke",
+    "mond"
+  ],
+  "beschreibung": "Es ist ein Ros entsprungen – das über 400 Jahre alte Weihnachtslied zum Mitsingen mit Text. Bruno Bär singt die Melodie von Michael Praetorius (1609), ganz ruhig mit Rose, Schnee und Mond. Für Kinder und die ganze Familie in der Weihnachtszeit.",
+  "suchbegriffe": [
+    "Es ist ein Ros entsprungen",
+    "Es ist ein Ros entsprungen Text",
+    "Weihnachtslieder für Kinder",
+    "alte Weihnachtslieder",
+    "Weihnachtslied zum Mitsingen"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Weihnachtslied",
+    "Advent",
+    "Weihnachten",
+    "Bär"
+  ]
+}

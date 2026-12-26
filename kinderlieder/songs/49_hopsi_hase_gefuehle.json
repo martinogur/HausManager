@@ -1,0 +1,184 @@
+{
+  "titel": "Hopsis Gefühle – Lernlied über Gefühle für Kinder mit Hopsi Hase",
+  "kurztitel": "Hopsis Gefühle",
+  "figur": {
+    "typ": "hase",
+    "name": "Hopsi"
+  },
+  "melodie": "A",
+  "tempo": 100,
+  "tonart": "A",
+  "instrument": "klavier",
+  "begleitung": "gitarre",
+  "akzent": "#fb8c00",
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "herz",
+      "zeilen": [
+        "Fröhlich, traurig, groß und klein,",
+        {
+          "text": "jedes Gefühl darf mal sein!",
+          "effekt": "glitzer"
+        },
+        "Zeig es mir mit dem Gesicht,",
+        {
+          "text": "Hopsi hilft – vergiss das nicht!",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "froh": {
+      "art": "strophe",
+      "farbe": "#fbc02d",
+      "wort": "FRÖHLICH",
+      "zeilen": [
+        {
+          "text": "Bin ich fröhlich, lach ich laut,",
+          "bild": "gefuehl_froh"
+        },
+        {
+          "text": "hüpfe, dass die Sonne schaut!",
+          "bild": "sonne",
+          "effekt": "boing"
+        },
+        {
+          "text": "Hahaha und hihihi,",
+          "bild": "gefuehl_froh",
+          "effekt": "plopp"
+        },
+        {
+          "text": "lachen ist so schön wie nie!",
+          "bild": "gefuehl_froh",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "traurig": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "TRAURIG",
+      "zeilen": [
+        {
+          "text": "Bin ich traurig, wein ich still,",
+          "bild": "gefuehl_traurig"
+        },
+        {
+          "text": "weil ich etwas anders will.",
+          "bild": "gefuehl_traurig"
+        },
+        {
+          "text": "Was hilft dann? Ein Kuscheln, schau,",
+          "bild": "kuscheltier"
+        },
+        {
+          "text": "und ein Taschentuch – genau!",
+          "bild": "herz",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "wuetend": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "WÜTEND",
+      "zeilen": [
+        {
+          "text": "Bin ich wütend, stampf ich auf,",
+          "bild": "gefuehl_wuetend",
+          "effekt": {
+            "typ": "stampf",
+            "wort": "stampf"
+          }
+        },
+        {
+          "text": "und die Wut, die will hinaus.",
+          "bild": "gefuehl_wuetend",
+          "effekt": "wusch"
+        },
+        {
+          "text": "Tief einatmen, eins, zwei, drei,",
+          "bild": "wind",
+          "effekt": "wusch"
+        },
+        {
+          "text": "und die Wut ist bald vorbei.",
+          "bild": "gefuehl_froh",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "muede": {
+      "art": "strophe",
+      "farbe": "#7e57c2",
+      "wort": "MÜDE",
+      "zeilen": [
+        {
+          "text": "Bin ich müde, gähn ich weit,",
+          "bild": "gefuehl_muede",
+          "effekt": "gaehn"
+        },
+        {
+          "text": "ist es für das Bett schon Zeit.",
+          "bild": "bett"
+        },
+        {
+          "text": "Kuscheltier und Decke drauf,",
+          "bild": "kuscheltier"
+        },
+        {
+          "text": "morgen steh ich fröhlich auf!",
+          "bild": "sonne",
+          "effekt": "tada"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Hopsi Hase! Manchmal bin ich fröhlich, manchmal traurig. Wie fühlst du dich heute?"
+    },
+    "refrain",
+    {
+      "sprich": "Wenn ich fröhlich bin, dann lache ich! Lach mal mit!"
+    },
+    "froh",
+    {
+      "sprich": "Manchmal bin ich auch traurig. Das ist in Ordnung."
+    },
+    "traurig",
+    "refrain",
+    {
+      "sprich": "Und manchmal bin ich wütend! Was hilft dann? Ganz tief atmen."
+    },
+    "wuetend",
+    {
+      "sprich": "Und am Abend bin ich müde."
+    },
+    "muede",
+    "refrain"
+  ],
+  "tschuess": "Fröhlich, traurig, wütend, müde. Alle Gefühle sind okay! Hopp, hopp, tschüss!",
+  "vorschau_bilder": [
+    "gefuehl_froh",
+    "gefuehl_traurig",
+    "gefuehl_wuetend"
+  ],
+  "beschreibung": "Fröhlich, traurig, wütend oder müde? Hopsi Hase singt über Gefühle – und was dann hilft: lachen, kuscheln, tief atmen und schlafen. Jedes Gefühl darf sein! Ein Lernlied über Gefühle für Kita und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Gefühle Kinder",
+    "Gefühle Lied Kinder",
+    "Emotionen Kinder",
+    "Lernlied Kinder",
+    "Kinderlied Gefühle"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Lernlied",
+    "Gefühle",
+    "Emotionen",
+    "Hase"
+  ],
+  "sonne_wiegen": true
+}

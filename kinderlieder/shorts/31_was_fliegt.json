@@ -1,0 +1,22 @@
+{
+  "titel": "Was fliegt? Rate mal mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "WAS FLIEGT?",
+  "akzent": "#039be5",
+  "palette": 1,
+  "tempo": 116,
+  "tonart": "C",
+  "instrument": "glockenspiel",
+  "start": "Schau mal nach oben! Was fliegt denn da? Rate mal!",
+  "fragen": ["Und was fliegt da?", "Was fliegt hier so schön?", "Und das letzte?"],
+  "dinge": [
+    {"bild": "vogel", "wort": "VOGEL", "antwort": "Ein Vogel! Piep, piep!", "farbe": "#42a5f5", "geraeusch": "piep"},
+    {"bild": "schmetterling", "wort": "SCHMETTERLING", "antwort": "Ein Schmetterling! So bunt!", "farbe": "#ec407a"},
+    {"bild": "flugzeug", "wort": "FLUGZEUG", "antwort": "Ein Flugzeug! Wuuusch!", "farbe": "#e53935"},
+    {"bild": "figur:biene", "wort": "BIENE", "antwort": "Bella, die Biene! Summ, summ!", "farbe": "#f9b800", "geraeusch": "summ"}
+  ],
+  "ende": "Was hast du heute fliegen sehen?",
+  "beschreibung": "Vogel, Schmetterling, Flugzeug oder Biene – was fliegt denn da? Rate mit Hopsi Hase, was sich im Schatten versteckt! 3, 2, 1 – und los! Ein Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Ratespiel Kinder", "Was fliegt Kinder", "Tiere raten Kinder", "Rate mal Kinder"],
+  "tags": ["Ratespiel für Kinder", "Fliegen", "Tiere", "Kinder Quiz", "Liederwiese"]
+}

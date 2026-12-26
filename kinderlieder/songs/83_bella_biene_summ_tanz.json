@@ -1,0 +1,74 @@
+{
+  "titel": "Der Bienen-Summ-Tanz – Mitmachlied mit Bella Biene: summen, flattern, zur Blume fliegen",
+  "kurztitel": "Der Bienen-Summ-Tanz",
+  "figur": {"typ": "biene", "name": "Bella"},
+  "melodie": "E",
+  "tempo": 108,
+  "tonart": "D",
+  "instrument": "floete",
+  "begleitung": "gitarre",
+  "akzent": "#f9a825",
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "figur:biene",
+      "zeilen": [
+        {"text": "Summ, summ, summ, wir fliegen los,", "bild": "figur:biene", "effekt": {"typ": "summ", "wort": "summ", "alle": true}},
+        {"text": "Flügel klein und Freude groß!", "bild": "sonne"},
+        {"text": "Flatter hin und flatter her,", "bild": "blume", "farbe": "#ec407a"},
+        {"text": "Bienentanz, das mag ich sehr!", "bild": "gefuehl_froh", "effekt": "tada"}
+      ]
+    },
+    "summen": {
+      "art": "strophe",
+      "farbe": "#f9a825",
+      "wort": "SUMMEN",
+      "zeilen": [
+        {"text": "Mach den Mund zu, summ mit mir,", "bild": "figur:biene"},
+        {"text": "summ, summ, summ, wir summen hier!", "bild": "honig", "effekt": {"typ": "summ", "wort": "summ", "alle": true}},
+        {"text": "Erst summ leise, dann summ laut,", "bild": "maus"},
+        {"text": "bis die Blume zu uns schaut!", "bild": "blume", "landen": true}
+      ]
+    },
+    "flattern": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "FLATTERN",
+      "zeilen": [
+        {"text": "Arme hoch und flatter schnell,", "bild": "figur:biene"},
+        {"text": "flieg zur Sonne, warm und hell!", "bild": "sonne"},
+        {"text": "Jetzt ganz langsam, Arme weit,", "bild": "schmetterling"},
+        {"text": "kleine Bienen haben Zeit.", "bild": "honig"}
+      ]
+    },
+    "blumen": {
+      "art": "strophe",
+      "farbe": "#e53935",
+      "wort": "BLUMEN",
+      "zeilen": [
+        {"text": "Flieg zur Blume, rot und fein,", "bild": "blume", "landen": true},
+        {"text": "lande sanft, ganz klein, ganz klein!", "bild": "blume", "effekt": {"typ": "plopp", "wort": "lande"}},
+        {"text": "Steh auf, flieg zum Honig, schau,", "bild": "honig"},
+        {"text": "dreh dich einmal, ganz genau!", "bild": "figur:biene", "effekt": {"typ": "boing", "wort": "dreh"}}
+      ]
+    }
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Bella Biene! Heute tanzen wir den Bienen-Summ-Tanz. Steh auf und flieg mit mir!"},
+    "refrain",
+    {"sprich": "Kannst du summen wie eine Biene? Mach mal mit!"},
+    "summen",
+    "refrain",
+    {"sprich": "Jetzt bist du eine Biene. Breite deine Flügel aus!"},
+    "flattern",
+    {"sprich": "Siehst du die Blume? Wir fliegen hin und landen ganz sanft."},
+    "blumen",
+    "refrain"
+  ],
+  "tschuess": "Du hast gesummt, geflattert und bist zur Blume geflogen. Super Bienentanz! Summ, summ, tschüss!",
+  "vorschau_bilder": ["figur:biene", "blume", "honig"],
+  "beschreibung": "Der Bienen-Summ-Tanz! Bella Biene summt, flattert und fliegt von Blume zu Blume – und du tanzt mit: leise und laut summen, Arme flattern, sanft landen und drehen. Ein Mitmach- und Bewegungslied für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Bewegungslied Kinder", "Mitmachlied Kinder", "Bienenlied Kinder", "Tanzlied Kinder", "Kinderlied Biene"],
+  "tags": ["Kinderlied", "Mitmachlied", "Biene", "Tanzen", "Bewegung"]
+}

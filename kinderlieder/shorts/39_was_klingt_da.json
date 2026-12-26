@@ -1,0 +1,21 @@
+{
+  "titel": "Was klingelt und klingt da? Geräusche raten mit Bella Biene 🐝 Ratespiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "HÖR MAL!",
+  "akzent": "#6a1b9a",
+  "palette": 2,
+  "tempo": 108,
+  "tonart": "G",
+  "instrument": "musikbox",
+  "start": "Hör gut zu! Was klingelt und klingt denn da? Rate mal!",
+  "dinge": [
+    {"bild": "glocke", "frage": "Hör mal! Was klingelt da?", "geraeusch": "klingel", "wort": "GLOCKE", "antwort": "Eine Glocke! Bimm, bamm!", "farbe": "#fbc02d"},
+    {"bild": "wecker", "frage": "Und was tickt da so?", "geraeusch": "tick", "wort": "WECKER", "antwort": "Ein Wecker! Tick, tack, aufstehen!", "farbe": "#e53935"},
+    {"bild": "feuerwehr", "frage": "Was kommt da ganz schnell?", "geraeusch": "tatue", "wort": "FEUERWEHR", "antwort": "Die Feuerwehr! Tatü, tata!", "farbe": "#d32f2f"},
+    {"bild": "trommel", "frage": "Und was macht bumm, bumm?", "geraeusch": "stampf", "wort": "TROMMEL", "antwort": "Eine Trommel! Bumm, bumm, bumm!", "farbe": "#c62828"}
+  ],
+  "ende": "Welches Geräusch magst du am liebsten?",
+  "beschreibung": "Glocke, Wecker, Feuerwehr oder Trommel? Hör gut zu und rate mit Bella Biene, was da klingt! 3, 2, 1 – und los! Ein Geräusche-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Geräusche raten Kinder", "Ratespiel Kinder", "Hörspiel Kinder", "Rate mal Kinder"],
+  "tags": ["Ratespiel für Kinder", "Geräusche", "Hören", "Kinder Quiz", "Liederwiese"]
+}

@@ -1,0 +1,164 @@
+{
+  "titel": "Der Regentanz – Mitmachlied mit Bruno Bär: Tropfen, Pfützen, Regenschirm",
+  "kurztitel": "Der Regentanz",
+  "figur": {
+    "typ": "baer",
+    "name": "Bruno"
+  },
+  "melodie": "F",
+  "tempo": 106,
+  "tonart": "E",
+  "instrument": "pizzicato",
+  "begleitung": "klavier",
+  "akzent": "#0288d1",
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "regen",
+      "zeilen": [
+        {
+          "text": "Plitsch und platsch, der Regen fällt,",
+          "bild": "regen",
+          "effekt": {
+            "typ": "platsch",
+            "wort": "platsch"
+          }
+        },
+        {
+          "text": "Tropfen tanzen auf der Welt!",
+          "bild": "regen"
+        },
+        {
+          "text": "Komm, wir tanzen mit im Nass,",
+          "bild": "figur:baer"
+        },
+        {
+          "text": "Regentanz macht riesig Spaß!",
+          "bild": "gefuehl_froh",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "tropfen": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "TROPFEN",
+      "zeilen": [
+        {
+          "text": "Finger hoch und tropf, tropf, tropf,",
+          "bild": "regen"
+        },
+        {
+          "text": "Regen fällt auf meinen Kopf!",
+          "bild": "figur:baer"
+        },
+        {
+          "text": "Erst ganz leise, tipp, tipp, tipp,",
+          "bild": "regen"
+        },
+        {
+          "text": "dann ganz laut – und klatsch, und schnipp!",
+          "bild": "klatschen",
+          "effekt": {
+            "typ": "klatsch",
+            "wort": "klatsch"
+          }
+        }
+      ]
+    },
+    "pfuetzen": {
+      "art": "strophe",
+      "farbe": "#6d4c41",
+      "wort": "PFÜTZEN",
+      "zeilen": [
+        {
+          "text": "Stiefel an und raus geschwind,",
+          "bild": "stiefel"
+        },
+        {
+          "text": "draußen weht ein frischer Wind.",
+          "bild": "wind"
+        },
+        {
+          "text": "Seht die Pfütze, groß und rund,",
+          "bild": "stiefel"
+        },
+        {
+          "text": "spring hinein – platsch, kunterbunt!",
+          "bild": "stiefel",
+          "effekt": {
+            "typ": "platsch",
+            "wort": "platsch"
+          }
+        }
+      ]
+    },
+    "schirm": {
+      "art": "strophe",
+      "farbe": "#8e24aa",
+      "wort": "SCHIRM",
+      "zeilen": [
+        {
+          "text": "Spann den Schirm auf, eins, zwei, drei,",
+          "bild": "regenschirm"
+        },
+        {
+          "text": "dreh dich, dreh dich, mit dabei!",
+          "bild": "regenschirm",
+          "effekt": {
+            "typ": "boing",
+            "wort": "dreh"
+          }
+        },
+        {
+          "text": "Sonne kommt, der Regen geht,",
+          "bild": "sonne"
+        },
+        {
+          "text": "schau, ein bunter Bogen steht!",
+          "bild": "regenbogen",
+          "effekt": "glitzer"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bruno Bär! Hörst du das? Es regnet! Komm, wir tanzen den Regentanz. Steh auf und mach mit!"
+    },
+    "refrain",
+    "tropfen",
+    {
+      "sprich": "Jetzt ziehen wir Stiefel an und gehen raus. Siehst du die Pfütze?"
+    },
+    "pfuetzen",
+    "refrain",
+    {
+      "sprich": "Und jetzt den Regenschirm! Was kommt nach dem Regen?"
+    },
+    "schirm",
+    "refrain"
+  ],
+  "tschuess": "Tropfen mit den Fingern, in die Pfütze springen, Schirm aufspannen. Und dann kommt der Regenbogen! Tschüss, brumm!",
+  "vorschau_bilder": [
+    "regen",
+    "regenschirm",
+    "regenbogen"
+  ],
+  "beschreibung": "Der Regentanz mit Bruno Bär! Regentropfen mit den Fingern machen, erst leise, dann laut, mit Stiefeln in die Pfütze springen, den Regenschirm aufspannen und drehen – bis der Regenbogen kommt. Ein Mitmach- und Bewegungslied für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Regenlied Kinder",
+    "Mitmachlied Kinder",
+    "Bewegungslied Kinder",
+    "Regen Kinderlied",
+    "Pfützen springen Kinder"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Mitmachlied",
+    "Regen",
+    "Bewegung",
+    "Bär"
+  ]
+}

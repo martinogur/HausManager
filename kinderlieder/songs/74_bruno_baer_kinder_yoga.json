@@ -1,0 +1,187 @@
+{
+  "titel": "Kinder-Yoga mit Bruno Bär – ruhiges Mitmachlied: Baum, Katze, Hund und Schmetterling",
+  "kurztitel": "Kinder-Yoga mit Bruno",
+  "figur": {
+    "typ": "baer",
+    "name": "Bruno"
+  },
+  "melodie": "D",
+  "tempo": 88,
+  "tonart": "C",
+  "instrument": "floete",
+  "begleitung": "gitarre",
+  "akzent": "#7cb342",
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "wind",
+      "zeilen": [
+        {
+          "text": "Atme ein und atme aus,",
+          "bild": "wind",
+          "effekt": "wusch"
+        },
+        {
+          "text": "ruhig wird es hier im Haus.",
+          "bild": "herz"
+        },
+        {
+          "text": "Mach es so wie Bruno Bär,",
+          "bild": "figur:baer"
+        },
+        {
+          "text": "Yoga ist gar nicht so schwer!",
+          "bild": "gefuehl_froh",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "baum": {
+      "art": "strophe",
+      "farbe": "#2e7d32",
+      "wort": "BAUM",
+      "zeilen": [
+        {
+          "text": "Steh ganz still auf einem Bein,",
+          "bild": "tannenbaum"
+        },
+        {
+          "text": "Arme hoch, ein Baum, wie fein!",
+          "bild": "tannenbaum",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Wackel nicht, der Wind weht sacht,",
+          "bild": "wind",
+          "effekt": "wusch"
+        },
+        {
+          "text": "schau, wie gut du das gemacht!",
+          "bild": "herz",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "katze": {
+      "art": "strophe",
+      "farbe": "#fb8c00",
+      "wort": "KATZE",
+      "zeilen": [
+        {
+          "text": "Auf die Knie, die Hände auch,",
+          "bild": "katze"
+        },
+        {
+          "text": "Rücken rund, miau, miau!",
+          "bild": "katze"
+        },
+        {
+          "text": "Rücken runter, Kopf nach oben,",
+          "bild": "katze"
+        },
+        {
+          "text": "eine Katze, die wir loben!",
+          "bild": "herz",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "hund": {
+      "art": "strophe",
+      "farbe": "#8d6e63",
+      "wort": "HUND",
+      "zeilen": [
+        {
+          "text": "Po nach oben, wie ein Dach,",
+          "bild": "hund"
+        },
+        {
+          "text": "wau, der Hund, der macht das nach!",
+          "bild": "hund"
+        },
+        {
+          "text": "Kopf nach unten, Beine lang,",
+          "bild": "hund"
+        },
+        {
+          "text": "wackel mit dem Po, na dann!",
+          "bild": "gefuehl_froh",
+          "effekt": "boing"
+        }
+      ]
+    },
+    "schmetterling": {
+      "art": "strophe",
+      "farbe": "#ab47bc",
+      "wort": "SCHMETTERLING",
+      "zeilen": [
+        {
+          "text": "Setz dich hin, nun Fuß an Fuß,",
+          "bild": "schmetterling"
+        },
+        {
+          "text": "Schmetterling schickt einen Gruß!",
+          "bild": "schmetterling",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Knie wie Flügel, hoch und runter,",
+          "bild": "schmetterling",
+          "effekt": "wusch"
+        },
+        {
+          "text": "Schmetterling wird froh und munter!",
+          "bild": "schmetterling",
+          "effekt": "tada"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bruno Bär. Heute machen wir zusammen Yoga. Such dir ein ruhiges Plätzchen. Atme tief ein und wieder aus."
+    },
+    "refrain",
+    {
+      "sprich": "Wir sind ein Baum. Steh auf einem Bein, Arme nach oben. Du darfst dich auch festhalten."
+    },
+    "baum",
+    {
+      "sprich": "Jetzt sind wir eine Katze. Geh auf Hände und Knie."
+    },
+    "katze",
+    "refrain",
+    {
+      "sprich": "Und jetzt ein Hund. Hände und Füße auf den Boden, Po nach oben!"
+    },
+    "hund",
+    {
+      "sprich": "Zum Schluss setzen wir uns hin und sind ein Schmetterling."
+    },
+    "schmetterling",
+    "refrain"
+  ],
+  "tschuess": "Baum, Katze, Hund und Schmetterling. Atme noch einmal tief ein und aus. Brumm, brumm, tschüss!",
+  "vorschau_bilder": [
+    "figur:baer",
+    "schmetterling",
+    "katze"
+  ],
+  "beschreibung": "Kinder-Yoga mit Bruno Bär: ein ruhiges Mitmachlied zum Nachmachen – stehen wie ein Baum, Rücken rund wie eine Katze, Po hoch wie ein Hund und flattern wie ein Schmetterling. Mit tiefem Ein- und Ausatmen zum Entspannen. Für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Kinderyoga",
+    "Yoga für Kinder",
+    "Mitmachlied Kinder",
+    "Entspannung Kinder",
+    "ruhiges Kinderlied"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Mitmachlied",
+    "Yoga",
+    "Entspannung",
+    "Bär"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "titel": "Was ist grün? Farben lernen mit Bella Biene 🐝 Ratespiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "WAS IST GRÜN?",
+  "akzent": "#43a047",
+  "palette": 0,
+  "tempo": 110,
+  "tonart": "A",
+  "instrument": "marimba",
+  "start": "Heute ist alles grün! Was versteckt sich hier? Rate mal!",
+  "fragen": ["Und was ist auch grün?", "Was ist das? Auch grün!", "Und das letzte grüne Ding?"],
+  "dinge": [
+    {"bild": "frosch", "wort": "FROSCH", "antwort": "Ein grüner Frosch! Quak, quak!", "farbe": "#43a047"},
+    {"bild": "tannenbaum", "wort": "TANNENBAUM", "antwort": "Ein Tannenbaum! Grün im Sommer und im Winter!", "farbe": "#2e7d32"},
+    {"bild": "blatt", "wort": "BLATT", "antwort": "Ein grünes Blatt! Vom Baum!", "farbe": "#66bb6a"},
+    {"bild": "apfel", "wort": "APFEL", "antwort": "Ein grüner Apfel! Mmh, knackig!", "farbe": "#7cb342"}
+  ],
+  "ende": "Was ist bei dir zu Hause grün?",
+  "beschreibung": "Frosch, Tannenbaum, Blatt oder Apfel – alles ist grün! Rate mit Bella Biene, was sich im Schatten versteckt. Ein Farben-Ratespiel für Kinder ab 2 Jahren. 3, 2, 1 – und los!",
+  "suchbegriffe": ["Farben lernen Kinder", "Farbe grün Kinder", "Rate mal Kinder", "Farben Ratespiel"],
+  "tags": ["Ratespiel für Kinder", "Farben lernen", "Grün", "Kinder Quiz", "Liederwiese"]
+}

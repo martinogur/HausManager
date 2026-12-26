@@ -1,0 +1,20 @@
+{
+  "titel": "Wie viele Glocken? Zählen bis 5 mit Bella Biene 🐝 Zählspiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "WIE VIELE?",
+  "akzent": "#f9a825",
+  "palette": 2,
+  "tempo": 104,
+  "tonart": "D",
+  "instrument": "glockenspiel",
+  "dinge": [
+    {"bild": "glocke", "anzahl": 3, "frage": "Kling, kling! Wie viele Glocken siehst du? Zähl mit!", "wort": "DREI", "antwort": "Drei Glocken! Eins, zwei, drei!", "farbe": "#f9a825"},
+    {"bild": "glocke", "anzahl": 1, "frage": "Und jetzt? Wie viele Glocken?", "wort": "EINS", "antwort": "Eine Glocke! Ding, dong!", "farbe": "#c62828"},
+    {"bild": "glocke", "anzahl": 4, "frage": "Zähl noch mal! Wie viele?", "wort": "VIER", "antwort": "Vier Glocken! Eins, zwei, drei, vier!", "farbe": "#2e7d32"},
+    {"bild": "glocke", "anzahl": 2, "frage": "Und zum Schluss? Zähl mal!", "wort": "ZWEI", "antwort": "Zwei Glocken! Kling, klang!", "farbe": "#1e88e5"}
+  ],
+  "ende": "Kannst du auch wie eine Glocke klingen?",
+  "beschreibung": "Kling, kling! Wie viele Glocken siehst du? Zähl mit Bella Biene bis vier! Ein Zählspiel zur Weihnachtszeit für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Zählen lernen Kinder", "Zählen bis 5", "Weihnachten Kinder", "Zählspiel für Kinder"],
+  "tags": ["Ratespiel für Kinder", "Zahlen lernen", "Glocken", "Zählen", "Liederwiese"]
+}

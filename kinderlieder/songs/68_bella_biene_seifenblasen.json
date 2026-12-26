@@ -1,0 +1,208 @@
+{
+  "titel": "Seifenblasen – Mitmachlied mit Bella Biene: pusten, fangen, plopp!",
+  "kurztitel": "Seifenblasen",
+  "figur": {
+    "typ": "biene",
+    "name": "Bella"
+  },
+  "melodie": "A",
+  "tempo": 104,
+  "tonart": "G",
+  "instrument": "floete",
+  "begleitung": "klavier",
+  "akzent": "#ec407a",
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "seifenblasen",
+      "zeilen": [
+        {
+          "text": "Seifenblasen, groß und klein,",
+          "bild": "seifenblasen"
+        },
+        {
+          "text": "glitzern hell im Sonnenschein!",
+          "bild": "seifenblasen",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Pusten, fangen, eins, zwei, drei,",
+          "bild": "seifenblasen",
+          "effekt": "wusch"
+        },
+        {
+          "text": "plopp, und schon ist eine vorbei!",
+          "bild": "seifenblasen",
+          "effekt": {
+            "typ": "plopp",
+            "wort": "plopp"
+          }
+        }
+      ]
+    },
+    "pusten": {
+      "art": "strophe",
+      "farbe": "#29b6f6",
+      "wort": "PUSTEN",
+      "zeilen": [
+        {
+          "text": "Hol ganz tief die Luft herein,",
+          "bild": "wind"
+        },
+        {
+          "text": "puste sanft und puste fein!",
+          "bild": "seifenblasen",
+          "effekt": "wusch"
+        },
+        {
+          "text": "Eine Blase, groß und rund,",
+          "bild": "seifenblasen"
+        },
+        {
+          "text": "glänzt und schillert kunterbunt!",
+          "bild": "regenbogen",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "fangen": {
+      "art": "strophe",
+      "farbe": "#66bb6a",
+      "wort": "FANGEN",
+      "zeilen": [
+        {
+          "text": "Streck die Hände hoch hinauf,",
+          "bild": "seifenblasen"
+        },
+        {
+          "text": "fang die Blase sachte auf!",
+          "bild": "seifenblasen"
+        },
+        {
+          "text": "Hüpf ein bisschen, hopp, hopp, hopp,",
+          "bild": "figur:biene",
+          "effekt": {
+            "typ": "boing",
+            "wort": "hopp",
+            "alle": true
+          }
+        },
+        {
+          "text": "Blase auf der Hand, und plopp!",
+          "bild": "seifenblasen",
+          "effekt": {
+            "typ": "plopp",
+            "wort": "plopp"
+          }
+        }
+      ]
+    },
+    "nase": {
+      "art": "strophe",
+      "farbe": "#ffa726",
+      "wort": "AUF DIE NASE",
+      "zeilen": [
+        {
+          "text": "Eine landet auf der Nase,",
+          "bild": "figur:biene"
+        },
+        {
+          "text": "kitzelt dich, so eine Blase!",
+          "bild": "gefuehl_froh",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Dreh dich rum und schau nach oben,",
+          "bild": "seifenblasen",
+          "effekt": "wusch"
+        },
+        {
+          "text": "viele Blasen, die da toben!",
+          "bild": "seifenblasen",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "platzen": {
+      "art": "strophe",
+      "farbe": "#ab47bc",
+      "wort": "PLOPP!",
+      "zeilen": [
+        {
+          "text": "Klatsch die Hände, klatsch, klatsch, klatsch,",
+          "bild": "klatschen",
+          "effekt": {
+            "typ": "klatsch",
+            "wort": "klatsch",
+            "alle": true
+          }
+        },
+        {
+          "text": "Blasen platzen, plopp und platsch!",
+          "bild": "seifenblasen",
+          "effekt": "platsch"
+        },
+        {
+          "text": "Tipp mit Finger, eins, zwei, drei,",
+          "bild": "seifenblasen"
+        },
+        {
+          "text": "plopp, plopp, plopp, und schon vorbei!",
+          "bild": "seifenblasen",
+          "effekt": {
+            "typ": "plopp",
+            "wort": "plopp",
+            "alle": true
+          }
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bella Biene! Schau mal, Seifenblasen! Steh auf, wir pusten, fangen und lassen sie platzen. Mach mit!"
+    },
+    "refrain",
+    {
+      "sprich": "Erst tief einatmen, und dann ganz sanft pusten!"
+    },
+    "pusten",
+    {
+      "sprich": "Jetzt fangen wir sie! Hände hoch!"
+    },
+    "fangen",
+    "refrain",
+    {
+      "sprich": "Huch, eine Blase auf meiner Nase! Dreh dich mal um!"
+    },
+    "nase",
+    {
+      "sprich": "Und jetzt lassen wir alle platzen! Klatsch mit!"
+    },
+    "platzen",
+    "refrain"
+  ],
+  "tschuess": "Pusten, fangen, plopp! Das war lustig! Summ, summ, tschüss!",
+  "vorschau_bilder": [
+    "seifenblasen",
+    "regenbogen",
+    "klatschen"
+  ],
+  "beschreibung": "Seifenblasen, groß und klein! Bella Biene pustet, fängt und lässt Seifenblasen platzen – und du machst mit: tief einatmen, sanft pusten, hochstrecken, hüpfen, drehen, klatschen und mit dem Finger plopp machen. Ein Mitmach- und Bewegungslied für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Seifenblasen Lied Kinder",
+    "Mitmachlied Kinder",
+    "Bewegungslied Kinder",
+    "Kinderlied zum Mitmachen",
+    "Pusten lernen Kinder"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Mitmachlied",
+    "Bewegungslied",
+    "Seifenblasen",
+    "Biene"
+  ]
+}

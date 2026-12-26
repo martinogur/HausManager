@@ -1,0 +1,66 @@
+{
+  "titel": "Hopsi packt Geschenke ein – Weihnachtslied mit Hopsi Hase",
+  "kurztitel": "Hopsi packt Geschenke ein",
+  "figur": {"typ": "hase", "name": "Hopsi"},
+  "melodie": "F",
+  "tempo": 110,
+  "tonart": "A",
+  "instrument": "marimba",
+  "begleitung": "klavier",
+  "akzent": "#e91e63",
+  "winter": true,
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "geschenk", "zeilen": [
+      "Packen, packen, eins, zwei, drei,",
+      {"text": "ein Geschenk für dich dabei!", "effekt": "plopp"},
+      {"text": "Knister, raschel, schau mal her:", "effekt": "wusch"},
+      {"text": "Schenken freut mich ja so sehr!", "effekt": "glitzer"}
+    ]},
+    "schachtel": {"art": "strophe", "farbe": "#8d6e63", "wort": "1. SCHACHTEL", "zeilen": [
+      {"text": "Erst die Schachtel, schön und groß,", "bild": "schachtel"},
+      {"text": "da hinein kommt's – und jetzt los!", "bild": "schachtel", "effekt": "plopp"},
+      {"text": "Deckel drauf, das klappt im Nu,", "bild": "schachtel"},
+      {"text": "klapp – die Schachtel ist jetzt zu!", "bild": "schachtel", "effekt": "tick"}
+    ]},
+    "papier": {"art": "strophe", "farbe": "#e53935", "wort": "2. PAPIER", "zeilen": [
+      {"text": "Dann Papier, so bunt und fein,", "bild": "papier"},
+      {"text": "wickeln wir die Schachtel ein!", "bild": "papier", "effekt": "wusch"},
+      {"text": "Knick und falt und Kleber dran,", "bild": "papier"},
+      {"text": "guck, wie schön das aussehn kann!", "bild": "geschenk", "effekt": "glitzer"}
+    ]},
+    "schleife": {"art": "strophe", "farbe": "#1e88e5", "wort": "3. SCHLEIFE", "zeilen": [
+      {"text": "Jetzt das Band, rundum, rundum,", "bild": "schleife"},
+      {"text": "einmal rum und andersrum!", "bild": "schleife", "effekt": "wusch"},
+      {"text": "Dann die Schleife, zieh ganz sacht,", "bild": "schleife"},
+      {"text": "fertig! Schau, wie schön das lacht!", "bild": "schleife", "effekt": "tada"}
+    ]},
+    "schenken": {"art": "strophe", "farbe": "#43a047", "wort": "4. SCHENKEN", "zeilen": [
+      {"text": "Und für wen? Für Bella hier!", "bild": "geschenk"},
+      {"text": "Bella sagt: „Ich danke dir!“", "bild": "herz", "effekt": "glitzer"},
+      {"text": "Schenken macht die Herzen froh,", "bild": "herz"},
+      {"text": "Bella lacht – und ich lach so!", "bild": "geschenk", "effekt": "tada"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Hopsi Hase! Bald ist Weihnachten, und ich packe ein Geschenk ein. Hilfst du mir? Was kommt zuerst?"},
+    "refrain",
+    {"sprich": "Zuerst brauchen wir eine Schachtel!"},
+    "schachtel",
+    "refrain",
+    {"sprich": "Die Schachtel ist zu. Und was kommt jetzt? Das Papier!"},
+    "papier",
+    "refrain",
+    {"sprich": "Jetzt fehlt noch das Band. Und oben drauf eine Schleife!"},
+    "schleife",
+    "refrain",
+    {"sprich": "Fertig! Weißt du, für wen das Geschenk ist?"},
+    "schenken",
+    "refrain"
+  ],
+  "tschuess": "Erst die Schachtel, dann das Papier, dann die Schleife – und dann verschenken! Hopp, hopp, tschüss!",
+  "vorschau_bilder": ["schachtel", "papier", "schleife"],
+  "beschreibung": "Hopsi Hase packt ein Weihnachtsgeschenk ein – Schritt für Schritt: erst die Schachtel, dann das Papier, dann das Band mit Schleife, und zum Schluss wird verschenkt! Ein fröhliches Weihnachtslied über Reihenfolgen und die Freude am Schenken, für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Weihnachtslieder für Kinder", "Geschenke Lied Kinder", "Kinderlieder Weihnachten", "Lernlied Reihenfolge", "Adventslied für Kinder"],
+  "tags": ["Kinderlied", "Weihnachten", "Geschenke", "Advent", "Hase"]
+}

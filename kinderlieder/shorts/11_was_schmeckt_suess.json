@@ -1,0 +1,22 @@
+{
+  "titel": "Was schmeckt süß? Rate mal mit Bella Biene 🐝 Ratespiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "WAS IST DAS?",
+  "akzent": "#e91e63",
+  "palette": 1,
+  "tempo": 116,
+  "tonart": "C",
+  "instrument": "celesta",
+  "start": "Mmh, was schmeckt so süß? Rate mal!",
+  "fragen": ["Und was ist das?", "Was ist auch so süß?", "Und das hier?"],
+  "dinge": [
+    {"bild": "erdbeere", "wort": "ERDBEERE", "antwort": "Eine Erdbeere! Mmh, lecker!", "farbe": "#e53935"},
+    {"bild": "banane", "wort": "BANANE", "antwort": "Eine Banane! Mampf, mampf!", "farbe": "#f9b800"},
+    {"bild": "plaetzchen", "wort": "PLÄTZCHEN", "antwort": "Plätzchen! Knusper, knusper!", "farbe": "#ff8f00"},
+    {"bild": "traube", "wort": "TRAUBEN", "antwort": "Trauben! Schön saftig!", "farbe": "#8e24aa"}
+  ],
+  "ende": "Was isst du am liebsten?",
+  "beschreibung": "Erdbeere, Banane, Plätzchen oder Trauben? Rate mit Bella Biene, was so süß schmeckt! 3, 2, 1 – und los! Ein Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Ratespiel Kinder Obst", "Obst lernen Kleinkinder", "Rate mal Kinder", "Kinder Quiz Essen"],
+  "tags": ["Ratespiel für Kinder", "Obst", "Essen", "Kinder Quiz", "Liederwiese"]
+}

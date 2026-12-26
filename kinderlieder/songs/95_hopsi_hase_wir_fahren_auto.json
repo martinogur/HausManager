@@ -1,0 +1,157 @@
+{
+  "titel": "Wir fahren Auto – Mitmachlied mit Hopsi Hase: lenken, hupen, bremsen",
+  "kurztitel": "Wir fahren Auto",
+  "figur": {
+    "typ": "hase",
+    "name": "Hopsi"
+  },
+  "melodie": "C",
+  "tempo": 108,
+  "tonart": "D",
+  "instrument": "xylophon",
+  "begleitung": "gitarre",
+  "akzent": "#e53935",
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "auto",
+      "zeilen": [
+        {
+          "text": "Brumm, brumm, brumm, wir fahren los,",
+          "bild": "auto"
+        },
+        {
+          "text": "unser Auto, blau und groß!",
+          "bild": "auto"
+        },
+        {
+          "text": "Halt das Lenkrad, dreh es so,",
+          "bild": "figur:hase"
+        },
+        {
+          "text": "Autofahren macht uns froh!",
+          "bild": "gefuehl_froh",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "lenken": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "LENKEN",
+      "zeilen": [
+        {
+          "text": "Eine Kurve, links herum,",
+          "bild": "auto"
+        },
+        {
+          "text": "lehn dich mit, sonst fällst du um!",
+          "bild": "figur:hase"
+        },
+        {
+          "text": "Eine Kurve, rechts herum,",
+          "bild": "auto"
+        },
+        {
+          "text": "Hopsi lacht und brummt: brumm, brumm!",
+          "bild": "gefuehl_froh"
+        }
+      ]
+    },
+    "hupen": {
+      "art": "strophe",
+      "farbe": "#f9a825",
+      "wort": "HUPEN",
+      "zeilen": [
+        {
+          "text": "Vor uns läuft ein kleines Huhn,",
+          "bild": "huhn"
+        },
+        {
+          "text": "was soll nur der Hopsi tun?",
+          "bild": "figur:hase"
+        },
+        {
+          "text": "Hupen, hupen: tut, tut, tut!",
+          "bild": "auto",
+          "effekt": {
+            "typ": "piep",
+            "wort": "tut",
+            "alle": true
+          }
+        },
+        {
+          "text": "Hühnchen hüpft zur Seite – gut!",
+          "bild": "huhn",
+          "effekt": {
+            "typ": "boing",
+            "wort": "hüpft"
+          }
+        }
+      ]
+    },
+    "ampel": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "AMPEL",
+      "zeilen": [
+        {
+          "text": "Ampel rot – jetzt bremsen, stopp!",
+          "bild": "ampel_rot"
+        },
+        {
+          "text": "Füße fest, und nicht mehr hopp!",
+          "bild": "ampel_rot"
+        },
+        {
+          "text": "Ampel grün – jetzt geht es los,",
+          "bild": "ampel_gruen"
+        },
+        {
+          "text": "fahren, fahren, ganz famos!",
+          "bild": "auto",
+          "effekt": "glitzer"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Hopsi Hase! Heute fahren wir Auto. Halt dein Lenkrad gut fest. Mach mit!"
+    },
+    "refrain",
+    "lenken",
+    {
+      "sprich": "Oh, da vorne läuft jemand über die Straße! Was machen wir?"
+    },
+    "hupen",
+    "refrain",
+    {
+      "sprich": "Achtung, da ist eine Ampel! Gut aufpassen!"
+    },
+    "ampel",
+    "refrain"
+  ],
+  "tschuess": "Lenken, hupen, bremsen und weiterfahren. Du bist ein super Autofahrer! Tschüss, brumm, brumm!",
+  "vorschau_bilder": [
+    "auto",
+    "ampel",
+    "figur:hase"
+  ],
+  "beschreibung": "Wir fahren Auto mit Hopsi Hase! Lenkrad festhalten, in die Kurve lehnen, hupen, wenn ein Huhn über die Straße läuft, bei Rot bremsen und bei Grün weiterfahren. Ein Mitmach- und Bewegungslied für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Auto Kinderlied",
+    "Mitmachlied Kinder",
+    "Bewegungslied Kinder",
+    "Ampel Kinderlied",
+    "Autofahren Kinder"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Mitmachlied",
+    "Auto",
+    "Ampel",
+    "Hase"
+  ]
+}

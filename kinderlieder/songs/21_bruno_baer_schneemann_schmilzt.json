@@ -1,0 +1,65 @@
+{
+  "titel": "Der Schneemann schmilzt – Bewegungslied zum Mitmachen mit Bruno Bär",
+  "kurztitel": "Der Schneemann schmilzt",
+  "figur": {"typ": "baer", "name": "Bruno"},
+  "melodie": "C",
+  "tempo": 100,
+  "tonart": "E",
+  "instrument": "floete",
+  "begleitung": "gitarre",
+  "akzent": "#0097a7",
+  "winter": true,
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "schneemann", "zeilen": [
+      "Ich bin ein Schneemann, dick und rund,",
+      {"text": "mit Möhrennase, rotem Mund!", "effekt": "plopp"},
+      "Ich steh ganz stolz und steh ganz still,",
+      {"text": "weil ich ein Schneemann bleiben will!", "effekt": "glitzer"}
+    ]},
+    "rollen": {"art": "strophe", "farbe": "#1e88e5", "wort": "ROLLEN", "zeilen": [
+      {"text": "Roll die Kugel durch den Schnee,", "bild": "schneeflocke", "effekt": "wusch"},
+      {"text": "immer größer – oh, juchhe!", "bild": "schneeflocke"},
+      {"text": "Eins, zwei, drei, wir stapeln sie,", "zahlen": true, "zaehlobjekt": "schneeflocke"},
+      {"text": "so ein Schneemann war noch nie!", "bild": "schneemann", "effekt": "tada"}
+    ]},
+    "gross": {"art": "strophe", "farbe": "#43a047", "wort": "GROSS MACHEN", "zeilen": [
+      {"text": "Mach dich groß, ganz groß und breit,", "bild": "schneemann", "effekt": "boing"},
+      {"text": "Arme raus, so weit, so weit!", "bild": "schneemann"},
+      {"text": "Bauch heraus und Kopf nach oben,", "bild": "muetze"},
+      {"text": "alle wolln den Schneemann loben!", "bild": "herz", "effekt": "glitzer"}
+    ]},
+    "schmelzen": {"art": "strophe", "farbe": "#fb8c00", "wort": "SCHMELZEN", "zeilen": [
+      {"text": "Doch dann kommt die Sonne raus,", "bild": "schneemann"},
+      {"text": "tropf, tropf, tropf – oh nein, oh Graus!", "bild": "pfuetze", "effekt": "tick"},
+      {"text": "Langsam, langsam schmilz dahin,", "bild": "pfuetze"},
+      {"text": "bis ich eine Pfütze bin!", "bild": "pfuetze", "effekt": "platsch"}
+    ]},
+    "neu": {"art": "strophe", "farbe": "#5e35b1", "wort": "HOCHSPRINGEN", "zeilen": [
+      {"text": "Doch dann schneit es, Flock um Flock,", "bild": "schneeflocke", "effekt": "glitzer"},
+      {"text": "spring ganz hoch – hopp, hopp, hopp, hopp!", "bild": "schneeflocke", "effekt": "boing"},
+      {"text": "Schneemann, Schneemann, bist ja da,", "bild": "schneemann"},
+      {"text": "wieder groß – hurra, hurra!", "bild": "schneemann", "effekt": "tada"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Bruno Bär! Draußen liegt so viel Schnee. Komm, heute sind wir Schneemänner! Steh auf und mach mit!"},
+    "refrain",
+    {"sprich": "Zuerst rollen wir Schneekugeln. Roll mit deinen Armen!"},
+    "rollen",
+    "refrain",
+    {"sprich": "Jetzt sind wir ein großer Schneemann. Mach dich ganz groß!"},
+    "gross",
+    "refrain",
+    {"sprich": "Oh, schau mal, die Sonne kommt! Was passiert jetzt mit dem Schneemann? Mach dich ganz langsam klein!"},
+    "schmelzen",
+    {"sprich": "Psst … es schneit wieder! Schnell, spring auf!"},
+    "neu",
+    "refrain"
+  ],
+  "tschuess": "Rollen, groß machen, schmelzen und wieder hochspringen. Toll gemacht! Brumm, brumm, tschüss!",
+  "vorschau_bilder": ["schneemann", "pfuetze", "schneeflocke"],
+  "beschreibung": "Heute sind wir Schneemänner! Bruno Bär rollt Schneekugeln, macht sich ganz groß – und dann kommt die Sonne: langsam, langsam schmilzt der Schneemann zu einer Pfütze. Doch es schneit wieder, und alle springen hoch! Ein lustiges Bewegungslied zum Mitmachen für Kita und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Bewegungslied Kinder", "Schneemann Lied Kinder", "Winterlied Bewegung", "Mitmachlied Kinder", "Bewegungslieder Kita"],
+  "tags": ["Kinderlied", "Bewegungslied", "Mitmachlied", "Schneemann", "Winter", "Bär"]
+}

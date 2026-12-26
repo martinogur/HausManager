@@ -1,0 +1,22 @@
+{
+  "titel": "Welches Instrument ist das? Rate mal mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "WAS IST DAS?",
+  "akzent": "#5e35b1",
+  "palette": 0,
+  "tempo": 112,
+  "tonart": "G",
+  "instrument": "xylophon",
+  "start": "Hier sind Musikinstrumente versteckt. Rate mal!",
+  "fragen": ["Und was ist das?", "Was klingt denn hier?", "Und das letzte?"],
+  "dinge": [
+    {"bild": "trommel", "wort": "TROMMEL", "antwort": "Eine Trommel! Bumm, bumm, bumm!", "farbe": "#e53935"},
+    {"bild": "floete", "wort": "FLÖTE", "antwort": "Eine Flöte! Tüdelü!", "farbe": "#8d6e63"},
+    {"bild": "klavier", "wort": "KLAVIER", "antwort": "Ein Klavier! Pling, plong!", "farbe": "#ec407a"},
+    {"bild": "glocke", "wort": "GLOCKE", "antwort": "Eine Glocke! Bimm, bamm!", "farbe": "#fbc02d"}
+  ],
+  "ende": "Welches Instrument spielst du am liebsten?",
+  "beschreibung": "Trommel, Flöte, Klavier oder Glocke? Rate mit Hopsi Hase, welches Musikinstrument versteckt ist! 3, 2, 1 – und los! Ein Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Musikinstrumente für Kinder", "Ratespiel Kinder", "Instrumente lernen Kleinkinder", "Rate mal Kinder"],
+  "tags": ["Ratespiel für Kinder", "Musikinstrumente", "Musik", "Kinder Quiz", "Liederwiese"]
+}

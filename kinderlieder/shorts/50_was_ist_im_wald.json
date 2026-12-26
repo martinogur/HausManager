@@ -1,0 +1,22 @@
+{
+  "titel": "Was ist im Wald? Rate mal mit Bruno Bär 🐻 Ratespiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "IM WALD",
+  "akzent": "#2e7d32",
+  "palette": 0,
+  "tempo": 104,
+  "tonart": "E",
+  "instrument": "floete",
+  "start": "Wir gehen in den Wald! Was ist hier versteckt? Rate mal!",
+  "fragen": ["Und was ist das?", "Wer ist denn hier?", "Und das letzte?"],
+  "dinge": [
+    {"bild": "tannenbaum", "wort": "TANNENBAUM", "antwort": "Ein Tannenbaum! Ganz hoch und grün!", "farbe": "#2e7d32"},
+    {"bild": "igel", "wort": "IGEL", "antwort": "Ein Igel! Er schläft im Laub.", "farbe": "#8d6e63"},
+    {"bild": "blatt", "wort": "BLATT", "antwort": "Ein Blatt! Vom Baum!", "farbe": "#66bb6a"},
+    {"bild": "vogel", "wort": "VOGEL", "antwort": "Ein Vogel! Piep, piep!", "farbe": "#42a5f5", "geraeusch": "piep"}
+  ],
+  "ende": "Was hast du schon im Wald gesehen?",
+  "beschreibung": "Tannenbaum, Igel, Blatt oder Vogel? Rate mit Bruno Bär, was sich im Wald versteckt! 3, 2, 1 – und los! Ein Schattenbild-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Wald Kinder", "Ratespiel Kinder", "Waldtiere Kinder", "Rate mal Kinder"],
+  "tags": ["Ratespiel für Kinder", "Wald", "Tiere", "Natur", "Liederwiese"]
+}

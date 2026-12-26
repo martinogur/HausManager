@@ -1,0 +1,66 @@
+{
+  "titel": "Wir schmücken den Weihnachtsbaum – Bewegungslied zum Mitmachen mit Hopsi Hase",
+  "kurztitel": "Wir schmücken den Weihnachtsbaum",
+  "figur": {"typ": "hase", "name": "Hopsi"},
+  "melodie": "D",
+  "tempo": 108,
+  "tonart": "G",
+  "instrument": "musikbox",
+  "begleitung": "gitarre",
+  "akzent": "#43a047",
+  "winter": true,
+  "veroeffentlichen_um": "16:30",
+  "teile": {
+    "refrain": {"art": "refrain", "bild": "tannenbaum", "zeilen": [
+      "Komm, wir schmücken jetzt den Baum,",
+      {"text": "schöner noch als jeder Traum!", "effekt": "glitzer"},
+      {"text": "Streck dich hoch und dreh dich um,", "effekt": {"typ": "wusch", "wort": "dreh"}},
+      {"text": "dideldei und dideldum!", "effekt": "plopp"}
+    ]},
+    "kugeln": {"art": "strophe", "farbe": "#e53935", "wort": "STRECKEN", "zeilen": [
+      {"text": "Nimm die Kugel in die Hand,", "bild": "kugel"},
+      {"text": "rot und rund mit goldnem Band.", "bild": "kugel", "effekt": "glitzer"},
+      {"text": "Streck dich hoch, ganz hoch hinauf,", "bild": "tannenbaum", "effekt": "boing"},
+      {"text": "häng die Kugel oben auf!", "bild": "kugel"}
+    ]},
+    "lichter": {"art": "strophe", "farbe": "#fb8c00", "wort": "BÜCKEN", "zeilen": [
+      {"text": "Jetzt die Lichter, klein und hell,", "bild": "kerze"},
+      {"text": "bück dich runter, schnell, schnell, schnell!", "bild": "kerze", "effekt": "boing"},
+      {"text": "Lauf im Kreis und zähl mit mir:", "bild": "tannenbaum"},
+      {"text": "eins, zwei, drei, vier Lichter hier!", "zahlen": true, "zaehlobjekt": "kerze"}
+    ]},
+    "stern": {"art": "strophe", "farbe": "#f9a825", "wort": "ZEHENSPITZEN", "zeilen": [
+      {"text": "Ganz nach oben kommt der Stern,", "bild": "stern"},
+      {"text": "alle haben ihn so gern.", "bild": "herz"},
+      {"text": "Auf die Zehen, hoch, hoch, hoch,", "bild": "stern", "effekt": "boing"},
+      {"text": "ach, ein Stückchen fehlt ja noch!", "bild": "stern", "effekt": "glitzer"}
+    ]},
+    "klatschen": {"art": "strophe", "farbe": "#8e24aa", "wort": "KLATSCHEN", "zeilen": [
+      {"text": "Jetzt ist unser Baum ganz fein,", "bild": "tannenbaum"},
+      {"text": "klatsch in deine Hände rein!", "bild": "haende", "effekt": "plopp"},
+      {"text": "Klatsch, klatsch, klatsch und spring ganz hoch,", "bild": "haende", "effekt": "boing"},
+      {"text": "so ein schöner Baum ist's doch!", "bild": "tannenbaum", "effekt": "tada"}
+    ]}
+  },
+  "ablauf": [
+    {"sprich": "Hallo, ich bin Hopsi Hase! Schau mal, unser Weihnachtsbaum ist noch ganz leer. Hilfst du mir beim Schmücken? Steh auf und mach mit!"},
+    "refrain",
+    {"sprich": "Zuerst die Kugeln! Streck dich ganz hoch!"},
+    "kugeln",
+    "refrain",
+    {"sprich": "Jetzt die Lichter. Bück dich mal ganz tief!"},
+    "lichter",
+    "refrain",
+    {"sprich": "Und jetzt der Stern! Stell dich auf die Zehenspitzen!"},
+    "stern",
+    "refrain",
+    {"sprich": "Fertig! Klatsch mal in die Hände!"},
+    "klatschen",
+    "refrain"
+  ],
+  "tschuess": "Strecken, bücken, auf die Zehen und klatschen. Unser Baum ist wunderschön! Hopp, hopp, tschüss!",
+  "vorschau_bilder": ["kugel", "tannenbaum", "kerze"],
+  "beschreibung": "Hopsi Hase schmückt den Weihnachtsbaum – und alle machen mit: hoch strecken für die Kugeln, tief bücken für die Lichter, auf die Zehenspitzen für den Stern und zum Schluss klatschen und hüpfen. Ein fröhliches Bewegungslied für die Adventszeit, für Kita und zu Hause, für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Bewegungslied Kinder", "Weihnachtslied Bewegung", "Mitmachlied Weihnachten", "Weihnachtsbaum Lied Kinder", "Bewegungslieder Kita"],
+  "tags": ["Kinderlied", "Bewegungslied", "Mitmachlied", "Weihnachten", "Advent", "Hase"]
+}

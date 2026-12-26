@@ -1,0 +1,651 @@
+{
+  "titel": "Zu Bethlehem geboren – Weihnachtslied mit Bella Biene",
+  "kurztitel": "Zu Bethlehem geboren",
+  "herkunft": "Text: Friedrich Spee (†1635), Köln 1637/1638, Strophen 1–3; Melodie: französische Chanson „Une petite feste“ (Paris 1599), volkstümlich; Noten aus der Wikipedia",
+  "figur": {
+    "typ": "biene",
+    "name": "Bella"
+  },
+  "auftakt": 2,
+  "tempo": 92,
+  "tonart": "F",
+  "instrument": "celesta",
+  "begleitung": "klavier",
+  "akzent": "#3949ab",
+  "winter": true,
+  "anfang_nacht": true,
+  "ende_nacht": true,
+  "zwischenspiele": false,
+  "veroeffentlichen_um": "07:30",
+  "aussprache": {
+    "Eia": "Ei-a",
+    "eia": "ei-a"
+  },
+  "teile": {
+    "eins": {
+      "art": "strophe",
+      "farbe": "#f9a825",
+      "wort": "BETHLEHEM",
+      "melodie": [
+        [
+          [
+            -3,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            -1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            1,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            6
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            6
+          ]
+        ]
+      ],
+      "nacht": true,
+      "zeilen": [
+        {
+          "text": "Zu Bethlehem geboren",
+          "bild": "stern",
+          "farbe": "#fbc02d"
+        },
+        {
+          "text": "ist uns ein Kindelein.",
+          "bild": "engel"
+        },
+        {
+          "text": "Das hab ich auserkoren,",
+          "bild": "herz"
+        },
+        {
+          "text": "sein eigen will ich sein.",
+          "bild": "herz"
+        },
+        {
+          "text": "Eia, eia,",
+          "bild": "glocke",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "sein eigen will ich sein.",
+          "bild": "sterne"
+        }
+      ]
+    },
+    "zwei": {
+      "art": "strophe",
+      "farbe": "#c62828",
+      "wort": "HERZ",
+      "melodie": [
+        [
+          [
+            -3,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            -1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            1,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            6
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            6
+          ]
+        ]
+      ],
+      "nacht": true,
+      "zeilen": [
+        {
+          "text": "In seine Lieb versenken",
+          "bild": "kerze"
+        },
+        {
+          "text": "will ich mich ganz hinab;",
+          "bild": "herz"
+        },
+        {
+          "text": "mein Herz will ich ihm schenken",
+          "bild": "geschenk"
+        },
+        {
+          "text": "und alles, was ich hab.",
+          "bild": "herz"
+        },
+        {
+          "text": "Eia, eia,",
+          "bild": "glocke",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "und alles, was ich hab.",
+          "bild": "tannenbaum"
+        }
+      ]
+    },
+    "drei": {
+      "art": "strophe",
+      "farbe": "#3949ab",
+      "wort": "KINDELEIN",
+      "melodie": [
+        [
+          [
+            -3,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            -1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            1,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            6
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            6
+          ]
+        ]
+      ],
+      "nacht": true,
+      "zeilen": [
+        {
+          "text": "O Kindelein, von Herzen",
+          "bild": "engel"
+        },
+        {
+          "text": "dich will ich lieben sehr",
+          "bild": "herz"
+        },
+        {
+          "text": "in Freuden und in Schmerzen,",
+          "bild": "kerze"
+        },
+        {
+          "text": "je länger mehr und mehr.",
+          "bild": "stern",
+          "farbe": "#fbc02d"
+        },
+        {
+          "text": "Eia, eia,",
+          "bild": "glocke",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "je länger mehr und mehr.",
+          "bild": "sterne"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bella Biene. Bald ist Weihnachten! Dieses Lied ist fast vierhundert Jahre alt. Sing mit!",
+      "nacht": true
+    },
+    "eins",
+    {
+      "sprich": "Kannst du bei Eia, eia mitsingen?",
+      "nacht": true
+    },
+    "zwei",
+    {
+      "sprich": "Und jetzt die dritte Strophe.",
+      "nacht": true
+    },
+    "drei"
+  ],
+  "tschuess": "Frohe Weihnachten! Summ, summ.",
+  "vorschau_bilder": [
+    "stern",
+    "engel",
+    "glocke"
+  ],
+  "beschreibung": "Zu Bethlehem geboren – das alte Weihnachtslied von Friedrich Spee zum Mitsingen mit Text. Bella Biene singt die drei ersten Strophen, ruhig mit Stern, Engel und Glocken. Für Kinder und die ganze Familie in der Weihnachtszeit.",
+  "suchbegriffe": [
+    "Zu Bethlehem geboren",
+    "Zu Bethlehem geboren Text",
+    "Weihnachtslieder für Kinder",
+    "alte Weihnachtslieder",
+    "Weihnachtslied zum Mitsingen"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Weihnachtslied",
+    "Advent",
+    "Weihnachten",
+    "Biene"
+  ]
+}

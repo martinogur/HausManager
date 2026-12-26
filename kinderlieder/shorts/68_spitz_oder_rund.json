@@ -1,0 +1,22 @@
+{
+  "titel": "Spitz oder rund? Formen raten mit Bella Biene 🐝 Ratespiel für Kinder",
+  "figur": {"typ": "biene"},
+  "banner": "SPITZ ODER RUND?",
+  "akzent": "#f4511e",
+  "palette": 2,
+  "tempo": 106,
+  "tonart": "D",
+  "instrument": "celesta",
+  "start": "Spitz oder rund? Was versteckt sich hier? Rate mal!",
+  "fragen": ["Und das hier? Spitz oder rund?", "Was ist das? Spitz oder rund?", "Und das letzte?"],
+  "dinge": [
+    {"bild": "stern", "wort": "SPITZ", "antwort": "Ein Stern! Er hat fünf Spitzen!", "farbe": "#fbc02d"},
+    {"bild": "ball", "wort": "RUND", "antwort": "Ein Ball! Der ist rund und rollt!", "farbe": "#1e88e5"},
+    {"bild": "tannenbaum", "wort": "SPITZ", "antwort": "Ein Tannenbaum! Oben ganz spitz!", "farbe": "#2e7d32"},
+    {"bild": "apfel", "wort": "RUND", "antwort": "Ein Apfel! Der ist rund!", "farbe": "#e53935"}
+  ],
+  "ende": "Was ist bei dir spitz, und was ist rund?",
+  "beschreibung": "Stern, Ball, Tannenbaum oder Apfel – spitz oder rund? Rate mit Bella Biene, was sich im Schatten versteckt! 3, 2, 1 – und los! Ein Formen-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Formen lernen Kinder", "spitz und rund Kinder", "Rate mal Kinder", "Formen Ratespiel"],
+  "tags": ["Ratespiel für Kinder", "Formen lernen", "Spitz", "Rund", "Liederwiese"]
+}

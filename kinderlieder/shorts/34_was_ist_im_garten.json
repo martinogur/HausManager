@@ -1,0 +1,21 @@
+{
+  "titel": "Was ist im Garten? Rätsel mit Bruno Bär 🐻 Ratespiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "WAS IST IM GARTEN?",
+  "akzent": "#43a047",
+  "palette": 0,
+  "tempo": 104,
+  "tonart": "F",
+  "instrument": "musikbox",
+  "start": "Hör gut zu! Ich gebe dir einen Tipp. Was ist im Garten?",
+  "dinge": [
+    {"bild": "blume", "frage": "Sie ist bunt und riecht so gut. Was ist das?", "wort": "BLUME", "antwort": "Eine Blume! Mmh, die duftet!", "farbe": "#e53935"},
+    {"bild": "blatt", "frage": "Es ist grün und wächst am Baum. Was ist das?", "wort": "BLATT", "antwort": "Ein Blatt! Im Herbst wird es bunt.", "farbe": "#43a047"},
+    {"bild": "frosch", "frage": "Er ist grün und hüpft ins Wasser. Hör mal!", "geraeusch": "quak", "wort": "FROSCH", "antwort": "Ein Frosch! Quak, quak!", "farbe": "#7cb342"},
+    {"bild": "figur:biene", "frage": "Sie fliegt von Blume zu Blume. Hör mal!", "geraeusch": "summ", "wort": "BIENE", "antwort": "Bella, die Biene! Summ, summ!", "farbe": "#f9b800"}
+  ],
+  "ende": "Was wächst in deinem Garten?",
+  "beschreibung": "Blume, Blatt, Frosch oder Biene? Bruno Bär gibt dir einen Tipp – und du rätst, was im Garten versteckt ist! 3, 2, 1 – und los! Ein Rätsel-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Rätsel für Kinder", "Ratespiel Kinder", "Garten Kinder", "Rate mal Kinder"],
+  "tags": ["Ratespiel für Kinder", "Rätsel", "Garten", "Tiere", "Liederwiese"]
+}

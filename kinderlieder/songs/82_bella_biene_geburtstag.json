@@ -1,0 +1,218 @@
+{
+  "titel": "Geburtstag auf der Liederwiese – Geburtstagslied mit Bella Biene: Torte, Kerzen und Geschenke",
+  "kurztitel": "Geburtstag auf der Liederwiese",
+  "figur": {
+    "typ": "biene",
+    "name": "Bella"
+  },
+  "melodie": "F",
+  "tempo": 108,
+  "tonart": "A",
+  "instrument": "musikbox",
+  "begleitung": "klavier",
+  "akzent": "#ab47bc",
+  "sonne_wiegen": true,
+  "veroeffentlichen_um": "12:30",
+  "teile": {
+    "refrain": {
+      "art": "refrain",
+      "bild": "torte",
+      "zeilen": [
+        {
+          "text": "Heute ist ein schöner Tag,",
+          "bild": "torte"
+        },
+        {
+          "text": "weil ich dich so gerne mag!",
+          "bild": "herz",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Alles Gute, hipp, hurra,",
+          "bild": "partyhut",
+          "effekt": "tada"
+        },
+        {
+          "text": "dein Geburtstag ist jetzt da!",
+          "bild": "geschenk",
+          "effekt": "glitzer"
+        }
+      ]
+    },
+    "party": {
+      "art": "strophe",
+      "farbe": "#ab47bc",
+      "wort": "PARTY",
+      "zeilen": [
+        {
+          "text": "Partyhut auf, eins, zwei, drei,",
+          "bild": "partyhut",
+          "effekt": "plopp"
+        },
+        {
+          "text": "alle Freunde sind dabei!",
+          "bild": "figur:hase",
+          "effekt": "tada"
+        },
+        {
+          "text": "Bruno, Hopsi, kommt herein,",
+          "bild": "figur:baer",
+          "effekt": {
+            "typ": "klingel",
+            "wort": "herein"
+          }
+        },
+        {
+          "text": "heute soll ein Feiertag sein!",
+          "bild": "klatschen",
+          "effekt": "klatsch"
+        }
+      ]
+    },
+    "kerzen": {
+      "art": "strophe",
+      "farbe": "#ef6c00",
+      "wort": "KERZEN",
+      "zahlen": true,
+      "zaehlobjekt": "kerze",
+      "zeilen": [
+        {
+          "text": "Auf dem Kuchen, schau mal hier,",
+          "bild": "torte"
+        },
+        {
+          "text": "Kerzen zählen wir mit dir:",
+          "bild": "torte"
+        },
+        {
+          "text": "eins, zwei, drei, vier, fünf, hurra!",
+          "bild": "torte",
+          "effekt": [
+            {
+              "typ": "tick",
+              "wort": "eins"
+            },
+            {
+              "typ": "tick",
+              "wort": "zwei"
+            },
+            {
+              "typ": "tick",
+              "wort": "drei"
+            },
+            {
+              "typ": "tick",
+              "wort": "vier"
+            },
+            {
+              "typ": "tick",
+              "wort": "fünf"
+            }
+          ]
+        },
+        {
+          "text": "Pusten! Puh! Die sind nicht mehr da!",
+          "bild": "torte",
+          "effekt": "wusch"
+        }
+      ]
+    },
+    "geschenk": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "GESCHENKE",
+      "zeilen": [
+        {
+          "text": "Ein Geschenk mit Schleife drauf,",
+          "bild": "geschenk"
+        },
+        {
+          "text": "mach es vorsichtig mal auf!",
+          "bild": "schleife",
+          "effekt": "plopp"
+        },
+        {
+          "text": "Was ist drin? Ein bunter Ball!",
+          "bild": "ball",
+          "effekt": "boing"
+        },
+        {
+          "text": "Danke schön, das ist ja toll!",
+          "bild": "herz",
+          "effekt": "tada"
+        }
+      ]
+    },
+    "teilen": {
+      "art": "strophe",
+      "farbe": "#43a047",
+      "wort": "ZUSAMMEN",
+      "zeilen": [
+        {
+          "text": "Kuchen teilen, Stück für Stück,",
+          "bild": "torte"
+        },
+        {
+          "text": "jeder kriegt was, welch ein Glück!",
+          "bild": "figur:baer",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Tanzen, lachen, singen laut,",
+          "bild": "klatschen",
+          "effekt": "klatsch"
+        },
+        {
+          "text": "weil sich jeder mit dir freut!",
+          "bild": "herz",
+          "effekt": "tada"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bella Biene! Heute hat jemand Geburtstag. Vielleicht du? Dann feiern wir zusammen!"
+    },
+    "refrain",
+    {
+      "sprich": "Wer kommt zur Party? Alle unsere Freunde!"
+    },
+    "party",
+    {
+      "sprich": "Und jetzt die Torte! Zähl die Kerzen mit. Und dann ganz fest pusten!"
+    },
+    "kerzen",
+    "refrain",
+    {
+      "sprich": "Geschenke! Was ist wohl drin? Und was sagt man dann?"
+    },
+    "geschenk",
+    {
+      "sprich": "Zum Schluss teilen wir die Torte mit allen."
+    },
+    "teilen",
+    "refrain"
+  ],
+  "tschuess": "Alles Gute zum Geburtstag! Summ, summ, tschüss!",
+  "vorschau_bilder": [
+    "torte",
+    "partyhut",
+    "geschenk"
+  ],
+  "beschreibung": "Alles Gute zum Geburtstag! Bella Biene feiert mit Bruno und Hopsi: Partyhüte auf, Kerzen auf der Torte zählen und auspusten, Geschenke auspacken, Danke sagen und die Torte teilen. Ein eigenes Geburtstagslied zum Mitsingen für Kinder ab 2 Jahren.",
+  "suchbegriffe": [
+    "Geburtstagslied Kinder",
+    "Geburtstag Kinderlied",
+    "Alles Gute zum Geburtstag Kinder",
+    "Kindergeburtstag Lied",
+    "Lernlied Kinder"
+  ],
+  "tags": [
+    "Kinderlied",
+    "Geburtstag",
+    "Geburtstagslied",
+    "Feiern",
+    "Biene"
+  ]
+}

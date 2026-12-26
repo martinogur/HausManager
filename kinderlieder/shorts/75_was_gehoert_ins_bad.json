@@ -1,0 +1,21 @@
+{
+  "titel": "Was gehört ins Badezimmer? Rätsel mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "IM BAD",
+  "akzent": "#00acc1",
+  "palette": 4,
+  "tempo": 104,
+  "tonart": "F",
+  "instrument": "marimba",
+  "start": "Hopsi ist im Badezimmer. Was gehört dahin? Ich gebe dir einen Tipp!",
+  "dinge": [
+    {"bild": "zahnbuerste", "frage": "Damit putzt du morgens und abends deine Zähne. Was ist das?", "wort": "ZAHNBÜRSTE", "antwort": "Eine Zahnbürste! Schrubb, schrubb!", "farbe": "#1e88e5", "geraeusch": "schrubb"},
+    {"bild": "seife", "frage": "Damit werden deine Hände sauber, und es macht Schaum. Was ist das?", "wort": "SEIFE", "antwort": "Seife! Schön sauber!", "farbe": "#ec407a"},
+    {"bild": "ente", "frage": "Sie ist gelb, schwimmt in der Badewanne und macht quak. Was ist das?", "wort": "QUIETSCHEENTE", "antwort": "Die Quietscheente! Quak, quak!", "farbe": "#f9a825", "geraeusch": "quak"},
+    {"bild": "handtuch", "frage": "Damit trocknest du dich nach dem Baden ab. Was ist das?", "wort": "HANDTUCH", "antwort": "Ein Handtuch! Kuschelweich!", "farbe": "#43a047"}
+  ],
+  "ende": "Was hast du heute im Bad gemacht?",
+  "beschreibung": "Zahnbürste, Seife, Quietscheente oder Handtuch? Hopsi Hase gibt dir einen Tipp – und du rätst, was ins Badezimmer gehört! 3, 2, 1 – und los! Ein Rätsel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Rätsel für Kinder", "Ratespiel Kinder", "Rate mal Kinder", "Badezimmer Kinder"],
+  "tags": ["Ratespiel für Kinder", "Bad", "Hygiene", "Rätsel", "Liederwiese"]
+}

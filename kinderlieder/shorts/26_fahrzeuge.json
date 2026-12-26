@@ -1,0 +1,21 @@
+{
+  "titel": "Rate mal! Fahrzeuge – Geräusche raten mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "WER FÄHRT DA?",
+  "akzent": "#d32f2f",
+  "palette": 4,
+  "tempo": 116,
+  "tonart": "G",
+  "instrument": "glockenspiel",
+  "start": "Hör mal! Was fährt denn da? Rate mal!",
+  "dinge": [
+    {"bild": "feuerwehr", "frage": "Tatü, tata! Wer kommt da ganz schnell?", "geraeusch": "tatue", "wort": "FEUERWEHR", "antwort": "Die Feuerwehr! Tatü, tata!", "farbe": "#d32f2f"},
+    {"bild": "zug", "frage": "Tschu, tschu, tschu! Was fährt auf den Schienen?", "wort": "ZUG", "antwort": "Der Zug! Tschu, tschu!", "farbe": "#43a047"},
+    {"bild": "flugzeug", "frage": "Wuuusch! Was fliegt da am Himmel?", "geraeusch": "wusch", "wort": "FLUGZEUG", "antwort": "Ein Flugzeug! Wuuusch!", "farbe": "#1e88e5"},
+    {"bild": "auto", "frage": "Brumm, brumm, tut, tut! Und was ist das?", "wort": "AUTO", "antwort": "Ein Auto! Tut, tut!", "farbe": "#fb8c00"}
+  ],
+  "ende": "Mit was fährst du am liebsten?",
+  "beschreibung": "Tatü, tata, tschu, tschu oder wuuusch? Rate mit Hopsi Hase, welches Fahrzeug da kommt: Feuerwehr, Zug, Flugzeug oder Auto! 3, 2, 1 – und los! Ein Fahrzeug-Ratespiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Fahrzeuge Kinder", "Fahrzeuge raten Kinder", "Geräusche raten Kinder", "Rate mal Kinder"],
+  "tags": ["Ratespiel für Kinder", "Fahrzeuge", "Feuerwehr", "Kinder Quiz", "Liederwiese"]
+}

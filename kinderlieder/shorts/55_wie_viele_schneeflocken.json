@@ -1,0 +1,20 @@
+{
+  "titel": "Wie viele Schneeflocken? Zählen bis 5 mit Bruno Bär 🐻 Zählspiel für Kinder",
+  "figur": {"typ": "baer"},
+  "banner": "WIE VIELE?",
+  "akzent": "#1e88e5",
+  "palette": 1,
+  "tempo": 104,
+  "tonart": "A",
+  "instrument": "glockenspiel",
+  "dinge": [
+    {"bild": "schneeflocke", "anzahl": 4, "frage": "Wie viele Schneeflocken fallen da? Zähl mit!", "wort": "VIER", "antwort": "Vier Schneeflocken! Eins, zwei, drei, vier!", "farbe": "#1e88e5"},
+    {"bild": "schneeflocke", "anzahl": 2, "frage": "Und wie viele sind es jetzt?", "wort": "ZWEI", "antwort": "Zwei Schneeflocken! Eins, zwei!", "farbe": "#00897b"},
+    {"bild": "schneeflocke", "anzahl": 5, "frage": "Oh, es schneit mehr! Wie viele?", "wort": "FÜNF", "antwort": "Fünf Schneeflocken! Super gezählt!", "farbe": "#5e35b1"},
+    {"bild": "schneeflocke", "anzahl": 3, "frage": "Und zum Schluss? Zähl mal!", "wort": "DREI", "antwort": "Drei Schneeflocken! Eins, zwei, drei!", "farbe": "#0288d1"}
+  ],
+  "ende": "Hast du schon einmal eine Schneeflocke gefangen?",
+  "beschreibung": "Wie viele Schneeflocken siehst du? Zähl mit Bruno Bär bis fünf! 3, 2, 1 – und los! Ein Winter-Zählspiel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Zählen lernen Kinder", "Zählen bis 5", "Schnee Kinder", "Zählspiel für Kinder"],
+  "tags": ["Ratespiel für Kinder", "Zahlen lernen", "Schnee", "Winter", "Liederwiese"]
+}
