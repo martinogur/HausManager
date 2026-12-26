@@ -1,0 +1,21 @@
+{
+  "titel": "Was brauchst du zum Schlafengehen? Rätsel mit Hopsi Hase 🐰 Ratespiel für Kinder",
+  "figur": {"typ": "hase"},
+  "banner": "GUTE NACHT",
+  "akzent": "#3949ab",
+  "palette": 2,
+  "tempo": 96,
+  "tonart": "F",
+  "instrument": "celesta",
+  "start": "Bald ist Schlafenszeit! Was brauchst du dafür? Ich gebe dir einen Tipp!",
+  "dinge": [
+    {"bild": "zahnbuerste", "frage": "Damit putzt du vor dem Schlafen die Zähne. Was ist das?", "geraeusch": "schrubb", "wort": "ZAHNBÜRSTE", "antwort": "Die Zahnbürste! Schrubb, schrubb!", "farbe": "#1e88e5"},
+    {"bild": "buch", "frage": "Daraus liest dir jemand eine Geschichte vor. Was ist das?", "wort": "BUCH", "antwort": "Ein Buch! Mit einer Gute-Nacht-Geschichte!", "farbe": "#8e24aa"},
+    {"bild": "kuscheltier", "frage": "Es ist ganz weich, und du nimmst es mit ins Bett. Was ist das?", "wort": "KUSCHELTIER", "antwort": "Dein Kuscheltier! Zum Kuscheln!", "farbe": "#ec407a"},
+    {"bild": "lampe", "frage": "Es leuchtet ganz leise, wenn es dunkel ist. Was ist das?", "wort": "NACHTLICHT", "antwort": "Das Nachtlicht! Es leuchtet die ganze Nacht.", "farbe": "#f9a825"}
+  ],
+  "ende": "Was nimmst du mit ins Bett?",
+  "beschreibung": "Zahnbürste, Buch, Kuscheltier oder Nachtlicht? Hopsi Hase gibt dir einen Tipp – und du rätst, was du zum Schlafengehen brauchst! 3, 2, 1 – und los! Ein Gute-Nacht-Rätsel für Kinder ab 2 Jahren.",
+  "suchbegriffe": ["Gute Nacht Kinder", "Rätsel für Kinder", "Ratespiel Kinder", "Schlafenszeit Kinder"],
+  "tags": ["Ratespiel für Kinder", "Gute Nacht", "Schlafen", "Rätsel", "Liederwiese"]
+}

@@ -1,0 +1,704 @@
+{
+  "titel": "Der Mond ist aufgegangen – Schlaflied mit Bella Biene",
+  "kurztitel": "Der Mond ist aufgegangen",
+  "herkunft": "Text: Matthias Claudius (†1815), 1779, Strophen 1–3; Melodie: Johann Abraham Peter Schulz (†1800), 1790; Noten aus der Wikipedia",
+  "figur": {
+    "typ": "biene",
+    "name": "Bella"
+  },
+  "auftakt": 2,
+  "tempo": 72,
+  "tonart": "F",
+  "instrument": "musikbox",
+  "begleitung": "gitarre",
+  "akzent": "#3949ab",
+  "anfang_nacht": true,
+  "ende_nacht": true,
+  "zwischenspiele": false,
+  "veroeffentlichen_um": "07:30",
+  "teile": {
+    "eins": {
+      "art": "strophe",
+      "farbe": "#3949ab",
+      "wort": "MOND",
+      "melodie": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "nacht": true,
+      "zeilen": [
+        {
+          "text": "Der Mond ist aufgegangen,",
+          "bild": "mond"
+        },
+        {
+          "text": "die goldnen Sternlein prangen",
+          "bild": "sterne"
+        },
+        {
+          "text": "am Himmel hell und klar.",
+          "bild": "stern",
+          "farbe": "#fbc02d",
+          "effekt": "glitzer"
+        },
+        {
+          "text": "Der Wald steht schwarz und schweiget,",
+          "bild": "tannenbaum"
+        },
+        {
+          "text": "und aus den Wiesen steiget",
+          "bild": "blatt"
+        },
+        {
+          "text": "der weiße Nebel wunderbar.",
+          "bild": "mond"
+        }
+      ]
+    },
+    "zwei": {
+      "art": "strophe",
+      "farbe": "#5e35b1",
+      "wort": "STILLE",
+      "melodie": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "nacht": true,
+      "zeilen": [
+        {
+          "text": "Wie ist die Welt so stille,",
+          "bild": "sterne"
+        },
+        {
+          "text": "und in der Dämmrung Hülle",
+          "bild": "mond"
+        },
+        {
+          "text": "so traulich und so hold!",
+          "bild": "herz"
+        },
+        {
+          "text": "Als eine stille Kammer,",
+          "bild": "bett"
+        },
+        {
+          "text": "wo ihr des Tages Jammer",
+          "bild": "kuscheltier"
+        },
+        {
+          "text": "verschlafen und vergessen sollt.",
+          "bild": "bett"
+        }
+      ]
+    },
+    "drei": {
+      "art": "strophe",
+      "farbe": "#1e88e5",
+      "wort": "HALBMOND",
+      "melodie": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "nacht": true,
+      "zeilen": [
+        {
+          "text": "Seht ihr den Mond dort stehen?",
+          "bild": "mond"
+        },
+        {
+          "text": "Er ist nur halb zu sehen",
+          "bild": "mond"
+        },
+        {
+          "text": "und ist doch rund und schön.",
+          "bild": "kreis",
+          "farbe": "#fbc02d"
+        },
+        {
+          "text": "So sind wohl manche Sachen,",
+          "bild": "gefuehl_froh"
+        },
+        {
+          "text": "die wir getrost belachen,",
+          "bild": "gefuehl_froh"
+        },
+        {
+          "text": "weil unsre Augen sie nicht sehn.",
+          "bild": "gesicht_augen"
+        }
+      ]
+    }
+  },
+  "ablauf": [
+    {
+      "sprich": "Hallo, ich bin Bella Biene. Es ist Abend, und der Mond kommt heraus. Kuschel dich ein und hör zu.",
+      "nacht": true
+    },
+    "eins",
+    {
+      "sprich": "Wie still es jetzt ist.",
+      "nacht": true
+    },
+    "zwei",
+    {
+      "sprich": "Schau mal, der Mond! Siehst du ihn auch?",
+      "nacht": true
+    },
+    "drei"
+  ],
+  "tschuess": "Gute Nacht, schlaf schön. Summ, summ.",
+  "vorschau_bilder": [
+    "mond",
+    "sterne",
+    "bett"
+  ],
+  "suchbegriffe": [
+    "Der Mond ist aufgegangen",
+    "Der Mond ist aufgegangen Text",
+    "Schlaflied Kinder",
+    "Gute Nacht Lied",
+    "Abendlied Kinder"
+  ],
+  "beschreibung": "Der Mond ist aufgegangen – das berühmte Abendlied von Matthias Claudius mit der Melodie von Johann Abraham Peter Schulz. Bella Biene singt die ersten drei Strophen ganz ruhig, mit Mond, Sternen und Nachtbildern. Ein Schlaflied zum Einschlafen für Kinder und die ganze Familie.",
+  "tags": [
+    "Kinderlied",
+    "Schlaflied",
+    "Gute Nacht",
+    "Volkslied",
+    "Biene"
+  ]
+}

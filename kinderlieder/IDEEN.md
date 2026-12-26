@@ -62,13 +62,13 @@ Reihenfolge nach Jahreszeit; Lieder zur aktuellen Jahreszeit haben Vorrang.
 - [x] **Auf der Mauer, auf der Lauer** (Hopsi) – volkstümlich
 - [ ] **Wer will fleißige Handwerker sehn** (am 25.12. übersprungen: kein Wikipedia-Artikel mit Noten gefunden – vor Verwendung Noten aus einer verlässlichen Quelle beschaffen) (Bruno) – volkstümlich
 - [x] **Kommt ein Vogel geflogen** (Bella) – volkstümlich
-- [ ] **Ein Vogel wollte Hochzeit machen** (Bella) – volkstümlich
+- [ ] **Ein Vogel wollte Hochzeit machen** (Bella) – volkstümlich – *am 26.12. übersprungen: „Kommt ein Vogel geflogen“ (Bella) lief erst am 25.12.; frühestens ab 2.1.*
 - [ ] **Winter ade** (Hopsi, Ende Februar) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
 - [ ] **Alle Vögel sind schon da** (Bella, Frühling) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
 - [ ] **Kuckuck, Kuckuck, ruft's aus dem Wald** (Hopsi, Frühling) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
 - [ ] **Ein Männlein steht im Walde** (Bruno, Herbst) – Text Hoffmann von Fallersleben (†1874), Melodie volkstümlich
 - [ ] **A, B, C, die Katze lief im Schnee** (am 4.12. übersprungen: keine verlässliche Notenquelle gefunden – vor Verwendung Noten aus einer verlässlichen Quelle beschaffen) (Bella, Januar) – volkstümlich (Text meist Karl Simrock †1876 zugeschrieben, Melodie Volksweise aus Sachsen/Thüringen)
-- [ ] **Der Mond ist aufgegangen** (Bella, Gute Nacht) – Text Matthias Claudius (†1815), Melodie Johann Abraham Peter Schulz (†1800); nur die Strophen ohne Tod/Krankheit (z. B. 1, 2 und 7), Noten in der Wikipedia („Abendlied (Matthias Claudius)“)
+- [x] **Der Mond ist aufgegangen** (Bella, Gute Nacht) – Text Matthias Claudius (†1815), Melodie Johann Abraham Peter Schulz (†1800); nur die Strophen ohne Tod/Krankheit (z. B. 1, 2 und 7), Noten in der Wikipedia („Abendlied (Matthias Claudius)“)
 - [ ] **Es war eine Mutter, die hatte vier Kinder** (Hopsi, ab 27.12., nicht direkt nach Lied 79 „Jahreszeiten“) – Volkslied, gedruckt 1902; LilyPond-Noten in der Wikipedia
 
 ## Eigene Lieder (Lernlied-Agent)
@@ -248,12 +248,14 @@ Kinder bewegen sich beim Singen mit. Nur eigene Texte und Melodien (keine bekann
 - [x] **Was ist dreieckig?** (Dreieck, Tannenbaum, Pizza, Partyhut; Formen)
 - [x] **Laut oder leise?** (Trommel, Maus, Feuerwehr, Schnecke; Gegensätze – eigene Idee, Liste war leer)
 - [x] **Wie viele Luftballons?** (Zählen; `anzahl` mit `luftballon` – eigene Idee, Liste war leer)
+- [x] **Was brauchst du zum Schlafengehen?** (Zahnbürste, Buch, Kuscheltier, Nachtlicht; Hinweis-Rätsel – eigene Idee, Liste war leer)
 - [ ] **Was macht Tatü?** (Feuerwehr tatü, Wecker tick, Glocke kling, Ente quak; Geräusch raten – frühestens ab 3.1., Fahrzeug-Lied 70 war am 17.12.)
 - [x] **Wie viele Kekse?** (Zählen; `anzahl` mit `keks_stern`)
 - [x] **Wie viele Schmetterlinge?** (Zählen; `anzahl`)
 - [x] **Lang oder kurz?** (Zug, Gurke, Ei, Ball; Formen)
 
 ## Erledigt
+- 2026-12-26: Lied 96 „Der Mond ist aufgegangen“ (Bella; Text Matthias Claudius †1815, Melodie J. A. P. Schulz †1800, Noten aus der Wikipedia (LilyPond), Originaltonart F; Strophen 1–3 (ohne die Strophen über Tod, Sünde und Strafen); Nachtbilder, Spieluhr, Tempo 72; „Ein Vogel wollte Hochzeit machen“ zurückgestellt, zu nah an Lied 93; die Klassiker dazwischen passen nicht zur Jahreszeit oder haben keine Noten); Short 93 „Was brauchst du zum Schlafengehen?“ (Hopsi, Hinweis-Rätsel, eigene Idee)
 - 2026-12-25: Lied 95 „Wir fahren Auto“ (Hopsi statt Bruno; lenken, in die Kurve lehnen, hupen, als ein Huhn über die Straße läuft, bei Rot bremsen, bei Grün weiterfahren; Melodie C, Xylophon); Short 92 „Wie viele Luftballons?“ (Bruno, Zählen, eigene Idee)
 - 2026-12-25: Lied 94 „Gesund durch den Winter“ (Bruno; Hände waschen, in den Ellenbogen niesen, Taschentuch, warm anziehen, Wasser trinken; neue Bilder `taschentuch`, `wasserglas`; „Hopsi im Herbst“ übersprungen (Jahreszeit); Melodie A, Marimba); Short 91 „Laut oder leise?“ (Bella, Gegensätze, eigene Idee)
 - 2026-12-25: Lied 93 „Kommt ein Vogel geflogen“ (Bella; volkstümlich, vor 1824, Kinderfassung nach Johann Lewalter †1935; Noten aus der Wikipedia (LilyPond), 3/4, Originaltonart F; Strophen 1 und 2, dann beide noch einmal; in Strophe 2 haben zwei Zeilen eine Silbe mehr – dort wird eine Viertel in zwei Achtel geteilt; „Wer will fleißige Handwerker sehn“ übersprungen, keine Notenquelle; Klavier, Tempo 90); Short 90 „Wie viele Schmetterlinge?“ (Hopsi, Zählen)
